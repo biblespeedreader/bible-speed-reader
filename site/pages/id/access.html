@@ -1,0 +1,70 @@
+<!-- title: Cara mengakses | nav: access | description: Tiga situs kami: situs biasa, situs onion untuk Tor, dan situs I2P, serta cara mencapai masing-masing dengan aman. -->
+<h1>Cara mengakses situs ini</h1>
+<p class="lead">Bible Speed Reader punya tiga situs dengan aplikasi yang sama, Alkitab yang sama, dan checksum bertanda tangan yang sama. Pilih yang paling aman di tempat Anda tinggal.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Anda berada di situs biasa.</strong> Jika membaca Alkitab berbahaya di tempat Anda tinggal, pakai situs onion atau situs I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Anda berada di situs onion,</strong> melalui Tor. Inilah yang kami sarankan jika membaca Alkitab berbahaya di tempat Anda tinggal.</p><!--/onion-->
+<!--i2p-->  <p><strong>Anda berada di situs I2P,</strong> melalui jaringan I2P. Situs ini sama pribadinya dengan situs onion, untuk saat Tor diblokir atau Anda sudah memakai I2P.</p><!--/i2p-->
+</div>
+
+<h2>Mana yang sebaiknya saya pakai?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Situs biasa</h3>
+    <p><strong>Untuk:</strong> siapa saja di tempat Alkitab tidak dibatasi.</p>
+    <p><strong>Perlu:</strong> peramban apa saja.</p>
+    <p><strong>Pembaca daring:</strong> membacakan dengan suara aplikasi.</p>
+    <p><strong>Privasi:</strong> penyedia internet Anda bisa melihat bahwa Anda mengunjunginya, tetapi tidak apa yang Anda baca.</p>
+  </div>
+  <div class="card">
+    <h3>Situs onion (Tor)</h3>
+    <p><strong>Untuk:</strong> siapa saja yang berisiko. <strong>Disarankan.</strong></p>
+    <p><strong>Perlu:</strong> Tor Browser, atau Onion Browser di iPhone.</p>
+    <p><strong>Pembaca daring:</strong> tidak ada yang disimpan. Dibacakan dengan suara jika Anda mau, dengan mengunduh suara setiap kunjungan.</p>
+    <p><strong>Privasi:</strong> tidak ada pengamat yang bisa melihat siapa yang berkunjung, termasuk kami.</p>
+  </div>
+  <div class="card">
+    <h3>Situs I2P</h3>
+    <p><strong>Untuk:</strong> siapa saja yang berisiko di tempat Tor diblokir, atau yang sudah memakai I2P.</p>
+    <p><strong>Perlu:</strong> perangkat lunak I2P dan peramban yang diatur untuknya.</p>
+    <p><strong>Pembaca daring:</strong> tidak ada yang disimpan. Dibacakan dengan suara jika Anda mau, dengan mengunduh suara setiap kunjungan.</p>
+    <p><strong>Privasi:</strong> tidak ada pengamat yang bisa melihat siapa yang berkunjung, termasuk kami.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Alamat kami</h2>
+<ul>
+  <li><strong>Situs biasa:</strong> {{addr:web}}</li>
+  <li><strong>Situs onion:</strong> {{addr:onion}}</li>
+  <li><strong>Situs I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Salinan palsu sebuah situs bisa terlihat persis seperti situs kami.</strong> Cocokkan seluruh alamat, huruf demi huruf, dengan alamat yang Anda terima dari orang yang Anda percayai, dan simpan sebagai penanda. Situs mana pun yang Anda pakai, periksa checksum setiap unduhan: daftar unduhan ditandatangani dengan kunci penerbit kami, sidik jari <code>{{publisher_fp}}</code>, dan sama di ketiga situs (lihat <a href="download.html#verify">Periksa unduhan Anda</a>). Jika checksum tidak cocok, hapus dulu berkasnya dan unduh lagi: unduhan yang terputus adalah penyebab yang paling umum. Jika masih tidak cocok, jangan pasang (lihat <a href="download.html#mismatch">Jika checksum tidak cocok</a>).</p>
+</div>
+
+<h2 id="web">Situs biasa</h2>
+<p>Buka alamatnya di peramban apa saja. Tidak perlu yang lain.</p>
+<p>Pembaca daring mengunduh suara saat pertama kali Anda mendengarkan (bahasa Inggris sekitar 100 MB, Ibrani atau Yunani sekitar 65 MB), jadi mulailah dengan Wi-Fi. Ia menyimpan pengaturan, catatan, dan penanda Anda hanya di peramban ini.</p>
+
+<h2 id="onion">Situs onion, dengan Tor</h2>
+<ol>
+  <li><strong>Dapatkan Tor Browser</strong> dari <code>torproject.org</code> (Windows, Mac, Linux, dan Android). Di iPhone dan iPad, pakai <em>Onion Browser</em>, peramban yang direkomendasikan Tor Project untuk iOS.</li>
+  <li><strong>Jika situs Tor Project diblokir,</strong> minta salinan dari layanan GetTor (lihat <code>gettor.torproject.org</code>), atau dapatkan dari orang yang Anda percayai.</li>
+  <li><strong>Buka Tor Browser dan sambungkan.</strong> Jika Tor sendiri diblokir di tempat Anda, pakai bridge: di pengaturan koneksi Tor Browser, pilih bridge bawaan seperti <em>Snowflake</em> atau <em>obfs4</em>.</li>
+  <li><strong>Ketik alamat onion</strong> dengan tepat dan simpan sebagai penanda.</li>
+  <li><strong>Untuk keamanan maksimal,</strong> atur tingkat keamanan Tor Browser ke <em>Safest</em>. Halaman kami berjalan di tingkat itu. Pembaca daring memerlukan JavaScript, jadi tidak berjalan di <em>Safest</em>: pakai aplikasi.</li>
+</ol>
+
+<h2 id="i2p">Situs I2P</h2>
+<ol>
+  <li><strong>Pasang I2P</strong> dari <code>geti2p.net</code>, atau <em>i2pd</em> yang lebih kecil dari <code>i2pd.website</code>, di Windows, Mac, atau Linux. Di Android, pakai aplikasi I2P dari situs yang sama atau dari F-Droid. Tidak ada aplikasi I2P untuk iPhone; pakai situs onion dengan Onion Browser.</li>
+  <li><strong>Jalankan dan tunggu.</strong> Pertama kali, perlu beberapa menit untuk bergabung ke jaringan. Biarkan tetap berjalan.</li>
+  <li><strong>Pakai peramban yang diatur hanya untuk I2P,</strong> bukan peramban sehari-hari Anda. Penginstal I2P untuk Windows bisa mengaturnya untuk Anda. Jika tidak, buat profil peramban terpisah yang memakai proxy HTTP <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Ketik alamat I2P</strong> dengan tepat dan simpan sebagai penanda.</li>
+  <li><strong>Matikan JavaScript</strong> untuk keamanan maksimal. Halaman kami berjalan tanpanya. Pembaca daring memerlukan JavaScript; jika Anda membiarkannya mati, pakai aplikasi.</li>
+</ol>
+<p class="muted small">I2P lebih lambat daripada Tor, jadi unduhan besar memakan waktu lama. Jika berhenti, mulai lagi.</p>
+
+<h2 id="app">Cara paling aman: aplikasinya</h2>
+<p>Setelah terpasang, aplikasi tidak memerlukan internet, situs, atau jaringan sama sekali. Ia bisa berpindah dari orang ke orang lewat kartu memori atau kiriman berkas, dan setiap salinan bisa diperiksa dengan checksum bertanda tangan. Lihat <a href="download.html">Unduh</a> dan <a href="security.html#stay-safe">Tetap aman</a>.</p>

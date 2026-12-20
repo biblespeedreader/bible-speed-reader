@@ -1,0 +1,70 @@
+<!-- title: Erişim | nav: access | description: Üç sitemiz: normal web sitesi, Tor için onion sitesi ve I2P sitesi; her birine güvenle nasıl ulaşılır. -->
+<h1>Bu siteye nasıl erişilir</h1>
+<p class="lead">Bible Speed Reader'ın aynı uygulama, aynı Kutsal Kitaplar ve aynı imzalı sağlama toplamlarıyla üç sitesi var. Yaşadığınız yerde en güvenli olanı seçin.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Normal web sitesindesiniz.</strong> Yaşadığınız yerde Kutsal Kitap okumak tehlikeliyse onion sitesini veya I2P sitesini kullanın.</p><!--/web-->
+<!--onion-->  <p><strong>Onion sitesindesiniz,</strong> Tor üzerinden. Yaşadığınız yerde Kutsal Kitap okumak tehlikeliyse önerdiğimiz site budur.</p><!--/onion-->
+<!--i2p-->  <p><strong>I2P sitesindesiniz,</strong> I2P ağı üzerinden. Onion sitesi kadar özeldir; Tor engellendiğinde veya zaten I2P kullanıyorsanız içindir.</p><!--/i2p-->
+</div>
+
+<h2>Hangi siteyi kullanmalıyım?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Normal web sitesi</h3>
+    <p><strong>Kimin için:</strong> Kutsal Kitap'ın kısıtlanmadığı yerlerdeki herkes.</p>
+    <p><strong>Gereken:</strong> herhangi bir tarayıcı.</p>
+    <p><strong>Çevrimiçi okuyucu:</strong> uygulamanın sesleriyle sesli okur.</p>
+    <p><strong>Gizlilik:</strong> internet sağlayıcınız siteyi ziyaret ettiğinizi görebilir ama ne okuduğunuzu göremez.</p>
+  </div>
+  <div class="card">
+    <h3>Onion sitesi (Tor)</h3>
+    <p><strong>Kimin için:</strong> tehlikede olan herkes. <strong>Önerilen.</strong></p>
+    <p><strong>Gereken:</strong> Tor Browser ya da iPhone'da Onion Browser.</p>
+    <p><strong>Çevrimiçi okuyucu:</strong> hiçbir şey kaydetmez. İsterseniz sesli okur; ses her ziyarette indirilir.</p>
+    <p><strong>Gizlilik:</strong> izleyen hiç kimse, biz dahil, kimin ziyaret ettiğini göremez.</p>
+  </div>
+  <div class="card">
+    <h3>I2P sitesi</h3>
+    <p><strong>Kimin için:</strong> Tor'un engellendiği yerlerde tehlikede olan ya da zaten I2P kullanan herkes.</p>
+    <p><strong>Gereken:</strong> I2P yazılımı ve onun için ayarlanmış bir tarayıcı.</p>
+    <p><strong>Çevrimiçi okuyucu:</strong> hiçbir şey kaydetmez. İsterseniz sesli okur; ses her ziyarette indirilir.</p>
+    <p><strong>Gizlilik:</strong> izleyen hiç kimse, biz dahil, kimin ziyaret ettiğini göremez.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Adreslerimiz</h2>
+<ul>
+  <li><strong>Normal web sitesi:</strong> {{addr:web}}</li>
+  <li><strong>Onion sitesi:</strong> {{addr:onion}}</li>
+  <li><strong>I2P sitesi:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Bir sitenin sahte kopyası tıpkı bizimki gibi görünebilir.</strong> Adresin tamamını, karakter karakter, güvendiğiniz birinden aldığınız adresle karşılaştırın ve yer imlerine ekleyin. Hangi siteyi kullanırsanız kullanın, her indirmenin sağlama toplamını kontrol edin: indirme listesi yayıncı anahtarımızla imzalanmıştır, parmak izi <code>{{publisher_fp}}</code>, ve üç sitede de aynıdır (bkz. <a href="download.html#verify">İndirmenizi kontrol edin</a>). Bir sağlama toplamı eşleşmezse, önce dosyayı silin ve yeniden indirin: kesilen bir indirme en yaygın nedendir. Hâlâ eşleşmiyorsa kurmayın (bkz. <a href="download.html#mismatch">Sağlama toplamı eşleşmezse</a>).</p>
+</div>
+
+<h2 id="web">Normal web sitesi</h2>
+<p>Adresi herhangi bir tarayıcıda açın. Başka bir şey gerekmez.</p>
+<p>Çevrimiçi okuyucu, ilk dinlediğinizde sesi indirir (İngilizce yaklaşık 100 MB, İbranice veya Grekçe yaklaşık 65 MB), bu yüzden Wi-Fi ile başlayın. Yalnızca ayarlarınızı, notlarınızı ve yer imlerinizi bu tarayıcıda saklar.</p>
+
+<h2 id="onion">Tor ile onion sitesi</h2>
+<ol>
+  <li><strong>Tor Browser'ı</strong> <code>torproject.org</code>'dan alın (Windows, Mac, Linux ve Android). iPhone ve iPad'de, Tor Project'in iOS için önerdiği tarayıcı olan <em>Onion Browser</em>'ı kullanın.</li>
+  <li><strong>Tor Project'in sitesi engelliyse,</strong> GetTor hizmetinden bir kopya isteyin (bkz. <code>gettor.torproject.org</code>) ya da güvendiğiniz birinden alın.</li>
+  <li><strong>Tor Browser'ı açın ve bağlanın.</strong> Yaşadığınız yerde Tor'un kendisi engelliyse bir köprü kullanın: Tor Browser'ın bağlantı ayarlarında <em>Snowflake</em> veya <em>obfs4</em> gibi yerleşik bir köprü seçin.</li>
+  <li><strong>Onion adresini</strong> tam olarak yazın ve yer imlerine ekleyin.</li>
+  <li><strong>En yüksek güvenlik için</strong> Tor Browser'ın güvenlik düzeyini <em>Safest</em> yapın. Sitelerimiz bu düzeyde çalışır. Çevrimiçi okuyucu JavaScript gerektirdiği için <em>Safest</em>'te çalışmaz: uygulamayı kullanın.</li>
+</ol>
+
+<h2 id="i2p">I2P sitesi</h2>
+<ol>
+  <li><strong>I2P'yi</strong> <code>geti2p.net</code>'ten ya da daha küçük <em>i2pd</em>'yi <code>i2pd.website</code>'tan Windows, Mac veya Linux'a kurun. Android'de aynı siteden veya F-Droid'den I2P uygulamasını kullanın. iPhone için I2P uygulaması yok; onion sitesini Onion Browser ile kullanın.</li>
+  <li><strong>Başlatın ve bekleyin.</strong> İlk seferde ağa katılmak birkaç dakika sürer. Çalışır durumda bırakın.</li>
+  <li><strong>Yalnızca I2P için ayarlanmış bir tarayıcı kullanın,</strong> günlük tarayıcınızı değil. Windows I2P kurulum programı sizin için bir tane ayarlayabilir. Yoksa HTTP vekil sunucusu <code>127.0.0.1</code>, bağlantı noktası <code>4444</code> kullanan ayrı bir tarayıcı profili oluşturun.</li>
+  <li><strong>I2P adresini</strong> tam olarak yazın ve yer imlerine ekleyin.</li>
+  <li><strong>En yüksek güvenlik için JavaScript'i kapatın.</strong> Sitelerimiz onsuz çalışır. Çevrimiçi okuyucu JavaScript gerektirir; kapalı tutuyorsanız uygulamayı kullanın.</li>
+</ol>
+<p class="muted small">I2P, Tor'dan yavaştır, bu yüzden büyük indirmeler zaman alır. Durursa yeniden başlatın.</p>
+
+<h2 id="app">En güvenli yol: uygulama</h2>
+<p>Kurulduktan sonra uygulamanın internete, siteye veya herhangi bir ağa ihtiyacı yoktur. Hafıza kartıyla veya dosya aktarımıyla elden ele geçebilir ve her kopya imzalı sağlama toplamlarıyla kontrol edilebilir. Bkz. <a href="download.html">İndir</a> ve <a href="security.html#stay-safe">Güvende kalmak</a>.</p>

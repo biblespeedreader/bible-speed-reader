@@ -1,0 +1,36 @@
+<!-- title: Fordítás kérése | nav: request | description: Kérjen bibliafordítást vagy nyelvet, vagy küldjön visszajelzést az alkalmazásról. -->
+<h1>Fordítás kérése vagy visszajelzés küldése</h1>
+<p class="lead">Mondja el, milyen nyelvre vagy Bibliára van szüksége, jelentsen hibát, vagy mondja el, mitől lenne jobb az alkalmazás. A kérések segítenek eldönteni, mely Bibliákat adjuk hozzá legközelebb. Jelezheti nekünk azt is, ha az alkalmazás egy példányát árulják vagy a miénknek adják ki: írja meg az üzenetben, hol látta.</p>
+
+<div class="note warn">
+  <p><strong>Ne írjon semmit, ami azonosítja Önt vagy másokat:</strong> se nevet, se e-mail-címet, se telefonszámot, se gyülekezetet, se helyet. Az itteni üzenetekre nem tudunk válaszolni, és csak azt tároljuk, amit ír, és a dátumot.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Miről van szó?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Bibliafordítás vagy nyelv</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Hiba vagy probléma az alkalmazásban</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Visszajelzés az alkalmazásról vagy erről a webhelyről</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Eladásra kínált példány, vagy a nevünket használó módosított példány</label>
+  </fieldset>
+
+  <label for="language">Nyelv <span class="muted">(fordításkéréshez)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="pl. perzsa, tigrinya, arab">
+
+  <label for="translation">Fordítás, ha ismeri <span class="muted">(nem kötelező)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="pl. Old Persian Bible 1895">
+
+  <label for="message">Üzenet <span class="muted">(fordításkérésnél nem kötelező)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Legfeljebb 1000 karakter. Bármilyen nyelven írhat. Hibánál írja meg, mit csinált, mi történt, és az alkalmazás verzióját (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Ezt a mezőt hagyja üresen</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Küldés</button>
+</form>
+
+<p class="muted small">Csak akkor adunk hozzá egy fordítást, ha szerzői jog alól mentes vagy szabad licencű, hű és megbízható forrásból származik (lásd <a href="bibles.html">Az általunk használt Bibliák</a>). Egy szerzői jogvédett Bibliára vonatkozó kérés segít tudni, mely kiadóktól kérjünk engedélyt.</p>

@@ -1,0 +1,36 @@
+<!-- title: Ku nemi fassara | nav: request | description: Ku nemi fassarar Littafi Mai Tsarki ko harshe, ko ku aiko da ra’ayi game da manhajar. -->
+<h1>Ku nemi fassara ko ku aiko da ra’ayi</h1>
+<p class="lead">Ku gaya mana harshe ko Littafi Mai Tsarki da kuke buƙata, ku ba da rahoton kuskure, ko ku faɗi abin da zai inganta manhajar. Buƙatu suna taimaka mana mu yanke shawarar Littattafai Masu Tsarki da za mu ƙara na gaba. Kuna iya ba da rahoton kwafin manhajar da wani ke sayarwa ko yake nunawa kamar namu: ku faɗi a saƙonku inda kuka gan shi.</p>
+
+<div class="note warn">
+  <p><strong>Kada ku rubuta wani abu da zai bayyana ku ko wani dabam:</strong> babu sunaye, imel, lambobin waya, ikilisiyoyi ko wurare. Ba za mu iya amsa saƙonni a nan ba, kuma muna ajiye abin da kuka rubuta da kwanan wata kawai.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Game da me wannan yake?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Fassarar Littafi Mai Tsarki ko harshe</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Kuskure ko matsala a cikin manhajar</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Ra’ayi game da manhajar ko wannan shafi</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kwafin da wani ke sayarwa, ko kwafin da aka canja yana amfani da sunanmu</label>
+  </fieldset>
+
+  <label for="language">Harshe <span class="muted">(don buƙatar fassara)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="misali Farisanci, Tigrinya, Larabci">
+
+  <label for="translation">Fassara, idan kun sani <span class="muted">(ba dole ba)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="misali Tsohon Littafi Mai Tsarki na Farisanci 1895">
+
+  <label for="message">Saƙo <span class="muted">(ba dole ba don buƙatar fassara)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Har haruffa 1000. Kuna iya rubutawa a kowane harshe. Don kuskure, ku faɗi abin da kuka yi, abin da ya faru, da sigar manhajar (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Ku bar wannan wuri a wofi</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Aika</button>
+</form>
+
+<p class="muted small">Muna ƙara fassara ne kawai idan mallakar jama’a ce ko tana da lasisin ’yanci, amintacciya ce, kuma ta fito daga madogara mai inganci (duba <a href="bibles.html">Littattafai Masu Tsarki da muke amfani da su</a>). Buƙatar Littafi Mai Tsarki mai haƙƙin mallaka tana taimaka mana mu san inda za mu nemi izini daga masu wallafa.</p>

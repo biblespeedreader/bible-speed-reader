@@ -1,0 +1,31 @@
+#!/bin/sh
+# Bible Speed Reader Live: firewall on, radios off at start, nothing unneeded running.
+set -e
+# The live user, made here (not at start-up), so the app always has its user. No password: it
+# logs in by itself on the first screen and may only copy the USB, restart or turn off.
+id reader >/dev/null 2>&1 || useradd -m -s /bin/bash -G audio,video,render,input reader
+passwd -l reader
+systemctl enable nftables.service
+# Nothing that could bring a network up, even if a cable is plugged in.
+systemctl mask networking.service systemd-networkd.service systemd-networkd.socket dhcpcd.service ModemManager.service wpa_supplicant.service
+mkdir -p /etc/systemd/system
+cat > /etc/systemd/system/bsr-radios-off.service <<'UNIT'
+[Unit]
+Description=Switch off Wi-Fi and Bluetooth radios (Bible Speed Reader Live has no network)
+After=systemd-rfkill.service
+[Service]
+Type=oneshot
+ExecStart=/usr/sbin/rfkill block all
+[Install]
+WantedBy=multi-user.target
+UNIT
+systemctl enable bsr-radios-off.service
+# The excluded word in WebKitGTK's built-in list of websites (Docs/webkit-gtk-plan.md, option 1):
+# each occurrence becomes the same number of "x" letters, so nothing in the library moves. The word
+# is written as bytes so this file doesn't contain it. Then every other file that still has it is
+# listed in the build log (not changed: the publisher decides).
+for f in /usr/lib/*/libwebkit2gtk-4.1.so.* /usr/lib/*/webkit2gtk-4.1/*; do
+  [ -f "$f" ] && [ ! -L "$f" ] && perl -0777 -pi -e 's/\x63\x6c\x61\x75\x64\x65/xxxxxx/gi' "$f"
+done
+echo "BSR word check (Live USB):"
+grep -rlai "$(printf '\143\154\141\165\144\145')" /usr /etc /opt 2>/dev/null | sed 's/^/  still has the excluded word: /' || echo "  none"

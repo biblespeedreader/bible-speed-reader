@@ -1,0 +1,44 @@
+<!-- title: Stiahnuť | nav: download | description: Stiahnite si Bible Speed Reader pre Android, Windows, Mac, Linux a Tails, alebo ako Live USB. iPhone a iPad čoskoro. -->
+<h1>Stiahnuť Bible Speed Reader</h1>
+<p class="lead">Verzia {{version}}. Zadarmo pre každého. Každé stiahnutie obsahuje svoje Biblie a hlasy, takže po inštalácii už nikdy nepotrebujete internet. Full International a Live USB majú všetkých {{bible_count}} Biblií v {{language_count}} jazykoch so všetkými hlasmi, ktoré máme. Anglická aplikácia a počítačové aplikácie majú anglické, hebrejské a grécke Biblie s ich hlasmi; na počítači pridáte ďalšie jazyky jazykovým balíkom. Speed Reader Lite má hebrejské, grécke a anglické Biblie plus Biblie svojho regiónu, bez hlasov. Na Androide sú anglická aplikácia, Full International a Lite samostatné aplikácie: môžete ich nainštalovať vedľa seba a žiadna nenahrádza inú.</p>
+
+<div class="note warn">
+  <p><strong>Túto aplikáciu sťahujte len z niektorého z našich troch webov:</strong> bežného webu, onion webu alebo webu I2P (pozri <a href="access.html">Prístup</a>). Kópia odinakiaľ mohla byť zmenená, aby vás sledovala. Pred inštaláciou porovnajte kontrolný súčet SHA-256 súboru s tým, ktorý je tu uvedený (pozri <a href="#verify">Overte svoje stiahnutie</a>).</p>
+</div>
+
+<p class="muted small">Väčšina súborov je veľká, pretože obsahujú hlasy. Speed Reader Lite je malá (asi 40 MB): pridajte len hlasy, ktoré potrebujete. Na počítači pridáte ďalšie jazyky jazykovým balíkom. <!--onion-->Cez Tor môže sťahovanie chvíľu trvať; ak sa zastaví, spustite ho znova.<!--/onion--><!--i2p-->Cez I2P môže sťahovanie trvať dlho, často dlhšie než cez Tor; ak sa zastaví, spustite ho znova.<!--/i2p--> Kópiu môžete získať aj od niekoho, komu dôverujete, a overiť jej kontrolný súčet tu.</p>
+
+{{downloads}}
+
+<h2 id="verify">Overte svoje stiahnutie</h2>
+<p>Kontrolný súčet je ako odtlačok prsta súboru. Ak sa zmení čo i len jeden bajt, kontrolný súčet je úplne iný. Porovnajte výsledok s kontrolným súčtom uvedeným vyššie pre daný súbor. Ak sa nezhodujú, neinštalujte.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminál)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminál)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB a hlasové súbory sa overujú rovnako, na Linuxe: <code>sha256sum {{file:live}}</code></p>
+<p>Všetky kontrolné súčty v jednom súbore: <a href="files/SHA256SUMS">SHA256SUMS</a>. Na Linuxe alebo Macu môžete overiť všetky stiahnuté súbory naraz: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Ak sa kontrolný súčet nezhoduje</h3>
+<p>Iný kontrolný súčet nemusí vždy znamenať, že súbor niekto zmenil. Najčastejšie sa sťahovanie skončilo príliš skoro alebo bolo prerušené, či už pochádzalo z nášho webu, onion webu alebo webu I2P, torrentu, alebo kópie, ktorú vám niekto dal. Zmažte súbor, stiahnite ho znova a znova ho overte.</p>
+<p>Ak sa stále nezhoduje, neinštalujte ho. Získajte ho z iného nášho webu alebo od niekoho, komu dôverujete, a overte tú kópiu. Ak máte stále problémy, kontaktujte nás: biblespeedreader@proton.me.</p>
+
+<h3>Overte, že kontrolné súčty sú naše</h3>
+<p>Niekto, kto skopíruje tento web na falošnú adresu, by mohol zmeniť súbory aj kontrolné súčty spolu. Aby sme tomu zabránili, podpisujeme zoznam kontrolných súčtov svojím vydavateľským kľúčom, ktorý máme len my. Stiahnite <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> a náš verejný kľúč <a href="files/publisher.pem">publisher.pem</a> a potom spustite (OpenSSL 3 alebo novší; Linux a Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Malo by sa zobraziť <em>Signature Verified Successfully</em>. Odtlačok kľúča je <span class="hash">{{publisher_fp}}</span>, rovnaký, aký aplikácia ukazuje pri každej pravej Biblii. Uschovajte si kópiu <code>publisher.pem</code>: ak vám neskoršia návšteva ponúkne iný kľúč, neverte mu.</p>
+
+<h3>Android: podpisový certifikát</h3>
+<p>Aplikácia pre Android je podpísaná naším vydávacím kľúčom. Android odmietne aktualizovať aplikáciu kópiou podpísanou niekým iným. Ak máte počítač s Android SDK, môžete certifikát overiť sami:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Všetky tri edície pre Android sú podpísané rovnakým kľúčom.</p>
+<p>SHA-256 odtlačok certifikátu musí byť:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Texty Biblie v aplikácii</h2>
+<p>Každá Biblia v aplikácii je podpísaná. Aplikácia overí podpis zakaždým, keď Bibliu otvorí, a zmenenú odmietne. Ťuknite na ✓ vedľa názvu prekladu: pravá Biblia ukazuje <em>Verified</em> a náš vydavateľský odtlačok (<a href="authentic.html">ako to funguje</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Ak Biblia niekedy ukáže iný odtlačok, alebo <em>Unverified publisher</em>, nepochádza od nás. Biblie a hlasy pridané v ⚙ Settings → 📚 Library sa overujú rovnako: aplikácia odmietne každý, ktorý bol zmenený.</p>
+<p>Zdrojový kód aplikácie je v časti <a href="source.html">Zdrojový kód</a>.</p>

@@ -1,0 +1,67 @@
+<!-- title: Sicherheit | nav: security | description: Wie Bible Speed Reader den Bibeltext und die Menschen schützt, die ihn lesen. -->
+<h1>Wie sie Sie schützt</h1>
+<p class="lead">Wir machen diese App für Menschen, die überwacht, durchsucht oder bestraft werden könnten, weil sie die Bibel lesen. Jeder Teil davon ist darauf ausgelegt, zwei Dinge zu schützen: Gottes Wort, genau so bewahrt, wie jede Übersetzung es wiedergibt, und Sie, damit Sie nicht bloßgestellt werden.</p>
+
+<h2>Keine Übersetzung kann heimlich verändert werden</h2>
+<ul class="checks">
+  <li><strong>Jede Bibel ist signiert.</strong> Jeder Text trägt eine digitale Signatur (Ed25519). Die App prüft sie jedes Mal, wenn sie eine Bibel öffnet, und lehnt jede Kopie ab, in der auch nur ein Buchstabe verändert wurde.</li>
+  <li><strong>Sie sehen, wer sie herausgegeben hat.</strong> Unsere Bibeln zeigen <em>✓ Verified</em> und unseren Herausgeber-Fingerabdruck, <span class="hash">{{publisher_fp}}</span>. Eine von jemand anderem signierte Bibel ist deutlich als <em>Unverified publisher</em> gekennzeichnet.</li>
+  <li><strong>Die Wörter jeder Übersetzung werden nie bearbeitet.</strong> Wir entfernen nur Formatierungszeichen, damit der Text Wort für Wort angezeigt werden kann. Jede Bibel verzeichnet, woher sie stammt und was mit ihr gemacht wurde (<a href="authentic.html">mehr</a>).</li>
+</ul>
+
+<h2>Nichts über Sie verlässt Ihr Gerät</h2>
+<ul class="checks">
+  <li><strong>Funktioniert vollständig offline.</strong> Die Bibeln und Stimmen sind in der App (Speed Reader Lite und die Computer-Apps speichern, was Sie hinzufügen). Einmal installiert, braucht sie nie Internet.</li>
+  <li><strong>Keine Berechtigungen unter Android.</strong> Seit Version 0.3.6 verlangt die Android-App keine Berechtigungen, nicht einmal Internetzugang, und kann daher nichts von Ihrem Handy senden. Sie können das in den Einstellungen Ihres Handys bei den Berechtigungen der App prüfen.</li>
+  <li><strong>Kein Konto, kein Tracking.</strong> Keine Anmeldung, keine Analyse, keine Werbung, keine Absturzberichte, nichts wird zurückgesendet. Wir wissen nicht, wer die App verwendet, und niemand kann uns zwingen, es zu sagen.</li>
+  <li><strong>Eingebaute Stimmen.</strong> Die App liest mit ihren eigenen Stimmen vor, nie mit dem Sprachdienst des Handys oder Computers, sodass niemand sonst hört, was Sie lesen.</li>
+  <li><strong>Nur Tor, falls sie je online geht.</strong> Die App hat das Tor-Netzwerk eingebaut. Wird je eine Online-Funktion hinzugefügt, verbindet sie sich nur über Tor und hält eher an, als sich direkt zu verbinden.</li>
+  <li><strong>Keine Cloud-Sicherung (Android).</strong> Ihr Lesen, Ihre Notizen und Lesezeichen werden nie in Google-Sicherungen oder auf ein anderes Handy kopiert.</li>
+</ul>
+
+<h2>Schutz, wenn Ihr Gerät weggenommen wird</h2>
+<ul class="checks">
+  <li><strong>Sperren Sie Ihre Notizen.</strong> Notizen und Lesezeichen können mit einer Passphrase gesperrt werden (AES-256-Verschlüsselung). Ohne die Passphrase sind sie nicht lesbar.</li>
+  <li><strong>Datenschutzbildschirm (Android).</strong> Schalten Sie ihn ein, um Bildschirmfotos zu blockieren und in der Liste der letzten Apps einen leeren Bildschirm zu zeigen.</li>
+  <li><strong>Verschlüsselte Bibeldateien.</strong> Eine Bibel kann als verschlüsselte Datei weitergegeben werden, die sich nur mit einer Passphrase öffnet, sodass eine Kopie auf einer Speicherkarte oder einem Handy von niemand anderem gelesen werden kann.</li>
+</ul>
+
+<h2>Echte Downloads</h2>
+<ul class="checks">
+  <li><strong>Signierte Android-App.</strong> Android akzeptiert nur Updates, die mit unserem Release-Schlüssel signiert sind (Zertifikats-Fingerabdruck auf der <a href="download.html#verify">Download-Seite</a>).</li>
+  <li><strong>Prüfsummen für jede Datei.</strong> Sie können bestätigen, dass Ihr Download genau die Datei ist, die wir veröffentlicht haben.</li>
+  <li><strong>Keine versteckten Spuren.</strong> Unsere Dateien und Bilder enthalten keine Namen, Orte oder anderen versteckten Angaben darüber, wer sie gemacht hat.</li>
+</ul>
+
+<h2>Diese Website</h2>
+<ul class="checks">
+<!--onion-->  <li>Sie ist nur als Onion-Dienst erreichbar, sodass weder wir noch jemand, der das Netzwerk beobachtet, sehen kann, wer sie besucht.</li>
+  <li>Sie verwendet kein JavaScript, keine Cookies, keine externen Schriften oder Bilder und keine Tracker. Sie funktioniert mit dem Tor Browser auf <em>Safest</em>.</li>
+  <li>Der Online-Leser unter <a href="read/">read/</a> ist der einzige Teil, der JavaScript braucht. Wenn Ihr Tor Browser ihn blockiert, verwenden Sie die App: Sie ist für das tägliche Lesen ohnehin die sicherste Wahl.</li>
+  <li>Der Online-Leser kann vorlesen, nur wenn Sie es wollen. Die Stimme wird bei jedem Besuch über Tor heruntergeladen und nur im Arbeitsspeicher gehalten. Die Sprache wird in Ihrem Browser erzeugt, sodass nichts von dem, was Sie lesen, irgendwohin gesendet wird. Es braucht WebAssembly, das der Tor Browser nur auf <em>Standard</em> erlaubt. Die App liest ohne all das offline vor.</li><!--/onion-->
+<!--i2p-->  <li>Sie ist nur innerhalb des I2P-Netzwerks erreichbar, sodass weder wir noch jemand, der das Netzwerk beobachtet, sehen kann, wer sie besucht.</li>
+  <li>Sie verwendet kein JavaScript, keine Cookies, keine externen Schriften oder Bilder und keine Tracker. Sie funktioniert mit ausgeschaltetem JavaScript.</li>
+  <li>Der Online-Leser unter <a href="read/">read/</a> ist der einzige Teil, der JavaScript braucht. Wenn Ihr Browser ihn blockiert, verwenden Sie die App: Sie ist für das tägliche Lesen ohnehin die sicherste Wahl.</li>
+  <li>Der Online-Leser kann vorlesen, nur wenn Sie es wollen. Die Stimme wird bei jedem Besuch über I2P heruntergeladen und nur im Arbeitsspeicher gehalten. Die Sprache wird in Ihrem Browser erzeugt, sodass nichts von dem, was Sie lesen, irgendwohin gesendet wird. Es braucht JavaScript und WebAssembly. Die App liest ohne all das offline vor.</li>
+  <li>Verwenden Sie einen Browser, der nur für I2P eingerichtet ist, nicht Ihren Alltagsbrowser, damit sich I2P-Seiten und normale Websites nie vermischen.</li><!--/i2p-->
+<!--web-->  <li>Dies ist die normale Website. Ihr Internetanbieter und jeder, der das Netzwerk beobachtet, kann sehen, dass Sie sie besuchen, aber nicht, was Sie lesen. <strong>Wenn das Bibellesen dort, wo Sie leben, gefährlich ist, verwenden Sie unsere Onion-Seite mit dem Tor Browser oder unsere I2P-Seite</strong> (siehe <a href="access.html">Zugang</a>).</li>
+  <li>Ihre Seiten verwenden kein JavaScript, keine Cookies, keine externen Schriften oder Bilder und keine Tracker.</li>
+  <li>Der Online-Leser unter <a href="read/">read/</a> braucht JavaScript. Er liest mit den eigenen Stimmen der App vor, die in Ihrem Browser laufen: Die Stimme wird einmal von dieser Website heruntergeladen, geprüft und vom Browser behalten. Was Sie lesen, wird nie irgendwohin gesendet.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Sicher bleiben, wo der Glaube eingeschränkt ist</h2>
+<p>Keine App kann Sie unsichtbar machen. Wenn der Besitz einer Bibel dort, wo Sie leben, gefährlich ist, bedenken Sie auch Folgendes:</p>
+<ul>
+  <li><strong>Jeder, der Ihr Handy öffnen kann, kann sehen, dass die App installiert ist.</strong> Verwenden Sie einen starken Code, und überlegen Sie, wer Ihr Gerät untersuchen könnte, etwa an einer Grenze, an einem Kontrollpunkt oder zu Hause.</li>
+  <li><strong>Schreiben Sie keine Namen in Notizen.</strong> Notieren Sie nie Namen, Orte oder Telefonnummern anderer Gläubiger. Was es nicht gibt, kann nicht gefunden werden.</li>
+  <li><strong>Verwenden Sie die Notizsperre und, unter Android, den Datenschutzbildschirm.</strong></li>
+  <li><strong>Halten Sie Ihr Gerät verschlüsselt und aktuell.</strong> Die meisten modernen Handys verschlüsseln sich selbst, wenn ein Code gesetzt ist.</li>
+<!--onion-->  <li><strong>Besuchen Sie diese Seite nur mit dem Tor Browser,</strong> oder unsere I2P-Seite mit einem für I2P eingerichteten Browser, und holen Sie die App nur von unseren Seiten oder von jemandem, dem Sie vertrauen, und prüfen Sie die Prüfsumme.</li><!--/onion--><!--i2p-->  <li><strong>Besuchen Sie diese Seite nur mit einem für I2P eingerichteten Browser,</strong> oder unsere Onion-Seite mit dem Tor Browser, und holen Sie die App nur von unseren Seiten oder von jemandem, dem Sie vertrauen, und prüfen Sie die Prüfsumme.</li><!--/i2p--><!--web-->  <li><strong>Besuchen Sie unsere Onion-Seite mit dem Tor Browser oder unsere I2P-Seite,</strong> nicht diese Seite, und holen Sie die App nur von unseren Seiten oder von jemandem, dem Sie vertrauen, und prüfen Sie die Prüfsumme (siehe <a href="access.html">Zugang</a>).</li><!--/web-->
+  <li><strong>Geben Sie sie von Hand zu Hand weiter.</strong> Die App kann per Speicherkarte oder Dateiübertragung weitergegeben werden, ohne App-Store und ohne Internet. App-Stores können Apps entfernen und festhalten, wer sie installiert hat.</li>
+  <li><strong>Kennen Sie das Gesetz dort, wo Sie sind,</strong> und fragen Sie vertrauenswürdige örtliche Gläubige, wie sie sich schützen.</li>
+</ul>
+
+<blockquote class="verse">
+  Gedenket der Gebundenen als die Mitgebundenen derer, die in Trübsal leiden, als die ihr auch noch im Leibe lebet.
+  <cite>Hebräer 13:3 (Lutherbibel 1912)</cite>
+</blockquote>

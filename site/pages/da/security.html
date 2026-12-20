@@ -1,0 +1,67 @@
+<!-- title: Sikkerhed | nav: security | description: Hvordan Bible Speed Reader beskytter bibelteksten og dem, der læser den. -->
+<h1>Sådan holder appen dig sikker</h1>
+<p class="lead">Vi bygger denne app til mennesker, der kan blive overvåget, ransaget eller straffet for at læse Bibelen. Hver del af den er lavet til at beskytte to ting: Guds ord, bevaret nøjagtig som hver oversættelse gengiver det, og dig, så du ikke bliver afsløret.</p>
+
+<h2>Ingen oversættelse kan ændres i det skjulte</h2>
+<ul class="checks">
+  <li><strong>Hver bibel er signeret.</strong> Hver tekst har en digital signatur (Ed25519). Appen tjekker den, hver gang den åbner en bibel, og afviser enhver kopi, hvor blot ét bogstav er ændret.</li>
+  <li><strong>Du kan se, hvem der har udgivet den.</strong> Vores bibler viser <em>✓ Verified</em> og vores udgiverfingeraftryk, <span class="hash">{{publisher_fp}}</span>. En bibel, der er signeret af en anden, er tydeligt mærket <em>Unverified publisher</em>.</li>
+  <li><strong>Ordlyden i en oversættelse redigeres aldrig.</strong> Vi fjerner kun formateringstegn, så teksten kan vises ord for ord. Hver bibel angiver, hvor den kommer fra, og hvad der er gjort ved den (<a href="authentic.html">mere</a>).</li>
+</ul>
+
+<h2>Intet om dig forlader din enhed</h2>
+<ul class="checks">
+  <li><strong>Virker helt uden internet.</strong> Biblerne og stemmerne er i appen (Speed Reader Lite og computerapperne beholder dem, du tilføjer). Når den først er installeret, behøver den aldrig internettet.</li>
+  <li><strong>Ingen tilladelser på Android.</strong> Fra version 0.3.6 beder Android-appen slet ikke om tilladelser, ikke engang internetadgang, så den kan ikke sende noget fra din telefon. Du kan tjekke det i telefonens indstillinger under appens tilladelser.</li>
+  <li><strong>Ingen konto, ingen sporing.</strong> Ingen tilmelding, ingen analyse, ingen reklamer, ingen nedbrudsrapporter, intet sendt hjem. Vi ved ikke, hvem der bruger appen, og vi kan ikke tvinges til at fortælle det.</li>
+  <li><strong>Indbyggede stemmer.</strong> Appen læser højt med sine egne stemmer, aldrig med telefonens eller computerens taletjeneste, så ingen andre hører, hvad du læser.</li>
+  <li><strong>Kun Tor, hvis den nogensinde går online.</strong> Appen har Tor-netværket indbygget. Hvis der nogensinde tilføjes en onlinefunktion, vil den kun forbinde via Tor og hellere stoppe end forbinde direkte.</li>
+  <li><strong>Ingen sikkerhedskopier i skyen (Android).</strong> Din læsning, dine noter og bogmærker kopieres aldrig til Googles sikkerhedskopier eller til en anden telefon.</li>
+</ul>
+
+<h2>Beskyttelse, hvis din enhed bliver taget</h2>
+<ul class="checks">
+  <li><strong>Lås dine noter.</strong> Noter og bogmærker kan låses med en adgangssætning (AES-256-kryptering). Uden adgangssætningen kan de ikke læses.</li>
+  <li><strong>Privatlivsskærm (Android).</strong> Slå den til for at blokere skærmbilleder og vise en tom skærm i listen over seneste apps.</li>
+  <li><strong>Krypterede bibelfiler.</strong> En bibel kan deles som en krypteret fil, der kun åbnes med en adgangssætning, så en kopi på et hukommelseskort eller en telefon ikke kan læses af andre.</li>
+</ul>
+
+<h2>Ægte downloads</h2>
+<ul class="checks">
+  <li><strong>Signeret Android-app.</strong> Android accepterer kun opdateringer, der er signeret med vores udgivelsesnøgle (certifikatets fingeraftryk står på <a href="download.html#verify">downloadsiden</a>).</li>
+  <li><strong>Kontrolsummer for hver fil.</strong> Du kan bekræfte, at din download er nøjagtig den fil, vi udgav.</li>
+  <li><strong>Ingen skjulte spor.</strong> Vores filer og billeder indeholder ingen navne, steder eller andre skjulte oplysninger om dem, der har lavet dem.</li>
+</ul>
+
+<h2>Dette websted</h2>
+<ul class="checks">
+<!--onion-->  <li>Det kan kun nås som en onion-tjeneste, så hverken vi eller nogen, der overvåger netværket, kan se, hvem der besøger det.</li>
+  <li>Det bruger ingen JavaScript, ingen cookies, ingen eksterne skrifttyper eller billeder og ingen sporingstjenester. Det virker med Tor Browser sat til <em>Safest</em>.</li>
+  <li>Online-læseren på <a href="read/">read/</a> er den eneste del, der kræver JavaScript. Hvis din Tor Browser blokerer den, så brug appen i stedet: den er alligevel det sikreste valg til regelmæssig læsning.</li>
+  <li>Online-læseren kan læse højt, kun hvis du vælger det. Stemmen downloades over Tor ved hvert besøg og holdes kun i hukommelsen. Talen dannes i din browser, så intet, du læser, sendes nogen steder hen. Den kræver WebAssembly, som Tor Browser kun tillader på <em>Standard</em>. Appen læser højt uden internet uden noget af dette.</li><!--/onion-->
+<!--i2p-->  <li>Det kan kun nås inde i I2P-netværket, så hverken vi eller nogen, der overvåger netværket, kan se, hvem der besøger det.</li>
+  <li>Det bruger ingen JavaScript, ingen cookies, ingen eksterne skrifttyper eller billeder og ingen sporingstjenester. Det virker med JavaScript slået fra.</li>
+  <li>Online-læseren på <a href="read/">read/</a> er den eneste del, der kræver JavaScript. Hvis din browser blokerer den, så brug appen i stedet: den er alligevel det sikreste valg til regelmæssig læsning.</li>
+  <li>Online-læseren kan læse højt, kun hvis du vælger det. Stemmen downloades over I2P ved hvert besøg og holdes kun i hukommelsen. Talen dannes i din browser, så intet, du læser, sendes nogen steder hen. Den kræver JavaScript og WebAssembly. Appen læser højt uden internet uden noget af dette.</li>
+  <li>Brug en browser, der kun er sat op til I2P, ikke din daglige browser, så I2P-websteder og almindelige websteder aldrig blandes.</li><!--/i2p-->
+<!--web-->  <li>Dette er det almindelige websted. Din internetudbyder og alle, der overvåger netværket, kan se, at du besøger det, men ikke hvad du læser. <strong>Hvis det er farligt at læse Bibelen, hvor du bor, så brug i stedet vores onion-websted med Tor Browser eller vores I2P-websted</strong> (se <a href="access.html">Adgang</a>).</li>
+  <li>Dets sider bruger ingen JavaScript, ingen cookies, ingen eksterne skrifttyper eller billeder og ingen sporingstjenester.</li>
+  <li>Online-læseren på <a href="read/">read/</a> kræver JavaScript. Den læser højt med appens egne stemmer, der kører i din browser: stemmen downloades fra dette websted én gang, tjekkes og gemmes af browseren. Det, du læser, sendes aldrig nogen steder hen.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">At være sikker, hvor troen er begrænset</h2>
+<p>Ingen app kan gøre dig usynlig. Hvis det er farligt at eje en bibel, hvor du bor, så tænk også over dette:</p>
+<ul>
+  <li><strong>Enhver, der kan åbne din telefon, kan se, at appen er installeret.</strong> Brug en stærk adgangskode, og tænk over, hvem der kan tjekke din enhed, for eksempel ved en grænse, et kontrolpunkt eller derhjemme.</li>
+  <li><strong>Skriv ikke navne i dine noter.</strong> Skriv aldrig andre troendes navne, steder eller telefonnumre ned. Oplysninger, der ikke findes, kan ikke findes.</li>
+  <li><strong>Brug notelåsen og, på Android, privatlivsskærmen.</strong></li>
+  <li><strong>Hold din enhed krypteret og opdateret.</strong> De fleste moderne telefoner krypterer sig selv, når der er sat en adgangskode.</li>
+<!--onion-->  <li><strong>Besøg kun dette websted med Tor Browser,</strong> eller vores I2P-websted med en browser, der er sat op til I2P, og hent kun appen fra vores websteder eller fra en, du stoler på, og tjek kontrolsummen.</li><!--/onion--><!--i2p-->  <li><strong>Besøg kun dette websted med en browser, der er sat op til I2P,</strong> eller vores onion-websted med Tor Browser, og hent kun appen fra vores websteder eller fra en, du stoler på, og tjek kontrolsummen.</li><!--/i2p--><!--web-->  <li><strong>Besøg vores onion-websted med Tor Browser, eller vores I2P-websted,</strong> ikke dette websted, og hent kun appen fra vores websteder eller fra en, du stoler på, og tjek kontrolsummen (se <a href="access.html">Adgang</a>).</li><!--/web-->
+  <li><strong>Del fra person til person.</strong> Appen kan gives videre via hukommelseskort eller filoverførsel, uden appbutik og uden internet. Appbutikker kan fjerne apps og registrere, hvem der har installeret dem.</li>
+  <li><strong>Kend loven, der hvor du er,</strong> og spørg troende, du stoler på, hvordan de holder sig sikre.</li>
+</ul>
+
+<blockquote class="verse">
+  Kommer de fangne i Hu, som vare I selv medfangne; dem, der lide ilde, som de, der ogsaa selv ere i et Legeme.
+  <cite>Brevet til Hebræerne 13:3 (Bibelen 1871/1907)</cite>
+</blockquote>

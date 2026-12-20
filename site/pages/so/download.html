@@ -1,0 +1,44 @@
+<!-- title: Soo dejiso | nav: download | description: Soo deji Bible Speed Reader ee Android, Windows, Mac, Linux iyo Tails, ama flash Live ah. iPhone iyo iPad dhowaan. -->
+<h1>Soo deji Bible Speed Reader</h1>
+<p class="lead">Nooca {{version}}. Bilaash qof walba. Fayl kastaa wuxuu leeyahay Kitaabbadiisa iyo codadkiisa, sidaa darteed rakibidda kadib uma baahnid internet. Caalamiga Buuxa iyo flash-ka Live waxay leeyihiin dhammaan Kitaabbada ({{bible_count}}), {{language_count}} luuqadood, iyo dhammaan codadkayaga. App-ka Ingiriisiga iyo apps-ka kombiyuutarku waxay leeyihiin Kitaabbada Ingiriisiga, Cibraaniga iyo Giriigga iyo codadkooda; kombiyuutarka, luuqadaha kale waxaa lagu daraa xidhmo luuqadeed. Speed Reader Lite wuxuu leeyahay Kitaabbada Cibraaniga, Giriigga iyo Ingiriisiga iyo Kitaabbada gobolkiisa, cod la’aan. Android-ka, app-ka Ingiriisiga, Caalamiga Buuxa iyo Lite waa apps kala duwan: isku dhinac ayaad u rakibi kartaa, midna kan kale ma beddelo.</p>
+
+<div class="note warn">
+  <p><strong>App-kan ka soo deji mid ka mid ah saddexdayada bog oo keliya:</strong> bogga internetka caadiga ah, bogga onion, ama bogga I2P (eeg <a href="access.html">Sida loo galo</a>). Nuqul meel kale ka yimid waxaa laga yaabaa in la beddelay si lagugu basaaso. Ka hor rakibidda, checksum-ka SHA-256 ee faylka la barbardhig kan halkan ku qoran (eeg <a href="#verify">Hubi waxa aad soo dejisay</a>).</p>
+</div>
+
+<p class="muted small">Inta badan soo dejintu waa weyn yihiin sababtoo ah codadku gudaha ayay ku jiraan. Speed Reader Lite waa yar yahay (qiyaastii 40 MB): ku dar codadka aad u baahan tahay oo keliya. Kombiyuutarka, luuqadaha kale waxaa lagu daraa xidhmo luuqadeed. <!--onion-->Tor, soo dejintu waqti ayay qaadan kartaa; haddii ay istaagto, dib u bilow.<!--/onion--><!--i2p-->I2P, soo dejintu waqti dheer ayay qaadan kartaa, inta badan ka badan Tor; haddii ay istaagto, dib u bilow.<!--/i2p--> Waxaad sidoo kale nuqul ka heli kartaa qof aad aaminto oo halkan ku hubin kartaa checksum-kiisa.</p>
+
+{{downloads}}
+
+<h2 id="verify">Hubi waxa aad soo dejisay</h2>
+<p>Checksum waa sida faraha calaamadda faylka. Haddii xitaa hal byte la beddelo, checksum-ku gebi ahaanba wuu kala duwanaadaa. Natiijada la barbardhig checksum-ka kor loogu qoray faylkaas. Haddii aanay isku mid ahayn, ha rakibin.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, flash-ka Live, iyo faylasha codka sidaas oo kale ayaa lagu hubiyaa, Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Dhammaan checksum-yada hal fayl: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linux ama Mac, waxaad hal mar hubin kartaa dhammaan waxa aad soo dejisay: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Haddii checksum-ku aanu is waafaqin</h3>
+<p>Checksum kala duwan had iyo jeer macnihiisu ma aha in qof faylka beddelay. Inta badan, soo dejintu goor hore ayay istaagtay ama way go’day, ha ahaato faylku mid ka yimid bogga internetkayaga, bogga onion ama I2P, torrent, ama nuqul qof ku siiyay. Tirtir faylka, dib u soo deji, oo mar kale hubi.</p>
+<p>Haddii aanu weli is waafaqin, ha rakibin. Ka qaado bog kale oo kayaga ah ama qof aad aaminto, oo hubi nuqulkaas. Haddii dhibaatadu sii jirto, nala soo xidhiidh: biblespeedreader@proton.me.</p>
+
+<h3>Hubi in checksum-yadu kuwayaga yihiin</h3>
+<p>Qof boggan u koobbiyeeya cinwaan been ah wuxuu wada beddeli karaa faylasha iyo checksum-yada. Si taas looga hortago, liiska checksum-yada waxaannu ku saxiixnaa furaha daabacaha, oo annaga oo keliya aannu haysanno. Soo deji <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> iyo furahayaga dadweynaha <a href="files/publisher.pem">publisher.pem</a>, kadibna kici (OpenSSL 3 ama ka cusub; Linux iyo Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Waa inuu soo baxaa <em>Signature Verified Successfully</em>. Calaamadda furaha waa <span class="hash">{{publisher_fp}}</span>, isla tan uu app-ku muujiyo Kitaab kasta oo dhab ah. Kaydso nuqul <code>publisher.pem</code> ah: haddii booqasho dambe lagugu soo bandhigo fure kale, ha aaminin.</p>
+
+<h3>Android: shahaadada saxiixa</h3>
+<p>App-ka Android waxaa lagu saxiixay furahayaga sii-deynta. Android uma oggolaanayo in app-ka lagu cusboonaysiiyo nuqul qof kale saxiixay. Haddii aad haysato kombiyuutar leh Android SDK, adigu waad hubin kartaa shahaadada:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Saddexda daabacaadood ee Android dhammaantood isku fure ayaa lagu saxiixay.</p>
+<p>SHA-256 digest-ka shahaadada waa inuu noqdaa:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Qoraallada Kitaabka ee app-ka</h2>
+<p>Kitaab kasta oo app-ka ku jira waa la saxiixay. App-ku saxiixa wuu hubiyaa mar kasta oo uu Kitaab furo, kii la beddelayna wuu diidaa. Taabo ✓ ee ag yaal magaca tarjumaadda: Kitaab dhab ahi wuxuu muujiyaa <em>Verified</em> iyo calaamadda daabacahayaga (<a href="authentic.html">sida ay u shaqayso</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Haddii Kitaab weligii muujiyo calaamad kale ama <em>Unverified publisher</em>, annaga nagama iman. Kitaabbada iyo codadka aad ku darto ⚙ Settings → 📚 Library sidaas oo kale ayaa loo hubiyaa: app-ku kii la beddelay wuu diidaa.</p>
+<p>Koodhka asalka ee app-ka wuxuu ku yaal bogga <a href="source.html">Koodhka asalka</a>.</p>

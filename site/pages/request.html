@@ -1,0 +1,36 @@
+<!-- title: Request a translation | nav: request | description: Ask for a Bible translation or language, or send feedback about the app. -->
+<h1>Request a translation or send feedback</h1>
+<p class="lead">Tell us which language or Bible you need, report a bug, or tell us what would make the app better. Requests help us decide which Bibles to add next. You can also tell us about a copy of the app being sold or passed off as ours: say where you saw it in the message.</p>
+
+<div class="note warn">
+  <p><strong>Don't write anything that identifies you or anyone else:</strong> no names, email addresses, phone numbers, churches or places. We can't reply to messages here, and we keep only what you type and the date.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>What is this about?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> A Bible translation or language</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> A bug or problem in the app</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Feedback about the app or this site</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> A copy being sold, or a changed copy using our name</label>
+  </fieldset>
+
+  <label for="language">Language <span class="muted">(for a translation request)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="e.g. Persian, Tigrinya, Arabic">
+
+  <label for="translation">Translation, if you know it <span class="muted">(optional)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="e.g. Old Persian Bible 1895">
+
+  <label for="message">Message <span class="muted">(optional for a translation request)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Up to 1,000 characters. You can write in any language. For a bug, say what you did, what happened, and the app version (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Leave this empty</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Send</button>
+</form>
+
+<p class="muted small">We add a translation only when it is public domain or freely licensed, faithful, and from a reliable source (see <a href="bibles.html">The Bibles we use</a>). A request for a copyrighted Bible helps us know where to ask publishers for permission.</p>

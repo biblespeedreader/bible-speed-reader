@@ -1,0 +1,70 @@
+<!-- title: Cómo acceder | nav: access | description: Nuestros tres sitios: el sitio web normal, el sitio onion para Tor y el sitio I2P, y cómo llegar a cada uno con seguridad. -->
+<h1>Cómo acceder a este sitio</h1>
+<p class="lead">Bible Speed Reader tiene tres sitios con la misma aplicación, las mismas Biblias y las mismas sumas de verificación firmadas. Elija el que sea más seguro donde usted vive.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Está en el sitio web normal.</strong> Si leer la Biblia es peligroso donde vive, use en su lugar el sitio onion o el sitio I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Está en el sitio onion,</strong> a través de Tor. Es el que recomendamos si leer la Biblia es peligroso donde vive.</p><!--/onion-->
+<!--i2p-->  <p><strong>Está en el sitio I2P,</strong> a través de la red I2P. Es tan privado como el sitio onion, para cuando Tor está bloqueado o si ya usa I2P.</p><!--/i2p-->
+</div>
+
+<h2>¿Cuál debo usar?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Sitio web normal</h3>
+    <p><strong>Para:</strong> cualquiera, donde la Biblia no está restringida.</p>
+    <p><strong>Necesita:</strong> cualquier navegador web.</p>
+    <p><strong>Lector en línea:</strong> lee en voz alta con las voces de la aplicación.</p>
+    <p><strong>Privacidad:</strong> su proveedor de internet puede ver que lo visita, aunque no lo que lee.</p>
+  </div>
+  <div class="card">
+    <h3>Sitio onion (Tor)</h3>
+    <p><strong>Para:</strong> cualquiera que esté en riesgo. <strong>Recomendado.</strong></p>
+    <p><strong>Necesita:</strong> Tor Browser, u Onion Browser en iPhone.</p>
+    <p><strong>Lector en línea:</strong> no se guarda nada. Lectura en voz alta si lo elige, descargando la voz en cada visita.</p>
+    <p><strong>Privacidad:</strong> nadie que observe puede ver quién lo visita, y nosotros tampoco.</p>
+  </div>
+  <div class="card">
+    <h3>Sitio I2P</h3>
+    <p><strong>Para:</strong> cualquiera en riesgo donde Tor está bloqueado, o que ya usa I2P.</p>
+    <p><strong>Necesita:</strong> el programa I2P y un navegador configurado para él.</p>
+    <p><strong>Lector en línea:</strong> no se guarda nada. Lectura en voz alta si lo elige, descargando la voz en cada visita.</p>
+    <p><strong>Privacidad:</strong> nadie que observe puede ver quién lo visita, y nosotros tampoco.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Nuestras direcciones</h2>
+<ul>
+  <li><strong>Sitio web normal:</strong> {{addr:web}}</li>
+  <li><strong>Sitio onion:</strong> {{addr:onion}}</li>
+  <li><strong>Sitio I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Las copias falsas de un sitio pueden verse exactamente como el nuestro.</strong> Compruebe la dirección completa, letra por letra, con una que le haya dado alguien de confianza, y guárdela en marcadores. Use el sitio que use, compruebe la suma de verificación de cada descarga: la lista de descargas está firmada con nuestra clave de editor, huella <code>{{publisher_fp}}</code>, y es la misma en los tres sitios (vea <a href="download.html#verify">Compruebe su descarga</a>). Si una suma de comprobación no coincide, primero borre el archivo y descárguelo otra vez: una descarga interrumpida es la causa más común. Si sigue sin coincidir, no lo instale (vea <a href="download.html#mismatch">Si la suma de comprobación no coincide</a>).</p>
+</div>
+
+<h2 id="web">El sitio web normal</h2>
+<p>Abra la dirección en cualquier navegador. No hace falta nada más.</p>
+<p>El lector en línea descarga sus voces la primera vez que escucha (inglés unos 100 MB, hebreo o griego unos 65 MB), así que empiece con Wi-Fi. Guarda sus ajustes, notas y marcadores solo en este navegador.</p>
+
+<h2 id="onion">El sitio onion, con Tor</h2>
+<ol>
+  <li><strong>Consiga Tor Browser</strong> en <code>torproject.org</code> (Windows, Mac, Linux y Android). En iPhone y iPad, use <em>Onion Browser</em>, el navegador que el Proyecto Tor recomienda para iOS.</li>
+  <li><strong>Si el sitio del Proyecto Tor está bloqueado,</strong> pida una copia a su servicio GetTor (vea <code>gettor.torproject.org</code>), o consígala de alguien de confianza.</li>
+  <li><strong>Abra Tor Browser y conéctese.</strong> Si Tor mismo está bloqueado donde vive, use un puente: en los ajustes de conexión de Tor Browser, elija un puente integrado como <em>Snowflake</em> u <em>obfs4</em>.</li>
+  <li><strong>Escriba la dirección onion</strong> exactamente y guárdela en marcadores.</li>
+  <li><strong>Para la máxima seguridad,</strong> ponga el nivel de seguridad de Tor Browser en <em>Safest</em> (el más seguro). Nuestras páginas funcionan en ese nivel. El lector en línea necesita JavaScript, así que no funciona en <em>Safest</em>: use la aplicación en su lugar.</li>
+</ol>
+
+<h2 id="i2p">El sitio I2P</h2>
+<ol>
+  <li><strong>Instale I2P</strong> desde <code>geti2p.net</code>, o el más pequeño <em>i2pd</em> desde <code>i2pd.website</code>, en Windows, Mac o Linux. En Android, use la aplicación I2P del mismo sitio o de F-Droid. No hay aplicación I2P para iPhone; use en su lugar el sitio onion con Onion Browser.</li>
+  <li><strong>Inícielo y espere.</strong> La primera vez tarda varios minutos en unirse a la red. Déjelo funcionando.</li>
+  <li><strong>Use un navegador configurado solo para I2P,</strong> no su navegador de todos los días. El instalador de I2P para Windows puede configurarle uno. Si no, cree un perfil de navegador aparte que use el proxy HTTP <code>127.0.0.1</code>, puerto <code>4444</code>.</li>
+  <li><strong>Escriba la dirección I2P</strong> exactamente y guárdela en marcadores.</li>
+  <li><strong>Desactive JavaScript</strong> para la máxima seguridad. Nuestras páginas funcionan sin él. El lector en línea necesita JavaScript; si lo mantiene desactivado, use la aplicación en su lugar.</li>
+</ol>
+<p class="muted small">I2P es más lento que Tor, así que las descargas grandes tardan mucho. Si una se detiene, vuelva a empezarla.</p>
+
+<h2 id="app">La forma más segura: la aplicación</h2>
+<p>Una vez instalada, la aplicación no necesita internet, ni ningún sitio, ni ninguna red. Puede pasarse de persona a persona por tarjeta de memoria o transferencia de archivos, y cada copia puede comprobarse con las sumas de verificación firmadas. Vea <a href="download.html">Descargar</a> y <a href="security.html#stay-safe">Mantenerse a salvo</a>.</p>

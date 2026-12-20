@@ -1,0 +1,349 @@
+{
+ "correction": [
+  {
+   "ref": "1SA 20:42",
+   "kind": "renumber",
+   "was": "1SA 20:42",
+   "before": "1SA 20:42: Und Jonathan sprach zu David: Gehe hin in Frieden! Es sei, wie wir beide im Namen Jehovas geschworen haben, als wir sagten: Jehova sei zwischen mir und dir und zwischen meinem Samen und deinem Samen auf ewig! (020:43) Und David machte sich auf und ging hinweg; Jonathan aber kam in die Stadt.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Jonathan sprach zu David: Gehe hin in Frieden! Es sei, wie wir beide im Namen Jehovas geschworen haben, als wir sagten: Jehova sei zwischen mir und dir und zwischen meinem Samen und deinem Samen auf ewig!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 20:43",
+   "kind": "renumber",
+   "was": "1SA 20:42",
+   "before": "1SA 20:42: Und Jonathan sprach zu David: Gehe hin in Frieden! Es sei, wie wir beide im Namen Jehovas geschworen haben, als wir sagten: Jehova sei zwischen mir und dir und zwischen meinem Samen und deinem Samen auf ewig! (020:43) Und David machte sich auf und ging hinweg; Jonathan aber kam in die Stadt.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und David machte sich auf und ging hinweg; Jonathan aber kam in die Stadt.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:1",
+   "kind": "renumber",
+   "was": "1SA 23:29",
+   "before": "1SA 23:29: (024:1) Und David zog von dannen hinauf und blieb auf den Bergfesten von Engedi.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und David zog von dannen hinauf und blieb auf den Bergfesten von Engedi.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:2",
+   "kind": "renumber",
+   "was": "1SA 24:1",
+   "before": "1SA 24:1: (024:2) Und es geschah, als Saul von der Verfolgung der Philister zurückgekehrt war, da berichtete man ihm und sprach: Siehe, David ist in der Wüste Engedi.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und es geschah, als Saul von der Verfolgung der Philister zurückgekehrt war, da berichtete man ihm und sprach: Siehe, David ist in der Wüste Engedi.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:3",
+   "kind": "renumber",
+   "was": "1SA 24:2",
+   "before": "1SA 24:2: (024:3) Und Saul nahm dreitausend auserlesene Männer aus ganz Israel und zog hin, um David und seine Männer auf den Steinbockfelsen zu suchen.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Saul nahm dreitausend auserlesene Männer aus ganz Israel und zog hin, um David und seine Männer auf den Steinbockfelsen zu suchen.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:4",
+   "kind": "renumber",
+   "was": "1SA 24:3",
+   "before": "1SA 24:3: (024:4) Und er kam zu den Kleinviehhürden am Wege, wo eine Höhle war, und Saul ging hinein, um seine Füße zu bedecken; David aber und seine Männer saßen am hinteren Ende der Höhle.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und er kam zu den Kleinviehhürden am Wege, wo eine Höhle war, und Saul ging hinein, um seine Füße zu bedecken; David aber und seine Männer saßen am hinteren Ende der Höhle.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:5",
+   "kind": "renumber",
+   "was": "1SA 24:4",
+   "before": "1SA 24:4: (024:5) Da sprachen die Männer Davids zu ihm: Siehe, das ist der Tag, von welchem Jehova zu dir gesagt hat: Siehe, ich werde deinen Feind in deine Hand geben, und tue ihm, wie es gut ist in deinen Augen. Und David stand auf und schnitt heimlich einen Zipfel von dem Oberkleide Sauls ab.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Da sprachen die Männer Davids zu ihm: Siehe, das ist der Tag, von welchem Jehova zu dir gesagt hat: Siehe, ich werde deinen Feind in deine Hand geben, und tue ihm, wie es gut ist in deinen Augen. Und David stand auf und schnitt heimlich einen Zipfel von dem Oberkleide Sauls ab.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:6",
+   "kind": "renumber",
+   "was": "1SA 24:5",
+   "before": "1SA 24:5: (024:6) Aber es geschah hernach, da schlug dem David sein Herz, darum daß er den Zipfel von dem Oberkleide Sauls abgeschnitten hatte; und er sprach zu seinen Männern:",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Aber es geschah hernach, da schlug dem David sein Herz, darum daß er den Zipfel von dem Oberkleide Sauls abgeschnitten hatte;",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:7",
+   "kind": "renumber",
+   "was": "1SA 24:5, 1SA 24:6",
+   "before": "1SA 24:5: (024:6) Aber es geschah hernach, da schlug dem David sein Herz, darum daß er den Zipfel von dem Oberkleide Sauls abgeschnitten hatte; und er sprach zu seinen Männern: ¦ 1SA 24:6: (024:7) Jehova lasse es fern von mir sein, daß ich so etwas an meinem Herrn, dem Gesalbten Jehovas, tun sollte, meine Hand gegen ihn auszustrecken! Denn er ist der Gesalbte Jehovas.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "und er sprach zu seinen Männern: Jehova lasse es fern von mir sein, daß ich so etwas an meinem Herrn, dem Gesalbten Jehovas, tun sollte, meine Hand gegen ihn auszustrecken! Denn er ist der Gesalbte Jehovas.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:8",
+   "kind": "renumber",
+   "was": "1SA 24:7",
+   "before": "1SA 24:7: (024:8) Und David wehrte seinen Männern mit diesen Worten und ließ ihnen nicht zu, sich wider Saul zu erheben. Und Saul stand auf aus der Höhle und zog seines Weges.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und David wehrte seinen Männern mit diesen Worten und ließ ihnen nicht zu, sich wider Saul zu erheben. Und Saul stand auf aus der Höhle und zog seines Weges.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:9",
+   "kind": "renumber",
+   "was": "1SA 24:8",
+   "before": "1SA 24:8: (024:9) Und nachher machte David sich auf, und er ging aus der Höhle hinaus und rief hinter Saul her und sprach: Mein Herr König! Und Saul blickte hinter sich, und David neigte sein Antlitz zur Erde und beugte sich nieder.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und nachher machte David sich auf, und er ging aus der Höhle hinaus und rief hinter Saul her und sprach: Mein Herr König! Und Saul blickte hinter sich, und David neigte sein Antlitz zur Erde und beugte sich nieder.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:10",
+   "kind": "renumber",
+   "was": "1SA 24:9",
+   "before": "1SA 24:9: (024:10) Und David sprach zu Saul: Warum hörst du auf die Worte der Menschen, welche sagen: Siehe, David sucht dein Unglück?",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und David sprach zu Saul: Warum hörst du auf die Worte der Menschen, welche sagen: Siehe, David sucht dein Unglück?",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:11",
+   "kind": "renumber",
+   "was": "1SA 24:10",
+   "before": "1SA 24:10: (024:11) Siehe, an diesem Tage haben deine Augen gesehen, daß Jehova dich heute in meine Hand gegeben hat in der Höhle. Und man sagte mir, ich solle dich töten; aber mein Auge schonte deiner, und ich sprach: Ich will meine Hand nicht wider meinen Herrn ausstrecken, denn er ist der Gesalbte Jehovas!",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Siehe, an diesem Tage haben deine Augen gesehen, daß Jehova dich heute in meine Hand gegeben hat in der Höhle. Und man sagte mir, ich solle dich töten; aber mein Auge schonte deiner, und ich sprach: Ich will meine Hand nicht wider meinen Herrn ausstrecken, denn er ist der Gesalbte Jehovas!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:12",
+   "kind": "renumber",
+   "was": "1SA 24:11",
+   "before": "1SA 24:11: (024:12) Und sieh, mein Vater, ja, sieh den Zipfel deines Oberkleides in meiner Hand! Denn daß ich einen Zipfel deines Oberkleides abgeschnitten und dich nicht getötet habe, daran erkenne und sieh, daß nichts Böses in meiner Hand ist, noch ein Vergehen, und daß ich nicht an dir gesündigt habe; du aber stellst meinem Leben nach, um es zu nehmen.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und sieh, mein Vater, ja, sieh den Zipfel deines Oberkleides in meiner Hand! Denn daß ich einen Zipfel deines Oberkleides abgeschnitten und dich nicht getötet habe, daran erkenne und sieh, daß nichts Böses in meiner Hand ist, noch ein Vergehen, und daß ich nicht an dir gesündigt habe; du aber stellst meinem Leben nach, um es zu nehmen.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:13",
+   "kind": "renumber",
+   "was": "1SA 24:12",
+   "before": "1SA 24:12: (024:13) Jehova richte zwischen mir und dir, und Jehova räche mich an dir; aber meine Hand soll nicht wider dich sein.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Jehova richte zwischen mir und dir, und Jehova räche mich an dir; aber meine Hand soll nicht wider dich sein.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:14",
+   "kind": "renumber",
+   "was": "1SA 24:13",
+   "before": "1SA 24:13: (024:14) Wie der Spruch der Vorväter sagt: Von den Gesetzlosen kommt Gesetzlosigkeit; aber meine Hand soll nicht wider dich sein.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Wie der Spruch der Vorväter sagt: Von den Gesetzlosen kommt Gesetzlosigkeit; aber meine Hand soll nicht wider dich sein.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:15",
+   "kind": "renumber",
+   "was": "1SA 24:14",
+   "before": "1SA 24:14: (024:15) Hinter wem zieht der König von Israel her? Wem jagst du nach? Einem toten Hunde, einem Floh!",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Hinter wem zieht der König von Israel her? Wem jagst du nach? Einem toten Hunde, einem Floh!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:16",
+   "kind": "renumber",
+   "was": "1SA 24:15",
+   "before": "1SA 24:15: (024:16) So sei denn Jehova Richter, und richte zwischen mir und dir; und er sehe darein und führe meine Streitsache und verschaffe mir Recht aus deiner Hand!",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "So sei denn Jehova Richter, und richte zwischen mir und dir; und er sehe darein und führe meine Streitsache und verschaffe mir Recht aus deiner Hand!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:17",
+   "kind": "renumber",
+   "was": "1SA 24:16",
+   "before": "1SA 24:16: (024:17) Und es geschah, als David diese Worte zu Saul ausgeredet hatte, da sprach Saul: Ist das deine Stimme, mein Sohn David? Und Saul erhob seine Stimme und weinte.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und es geschah, als David diese Worte zu Saul ausgeredet hatte, da sprach Saul: Ist das deine Stimme, mein Sohn David? Und Saul erhob seine Stimme und weinte.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:18",
+   "kind": "renumber",
+   "was": "1SA 24:17",
+   "before": "1SA 24:17: (024:18) Und er sprach zu David: Du bist gerechter als ich. Denn du hast mir Gutes erzeigt, ich aber habe dir Böses erzeigt;",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und er sprach zu David: Du bist gerechter als ich. Denn du hast mir Gutes erzeigt, ich aber habe dir Böses erzeigt;",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:19",
+   "kind": "renumber",
+   "was": "1SA 24:18",
+   "before": "1SA 24:18: (024:19) und du hast heute bewiesen, daß du Gutes an mir getan hast, da Jehova mich in deine Hand geliefert, und du mich nicht getötet hast.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "und du hast heute bewiesen, daß du Gutes an mir getan hast, da Jehova mich in deine Hand geliefert, und du mich nicht getötet hast.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:20",
+   "kind": "renumber",
+   "was": "1SA 24:19",
+   "before": "1SA 24:19: (024:20) Denn wenn jemand seinen Feind findet, wird er ihn auf gutem Wege ziehen lassen? So möge Jehova dir Gutes vergelten für das, was du an diesem Tage an mir getan hast!",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Denn wenn jemand seinen Feind findet, wird er ihn auf gutem Wege ziehen lassen? So möge Jehova dir Gutes vergelten für das, was du an diesem Tage an mir getan hast!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:21",
+   "kind": "renumber",
+   "was": "1SA 24:20",
+   "before": "1SA 24:20: (024:21) Und nun siehe, ich weiß, daß du gewißlich König werden wirst, und daß in deiner Hand das Königtum Israels bestehen wird;",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und nun siehe, ich weiß, daß du gewißlich König werden wirst, und daß in deiner Hand das Königtum Israels bestehen wird;",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:22",
+   "kind": "renumber",
+   "was": "1SA 24:21",
+   "before": "1SA 24:21: (024:22) so schwöre mir nun bei Jehova, daß du meinen Samen nach mir nicht ausrotten und meinen Namen nicht vertilgen willst aus dem Hause meines Vaters!",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "so schwöre mir nun bei Jehova, daß du meinen Samen nach mir nicht ausrotten und meinen Namen nicht vertilgen willst aus dem Hause meines Vaters!",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  },
+  {
+   "ref": "1SA 24:23",
+   "kind": "renumber",
+   "was": "1SA 24:22",
+   "before": "1SA 24:22: (024:23) Und David schwur Saul. Und Saul ging nach seinem Hause; David und seine Männer aber stiegen auf die Bergfeste.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und David schwur Saul. Und Saul ging nach seinem Hause; David und seine Männer aber stiegen auf die Bergfeste.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In 1 Samuel 20-24 the numbering is restored and the brackets removed. Verse 24:7 is begun at \"und er sprach zu seinen Männern\", where the Hebrew verse 24:7 begins and where a second copy of the Elberfelder 1905 begins it. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-1SA-numbering"
+  }
+ ],
+ "kept": "2026-12-11T23:39:35",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/1_samuel/24/",
+   "sha256": "0102b56ff9cea382a25cb6b1f0bda13ed18f96bb53af8de801f0871a78456fa0",
+   "bytes": 17797
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "db9f028f5aa0afee9b6b1dd6c7f7f2bbb89d2851fef52e4b958f81b718c2a090",
+   "bytes": 5340
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "97bdce3d4524cbdbc351f13f6947e55feaa0bd68d520a66e02d23552510898f9",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-1SA-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "670e355e0cb1ba187e8f98aa28fa112d3f0718be9407d5dc18a0d54d622e55e0",
+   "bytes": 9568
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  },
+  {
+   "file": "07-elb1905-1SA-book-before.json",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "67f8a4d9978e69c3ede3ab76ff0121091354226de985104e9c577333506524ef",
+   "bytes": 138623
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+[package]
+name = "bsr-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Bible Speed Reader core: signed/encrypted .bsr packages, text import and cleanup"
+
+[dependencies]
+aes-gcm = "0.11.1"
+argon2 = "0.6.0"
+base64 = "0.23.1"
+ed25519-dalek = "3.0.0"
+flate2 = "1.1.11"
+getrandom = "0.4.3"
+hmac = "0.13.0"
+pbkdf2 = "0.13.0"
+regex = "1.13.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+sha2 = "0.11.1"
+thiserror = "2.0.21"
+unicode-normalization = "0.1.26"
+zeroize = "1.9.2"

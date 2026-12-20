@@ -1,0 +1,36 @@
+<!-- title: Çeviri isteyin | nav: request | description: Bir Kutsal Kitap çevirisi veya dil isteyin ya da uygulama hakkında görüş gönderin. -->
+<h1>Çeviri isteyin veya görüş gönderin</h1>
+<p class="lead">Hangi dile veya Kutsal Kitaba ihtiyacınız olduğunu söyleyin, bir hatayı bildirin ya da uygulamayı neyin daha iyi yapacağını anlatın. İstekler, sıradaki hangi Kutsal Kitapları ekleyeceğimize karar vermemize yardım eder. Uygulamanın satılan ya da bizimmiş gibi gösterilen bir kopyasını da bildirebilirsiniz: mesajınızda nerede gördüğünüzü yazın.</p>
+
+<div class="note warn">
+  <p><strong>Sizi veya başkasını tanıtabilecek hiçbir şey yazmayın:</strong> isim, e-posta, telefon numarası, kilise veya yer yok. Buradan gelen mesajlara cevap veremeyiz ve yalnızca yazdıklarınızı ve tarihi saklarız.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Ne hakkında?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Bir Kutsal Kitap çevirisi veya dil</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Uygulamada bir hata veya sorun</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Uygulama veya bu site hakkında görüş</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Satılan bir kopya ya da adımızı kullanan değiştirilmiş bir kopya</label>
+  </fieldset>
+
+  <label for="language">Dil <span class="muted">(çeviri isteği için)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="örn. Farsça, Tigrinya, Arapça">
+
+  <label for="translation">Biliyorsanız çeviri <span class="muted">(isteğe bağlı)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="örn. 1895 eski Farsça Kutsal Kitap">
+
+  <label for="message">Mesaj <span class="muted">(çeviri isteği için isteğe bağlı)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">En fazla 1.000 karakter. Herhangi bir dilde yazabilirsiniz. Bir hata için ne yaptığınızı, ne olduğunu ve uygulama sürümünü (Settings → About) yazın.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Bu alanı boş bırakın</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Gönder</button>
+</form>
+
+<p class="muted small">Bir çeviriyi yalnızca kamu malıysa veya özgür lisanslıysa, sadıksa ve güvenilir bir kaynaktan geliyorsa ekleriz (bkz. <a href="bibles.html">Kullandığımız Kutsal Kitaplar</a>). Telifli bir Kutsal Kitap için gelen istekler, hangi yayıncılardan izin istememiz gerektiğini bilmemize yardım eder.</p>

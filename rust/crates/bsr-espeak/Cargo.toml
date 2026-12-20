@@ -1,0 +1,13 @@
+[package]
+name = "bsr-espeak"
+description = "eSpeak NG 1.52.0 built into the app: offline speech for English, Hebrew and Greek, with word timings"
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+rust-version.workspace = true
+links = "espeak-ng"
+
+[dependencies]
+
+[build-dependencies]
+cc = "1.11.3"

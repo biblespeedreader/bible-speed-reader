@@ -1,0 +1,36 @@
+<!-- title: Yêu cầu bản dịch | nav: request | description: Yêu cầu một bản dịch Kinh Thánh hoặc một ngôn ngữ, hoặc gửi góp ý về ứng dụng. -->
+<h1>Yêu cầu bản dịch hoặc gửi góp ý</h1>
+<p class="lead">Hãy cho chúng tôi biết bạn cần ngôn ngữ hay bản Kinh Thánh nào, báo lỗi, hoặc cho biết điều gì sẽ làm ứng dụng tốt hơn. Các yêu cầu giúp chúng tôi quyết định thêm bản Kinh Thánh nào tiếp theo. Bạn cũng có thể báo cho chúng tôi một bản sao ứng dụng đang bị bán hoặc bị mạo danh là của chúng tôi: hãy ghi trong tin nhắn nơi bạn thấy nó.</p>
+
+<div class="note warn">
+  <p><strong>Đừng viết điều gì có thể nhận ra bạn hay người khác:</strong> không tên, email, số điện thoại, hội thánh hay địa điểm. Chúng tôi không thể trả lời tin nhắn từ đây, và chỉ lưu những gì bạn gõ cùng ngày tháng.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Về việc gì?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Một bản dịch Kinh Thánh hoặc ngôn ngữ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Lỗi hoặc vấn đề trong ứng dụng</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Góp ý về ứng dụng hoặc trang này</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Một bản sao đang bị bán, hoặc bản sao bị sửa dùng tên chúng tôi</label>
+  </fieldset>
+
+  <label for="language">Ngôn ngữ <span class="muted">(cho yêu cầu bản dịch)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="vd. tiếng Ba Tư, Tigrinya, Ả Rập">
+
+  <label for="translation">Bản dịch, nếu biết <span class="muted">(không bắt buộc)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="vd. Kinh Thánh Ba Tư cũ năm 1895">
+
+  <label for="message">Tin nhắn <span class="muted">(không bắt buộc với yêu cầu bản dịch)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Tối đa 1.000 ký tự. Bạn có thể viết bằng bất kỳ ngôn ngữ nào. Với lỗi, hãy nói bạn đã làm gì, chuyện gì xảy ra, và phiên bản ứng dụng (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Để trống ô này</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Gửi</button>
+</form>
+
+<p class="muted small">Chúng tôi chỉ thêm một bản dịch nếu nó thuộc phạm vi công cộng hoặc có giấy phép tự do, trung thực, và từ nguồn đáng tin cậy (xem <a href="bibles.html">Các bản Kinh Thánh chúng tôi dùng</a>). Yêu cầu về một bản Kinh Thánh có bản quyền giúp chúng tôi biết nên xin phép nhà xuất bản nào.</p>

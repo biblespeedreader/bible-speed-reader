@@ -1,0 +1,36 @@
+<!-- title: ಅನುವಾದವನ್ನು ವಿನಂತಿಸಿ | nav: request | description: ಬೈಬಲ್ ಅನುವಾದ ಅಥವಾ ಭಾಷೆಯನ್ನು ವಿನಂತಿಸಿ, ಅಥವಾ ಆ್ಯಪ್ ಬಗ್ಗೆ ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ. -->
+<h1>ಅನುವಾದವನ್ನು ವಿನಂತಿಸಿ ಅಥವಾ ಪ್ರತಿಕ್ರಿಯೆ ಕಳುಹಿಸಿ</h1>
+<p class="lead">ನಿಮಗೆ ಯಾವ ಭಾಷೆ ಅಥವಾ ಬೈಬಲ್ ಬೇಕು ಎಂದು ತಿಳಿಸಿ, ದೋಷವನ್ನು ವರದಿ ಮಾಡಿ, ಅಥವಾ ಆ್ಯಪ್ ಅನ್ನು ಉತ್ತಮಗೊಳಿಸುವುದು ಏನು ಎಂದು ತಿಳಿಸಿ. ಮುಂದೆ ಯಾವ ಬೈಬಲ್‌ಗಳನ್ನು ಸೇರಿಸಬೇಕೆಂದು ನಿರ್ಧರಿಸಲು ವಿನಂತಿಗಳು ಸಹಾಯ ಮಾಡುತ್ತವೆ. ಮಾರಾಟವಾಗುತ್ತಿರುವ ಅಥವಾ ನಮ್ಮದೆಂದು ತೋರಿಸಲಾಗುತ್ತಿರುವ ಆ್ಯಪ್‌ನ ಪ್ರತಿಯನ್ನೂ ನಮಗೆ ವರದಿ ಮಾಡಬಹುದು: ನೀವು ಅದನ್ನು ಎಲ್ಲಿ ನೋಡಿದಿರಿ ಎಂದು ಸಂದೇಶದಲ್ಲಿ ಬರೆಯಿರಿ.</p>
+
+<div class="note warn">
+  <p><strong>ನಿಮ್ಮನ್ನು ಅಥವಾ ಇತರರನ್ನು ಗುರುತಿಸಬಹುದಾದ ಏನನ್ನೂ ಬರೆಯಬೇಡಿ:</strong> ಹೆಸರುಗಳು, ಇಮೇಲ್ ವಿಳಾಸಗಳು, ಫೋನ್ ಸಂಖ್ಯೆಗಳು, ಸಭೆಗಳು ಅಥವಾ ಸ್ಥಳಗಳು ಬೇಡ. ಇಲ್ಲಿನ ಸಂದೇಶಗಳಿಗೆ ನಾವು ಉತ್ತರಿಸಲಾಗುವುದಿಲ್ಲ, ಮತ್ತು ನೀವು ಬರೆದದ್ದನ್ನು ಮತ್ತು ದಿನಾಂಕವನ್ನು ಮಾತ್ರ ಇಟ್ಟುಕೊಳ್ಳುತ್ತೇವೆ.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ಇದು ಯಾವುದರ ಬಗ್ಗೆ?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ಬೈಬಲ್ ಅನುವಾದ ಅಥವಾ ಭಾಷೆ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ಆ್ಯಪ್‌ನಲ್ಲಿ ದೋಷ ಅಥವಾ ಸಮಸ್ಯೆ</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ಆ್ಯಪ್ ಅಥವಾ ಈ ಸೈಟ್ ಬಗ್ಗೆ ಪ್ರತಿಕ್ರಿಯೆ</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> ಮಾರಾಟವಾಗುತ್ತಿರುವ ಪ್ರತಿ, ಅಥವಾ ನಮ್ಮ ಹೆಸರು ಬಳಸುವ ಬದಲಾದ ಪ್ರತಿ</label>
+  </fieldset>
+
+  <label for="language">ಭಾಷೆ <span class="muted">(ಅನುವಾದ ವಿನಂತಿಗಾಗಿ)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ಉದಾ. ಪರ್ಷಿಯನ್, ಟಿಗ್ರಿನ್ಯಾ, ಅರೇಬಿಕ್">
+
+  <label for="translation">ಅನುವಾದ, ನಿಮಗೆ ತಿಳಿದಿದ್ದರೆ <span class="muted">(ಐಚ್ಛಿಕ)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ಉದಾ. Old Persian Bible 1895">
+
+  <label for="message">ಸಂದೇಶ <span class="muted">(ಅನುವಾದ ವಿನಂತಿಗೆ ಐಚ್ಛಿಕ)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">1,000 ಅಕ್ಷರಗಳವರೆಗೆ. ನೀವು ಯಾವುದೇ ಭಾಷೆಯಲ್ಲಿ ಬರೆಯಬಹುದು. ದೋಷಕ್ಕಾಗಿ, ನೀವು ಏನು ಮಾಡುತ್ತಿದ್ದಿರಿ, ಏನಾಯಿತು, ಮತ್ತು ಆ್ಯಪ್‌ನ ಆವೃತ್ತಿ (Settings → About) ಬರೆಯಿರಿ.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ಈ ಕ್ಷೇತ್ರವನ್ನು ಖಾಲಿ ಬಿಡಿ</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ಕಳುಹಿಸಿ</button>
+</form>
+
+<p class="muted small">ಕೃತಿಸ್ವಾಮ್ಯ-ಮುಕ್ತ ಅಥವಾ ಮುಕ್ತ ಪರವಾನಗಿ ಹೊಂದಿರುವ, ನಿಷ್ಠಾವಂತ, ಮತ್ತು ವಿಶ್ವಾಸಾರ್ಹ ಮೂಲದಿಂದ ಬಂದ ಅನುವಾದವನ್ನು ಮಾತ್ರ ನಾವು ಸೇರಿಸುತ್ತೇವೆ (<a href="bibles.html">ನಾವು ಬಳಸುವ ಬೈಬಲ್‌ಗಳು</a> ನೋಡಿ). ಕೃತಿಸ್ವಾಮ್ಯವಿರುವ ಬೈಬಲ್‌ಗಾಗಿ ವಿನಂತಿ ಯಾವ ಪ್ರಕಾಶಕರಿಂದ ಅನುಮತಿ ಕೇಳಬೇಕೆಂದು ತಿಳಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.</p>

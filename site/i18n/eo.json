@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Esperanto: see en.json. Please have a native-speaking believer check this.",
+  "name": "Esperanto",
+  "dir": "ltr",
+  "skip": "Salti al la enhavo",
+  "languages": "Lingvo",
+  "site_nav": "Retejo",
+  "nav": {
+    "index": "Hejmo",
+    "reading": "Legado",
+    "download": "Elŝuti",
+    "access": "Aliro",
+    "tools": "Iloj",
+    "read": "Legi rete",
+    "security": "Sekureco",
+    "bibles": "Biblioj",
+    "mission": "Misio",
+    "editions": "Venontaj",
+    "source": "Fontkodo",
+    "request": "Petoj"
+  },
+  "here": {
+    "onion": "en la onion-retejo",
+    "i2p": "en la I2P-retejo",
+    "web": "en la ordinara retejo"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader estas senpaga por ĉiuj, por ĉiam.</strong> Sen prezo, sen reklamoj, sen kontoj, sen spurado.",
+    "Vi estas {here}. Ni havas tri retejojn: la ordinaran retejon, onion-retejon por Tor kaj I2P-retejon, ĉiuj kun la sama aplikaĵo kaj la samaj kontrolsumoj (vidu <a href=\"access.html\">Aliro</a>). Elŝutu la aplikaĵon nur el unu el ili kaj kontrolu la kontrolsumon.",
+    "Ĉi tiu retejo ne uzas JavaScript, kuketojn aŭ eksterajn rimedojn.",
+    "<a href=\"mission.html#pray\">Preĝu por ni</a>."
+  ],
+  "addr_tba": "la adreso estos publikigita poste",
+  "how_to_install": "Kiel instali",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 aŭ pli nova, sur 64-bita telefono (preskaŭ ĉiuj telefonoj ekde 2017). Elektu unu el ĉi tiuj du, aŭ sube Speed Reader Lite por pli malnovaj kaj malmultekostaj telefonoj.",
+      "files": {
+        "android": "Angla eldono: KJV, BSB, la hebreaj kaj grekaj tekstoj, kun anglaj, hebreaj kaj grekaj voĉoj",
+        "android-intl": "Full International: ĉiuj Biblioj ({language_count} lingvoj) kaj ĉiuj voĉoj enkonstruitaj. Granda elŝuto"
+      },
+      "steps": "<ol>\n  <li>Elŝutu la dosieron al via telefono, aŭ kopiu ĝin tien el komputilo aŭ memorkarto.</li>\n  <li>Malfermu la dosieron. Se Android demandas, permesu al la retumilo aŭ dosieradministrilo <em>instali nekonatajn aplikaĵojn</em>. Tio estas atendata: la aplikaĵo ne venas el aplikaĵvendejo.</li>\n  <li>Tuŝu <em>Instali</em>, poste malfermu Bible Speed Reader.</li>\n</ol>\n<p>La angla eldono kaj Full International estas apartaj aplikaĵoj subskribitaj per la sama ŝlosilo: vi povas instali ambaŭ, unu apud la alia. Por ĝisdatigi, instalu pli novan dosieron de la sama eldono super la malnova. Viaj notoj kaj legosignoj restas.</p>\n<p><strong>Full International enhavas ĉion.</strong> Se vi volas konservi nur tion, kion vi bezonas: en la aplikaĵo, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> kaŝas la lingvojn, kiujn vi ne legas (nenio estas forigita). Por liberigi spacon, <em>🪶 Slim down</em>: Android ne povas malgrandigi instalitan aplikaĵon, do la aplikaĵo konservas la Bibliojn kaj voĉojn de viaj lingvoj kiel dosierojn kaj montras la paŝojn: instalu Speed Reader Lite, aldonu al ĝi la dosierojn, poste malinstalu Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Malgranda aplikaĵo por pli malnovaj kaj malmultekostaj telefonoj, Android 8.0 aŭ pli nova. Ĝi havas la ses Bibliojn, kiujn havas ĉiuj eldonoj (KJV, BSB, WLC, LXX, SBLGNT, BYZ), kaj la Bibliojn de unu regiono, sed sen voĉoj: aldonu la voĉojn, kiujn vi volas, poste. Sur la telefono ĝi nomiĝas <em>Speed Reader</em> kaj instaliĝas apud la aliaj eldonoj. Elektu vian regionon: 64-bita por la plej multaj telefonoj ekde 2017, 32-bita por pli malnovaj.",
+      "regions": {
+        "lite-africa": "Afriko",
+        "lite-south-asia": "Suda Azio",
+        "lite-east-asia": "Orienta kaj Sudorienta Azio",
+        "lite-middle-east": "Mezoriento kaj Centra Azio",
+        "lite-europe-americas": "Eŭropo kaj Ameriko"
+      },
+      "abi": {
+        "arm64": "64-bitaj telefonoj",
+        "armv7": "32-bitaj telefonoj (pli malnovaj)"
+      },
+      "steps": "<ol>\n  <li>Ĉu ne certa? Unue provu la 64-bitan. Se Android diras, ke la aplikaĵo ne kongruas, uzu la 32-bitan.</li>\n  <li>Instalu ĝin kiel la aliajn eldonojn (vidu Android supre).</li>\n  <li>Por aŭskulti, elŝutu voĉon el <a href=\"#voices\">Voĉoj</a> aŭ <a href=\"#langpacks\">lingvopakaĵon</a>, poste elektu <em>⚙ Settings → 📚 Library → Add from a file</em>. Vi povas elekti plurajn dosierojn samtempe.</li>\n  <li>Biblio el alia regiono: ĝia lingvopakaĵo aldonas ĝin same.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 aŭ 11, 64-bita. La angla eldono: KJV, BSB, la hebreaj kaj grekaj tekstoj, kun anglaj, hebreaj kaj grekaj voĉoj. Aliaj lingvoj: aldonu <a href=\"#langpacks\">lingvopakaĵojn</a>.",
+      "files": {
+        "windows-setup": "Instalilo: instalas por vi, sen administranta pasvorto",
+        "windows": "Aŭ: la aplikaĵo en zip-dosiero, funkcias el sia propra dosierujo"
+      },
+      "steps": "<ol>\n  <li>Metu la instalan dosieron en dosierujon. Por aliaj lingvoj, malpaku lingvopakaĵon en la saman dosierujon, tiel ke la dosierujo <em>Language packs</em> estu apud la instalilo.</li>\n  <li>Lanĉu la instalilon. Se Windows SmartScreen avertas vin, elektu <em>Pliaj informoj</em> → <em>Tamen lanĉi</em>.</li>\n  <li>La instalilo montras la lingvojn en la dosierujo <em>Language packs</em>: marku tiujn, kiujn vi volas, kaj elektu <em>Install</em>. Kiam la aplikaĵo malfermiĝas, ili jam estas markitaj en ĝia lingvolisto: konfirmu kaj ĝi aldonas ilin. Poste: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Por forigi ĝin: en Windows <em>Agordoj → Aplikaĵoj → Bible Speed Reader → Malinstali</em>.</li>\n</ol>\n<p>La zip-dosiero: dekstre alklaku ĝin, elektu <em>Elpaki ĉiujn</em>, malfermu la dosierujon kaj lanĉu <em>Bible Speed Reader.exe</em>; lingvopakaĵoj iras apud ĝi. Se eraro mencias <code>VCRUNTIME140.dll</code> aŭ <code>MSVCP140.dll</code>, instalu la <em>Visual C++ Redistributable (x64)</em> de Microsoft kaj reprovu.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac-komputiloj kun Intel-procesoro, macOS 13 (Ventura) aŭ pli nova. Versio por Mac kun Apple Silicon (M1 kaj pli novaj) estas venonta.",
+      "files": {
+        "mac-dmg": "Diskbildo (.dmg)",
+        "mac-zip": "Aŭ: la aplikaĵo en zip-dosiero"
+      },
+      "steps": "<ol>\n  <li>Malfermu la .dmg-dosieron kaj trenu <em>Bible Speed Reader</em> al <em>Aplikaĵoj</em>. (El la zip-dosiero: malfermu ĝin kaj movu la aplikaĵon al <em>Aplikaĵoj</em>.)</li>\n  <li>La unuan fojon, Ctrl-alklaku la aplikaĵon en <em>Aplikaĵoj</em>, elektu <em>Malfermi</em>, poste denove <em>Malfermi</em>.</li>\n  <li>Se ne estas butono <em>Malfermi</em>, provu malfermi la aplikaĵon unufoje, poste iru al <em>Sistemaj agordoj</em> → <em>Privateco kaj sekureco</em> kaj elektu <em>Tamen malfermi</em>.</li>\n</ol>\n<p>macOS avertas, ĉar la aplikaĵo ne estas registrita ĉe Apple. Unue kontrolu la kontrolsumon sube.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bitaj komputiloj (x86_64). Elektu la dosieron por via sistemo.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Ĉiuj distribuoj (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Uzu la linion por via dosiero: la unuan por .deb, poste .rpm, poste Arch, poste AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Por komputiloj kun Tails 7 aŭ pli nova, kun Persistent Storage. Ne necesas administranta pasvorto nek interreto. Ĝi enhavas la lingvojn de landoj, kie kredantoj estas persekutataj, kaj la ĉefajn mondajn lingvojn; vi elektas, kiujn konservi.",
+      "files": {
+        "tails": "Tails-pakaĵo: la aplikaĵo kaj ĝia instala skripto"
+      },
+      "steps": "<ol>\n  <li>En Tails, malfermu <em>Applications → Tails → Persistent Storage</em> kaj ŝaltu <em>Persistent Folder</em> kaj <em>Dotfiles</em>. Restartigu Tails kaj malŝlosu la Persistent Storage.</li>\n  <li>Elŝutu la pakaĵon (aŭ kopiu ĝin de USB-memorilo), <a href=\"#verify\">kontrolu ĝian kontrolsumon</a> kaj malfermu ĝin: ĝi malpakiĝas en dosierujon.</li>\n  <li>Movu la dosierujon en <code>Persistent</code>, dekstre alklaku en ĝi, elektu <em>Open in Terminal</em>, poste lanĉu: <code>sh install.sh</code></li>\n  <li>Malfermu Bible Speed Reader el <em>Applications → Education</em>. Viaj notoj kaj legosignoj estas konservataj en la ĉifrita Persistent Storage.</li>\n</ol>\n<p>Por ĝisdatigi, faru same kun la pli nova pakaĵo. Ĉiuj paŝoj: <a href=\"tools.html#tails\">Komputiloj kun Tails</a>.</p>\n<p>Aliaj lingvoj: malpaku <a href=\"#langpacks\">lingvopakaĵon</a> en la dosierujon antaŭ ol lanĉi <code>sh install.sh</code>. La skripto demandas, kiujn lingvojn konservi en la Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: malgranda Linux-sistemo sur USB-memorilo (4 GB aŭ pli) por preskaŭ ajna 64-bita komputilo. Ĝi startas rekte en la Biblian aplikaĵon, tute ne havas reton kaj forgesas ĉion, kiam la komputilo estas malŝaltita.",
+      "files": {
+        "live": "Live Linux USB-bildo (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Kontrolu la kontrolsumon de la bildo</a>.</li>\n  <li>Skribu ĝin sur USB-memorilon (la memorilo estas viŝita) per balenaEtcher (Windows, Mac, Linux), Rufus en reĝimo „DD image“ (Windows) aŭ GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Enmetu la memorilon en komputilon, ŝaltu ĝin kaj elektu la USB-memorilon en la starta menuo (kutime F12, F11, F9 aŭ Esc).</li>\n</ol>\n<p>Fermu la aplikaĵon por menuo, kiu povas kopii la memorilon al alia. Ĉiuj paŝoj: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ĝi havas ĉiujn Bibliojn kaj ĉiujn voĉojn: la unua ekrano demandas, kiujn lingvojn montri.</p>"
+    },
+    "langpacks": {
+      "title": "Lingvopakaĵoj",
+      "req": "La Biblioj kaj voĉoj de unu lingvo, por ĉiuj eldonoj. Ĉiu Biblio estas subskribita de ni, kaj ĉiu voĉo estas kontrolata laŭ la propra listo de la aplikaĵo: io ajn ŝanĝita estas rifuzata.",
+      "all": "Ĉiuj lingvoj en unu",
+      "deb": "pakaĵo por Debian kaj Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: malpaku la pakaĵon tiel, ke ĝia dosierujo <em>Language packs</em> estu apud la aplikaĵo (apud la instalilo aŭ <em>Bible Speed Reader.exe</em>, la AppImage-dosiero aŭ la <em>install.sh</em> de Tails), poste malfermu la aplikaĵon kaj marku vian lingvon.</li>\n  <li>Telefono aŭ Mac: malpaku ĝin, poste elektu <em>⚙ Settings → 📚 Library → Add from a file</em> kaj la dosierojn .bsr kaj .bsv.</li>\n  <li>Debian aŭ Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, poste marku la lingvon en la aplikaĵo.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torentoj",
+      "warning": "<p><strong>Antaŭ ol uzi torenton, sciu, kiu povas vidi vin.</strong> Torento akiras la dosieron de aliaj, kiuj havas ĝin, kaj plu dividas ĝin dum vi elŝutas. Tio signifas:</p>\n<ul>\n  <li><strong>Ĉiu, kiu elŝutas la saman dosieron, povas vidi vian interretan adreson.</strong> Iuj registaroj kaj kompanioj observas torentojn por vidi, kiu elŝutas kion. La spurilo (la servilo, kiu prezentas la elŝutantojn unu al la alia) ankaŭ vidas vian adreson.</li>\n  <li><strong>VPN nur movas la fidon.</strong> Ĝi kaŝas vian adreson de la aliaj en la torento, sed la kompanio, kiu provizas la VPN, povas vidi, kion vi faras.</li>\n  <li><strong>Kie legi la Biblion estas danĝere, ne uzu ordinaran torenton.</strong> Uzu nian onion-retejon per Tor Browser, aŭ la I2P-torenton ene de I2P, kie via vera adreso ne estas videbla. (Ne funkciigu torentojn tra Tor: tio povas malkaŝi vian adreson kaj malrapidigas Tor por ĉiuj.)</li>\n  <li><strong>Ne daŭrigu dividi (semi) el hejmo en limiganta lando.</strong> Haltigu la torenton, kiam la elŝuto finiĝis.</li>\n  <li><strong>Ĉiam kontrolu la kontrolsumon</strong> de tio, kion vi elŝutis (vidu <a href=\"#verify\">Kontrolu vian elŝuton</a>). Torento kontrolas ĉiun pecon, kiam ĝi alvenas, sed nur la subskribita listo de kontrolsumoj pruvas, ke la dosiero estas nia.</li>\n</ul>\n<p>Kie torentoj estas sekuraj por vi, ili estas bona maniero helpi: ĉiu, kiu plu dividas, igas la aplikaĵon pli rapide akirebla kaj pli malfacile blokebla.</p>",
+      "req_web": "Malfermu magnetan ligilon, aŭ elŝutu la .torrent-dosieron, en torenta programo. Ili uzas publikajn spurilojn kaj la torentan reton mem, do ili daŭre funkcias eĉ se la spuriloj estas blokitaj.",
+      "req_i2p": "Por la propra torenta programo de I2P (I2PSnark, en la konzolo de la I2P-enkursigilo): elŝutu la .torrent-dosieron kaj aldonu ĝin tie. Ĉio restas ene de I2P.",
+      "req_onion": "En la onion-retejo torentoj ne estas proponataj: funkciigi torenton tra Tor povas malkaŝi vian adreson. Elŝutu rekte ĉi tie, aŭ uzu la torentojn de la I2P-retejo ene de I2P.",
+      "magnet": "magneta ligilo",
+      "all": "Ĉiuj elŝutoj en unu torento",
+      "not_yet": "Torentoj por ĉi tiu versio ankoraŭ ne estas pretaj."
+    },
+    "bibles": {
+      "title": "Ĉiu Biblio aparte: kunmetu vian propran",
+      "req": "Ĉiu Biblio en la aplikaĵo estas ankaŭ havebla kiel aparta dosiero, subskribita same kiel la aplikaĵo. Elektu nur tion, kion vi bezonas: la aplikaĵon por via aparato, poste la Bibliojn kaj voĉojn por viaj lingvoj. Pli malgrandaj elŝutoj kaj nenio, kion vi ne volas.",
+      "steps": "<ol>\n  <li>Instalu la aplikaĵon por via aparato (sur Android, Speed Reader Lite estas la plej malgranda) kaj <a href=\"#verify\">kontrolu ĝian kontrolsumon</a>.</li>\n  <li>Malfermu vian lingvon sube kaj elŝutu la Bibliojn, kiujn vi volas, kaj ĝian voĉon, se ĝi havas unu.</li>\n  <li>En la aplikaĵo: ⚙ Settings → 📚 Library → <em>Add from a file</em>, kaj elektu ĉiujn dosierojn samtempe. La aplikaĵo kontrolas ĉiun dosieron kaj rifuzas ŝanĝitan.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Voĉoj",
+      "req": "Por Speed Reader Lite, aŭ por aldoni unu voĉon al ajna eldono (lingvopakaĵo ankaŭ enhavas la voĉojn). Elŝutu la voĉon por via lingvo kaj aldonu ĝin en la aplikaĵo: ⚙ Settings → 📚 Library → <em>Add from a file</em>. La aplikaĵo kontrolas ĉiun voĉdosieron kaj rifuzas ŝanĝitan.",
+      "files": {
+        "voice-en": "Angla (ĉiuj anglaj voĉoj)",
+        "voice-ar-female-arabic-1": "Araba: virina voĉo",
+        "voice-fa-male-persian-1": "Persa: vira voĉo 1",
+        "voice-fa-male-persian-2": "Persa: vira voĉo 2",
+        "voice-fr-female-french-1": "Franca: virina voĉo",
+        "voice-grc-female-greek-1": "Greka: virina voĉo",
+        "voice-he-male-hebrew-1": "Hebrea: vira voĉo",
+        "voice-ko-female-korean-1": "Korea: virina voĉo"
+      },
+      "steps": "<ol>\n  <li>Elŝutu la voĉdosieron (.bsv) al via telefono, aŭ kopiu ĝin tien.</li>\n  <li>En la aplikaĵo, malfermu ⚙ Settings → 📚 Library → <em>Add from a file</em> kaj elektu la dosieron.</li>\n  <li>Kiam ĝi diras <em>Added</em>, elektu la voĉon en ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Voĉoj ankaŭ povas esti senditaj de telefono al telefono per la divida butono de la aplikaĵo.</p>",
+      "voice": "voĉo"
+    },
+    "source": {
+      "title": "La tuta fontkodo",
+      "req": "Ĉio necesa por konstrui ĉiujn eldonojn de la aplikaĵo, la Tails-pakaĵon, la Live USB kaj ĉi tiujn retejojn. Permesilo GPL-3.0.",
+      "files": {
+        "source": "Fontkodo (.tar.gz)"
+      },
+      "summary": "Kiel konstrui ĝin",
+      "steps": "<ol>\n  <li>Malpaku ĝin: <code>tar -xzf {source}</code></li>\n  <li>Legu la dosieron <code>README.md</code> interne: ĝi listigas, kion ĉiu konstruo bezonas (Rust, Node.js kaj, por Android, la Android SDK kaj NDK).</li>\n  <li>Konstruu per <code>tools/build-release.sh</code>, ekzemple <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>La voĉmodeloj kaj la parolmotoro ne estas nia kodo, do ili ne estas inkluzivitaj: <code>tools/fetch-voices.sh</code> kaj <code>tools/fetch-onnxruntime.sh</code> elŝutas ilin kaj kontrolas ĉiun dosieron laŭ kontrolsumoj listigitaj en la fontkodo.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone kaj iPad (iOS) <span class=\"soon-tag\">Baldaŭ</span></h2>\n<p class=\"req\">Versio por iPhone kaj iPad estas venonta, kaj ĝi estos senpaga kiel la aliaj.</p>\n<p>Intertempe, vi povas legi en via retumilo per <a href=\"read/\">Legi rete</a>.<!--onion--> Sur iPhone, malfermu ĉi tiun retejon en <em>Onion Browser</em>, la retumilo, kiun Tor Project rekomendas por iOS. Ĝi ankaŭ povas laŭtlegi, se vi decidas elŝuti la voĉon dum tiu vizito.<!--/onion--><!--i2p--> Ne ekzistas I2P-retumilo por iPhone: anstataŭe malfermu nian onion-retejon en <em>Onion Browser</em>.<!--/i2p--><!--web--> Ĝi ankaŭ laŭtlegas per la propraj voĉoj de la aplikaĵo, kiuj funkcias en via retumilo.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblio",
+    "language": "Lingvo",
+    "voice": "Voĉo"
+  },
+  "bibles_menu": {
+    "label": "Biblioj",
+    "bibles": "Disponeblaj Biblioj",
+    "authentic": "Kiel ni tenas ilin neŝanĝitaj",
+    "corrections": "Korektoj",
+    "bsb": "BSB"
+  }
+}

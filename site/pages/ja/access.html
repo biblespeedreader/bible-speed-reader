@@ -1,0 +1,70 @@
+<!-- title: アクセス | nav: access | description: 私たちの3つのサイト：通常のウェブサイト、Tor用のonionサイト、I2Pサイト。それぞれに安全に行く方法。 -->
+<h1>このサイトへのアクセス方法</h1>
+<p class="lead">Bible Speed Reader には、同じアプリ、同じ聖書、同じ署名付きチェックサムを持つ3つのサイトがあります。あなたの住む場所で最も安全なものを選んでください。</p>
+
+<div class="note good">
+<!--web-->  <p><strong>あなたは通常のウェブサイトにいます。</strong>あなたの住む場所で聖書を読むことが危険なら、onionサイトかI2Pサイトを使ってください。</p><!--/web-->
+<!--onion-->  <p><strong>あなたはonionサイトにいます</strong>（Tor 経由）。あなたの住む場所で聖書を読むことが危険なら、私たちが勧めるのはこのサイトです。</p><!--/onion-->
+<!--i2p-->  <p><strong>あなたはI2Pサイトにいます</strong>（I2P ネットワーク経由）。onionサイトと同じくらいプライベートで、Tor がブロックされているときや、すでに I2P を使っている人のためのものです。</p><!--/i2p-->
+</div>
+
+<h2>どのサイトを使うべきか</h2>
+<div class="grid">
+  <div class="card">
+    <h3>通常のウェブサイト</h3>
+    <p><strong>対象：</strong>聖書が制限されていない場所のすべての人。</p>
+    <p><strong>必要なもの：</strong>どんなブラウザでも。</p>
+    <p><strong>オンラインリーダー：</strong>アプリの声で読み上げます。</p>
+    <p><strong>プライバシー：</strong>インターネット事業者はあなたがサイトを訪れたことは分かりますが、何を読んだかは分かりません。</p>
+  </div>
+  <div class="card">
+    <h3>onionサイト（Tor）</h3>
+    <p><strong>対象：</strong>危険にさらされているすべての人。<strong>推奨。</strong></p>
+    <p><strong>必要なもの：</strong>Tor Browser、または iPhone の Onion Browser。</p>
+    <p><strong>オンラインリーダー：</strong>何も保存しません。希望すれば読み上げ、音声は訪問ごとにダウンロードされます。</p>
+    <p><strong>プライバシー：</strong>監視している者は、私たちも含め、だれが訪れたか分かりません。</p>
+  </div>
+  <div class="card">
+    <h3>I2Pサイト</h3>
+    <p><strong>対象：</strong>Tor がブロックされている場所で危険にさらされている人、またはすでに I2P を使っている人。</p>
+    <p><strong>必要なもの：</strong>I2P ソフトウェアと、そのために設定したブラウザ。</p>
+    <p><strong>オンラインリーダー：</strong>何も保存しません。希望すれば読み上げ、音声は訪問ごとにダウンロードされます。</p>
+    <p><strong>プライバシー：</strong>監視している者は、私たちも含め、だれが訪れたか分かりません。</p>
+  </div>
+</div>
+
+<h2 id="addresses">私たちのアドレス</h2>
+<ul>
+  <li><strong>通常のウェブサイト：</strong>{{addr:web}}</li>
+  <li><strong>onionサイト：</strong>{{addr:onion}}</li>
+  <li><strong>I2Pサイト：</strong>{{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>偽のサイトは私たちのサイトとそっくりに見えることがあります。</strong>アドレス全体を1文字ずつ、信頼できる人からもらったアドレスと比べ、ブックマークしてください。どのサイトを使う場合も、すべてのダウンロードのチェックサムを確認してください。ダウンロード一覧は私たちの発行者鍵（フィンガープリント <code>{{publisher_fp}}</code>）で署名されており、3つのサイトで同じです（<a href="download.html#verify">ダウンロードの確認</a>を参照）。 チェックサムが一致しないときは、まずファイルを削除してもう一度ダウンロードしてください。ダウンロードの中断がいちばん多い原因です。それでも一致しなければ、インストールしないでください（<a href="download.html#mismatch">チェックサムが一致しないとき</a>を参照）。</p>
+</div>
+
+<h2 id="web">通常のウェブサイト</h2>
+<p>どんなブラウザでもアドレスを開いてください。ほかに何も要りません。</p>
+<p>オンラインリーダーは、最初に聞くときに音声をダウンロードします（英語は約 100 MB、ヘブライ語やギリシャ語は約 65 MB）。Wi-Fi で始めてください。設定、メモ、ブックマークだけをこのブラウザに保存します。</p>
+
+<h2 id="onion">Tor で onionサイトへ</h2>
+<ol>
+  <li><strong>Tor Browser を</strong> <code>torproject.org</code> から入手します（Windows、Mac、Linux、Android）。iPhone と iPad では、Tor Project が iOS に勧めるブラウザ <em>Onion Browser</em> を使います。</li>
+  <li><strong>Tor Project のサイトがブロックされている場合は、</strong>GetTor サービスにコピーを求めるか（<code>gettor.torproject.org</code> を参照）、信頼できる人からもらってください。</li>
+  <li><strong>Tor Browser を開いて接続します。</strong>あなたの住む場所で Tor 自体がブロックされているなら、ブリッジを使います。Tor Browser の接続設定で、<em>Snowflake</em> や <em>obfs4</em> などの内蔵ブリッジを選びます。</li>
+  <li><strong>onionアドレスを</strong>正確に入力し、ブックマークします。</li>
+  <li><strong>最高の安全のために、</strong>Tor Browser のセキュリティレベルを <em>Safest</em> にします。私たちのサイトはこのレベルで動きます。オンラインリーダーは JavaScript が必要なので <em>Safest</em> では動きません。アプリを使ってください。</li>
+</ol>
+
+<h2 id="i2p">I2Pサイト</h2>
+<ol>
+  <li><strong>I2P を</strong> <code>geti2p.net</code> から、またはより小さな <em>i2pd</em> を <code>i2pd.website</code> から、Windows、Mac、Linux にインストールします。Android では、同じサイトか F-Droid の I2P アプリを使います。iPhone 用の I2P アプリはありません。Onion Browser で onionサイトを使ってください。</li>
+  <li><strong>起動して待ちます。</strong>初回はネットワークに参加するのに数分かかります。動かしたままにしてください。</li>
+  <li><strong>I2P 専用に設定したブラウザを使ってください。</strong>普段使いのブラウザではありません。Windows の I2P インストーラーは設定済みのものを用意できます。そうでなければ、HTTP プロキシ <code>127.0.0.1</code>、ポート <code>4444</code> を使う別のブラウザプロファイルを作ります。</li>
+  <li><strong>I2Pアドレスを</strong>正確に入力し、ブックマークします。</li>
+  <li><strong>最高の安全のために JavaScript をオフにします。</strong>私たちのサイトはそれなしで動きます。オンラインリーダーは JavaScript が必要です。オフのままならアプリを使ってください。</li>
+</ol>
+<p class="muted small">I2P は Tor より遅いので、大きなダウンロードには時間がかかります。止まったらやり直してください。</p>
+
+<h2 id="app">最も安全な方法：アプリ</h2>
+<p>インストール後、アプリはインターネットもサイトもネットワークも必要ありません。メモリーカードやファイル転送で人から人へ渡すことができ、どのコピーも署名付きチェックサムで確認できます。<a href="download.html">ダウンロード</a>と<a href="security.html#stay-safe">安全に過ごす</a>を参照してください。</p>

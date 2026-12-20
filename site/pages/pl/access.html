@@ -1,0 +1,70 @@
+<!-- title: Jak wejść | nav: access | description: Nasze trzy strony: zwykła strona internetowa, strona onion dla Tora i strona I2P, i jak bezpiecznie wejść na każdą z nich. -->
+<h1>Jak wejść na tę stronę</h1>
+<p class="lead">Bible Speed Reader ma trzy strony z tą samą aplikacją, tymi samymi Bibliami i tymi samymi podpisanymi sumami kontrolnymi. Wybierz tę, która jest najbezpieczniejsza tam, gdzie mieszkasz.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Jesteś na zwykłej stronie internetowej.</strong> Jeśli tam, gdzie mieszkasz, czytanie Biblii jest niebezpieczne, użyj zamiast niej strony onion lub strony I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Jesteś na stronie onion,</strong> przez Tora. To ją polecamy, jeśli tam, gdzie mieszkasz, czytanie Biblii jest niebezpieczne.</p><!--/onion-->
+<!--i2p-->  <p><strong>Jesteś na stronie I2P,</strong> przez sieć I2P. Jest tak samo prywatna jak strona onion, na wypadek gdy Tor jest zablokowany albo już używasz I2P.</p><!--/i2p-->
+</div>
+
+<h2>Której mam używać?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Zwykła strona internetowa</h3>
+    <p><strong>Dla:</strong> każdego tam, gdzie Biblia nie jest ograniczana.</p>
+    <p><strong>Potrzebne:</strong> dowolna przeglądarka.</p>
+    <p><strong>Czytnik online:</strong> czyta na głos głosami aplikacji.</p>
+    <p><strong>Prywatność:</strong> twój dostawca internetu widzi, że ją odwiedzasz, ale nie widzi, co czytasz.</p>
+  </div>
+  <div class="card">
+    <h3>Strona onion (Tor)</h3>
+    <p><strong>Dla:</strong> każdego, kto jest zagrożony. <strong>Polecana.</strong></p>
+    <p><strong>Potrzebne:</strong> Tor Browser albo Onion Browser na iPhonie.</p>
+    <p><strong>Czytnik online:</strong> nic nie jest zapisywane. Czytanie na głos, jeśli chcesz, z pobieraniem głosu przy każdej wizycie.</p>
+    <p><strong>Prywatność:</strong> nikt, kto obserwuje, nie widzi, kto ją odwiedza, my też nie.</p>
+  </div>
+  <div class="card">
+    <h3>Strona I2P</h3>
+    <p><strong>Dla:</strong> każdego, kto jest zagrożony tam, gdzie Tor jest zablokowany, albo kto już używa I2P.</p>
+    <p><strong>Potrzebne:</strong> program I2P i przeglądarka ustawiona do niego.</p>
+    <p><strong>Czytnik online:</strong> nic nie jest zapisywane. Czytanie na głos, jeśli chcesz, z pobieraniem głosu przy każdej wizycie.</p>
+    <p><strong>Prywatność:</strong> nikt, kto obserwuje, nie widzi, kto ją odwiedza, my też nie.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Nasze adresy</h2>
+<ul>
+  <li><strong>Zwykła strona internetowa:</strong> {{addr:web}}</li>
+  <li><strong>Strona onion:</strong> {{addr:onion}}</li>
+  <li><strong>Strona I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Fałszywe kopie strony mogą wyglądać dokładnie jak nasza.</strong> Sprawdź cały adres, litera po literze, z tym, który dostałeś od kogoś zaufanego, i dodaj go do zakładek. Niezależnie od tego, której strony używasz, sprawdzaj sumę kontrolną każdego pliku: lista plików jest podpisana naszym kluczem wydawcy o odcisku <code>{{publisher_fp}}</code> i jest taka sama na wszystkich trzech stronach (zob. <a href="download.html#verify">Sprawdź pobrany plik</a>). Jeśli suma kontrolna się nie zgadza, najpierw usuń plik i pobierz go ponownie: przerwane pobieranie to najczęstsza przyczyna. Jeśli nadal się nie zgadza, nie instaluj go (zob. <a href="download.html#mismatch">Jeśli suma kontrolna się nie zgadza</a>).</p>
+</div>
+
+<h2 id="web">Zwykła strona internetowa</h2>
+<p>Otwórz adres w dowolnej przeglądarce. Nic więcej nie trzeba.</p>
+<p>Czytnik online pobiera swoje głosy, gdy pierwszy raz słuchasz (angielski około 100 MB, hebrajski lub grecki około 65 MB), więc zacznij przez Wi-Fi. Przechowuje twoje ustawienia, notatki i zakładki tylko w tej przeglądarce.</p>
+
+<h2 id="onion">Strona onion, przez Tora</h2>
+<ol>
+  <li><strong>Pobierz Tor Browser</strong> z <code>torproject.org</code> (Windows, Mac, Linux i Android). Na iPhonie i iPadzie użyj <em>Onion Browser</em>, przeglądarki, którą Tor Project poleca dla iOS.</li>
+  <li><strong>Jeśli strona Tor Project jest zablokowana,</strong> poproś o kopię jego usługę GetTor (zob. <code>gettor.torproject.org</code>) albo weź ją od kogoś zaufanego.</li>
+  <li><strong>Otwórz Tor Browser i połącz się.</strong> Jeśli tam, gdzie mieszkasz, zablokowany jest sam Tor, użyj mostka: w ustawieniach połączenia Tor Browser wybierz wbudowany mostek, np. <em>Snowflake</em> lub <em>obfs4</em>.</li>
+  <li><strong>Wpisz adres onion</strong> dokładnie i dodaj go do zakładek.</li>
+  <li><strong>Dla największego bezpieczeństwa</strong> ustaw poziom bezpieczeństwa Tor Browser na <em>Safest</em>. Nasze strony działają na tym poziomie. Czytnik online potrzebuje JavaScriptu, więc na <em>Safest</em> nie zadziała: użyj zamiast niego aplikacji.</li>
+</ol>
+
+<h2 id="i2p">Strona I2P</h2>
+<ol>
+  <li><strong>Zainstaluj I2P</strong> z <code>geti2p.net</code> albo mniejszy <em>i2pd</em> z <code>i2pd.website</code>, na Windows, Macu lub Linuksie. Na Androidzie użyj aplikacji I2P z tej samej strony lub z F-Droid. Nie ma aplikacji I2P na iPhone’a; użyj zamiast tego strony onion przez Onion Browser.</li>
+  <li><strong>Uruchom go i poczekaj.</strong> Za pierwszym razem dołączenie do sieci zajmuje kilka minut. Zostaw go włączonego.</li>
+  <li><strong>Używaj przeglądarki ustawionej tylko do I2P,</strong> nie swojej codziennej przeglądarki. Instalator I2P dla Windows może ją dla ciebie ustawić. W przeciwnym razie utwórz osobny profil przeglądarki z serwerem proxy HTTP <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Wpisz adres I2P</strong> dokładnie i dodaj go do zakładek.</li>
+  <li><strong>Wyłącz JavaScript</strong> dla największego bezpieczeństwa. Nasze strony działają bez niego. Czytnik online potrzebuje JavaScriptu; jeśli go nie włączasz, użyj zamiast niego aplikacji.</li>
+</ol>
+<p class="muted small">I2P jest wolniejszy niż Tor, więc duże pliki pobierają się długo. Jeśli pobieranie się zatrzyma, zacznij od nowa.</p>
+
+<h2 id="app">Najbezpieczniejsza droga: aplikacja</h2>
+<p>Po zainstalowaniu aplikacja nie potrzebuje internetu, żadnej strony ani żadnej sieci. Można ją przekazywać z rąk do rąk na karcie pamięci lub przez przesyłanie plików, a każdą kopię można sprawdzić według podpisanych sum kontrolnych. Zob. <a href="download.html">Pobierz</a> i <a href="security.html#stay-safe">Jak zachować bezpieczeństwo</a>.</p>

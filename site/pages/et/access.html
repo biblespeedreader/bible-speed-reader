@@ -1,0 +1,70 @@
+<!-- title: Juurdepääs | nav: access | description: Meie kolm saiti: tavaline sait, onion-sait Tori jaoks ja I2P-sait, ning kuidas igaühele ohutult jõuda. -->
+<h1>Kuidas sellele saidile jõuda</h1>
+<p class="lead">Bible Speed Readeril on kolm saiti sama rakenduse, samade Piiblite ja samade allkirjastatud kontrollsummadega. Valige see, mis on seal, kus elate, kõige ohutum.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Olete tavalisel saidil.</strong> Kui seal, kus elate, on Piibli lugemine ohtlik, kasutage selle asemel onion-saiti või I2P-saiti.</p><!--/web-->
+<!--onion-->  <p><strong>Olete onion-saidil,</strong> Tori kaudu. Seda soovitame, kui seal, kus elate, on Piibli lugemine ohtlik.</p><!--/onion-->
+<!--i2p-->  <p><strong>Olete I2P-saidil,</strong> I2P-võrgu kaudu. See on sama privaatne kui onion-sait, juhuks kui Tor on blokeeritud või kui te juba kasutate I2P-d.</p><!--/i2p-->
+</div>
+
+<h2>Millist peaksin kasutama?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Tavaline sait</h3>
+    <p><strong>Kellele:</strong> kõigile, kus Piibel pole piiratud.</p>
+    <p><strong>Vajalik:</strong> mis tahes brauser.</p>
+    <p><strong>Veebilugeja:</strong> loeb ette rakenduse häältega.</p>
+    <p><strong>Privaatsus:</strong> teie internetiteenuse pakkuja näeb, et te seda külastate, kuid mitte seda, mida te loete.</p>
+  </div>
+  <div class="card">
+    <h3>Onion-sait (Tor)</h3>
+    <p><strong>Kellele:</strong> kõigile, kes on ohus. <strong>Soovitatav.</strong></p>
+    <p><strong>Vajalik:</strong> Tor Browser või iPhone'is Onion Browser.</p>
+    <p><strong>Veebilugeja:</strong> midagi ei salvestata. Soovi korral ettelugemine, igal külastusel alla laaditud häälega.</p>
+    <p><strong>Privaatsus:</strong> keegi, kes jälgib, ei näe, kes seda külastab, ka mitte meie.</p>
+  </div>
+  <div class="card">
+    <h3>I2P-sait</h3>
+    <p><strong>Kellele:</strong> kõigile, kes on ohus seal, kus Tor on blokeeritud, või kes juba kasutavad I2P-d.</p>
+    <p><strong>Vajalik:</strong> I2P programm ja selle jaoks seadistatud brauser.</p>
+    <p><strong>Veebilugeja:</strong> midagi ei salvestata. Soovi korral ettelugemine, igal külastusel alla laaditud häälega.</p>
+    <p><strong>Privaatsus:</strong> keegi, kes jälgib, ei näe, kes seda külastab, ka mitte meie.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Meie aadressid</h2>
+<ul>
+  <li><strong>Tavaline sait:</strong> {{addr:web}}</li>
+  <li><strong>Onion-sait:</strong> {{addr:onion}}</li>
+  <li><strong>I2P-sait:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Saidi võltskoopiad võivad välja näha täpselt nagu meie oma.</strong> Kontrollige kogu aadressi, täht-tähelt, kelleltki usaldusväärselt saadud aadressi järgi ja lisage see järjehoidjatesse. Millist saiti iganes kasutate, kontrollige iga allalaadimise kontrollsummat: allalaadimiste loend on allkirjastatud meie väljaandja võtmega, sõrmejälg <code>{{publisher_fp}}</code>, ja on kõigil kolmel saidil sama (vt <a href="download.html#verify">Kontrollige oma allalaadimist</a>). Kui kontrollsumma ei klapi, kustutage esmalt fail ja laadige see uuesti alla: katkenud allalaadimine on kõige sagedasem põhjus. Kui see ikka ei klapi, ärge paigaldage (vt <a href="download.html#mismatch">Kui kontrollsumma ei klapi</a>).</p>
+</div>
+
+<h2 id="web">Tavaline sait</h2>
+<p>Avage aadress mis tahes brauseris. Midagi muud pole vaja.</p>
+<p>Veebilugeja laadib oma hääled alla esimesel kuulamisel (inglise umbes 100 MB, heebrea või kreeka umbes 65 MB), seega alustage Wi-Fi-s. Teie sätted, märkmed ja järjehoidjad hoiab see ainult selles brauseris.</p>
+
+<h2 id="onion">Onion-sait, Toriga</h2>
+<ol>
+  <li><strong>Hankige Tor Browser</strong> aadressilt <code>torproject.org</code> (Windows, Mac, Linux ja Android). iPhone'is ja iPadis kasutage rakendust <em>Onion Browser</em>, mida Tor Project soovitab iOS-i jaoks.</li>
+  <li><strong>Kui Tor Projecti sait on blokeeritud,</strong> küsige koopiat teenuselt GetTor (vt <code>gettor.torproject.org</code>) või hankige see kelleltki, keda usaldate.</li>
+  <li><strong>Avage Tor Browser ja looge ühendus.</strong> Kui seal, kus elate, on Tor ise blokeeritud, kasutage silda: Tor Browseri ühendussätetes valige sisseehitatud sild, näiteks <em>Snowflake</em> või <em>obfs4</em>.</li>
+  <li><strong>Sisestage onion-aadress</strong> täpselt ja lisage see järjehoidjatesse.</li>
+  <li><strong>Suurima turvalisuse jaoks</strong> seadke Tor Browseri turvatase väärtusele <em>Safest</em>. Meie leheküljed töötavad sellel tasemel. Veebilugeja vajab JavaScripti, seega ei tööta see tasemel <em>Safest</em>: kasutage selle asemel rakendust.</li>
+</ol>
+
+<h2 id="i2p">I2P-sait</h2>
+<ol>
+  <li><strong>Paigaldage I2P</strong> aadressilt <code>geti2p.net</code> või väiksem <em>i2pd</em> aadressilt <code>i2pd.website</code>, Windowsile, Macile või Linuxile. Androidis kasutage I2P rakendust samalt saidilt või F-Droidist. iPhone'ile pole I2P rakendust; kasutage selle asemel onion-saiti koos Onion Browseriga.</li>
+  <li><strong>Käivitage see ja oodake.</strong> Esimesel korral võtab võrguga liitumine mitu minutit. Laske sel töötada.</li>
+  <li><strong>Kasutage ainult I2P jaoks seadistatud brauserit,</strong> mitte oma igapäevast brauserit. Windowsi I2P paigaldaja võib selle teie eest seadistada. Muul juhul looge eraldi brauseriprofiil, mis kasutab HTTP-puhverserverit <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Sisestage I2P-aadress</strong> täpselt ja lisage see järjehoidjatesse.</li>
+  <li><strong>Lülitage JavaScript välja</strong> suurima turvalisuse jaoks. Meie leheküljed töötavad ka ilma selleta. Veebilugeja vajab JavaScripti; kui hoiate selle väljas, kasutage selle asemel rakendust.</li>
+</ol>
+<p class="muted small">I2P on aeglasem kui Tor, seega võtavad suured allalaadimised kaua aega. Kui mõni peatub, alustage uuesti.</p>
+
+<h2 id="app">Kõige ohutum viis: rakendus</h2>
+<p>Pärast paigaldamist ei vaja rakendus üldse internetti, saiti ega võrku. Seda saab anda käest kätte mälukaardi või failiedastusega ja iga koopiat saab kontrollida allkirjastatud kontrollsummade järgi. Vt <a href="download.html">Allalaadimine</a> ja <a href="security.html#stay-safe">Püsige turvaliselt</a>.</p>

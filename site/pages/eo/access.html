@@ -1,0 +1,70 @@
+<!-- title: Aliro | nav: access | description: Niaj tri retejoj: la ordinara retejo, la onion-retejo por Tor kaj la I2P-retejo, kaj kiel atingi ĉiun sekure. -->
+<h1>Kiel atingi ĉi tiun retejon</h1>
+<p class="lead">Bible Speed Reader havas tri retejojn kun la sama aplikaĵo, la samaj Biblioj kaj la samaj subskribitaj kontrolsumoj. Elektu tiun, kiu estas la plej sekura tie, kie vi vivas.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Vi estas en la ordinara retejo.</strong> Se legi la Biblion estas danĝere tie, kie vi vivas, uzu anstataŭe la onion-retejon aŭ la I2P-retejon.</p><!--/web-->
+<!--onion-->  <p><strong>Vi estas en la onion-retejo,</strong> tra Tor. Ĝin ni rekomendas, se legi la Biblion estas danĝere tie, kie vi vivas.</p><!--/onion-->
+<!--i2p-->  <p><strong>Vi estas en la I2P-retejo,</strong> tra la I2P-reto. Ĝi estas same privata kiel la onion-retejo, por kiam Tor estas blokita aŭ se vi jam uzas I2P.</p><!--/i2p-->
+</div>
+
+<h2>Kiun mi uzu?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Ordinara retejo</h3>
+    <p><strong>Por:</strong> ĉiuj, kie la Biblio ne estas limigita.</p>
+    <p><strong>Bezonata:</strong> ajna retumilo.</p>
+    <p><strong>La reta legilo:</strong> laŭtlegas per la voĉoj de la aplikaĵo.</p>
+    <p><strong>Privateco:</strong> via interreta provizanto vidas, ke vi vizitas ĝin, sed ne kion vi legas.</p>
+  </div>
+  <div class="card">
+    <h3>Onion-retejo (Tor)</h3>
+    <p><strong>Por:</strong> ĉiuj en danĝero. <strong>Rekomendata.</strong></p>
+    <p><strong>Bezonata:</strong> Tor Browser, aŭ Onion Browser sur iPhone.</p>
+    <p><strong>La reta legilo:</strong> nenio estas konservata. Laŭtlegado se vi volas, kun voĉo elŝutita ĉe ĉiu vizito.</p>
+    <p><strong>Privateco:</strong> neniu observanto povas vidi, kiu vizitas ĝin, eĉ ne ni.</p>
+  </div>
+  <div class="card">
+    <h3>I2P-retejo</h3>
+    <p><strong>Por:</strong> ĉiuj en danĝero, kie Tor estas blokita, aŭ kiuj jam uzas I2P.</p>
+    <p><strong>Bezonata:</strong> la programo I2P kaj retumilo agordita por ĝi.</p>
+    <p><strong>La reta legilo:</strong> nenio estas konservata. Laŭtlegado se vi volas, kun voĉo elŝutita ĉe ĉiu vizito.</p>
+    <p><strong>Privateco:</strong> neniu observanto povas vidi, kiu vizitas ĝin, eĉ ne ni.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Niaj adresoj</h2>
+<ul>
+  <li><strong>Ordinara retejo:</strong> {{addr:web}}</li>
+  <li><strong>Onion-retejo:</strong> {{addr:onion}}</li>
+  <li><strong>I2P-retejo:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Falsaj kopioj de retejo povas aspekti ekzakte kiel la nia.</strong> Kontrolu la tutan adreson, literon post litero, kontraŭ tiu, kiun vi ricevis de iu fidinda, kaj metu legosignon. Kiun ajn retejon vi uzas, kontrolu la kontrolsumon de ĉiu elŝuto: la elŝuta listo estas subskribita per nia eldonista ŝlosilo, fingrospuro <code>{{publisher_fp}}</code>, kaj estas la sama en ĉiuj tri retejoj (vidu <a href="download.html#verify">Kontrolu vian elŝuton</a>). Se kontrolsumo ne kongruas, unue forigu la dosieron kaj elŝutu ĝin denove: interrompita elŝuto estas la plej ofta kaŭzo. Se ĝi ankoraŭ ne kongruas, ne instalu ĝin (vidu <a href="download.html#mismatch">Se la kontrolsumo ne kongruas</a>).</p>
+</div>
+
+<h2 id="web">La ordinara retejo</h2>
+<p>Malfermu la adreson en ajna retumilo. Nenio alia necesas.</p>
+<p>La reta legilo elŝutas siajn voĉojn la unuan fojon, kiam vi aŭskultas (angla ĉirkaŭ 100 MB, hebrea aŭ greka ĉirkaŭ 65 MB), do komencu per Wi-Fi. Viajn agordojn, notojn kaj legosignojn ĝi konservas nur en ĉi tiu retumilo.</p>
+
+<h2 id="onion">La onion-retejo, per Tor</h2>
+<ol>
+  <li><strong>Akiru Tor Browser</strong> de <code>torproject.org</code> (Windows, Mac, Linux kaj Android). Sur iPhone kaj iPad, uzu <em>Onion Browser</em>, la retumilon, kiun Tor Project rekomendas por iOS.</li>
+  <li><strong>Se la retejo de Tor Project estas blokita,</strong> petu kopion de la servo GetTor (vidu <code>gettor.torproject.org</code>), aŭ akiru ĝin de iu, al kiu vi fidas.</li>
+  <li><strong>Malfermu Tor Browser kaj konektiĝu.</strong> Se Tor mem estas blokita tie, kie vi vivas, uzu ponton: en la konektaj agordoj de Tor Browser, elektu enkonstruitan ponton kiel <em>Snowflake</em> aŭ <em>obfs4</em>.</li>
+  <li><strong>Tajpu la onion-adreson</strong> ĝuste, kaj metu legosignon.</li>
+  <li><strong>Por plej granda sekureco,</strong> agordu la sekurecan nivelon de Tor Browser al <em>Safest</em>. Niaj paĝoj funkcias ĉe tiu nivelo. La reta legilo bezonas JavaScript, do ĝi ne funkcias ĉe <em>Safest</em>: uzu anstataŭe la aplikaĵon.</li>
+</ol>
+
+<h2 id="i2p">La I2P-retejo</h2>
+<ol>
+  <li><strong>Instalu I2P</strong> de <code>geti2p.net</code>, aŭ la pli malgrandan <em>i2pd</em> de <code>i2pd.website</code>, sur Windows, Mac aŭ Linux. Sur Android, uzu la I2P-aplikaĵon de la sama retejo aŭ de F-Droid. Ne ekzistas I2P-aplikaĵo por iPhone; uzu anstataŭe la onion-retejon per Onion Browser.</li>
+  <li><strong>Lanĉu ĝin kaj atendu.</strong> La unuan fojon, aliĝi al la reto daŭras kelkajn minutojn. Lasu ĝin funkcii.</li>
+  <li><strong>Uzu retumilon agorditan nur por I2P,</strong> ne vian ĉiutagan retumilon. La I2P-instalilo por Windows povas agordi unu por vi. Alie, kreu apartan retumilan profilon, kiu uzas la HTTP-prokurilon <code>127.0.0.1</code>, pordo <code>4444</code>.</li>
+  <li><strong>Tajpu la I2P-adreson</strong> ĝuste, kaj metu legosignon.</li>
+  <li><strong>Malŝaltu JavaScript</strong> por plej granda sekureco. Niaj paĝoj funkcias sen ĝi. La reta legilo bezonas JavaScript; se vi tenas ĝin malŝaltita, uzu anstataŭe la aplikaĵon.</li>
+</ol>
+<p class="muted small">I2P estas pli malrapida ol Tor, do grandaj elŝutoj daŭras longe. Se unu haltas, rekomencu ĝin.</p>
+
+<h2 id="app">La plej sekura vojo: la aplikaĵo</h2>
+<p>Post la instalo, la aplikaĵo tute ne bezonas interreton, retejon aŭ reton. Ĝi povas esti donita de persono al persono per memorkarto aŭ dosiertransigo, kaj ĉiu kopio povas esti kontrolita laŭ la subskribitaj kontrolsumoj. Vidu <a href="download.html">Elŝuti</a> kaj <a href="security.html#stay-safe">Restu sekura</a>.</p>

@@ -1,0 +1,44 @@
+<!-- title: I-download | nav: download | description: I-download ang Bible Speed Reader alang sa Android, Windows, Mac, Linux, ug Tails, o isip Live USB. iPhone ug iPad hapit na. -->
+<h1>I-download ang Bible Speed Reader</h1>
+<p class="lead">Bersyon {{version}}. Libre alang sa tanan. Ang matag download adunay kaugalingong mga Biblia ug tingog, mao nga human ma-install dili na gayud nimo kinahanglan ang internet. Anaa sa Full International ug sa Live USB ang tanang {{bible_count}} ka Biblia sa {{language_count}} ka pinulongan, uban sa tanan namong tingog. Anaa sa English app ug sa mga computer app ang mga Biblia nga Iningles, Hebreohanon, ug Griyego uban sa ilang mga tingog; sa computer, magdugang ka ug ubang pinulongan gamit ang language pack. Anaa sa Speed Reader Lite ang mga Biblia nga Hebreohanon, Griyego, ug Iningles ug ang mga Biblia sa rehiyon niini, walay tingog. Sa Android, ang English app, Full International, ug Lite managlahing app: mahimo nimo kining i-install nga magkatapad, ug walay mopuli sa uban.</p>
+
+<div class="note warn">
+  <p><strong>I-download lang kini nga app gikan sa usa sa among tulo ka site:</strong> ang naandang site, ang onion site, o ang I2P site (tan-awa ang <a href="access.html">Pag-access</a>). Ang kopya gikan sa laing dapit mahimong giusab aron maniid kanimo. Sa dili pa mag-install, itandi ang SHA-256 checksum sa file sa gipakita dinhi (tan-awa ang <a href="#verify">Susiha ang imong download</a>).</p>
+</div>
+
+<p class="muted small">Dako ang kadaghanan sa mga file tungod kay anaa sa sulod ang mga tingog. Gamay ang Speed Reader Lite (mga 40 MB): idugang lang ang mga tingog nga imong gikinahanglan. Sa computer, magdugang ka ug ubang pinulongan gamit ang language pack. <!--onion-->Pinaagi sa Tor, mahimong dugay ang download; kon mohunong kini, sugdi pag-usab.<!--/onion--><!--i2p-->Pinaagi sa I2P, mahimong dugay kaayo ang download, kasagaran mas dugay kaysa Tor; kon mohunong kini, sugdi pag-usab.<!--/i2p--> Makakuha ka usab ug kopya gikan sa usa ka tawo nga imong gisaligan ug susiha dinhi ang checksum niini.</p>
+
+{{downloads}}
+
+<h2 id="verify">Susiha ang imong download</h2>
+<p>Ang checksum sama sa fingerprint sa usa ka file. Kon mausab bisan usa lang ka byte, lahi na kaayo ang checksum. Itandi ang resulta sa checksum nga gipakita sa ibabaw alang nianang file. Kon dili sila magtugma, ayaw i-install.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Ang Tails, ang Live USB, ug ang mga voice file gisusi sa parehas nga paagi, sa Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Tanang checksum sa usa ka file: <a href="files/SHA256SUMS">SHA256SUMS</a>. Sa Linux o Mac, masusi nimo dungan ang tanang file nga imong na-download: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Kon dili magtugma ang checksum</h3>
+<p>Ang lahing checksum dili kanunay nagpasabot nga adunay nag-usab sa file. Kasagaran, nahuman og sayo o naputol ang download, gikan man kini sa among site, sa onion o I2P site, sa torrent, o sa kopya nga gihatag kanimo sa usa ka tawo. Papasa ang file, i-download kini pag-usab, ug susiha pag-usab.</p>
+<p>Kon dili gihapon magtugma, ayaw kini i-install. Kuhaa kini gikan sa laing site namo o sa usa ka tawo nga imong gisaligan, ug susiha kana nga kopya. Kon aduna ka pay problema, kontaka mi: biblespeedreader@proton.me.</p>
+
+<h3>Susiha nga amoa ang mga checksum</h3>
+<p>Ang tawo nga mokopya niini nga site ngadto sa peke nga address mahimong mag-usab sa mga file ug sa mga checksum nga dungan. Aron malikayan kini, gipirmahan namo ang listahan sa checksum gamit ang among publisher key, nga kami ra ang adunay niini. I-download ang <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a>, ug ang among public key nga <a href="files/publisher.pem">publisher.pem</a>, dayon padagana (OpenSSL 3 o mas bag-o; Linux ug Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Kinahanglan moingon kini og <em>Signature Verified Successfully</em>. Ang fingerprint sa key mao ang <span class="hash">{{publisher_fp}}</span>, parehas sa gipakita sa app alang sa matag tinuod nga Biblia. Pagtipig ug kopya sa <code>publisher.pem</code>: kon ang sunod nga pagbisita motanyag ug lahing key, ayaw kini saligi.</p>
+
+<h3>Android: ang signing certificate</h3>
+<p>Ang Android app gipirmahan sa among release key. Mobalibad ang Android sa pag-update sa app gamit ang kopya nga gipirmahan sa uban. Kon aduna kay computer nga adunay Android SDK, masusi nimo mismo ang certificate:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ang tulo ka Android edition gipirmahan sa parehas nga key.</p>
+<p>Ang SHA-256 digest sa certificate kinahanglan:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Ang mga teksto sa Biblia sa app</h2>
+<p>Ang matag Biblia sa app gipirmahan. Susihon sa app ang pirma matag higayon nga moabli kini ug Biblia ug isalikway ang giusab. I-tap ang ✓ tupad sa ngalan sa hubad: ang tinuod nga Biblia magpakita og <em>Verified</em> ug sa among publisher fingerprint (<a href="authentic.html">giunsa kini paglihok</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Kon ang usa ka Biblia magpakita bisan kanus-a ug lahing fingerprint, o og <em>Unverified publisher</em>, dili kini gikan kanamo. Ang mga Biblia ug tingog nga gidugang sa ⚙ Settings → 📚 Library gisusi sa parehas nga paagi: isalikway sa app ang bisan unsang giusab.</p>
+<p>Ang source code sa app anaa sa <a href="source.html">Source code</a>.</p>

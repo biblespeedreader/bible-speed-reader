@@ -1,0 +1,25 @@
+# Security headers for hosting the web version on Cloudflare Pages (or any host that reads a
+# Netlify/Cloudflare-style _headers file). Copy this file into the folder you publish (the app/
+# folder's contents). Nothing is hosted yet.
+#
+# Content-Security-Policy: the same rules as the desktop/Android app (tauri.conf.json), plus
+# frame-ancestors so no other site can frame the reader.
+# Onion-Location: uncomment once the onion mirror exists, so Tor Browser offers it.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'; frame-ancestors 'none'; form-action 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: accelerometer=(), autoplay=(), camera=(), clipboard-read=(), display-capture=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), hid=(), interest-cohort=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), xr-spatial-tracking=()
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  Cross-Origin-Embedder-Policy: require-corp
+  X-DNS-Prefetch-Control: off
+  # Onion-Location: http://<56-character address>.onion/
+
+# Bible packages are signed; still, never let a browser guess their type.
+/library/*
+  Content-Type: application/octet-stream
+  X-Content-Type-Options: nosniff

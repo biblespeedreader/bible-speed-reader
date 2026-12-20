@@ -1,0 +1,67 @@
+<!-- title: Bezpečnosť | nav: security | description: Ako Bible Speed Reader chráni text Biblie a tých, ktorí ho čítajú. -->
+<h1>Ako vás aplikácia chráni</h1>
+<p class="lead">Túto aplikáciu staviame pre ľudí, ktorí môžu byť sledovaní, prehľadávaní alebo trestaní za čítanie Biblie. Každá jej časť je navrhnutá tak, aby chránila dve veci: Božie slovo, zachované presne tak, ako ho každý preklad podáva, a vás, aby ste neboli odhalení.</p>
+
+<h2>Žiadny preklad nemožno tajne zmeniť</h2>
+<ul class="checks">
+  <li><strong>Každá Biblia je podpísaná.</strong> Každý text nesie digitálny podpis (Ed25519). Aplikácia ho overí zakaždým, keď Bibliu otvorí, a odmietne každú kópiu, v ktorej bolo zmenené čo i len jedno písmeno.</li>
+  <li><strong>Vidíte, kto ju vydal.</strong> Naše Biblie ukazujú <em>✓ Verified</em> a náš vydavateľský odtlačok, <span class="hash">{{publisher_fp}}</span>. Biblia podpísaná niekým iným je zreteľne označená <em>Unverified publisher</em>.</li>
+  <li><strong>Znenie prekladu sa nikdy neupravuje.</strong> Odstraňujeme len formátovacie značky, aby sa text dal zobraziť slovo po slove. Každá Biblia uvádza, odkiaľ pochádza a čo sa s ňou urobilo (<a href="authentic.html">viac</a>).</li>
+</ul>
+
+<h2>Nič o vás neopúšťa vaše zariadenie</h2>
+<ul class="checks">
+  <li><strong>Funguje úplne bez internetu.</strong> Biblie a hlasy sú v aplikácii (Speed Reader Lite a počítačové aplikácie si ponechajú tie, ktoré pridáte). Po inštalácii už nikdy nepotrebuje internet.</li>
+  <li><strong>Na Androide žiadne povolenia.</strong> Od verzie 0.3.6 aplikácia pre Android nežiada vôbec žiadne povolenia, ani prístup na internet, takže z vášho telefónu nemôže nič odoslať. Môžete to overiť v nastaveniach telefónu, v povoleniach aplikácie.</li>
+  <li><strong>Žiadny účet, žiadne sledovanie.</strong> Žiadna registrácia, žiadna analytika, žiadne reklamy, žiadne hlásenia pádov, nič sa neposiela domov. Nevieme, kto aplikáciu používa, a nikto nás nemôže prinútiť to povedať.</li>
+  <li><strong>Vstavané hlasy.</strong> Aplikácia predčítava vlastnými hlasmi, nikdy hlasovou službou telefónu alebo počítača, takže nikto iný nepočuje, čo čítate.</li>
+  <li><strong>Len Tor, ak sa niekedy pripojí online.</strong> Aplikácia má zabudovanú sieť Tor. Ak sa niekedy pridá online funkcia, pripojí sa len cez Tor a radšej sa zastaví, než by sa pripojila priamo.</li>
+  <li><strong>Žiadne zálohy v cloude (Android).</strong> Vaše čítanie, poznámky a záložky sa nikdy nekopírujú do záloh Googlu ani do iného telefónu.</li>
+</ul>
+
+<h2>Ochrana, ak vám zariadenie vezmú</h2>
+<ul class="checks">
+  <li><strong>Zamknite svoje poznámky.</strong> Poznámky a záložky možno zamknúť heslovou frázou (šifrovanie AES-256). Bez heslovej frázy ich nemožno prečítať.</li>
+  <li><strong>Obrazovka súkromia (Android).</strong> Zapnite ju, aby blokovala snímky obrazovky a v zozname nedávnych aplikácií ukazovala prázdnu obrazovku.</li>
+  <li><strong>Šifrované súbory Biblie.</strong> Bibliu možno zdieľať ako šifrovaný súbor, ktorý sa otvorí len heslovou frázou, takže kópiu na pamäťovej karte alebo v telefóne nikto iný neprečíta.</li>
+</ul>
+
+<h2>Pravé stiahnutia</h2>
+<ul class="checks">
+  <li><strong>Podpísaná aplikácia pre Android.</strong> Android prijme len aktualizácie podpísané naším vydávacím kľúčom (odtlačok certifikátu je na <a href="download.html#verify">stránke stiahnutí</a>).</li>
+  <li><strong>Kontrolné súčty pre každý súbor.</strong> Môžete si overiť, že vaše stiahnutie je presne ten súbor, ktorý sme vydali.</li>
+  <li><strong>Žiadne skryté stopy.</strong> Naše súbory a obrázky neobsahujú mená, miesta ani iné skryté údaje o tých, ktorí ich vytvorili.</li>
+</ul>
+
+<h2>Tento web</h2>
+<ul class="checks">
+<!--onion-->  <li>Je dostupný len ako onion služba, takže ani my, ani nikto, kto sleduje sieť, nevidí, kto ho navštevuje.</li>
+  <li>Nepoužíva JavaScript, cookies, externé písma ani obrázky a žiadne sledovače. Funguje s Tor Browserom nastaveným na <em>Safest</em>.</li>
+  <li>Online čítačka na <a href="read/">read/</a> je jediná časť, ktorá potrebuje JavaScript. Ak ju váš Tor Browser blokuje, použite namiesto nej aplikáciu: na pravidelné čítanie je aj tak bezpečnejšou voľbou.</li>
+  <li>Online čítačka môže predčítať, len ak si to zvolíte. Hlas sa sťahuje cez Tor pri každej návšteve a drží sa len v pamäti. Reč vzniká vo vašom prehliadači, takže nič, čo čítate, sa nikam neodosiela. Potrebuje WebAssembly, ktoré Tor Browser povoľuje len na <em>Standard</em>. Aplikácia predčítava bez internetu, bez čohokoľvek z toho.</li><!--/onion-->
+<!--i2p-->  <li>Je dostupný len vnútri siete I2P, takže ani my, ani nikto, kto sleduje sieť, nevidí, kto ho navštevuje.</li>
+  <li>Nepoužíva JavaScript, cookies, externé písma ani obrázky a žiadne sledovače. Funguje s vypnutým JavaScriptom.</li>
+  <li>Online čítačka na <a href="read/">read/</a> je jediná časť, ktorá potrebuje JavaScript. Ak ju váš prehliadač blokuje, použite namiesto nej aplikáciu: na pravidelné čítanie je aj tak bezpečnejšou voľbou.</li>
+  <li>Online čítačka môže predčítať, len ak si to zvolíte. Hlas sa sťahuje cez I2P pri každej návšteve a drží sa len v pamäti. Reč vzniká vo vašom prehliadači, takže nič, čo čítate, sa nikam neodosiela. Potrebuje JavaScript a WebAssembly. Aplikácia predčítava bez internetu, bez čohokoľvek z toho.</li>
+  <li>Použite prehliadač nastavený len pre I2P, nie svoj bežný prehliadač, aby sa weby I2P a bežné weby nikdy nezmiešali.</li><!--/i2p-->
+<!--web-->  <li>Toto je bežný web. Váš poskytovateľ internetu a ktokoľvek, kto sleduje sieť, vidí, že ho navštevujete, ale nie čo čítate. <strong>Ak je tam, kde žijete, čítanie Biblie nebezpečné, použite namiesto toho náš onion web s Tor Browserom alebo náš web I2P</strong> (pozri <a href="access.html">Prístup</a>).</li>
+  <li>Jeho stránky nepoužívajú JavaScript, cookies, externé písma ani obrázky a žiadne sledovače.</li>
+  <li>Online čítačka na <a href="read/">read/</a> potrebuje JavaScript. Predčítava vlastnými hlasmi aplikácie, ktoré bežia vo vašom prehliadači: hlas sa z tohto webu stiahne raz, overí sa a prehliadač si ho ponechá. To, čo čítate, sa nikdy nikam neodosiela.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Ako zostať v bezpečí tam, kde je viera obmedzovaná</h2>
+<p>Žiadna aplikácia vás nemôže urobiť neviditeľnými. Ak je tam, kde žijete, vlastníctvo Biblie nebezpečné, myslite aj na toto:</p>
+<ul>
+  <li><strong>Ktokoľvek, kto môže otvoriť váš telefón, vidí, že je aplikácia nainštalovaná.</strong> Používajte silný prístupový kód a myslite na to, kto môže vaše zariadenie skontrolovať, napríklad na hranici, na kontrolnom stanovišti alebo doma.</li>
+  <li><strong>Nepíšte do poznámok mená.</strong> Nikdy si nezapisujte mená, miesta ani telefónne čísla iných veriacich. Údaje, ktoré neexistujú, nemožno nájsť.</li>
+  <li><strong>Používajte zámok poznámok a na Androide obrazovku súkromia.</strong></li>
+  <li><strong>Udržiavajte zariadenie šifrované a aktualizované.</strong> Väčšina moderných telefónov sa šifruje sama, keď je nastavený prístupový kód.</li>
+<!--onion-->  <li><strong>Tento web navštevujte len s Tor Browserom,</strong> alebo náš web I2P s prehliadačom nastaveným pre I2P, a aplikáciu získavajte len z našich webov alebo od niekoho, komu dôverujete, a overte kontrolný súčet.</li><!--/onion--><!--i2p-->  <li><strong>Tento web navštevujte len s prehliadačom nastaveným pre I2P,</strong> alebo náš onion web s Tor Browserom, a aplikáciu získavajte len z našich webov alebo od niekoho, komu dôverujete, a overte kontrolný súčet.</li><!--/i2p--><!--web-->  <li><strong>Navštevujte náš onion web s Tor Browserom, alebo náš web I2P,</strong> nie tento web, a aplikáciu získavajte len z našich webov alebo od niekoho, komu dôverujete, a overte kontrolný súčet (pozri <a href="access.html">Prístup</a>).</li><!--/web-->
+  <li><strong>Zdieľajte z človeka na človeka.</strong> Aplikáciu možno odovzdať pamäťovou kartou alebo prenosom súborov, bez obchodu s aplikáciami a bez internetu. Obchody s aplikáciami môžu aplikácie odstrániť a zaznamenať, kto ich nainštaloval.</li>
+  <li><strong>Poznajte zákony tam, kde ste,</strong> a opýtajte sa dôveryhodných miestnych veriacich, ako zostávajú v bezpečí.</li>
+</ul>
+
+<blockquote class="verse">
+  Pamätajte na väzňov, akoby ste boli uväznení s nimi. Pamätajte aj na tých, ktorí trpia, veď aj vás môže stihnúť podobné trápenie.
+  <cite>Židom 13:3 (Biblica® Nádej pre každého, verejne dostupné)</cite>
+</blockquote>

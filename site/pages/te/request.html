@@ -1,0 +1,36 @@
+<!-- title: అనువాదం అభ్యర్థించండి | nav: request | description: బైబిల్ అనువాదం లేదా భాషను అభ్యర్థించండి, లేదా యాప్ గురించి అభిప్రాయం పంపండి. -->
+<h1>అనువాదం అభ్యర్థించండి లేదా అభిప్రాయం పంపండి</h1>
+<p class="lead">మీకు ఏ భాష లేదా బైబిల్ కావాలో చెప్పండి, లోపం నివేదించండి, లేదా యాప్‌ను ఏది మెరుగుపరుస్తుందో చెప్పండి. తర్వాత ఏ బైబిళ్ళు జోడించాలో నిర్ణయించడానికి అభ్యర్థనలు సహాయపడతాయి. ఎవరో అమ్ముతున్న లేదా మాదని చెప్పుకుంటున్న యాప్ కాపీని కూడా నివేదించవచ్చు; ఎక్కడ చూశారో సందేశంలో చెప్పండి.</p>
+
+<div class="note warn">
+  <p><strong>మిమ్మల్ని లేదా మరెవరినైనా గుర్తించగల ఏదీ రాయవద్దు:</strong> పేర్లు, ఇమెయిల్, ఫోన్ నంబర్లు, సంఘాలు, ప్రదేశాలు వద్దు. ఇక్కడ సందేశాలకు మేము జవాబు ఇవ్వలేము; మీరు టైప్ చేసేది, తేదీ మాత్రమే ఉంచుతాము.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ఇది దేని గురించి?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> బైబిల్ అనువాదం లేదా భాష</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> యాప్‌లో లోపం లేదా సమస్య</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> యాప్ లేదా ఈ సైట్ గురించి అభిప్రాయం</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> ఎవరో అమ్ముతున్న కాపీ, లేదా మా పేరు ఉపయోగిస్తున్న మార్చబడిన కాపీ</label>
+  </fieldset>
+
+  <label for="language">భాష <span class="muted">(అనువాద అభ్యర్థనల కోసం)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ఉదా. పర్షియన్, Tigrinya, అరబిక్">
+
+  <label for="translation">అనువాదం, తెలిస్తే <span class="muted">(ఐచ్ఛికం)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ఉదా. పాత పర్షియన్ బైబిల్ 1895">
+
+  <label for="message">సందేశం <span class="muted">(అనువాద అభ్యర్థనలకు ఐచ్ఛికం)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">గరిష్ఠంగా 1000 అక్షరాలు. ఏ భాషలోనైనా రాయవచ్చు. లోపం కోసం, మీరు ఏమి చేశారో, ఏమి జరిగిందో, యాప్ వెర్షన్ (Settings → About) చెప్పండి.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ఈ ఫీల్డ్‌ను ఖాళీగా వదిలేయండి</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">పంపండి</button>
+</form>
+
+<p class="muted small">పబ్లిక్ డొమైన్‌లో ఉన్న లేదా స్వేచ్ఛా లైసెన్స్ ఉన్న, విశ్వసనీయమైన, నమ్మదగిన మూలం నుండి వచ్చిన అనువాదాలను మాత్రమే జోడిస్తాము (<a href="bibles.html">మేము ఉపయోగించే బైబిళ్ళు</a> చూడండి). కాపీరైట్ ఉన్న బైబిళ్ళ కోసం అభ్యర్థనలు, ఏ ప్రచురణకర్తలను అనుమతి అడగాలో తెలుసుకోవడానికి సహాయపడతాయి.</p>

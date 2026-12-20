@@ -1,0 +1,12 @@
+#!/bin/sh
+# live-build settings for Bible Speed Reader Live (run by `lb config`).
+set -e
+lb config noauto \
+  --mode debian --distribution trixie --architectures amd64 \
+  --archive-areas "main non-free-firmware" \
+  --debian-installer none --binary-image iso-hybrid \
+  --apt-recommends false --memtest none --firmware-binary false --firmware-chroot false \
+  --iso-application "Bible Speed Reader Live" --iso-publisher "Bible Speed Reader project" \
+  --iso-preparer "live-build" --iso-volume "BSR_LIVE" \
+  --bootappend-live "boot=live components username=reader hostname=bible-reader locales=en_US.UTF-8 nopersistence quiet splash" \
+  "${@}"

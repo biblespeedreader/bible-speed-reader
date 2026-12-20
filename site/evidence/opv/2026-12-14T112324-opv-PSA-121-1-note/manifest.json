@@ -1,0 +1,24 @@
+{
+ "correction": [
+  {
+   "ref": "PSA 121:1",
+   "before": "سرود درجات چشمان خود را به سوی کوههابرمی افرازم، که از آنجا اعانت من می‌آید. *ترجمه درست این آیه اینست: «چشمان خودرا بسوی کوهها برمی افرازم. اعانت من از کجا می‌آید؟»",
+   "source": "https://ebible.org/details.php?id=pesOPV",
+   "after": "سرود درجات چشمان خود را به سوی کوههابرمی افرازم، که از آنجا اعانت من می‌آید.",
+   "reason": "The sentence \"ترجمه درست این آیه اینست…\" (\"the correct translation of this verse is…\") is a note added to the digital text, not part of the Bible: the printed 1895 Old Persian Version has no note at Psalm 121:1. It is moved, word for word, to a footnote, so it no longer reads as Scripture; the verse's own words are unchanged. This verse and the note should be reviewed by a native Persian speaker; if you can help, please contact us through our website.",
+   "verified_from": "https://archive.org/details/farsi-1895-bible-old-persian-version-print/page/n898/mode/1up (scan of the 1895 printing, printed page 899, Psalm 121)",
+   "date": "2026-12-14",
+   "proposal": "opv-PSA-121-1-note",
+   "note_added": "ترجمه درست این آیه اینست: «چشمان خودرا بسوی کوهها برمی افرازم. اعانت من از کجا می‌آید؟»"
+  }
+ ],
+ "kept": "2026-12-14T11:23:25",
+ "files": [
+  {
+   "file": "01-n898_w2000.jpg",
+   "from": "https://archive.org/download/farsi-1895-bible-old-persian-version-print/page/n898_w2000.jpg",
+   "sha256": "5a53133108590eb2226cad2825d49adc760b37f77a93f2abab242fc25d5be7cc",
+   "bytes": 416671
+  }
+ ]
+}

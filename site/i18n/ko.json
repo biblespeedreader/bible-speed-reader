@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in 한국어: see en.json. Please have a native-speaking believer check this.",
+  "name": "한국어",
+  "dir": "ltr",
+  "skip": "본문으로 건너뛰기",
+  "languages": "언어",
+  "site_nav": "사이트",
+  "nav": {
+    "index": "홈",
+    "reading": "읽는 방법",
+    "download": "다운로드",
+    "access": "접속 방법",
+    "tools": "도구",
+    "read": "온라인으로 읽기",
+    "security": "보안",
+    "bibles": "성경",
+    "mission": "사명",
+    "editions": "개발 중",
+    "source": "소스 코드",
+    "request": "요청"
+  },
+  "here": {
+    "onion": "어니언 사이트",
+    "i2p": "I2P 사이트",
+    "web": "일반 웹사이트"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader는 언제나 모든 사람에게 무료입니다.</strong> 가격도, 광고도, 계정도, 추적도 없습니다.",
+    "지금 {here}에 있습니다. 저희 사이트는 세 곳입니다: 일반 웹사이트, Tor용 어니언 사이트, I2P 사이트. 모두 같은 앱과 같은 체크섬을 제공합니다(<a href=\"access.html\">접속 방법</a> 참고). 앱은 이 중 한 곳에서만 받으시고, 체크섬을 확인하십시오.",
+    "이 사이트는 JavaScript, 쿠키, 외부 자원을 전혀 사용하지 않습니다.",
+    "<a href=\"mission.html#pray\">저희를 위해 기도해 주십시오</a>."
+  ],
+  "addr_tba": "주소는 추후 공지",
+  "how_to_install": "설치 방법",
+  "platforms": {
+    "android": {
+      "title": "안드로이드",
+      "req": "Android 8.0 이상, 64비트 휴대폰(2017년 이후 출시된 거의 모든 휴대폰). 아래 두 판 중 하나를 고르세요. 오래되었거나 저가형 휴대폰이라면 아래의 Speed Reader Lite를 쓰세요.",
+      "files": {
+        "android": "영어판: KJV, BSB, 히브리어·그리스어 원문, 영어·히브리어·그리스어 음성 포함",
+        "android-intl": "국제 완전판: 모든 성경({language_count}개 언어)과 모든 음성 내장. 용량이 큽니다"
+      },
+      "steps": "<ol>\n  <li>휴대폰에서 파일을 내려받거나, 컴퓨터나 메모리 카드에서 복사하세요.</li>\n  <li>파일을 여세요. Android가 물으면 브라우저나 파일 관리자에 <em>출처를 알 수 없는 앱 설치</em>를 허용하세요. 앱 스토어에서 받는 앱이 아니므로 정상입니다.</li>\n  <li><em>설치</em>를 누른 뒤 Bible Speed Reader를 여세요.</li>\n</ol>\n<p>영어판과 국제 완전판은 같은 키로 서명된 서로 다른 앱이라 두 앱을 나란히 설치할 수 있습니다. 업데이트하려면 같은 판의 새 파일을 기존 앱 위에 설치하세요. 메모와 책갈피는 그대로 남습니다.</p>\n<p><strong>국제 완전판에는 모든 것이 들어 있습니다.</strong> 필요한 것만 남기려면: 앱에서 <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>로 읽지 않는 언어를 숨기세요(아무것도 지워지지 않습니다). 공간을 비우려면 <em>🪶 Slim down</em>: Android는 설치된 앱을 작게 만들 수 없으므로, 앱이 내 언어의 성경과 음성을 파일로 저장하고 단계를 보여 줍니다. Speed Reader Lite를 설치하고, 그 파일들을 추가한 뒤, 국제 완전판을 삭제하세요.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "오래되었거나 저가형 휴대폰을 위한 작은 앱입니다. Android 8.0 이상. 모든 판에 있는 여섯 성경(KJV, BSB, WLC, LXX, SBLGNT, BYZ)과 한 지역의 성경이 들어 있고, 음성은 들어 있지 않습니다. 원하는 음성은 나중에 추가하세요. 휴대폰에서는 <em>Speed Reader</em>라는 이름으로 보이며, 다른 판과 나란히 설치됩니다. 지역을 고르세요. 2017년 이후 휴대폰 대부분은 64비트, 더 오래된 휴대폰은 32비트입니다.",
+      "regions": {
+        "lite-africa": "아프리카",
+        "lite-south-asia": "남아시아",
+        "lite-east-asia": "동아시아·동남아시아",
+        "lite-middle-east": "중동·중앙아시아",
+        "lite-europe-americas": "유럽·아메리카"
+      },
+      "abi": {
+        "arm64": "64비트 휴대폰",
+        "armv7": "32비트 휴대폰(구형)"
+      },
+      "steps": "<ol>\n  <li>잘 모르겠다면 64비트를 먼저 설치해 보세요. Android가 호환되지 않는 앱이라고 하면 32비트를 쓰세요.</li>\n  <li>다른 판과 같은 방법으로 설치하세요(위의 Android 참고).</li>\n  <li>들으려면 <a href=\"#voices\">음성</a>이나 <a href=\"#langpacks\">언어 팩</a>에서 음성을 내려받은 뒤 <em>⚙ Settings → 📚 Library → Add from a file</em>을 여세요. 여러 파일을 한 번에 고를 수 있습니다.</li>\n  <li>다른 지역의 성경은 그 언어 팩으로 같은 방법으로 추가합니다.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 또는 11, 64비트. 영어판: KJV, BSB, 히브리어·그리스어 원문, 영어·히브리어·그리스어 음성. 다른 언어는 <a href=\"#langpacks\">언어 팩</a>을 추가하세요.",
+      "files": {
+        "windows-setup": "설치 프로그램: 관리자 암호 없이 내 계정에 설치",
+        "windows": "또는: zip 안의 앱, 폴더에서 바로 실행"
+      },
+      "steps": "<ol>\n  <li>설치 파일을 한 폴더에 넣으십시오. 다른 언어를 쓰려면 같은 폴더에 언어 팩의 압축을 풀어, <em>Language packs</em> 폴더가 설치 파일 옆에 있게 하십시오.</li>\n  <li>설치 파일을 실행하십시오. Windows SmartScreen이 경고하면 <em>추가 정보</em> → <em>실행</em>을 선택하십시오.</li>\n  <li>설치 프로그램이 <em>Language packs</em> 폴더의 언어를 보여 줍니다. 원하는 언어를 선택한 다음 <em>Install</em>을 누르십시오. 앱이 열리면 그 언어들이 언어 목록에 이미 선택되어 있습니다. 확인하면 앱이 추가합니다. 나중에는: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>제거하려면: Windows에서 <em>설정 → 앱 → Bible Speed Reader → 제거</em>.</li>\n</ol>\n<p>zip 파일: 마우스 오른쪽 버튼으로 클릭하고 <em>압축 풀기</em>를 선택한 뒤, 폴더를 열고 <em>Bible Speed Reader.exe</em>를 실행하십시오. 언어 팩은 그 옆에 둡니다. <code>VCRUNTIME140.dll</code>이나 <code>MSVCP140.dll</code>을 언급하는 오류가 나오면 Microsoft의 <em>Visual C++ Redistributable (x64)</em>을 설치하고 다시 해 보십시오.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel 프로세서와 macOS 13(Ventura) 이상을 쓰는 Mac. Apple Silicon Mac(M1 이후)용 버전은 준비 중입니다.",
+      "files": {
+        "mac-dmg": "디스크 이미지 (.dmg)",
+        "mac-zip": "또는: zip 안의 앱"
+      },
+      "steps": "<ol>\n  <li>.dmg를 열고 <em>Bible Speed Reader</em>를 <em>응용 프로그램</em>으로 끌어 놓으십시오. (zip의 경우: 압축을 푼 뒤 앱을 <em>응용 프로그램</em>으로 옮기십시오.)</li>\n  <li>처음에는 <em>응용 프로그램</em>에서 앱을 Control-클릭하고 <em>열기</em>를 선택한 뒤 다시 <em>열기</em>를 누르십시오.</li>\n  <li><em>열기</em> 버튼이 없으면 앱을 한 번 열어 본 뒤 <em>시스템 설정</em> → <em>개인정보 보호 및 보안</em>에서 <em>그래도 열기</em>를 선택하십시오.</li>\n</ol>\n<p>앱이 Apple에 등록되어 있지 않아 macOS가 경고합니다. 먼저 아래의 체크섬을 확인하십시오.</p>"
+    },
+    "linux": {
+      "title": "리눅스",
+      "req": "64비트 PC (x86_64). 사용하는 시스템에 맞는 파일을 고르십시오.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "모든 배포판 (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>파일에 맞는 줄을 쓰십시오: 첫째 줄은 .deb, 다음은 .rpm, 다음은 Arch, 마지막은 AppImage입니다.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 이상을 쓰고 영구 저장소(Persistent Storage)가 있는 컴퓨터용. 관리 비밀번호도 인터넷도 필요 없습니다. 신자들이 박해받는 나라들의 언어와 세계의 주요 언어가 들어 있으며, 어떤 언어를 남길지 직접 고릅니다.",
+      "files": {
+        "tails": "Tails 패키지: 앱과 설치 스크립트"
+      },
+      "steps": "<ol>\n  <li>Tails에서 <em>Applications → Tails → Persistent Storage</em>를 열고 <em>Persistent Folder</em>와 <em>Dotfiles</em>를 켜십시오. Tails를 다시 시작하고 영구 저장소의 잠금을 푸십시오.</li>\n  <li>패키지를 내려받고(또는 USB 메모리에서 복사하고), <a href=\"#verify\">체크섬을 확인한</a> 뒤 여십시오. 폴더 하나로 풀립니다.</li>\n  <li>폴더를 <code>Persistent</code>로 옮기고, 폴더 안에서 오른쪽 클릭하여 <em>Open in Terminal</em>을 고른 뒤 실행하십시오: <code>sh install.sh</code></li>\n  <li><em>Applications → Education</em>에서 Bible Speed Reader를 여십시오. 메모와 책갈피는 암호화된 영구 저장소에 보관됩니다.</li>\n</ol>\n<p>업데이트하려면 새 패키지로 같은 과정을 하십시오. 전체 단계: <a href=\"tools.html#tails\">Tails 컴퓨터</a>.</p>\n<p>다른 언어: <code>sh install.sh</code>를 실행하기 전에 <a href=\"#langpacks\">언어 팩</a>의 압축을 같은 폴더에 푸세요. 영구 저장소에 어떤 언어를 둘지 묻습니다.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader 라이브 USB (Linux)",
+      "req": "라이브 Linux USB: USB(4 GB 이상) 안에 든 작은 Linux 시스템으로, 거의 모든 64비트 PC에서 쓸 수 있습니다. 곧바로 성경 앱으로 부팅하고, 네트워크가 전혀 없으며, 컴퓨터를 끄면 모든 것을 잊습니다.",
+      "files": {
+        "live": "라이브 Linux USB 이미지 (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">이미지의 체크섬을 확인하십시오</a>.</li>\n  <li>balenaEtcher(윈도우, 맥, 리눅스), \"DD 이미지\" 모드의 Rufus(윈도우), 또는 GNOME 디스크 → <em>Restore Disk Image</em>(리눅스)로 USB 메모리에 쓰십시오(메모리의 내용이 지워집니다).</li>\n  <li>메모리를 꽂고 컴퓨터를 켠 뒤, 시작 메뉴(보통 F12, F11, F9 또는 Esc)에서 USB 메모리를 고르십시오.</li>\n</ol>\n<p>앱을 닫으면 메모리를 다른 메모리로 복사할 수 있는 메뉴가 나옵니다. 전체 단계: <a href=\"tools.html#live\">라이브 USB</a>.</p>\n<p>모든 성경과 모든 음성이 들어 있고, 첫 화면에서 보여 줄 언어를 묻습니다.</p>"
+    },
+    "langpacks": {
+      "title": "언어 팩",
+      "req": "한 언어의 성경과 음성으로, 모든 판에서 쓸 수 있습니다. 모든 성경은 저희가 서명했고, 모든 음성은 앱이 확인합니다. 바뀐 파일은 거부됩니다.",
+      "all": "모든 언어 한 번에",
+      "deb": "Debian·Ubuntu용 패키지",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: 압축을 풀어 <em>Language packs</em> 폴더가 앱 옆(설치 파일이나 <em>Bible Speed Reader.exe</em>, AppImage, Tails의 <em>install.sh</em> 옆)에 오게 한 뒤, 앱을 열고 언어를 선택하세요.</li>\n  <li>휴대폰이나 Mac: 압축을 푼 뒤 <em>⚙ Settings → 📚 Library → Add from a file</em>에서 .bsr과 .bsv 파일을 고르세요.</li>\n  <li>Debian이나 Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code> 후 앱에서 언어를 선택하세요.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "음성",
+      "req": "Speed Reader Lite용, 또는 어느 판에든 음성 하나를 추가할 때 쓰십시오(언어 팩에도 음성이 들어 있습니다). 자기 언어의 음성을 내려받은 뒤 앱에서 추가하십시오: ⚙ Settings → 📚 Library → <em>Add from a file</em>. 앱은 모든 음성 파일을 확인하고, 바뀐 파일은 거부합니다. (앱의 메뉴는 아직 영어입니다.)",
+      "files": {
+        "voice-en": "영어 (모든 영어 음성)",
+        "voice-ar-female-arabic-1": "아랍어: 여성 음성",
+        "voice-fa-male-persian-1": "페르시아어: 남성 음성 1",
+        "voice-fa-male-persian-2": "페르시아어: 남성 음성 2",
+        "voice-fr-female-french-1": "프랑스어: 여성 음성",
+        "voice-grc-female-greek-1": "그리스어: 여성 음성",
+        "voice-he-male-hebrew-1": "히브리어: 남성 음성",
+        "voice-ko-female-korean-1": "한국어: 여성 음성"
+      },
+      "steps": "<ol>\n  <li>음성 파일(.bsv)을 휴대폰에 내려받거나 복사하십시오.</li>\n  <li>앱에서 ⚙ Settings → 📚 Library → <em>Add from a file…</em>을 열고 파일을 고르십시오.</li>\n  <li><em>✓ Added</em>라고 나오면 ⚙ Settings → 🔊 Listening에서 음성을 고르십시오.</li>\n</ol>\n<p>앱의 <em>Share this app</em> 버튼으로 음성을 휴대폰에서 휴대폰으로 전할 수도 있습니다.</p>",
+      "voice": "음성"
+    },
+    "source": {
+      "title": "전체 소스 코드",
+      "req": "앱의 모든 판, Tails 패키지, 라이브 USB와 이 사이트들을 만드는 데 필요한 모든 것. GPL-3.0 라이선스.",
+      "files": {
+        "source": "소스 코드 (.tar.gz)"
+      },
+      "summary": "만드는 방법",
+      "steps": "<ol>\n  <li>압축을 푸십시오: <code>tar -xzf {source}</code></li>\n  <li>안에 있는 <code>README.md</code>(영어)를 읽으십시오. 각 빌드에 필요한 것(Rust, Node.js, 안드로이드는 Android SDK와 NDK)이 적혀 있습니다.</li>\n  <li><code>tools/build-release.sh</code>로 만드십시오. 예: <code>tools/build-release.sh linux</code></li>\n</ol>\n<p>음성 모델과 음성 엔진은 저희 코드가 아니므로 들어 있지 않습니다. <code>tools/fetch-voices.sh</code>와 <code>tools/fetch-onnxruntime.sh</code>가 이를 내려받고, 소스 코드에 적힌 체크섬으로 모든 파일을 확인합니다.</p>"
+    },
+    "bibles": {
+      "title": "성경 하나하나 따로: 직접 골라 담기",
+      "req": "앱 안의 모든 성경은 각각 따로 된 파일이기도 하며, 앱처럼 서명되어 있습니다. 필요한 것만 받으십시오. 기기에 맞는 앱, 그리고 여러분 언어의 성경과 음성입니다. 다운로드는 더 작고, 원하지 않는 것은 없습니다.",
+      "steps": "<ol>\n  <li>기기에 맞는 앱을 설치하고(Android에서는 Speed Reader Lite가 가장 작습니다), <a href=\"#verify\">체크섬을 확인</a>하십시오.</li>\n  <li>아래에서 여러분의 언어를 열고 원하는 성경과, 있으면 음성을 내려받으십시오.</li>\n  <li>앱에서: ⚙ Settings → 📚 Library → <em>Add from a file</em>을 열고 모든 파일을 한 번에 선택하십시오. 앱은 각 파일을 확인하고, 바뀐 파일은 거부합니다.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "토렌트",
+      "warning": "<p><strong>토렌트를 쓰기 전에 누가 여러분을 볼 수 있는지 아십시오.</strong> 토렌트는 그 파일을 가진 다른 사람들에게서 파일을 내려받고, 내려받는 동안 그것을 다시 나눕니다. 이는 곧:</p>\n<ul>\n  <li><strong>같은 파일을 내려받는 모든 사람이 여러분의 인터넷 주소를 볼 수 있습니다.</strong> 어떤 정부와 회사는 누가 무엇을 내려받는지 보려고 토렌트를 감시합니다. 트래커(내려받는 사람들을 서로 연결해 주는 서버)도 여러분의 주소를 봅니다.</li>\n  <li><strong>VPN은 신뢰를 다른 곳으로 옮길 뿐입니다.</strong> 토렌트의 다른 사람들에게는 주소를 숨기지만, VPN 회사는 여러분이 하는 일을 볼 수 있습니다.</li>\n  <li><strong>성경을 읽는 것이 위험한 곳에서는 일반 토렌트를 쓰지 마십시오.</strong> Tor Browser로 저희 onion 사이트를 쓰시거나, I2P 안에서 I2P 토렌트를 쓰십시오. 그곳에서는 실제 주소가 드러나지 않습니다. (Tor를 통해 토렌트를 쓰지 마십시오. 주소가 드러날 수 있고, 모든 사람의 Tor를 느리게 합니다.)</li>\n  <li><strong>제한 국가에서는 집에서 계속 공유(시딩)하지 마십시오.</strong> 다운로드가 끝나면 토렌트를 멈추십시오.</li>\n  <li><strong>내려받은 것의 체크섬을 반드시 확인하십시오</strong>(<a href=\"#verify\">다운로드 확인</a> 참고). 토렌트는 조각이 도착할 때마다 확인하지만, 파일이 저희 것임을 보여 주는 것은 서명된 체크섬 목록뿐입니다.</li>\n</ul>\n<p>토렌트가 안전한 곳에서는 토렌트가 좋은 도움이 됩니다. 계속 공유하는 한 사람 한 사람이 앱을 더 빨리 받을 수 있게 하고, 막기 더 어렵게 합니다.</p>",
+      "req_web": "토렌트 프로그램에서 마그넷 링크를 열거나 .torrent 파일을 내려받으십시오. 공개 트래커와 토렌트 네트워크 자체를 쓰므로, 트래커가 차단되어도 계속 작동합니다.",
+      "req_i2p": "I2P 자체 토렌트 프로그램(I2P 라우터 콘솔의 I2PSnark)용: .torrent 파일을 내려받아 그곳에 추가하십시오. 모든 것이 I2P 안에 머뭅니다.",
+      "req_onion": "onion 사이트에서는 토렌트를 제공하지 않습니다. Tor를 통한 토렌트는 주소를 드러낼 수 있기 때문입니다. 여기에서 바로 내려받거나, I2P 안에서 I2P 사이트의 토렌트를 쓰십시오.",
+      "magnet": "마그넷 링크",
+      "all": "모든 다운로드를 토렌트 하나로",
+      "not_yet": "이 버전의 토렌트는 아직 준비되지 않았습니다."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone과 iPad (iOS) <span class=\"soon-tag\">곧 출시</span></h2>\n<p class=\"req\">iPhone과 iPad용 버전을 준비하고 있으며, 다른 버전처럼 무료입니다.</p>\n<p>그때까지는 <a href=\"read/\">온라인으로 읽기</a>로 브라우저에서 읽으실 수 있습니다.<!--onion--> iPhone에서는 Tor Project가 iOS용으로 권하는 브라우저인 <em>Onion Browser</em>에서 이 사이트를 여십시오. 그 방문에서 음성을 내려받기로 선택하면 소리 내어 읽어 주기도 합니다.<!--/onion--><!--i2p--> iPhone용 I2P 브라우저는 없습니다: 대신 <em>Onion Browser</em>에서 저희 어니언 사이트를 여십시오.<!--/i2p--><!--web--> 브라우저 안에서 실행되는 앱 자체의 음성으로 소리 내어 읽어 주기도 합니다.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "성경",
+    "language": "언어",
+    "voice": "음성"
+  },
+  "bibles_menu": {
+    "label": "성경",
+    "bibles": "제공되는 성경",
+    "authentic": "성경을 그대로 지키는 방법",
+    "corrections": "수정 사항",
+    "bsb": "BSB"
+  }
+}

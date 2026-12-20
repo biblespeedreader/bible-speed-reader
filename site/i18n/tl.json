@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Tagalog: see en.json. Please have a native-speaking believer check this.",
+  "name": "Tagalog",
+  "dir": "ltr",
+  "skip": "Lumaktaw sa nilalaman",
+  "languages": "Wika",
+  "site_nav": "Site",
+  "nav": {
+    "index": "Home",
+    "reading": "Pagbasa",
+    "download": "I-download",
+    "access": "Pag-access",
+    "tools": "Mga kagamitan",
+    "read": "Magbasa online",
+    "security": "Seguridad",
+    "bibles": "Mga Bibliya",
+    "mission": "Misyon",
+    "editions": "Paparating",
+    "source": "Source code",
+    "request": "Mga kahilingan"
+  },
+  "here": {
+    "onion": "sa onion site",
+    "i2p": "sa I2P site",
+    "web": "sa karaniwang site"
+  },
+  "foot": [
+    "<strong>Ang Bible Speed Reader ay libre para sa lahat, magpakailanman.</strong> Walang bayad, walang ad, walang account, walang pagsubaybay.",
+    "Ikaw ay {here}. Mayroon kaming tatlong site: ang karaniwang site, isang onion site para sa Tor, at isang I2P site, lahat ay may parehong app at parehong mga checksum (tingnan ang <a href=\"access.html\">Pag-access</a>). I-download lang ang app mula sa isa sa mga ito, at suriin ang checksum.",
+    "Ang site na ito ay hindi gumagamit ng JavaScript, cookies, o mga panlabas na resource.",
+    "<a href=\"mission.html#pray\">Ipanalangin kami</a>."
+  ],
+  "addr_tba": "ilalathala ang address sa ibang pagkakataon",
+  "how_to_install": "Paano i-install",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 o mas bago, sa 64-bit na telepono (halos lahat ng telepono mula 2017). Pumili ng isa sa dalawang ito, o sa ibaba ang Speed Reader Lite para sa mas luma at murang telepono.",
+      "files": {
+        "android": "English edition: KJV, BSB, ang mga tekstong Hebreo at Griyego, na may mga boses na Ingles, Hebreo, at Griyego",
+        "android-intl": "Full International: lahat ng Bibliya ({language_count} wika) at lahat ng boses ay nakapaloob. Malaking download"
+      },
+      "steps": "<ol>\n  <li>I-download ang file sa iyong telepono, o kopyahin ito roon mula sa computer o memory card.</li>\n  <li>Buksan ang file. Kung magtanong ang Android, payagan ang iyong browser o file manager na <em>mag-install ng mga hindi kilalang app</em>. Inaasahan ito: hindi galing sa app store ang app.</li>\n  <li>I-tap ang <em>I-install</em>, pagkatapos ay buksan ang Bible Speed Reader.</li>\n</ol>\n<p>Ang English edition at Full International ay magkahiwalay na app na nilagdaan ng parehong key: maaari mong i-install ang dalawa, magkatabi. Para mag-update, i-install ang mas bagong file ng parehong edition sa ibabaw ng luma. Mananatili ang iyong mga tala at bookmark.</p>\n<p><strong>Nasa Full International ang lahat.</strong> Kung gusto mong itago lang ang kailangan mo: sa app, itinatago ng <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> ang mga wikang hindi mo binabasa (walang binubura). Para magbakante ng espasyo, <em>🪶 Slim down</em>: hindi kayang paliitin ng Android ang naka-install na app, kaya sine-save ng app ang mga Bibliya at boses ng iyong mga wika bilang mga file at ipinapakita ang mga hakbang: i-install ang Speed Reader Lite, idagdag dito ang mga file, pagkatapos ay i-uninstall ang Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Maliit na app para sa mas luma at murang telepono, Android 8.0 o mas bago. Nasa loob nito ang anim na Bibliyang nasa lahat ng edition (KJV, BSB, WLC, LXX, SBLGNT, BYZ) at ang mga Bibliya ng isang rehiyon, pero walang boses: idagdag mamaya ang mga boses na gusto mo. Sa telepono, ang pangalan nito ay <em>Speed Reader</em> at naka-install ito katabi ng ibang edition. Piliin ang iyong rehiyon: 64-bit para sa karamihan ng telepono mula 2017, 32-bit para sa mas luma.",
+      "regions": {
+        "lite-africa": "Aprika",
+        "lite-south-asia": "Timog Asya",
+        "lite-east-asia": "Silangan at Timog-silangang Asya",
+        "lite-middle-east": "Gitnang Silangan at Gitnang Asya",
+        "lite-europe-americas": "Europa at Amerika"
+      },
+      "abi": {
+        "arm64": "Mga 64-bit na telepono",
+        "armv7": "Mga 32-bit na telepono (mas luma)"
+      },
+      "steps": "<ol>\n  <li>Hindi sigurado? Subukan muna ang 64-bit. Kung sabihin ng Android na hindi compatible ang app, gamitin ang 32-bit.</li>\n  <li>I-install ito tulad ng ibang edition (tingnan ang Android sa itaas).</li>\n  <li>Para makinig, mag-download ng boses mula sa <a href=\"#voices\">Mga boses</a> o isang <a href=\"#langpacks\">language pack</a>, pagkatapos ay piliin ang <em>⚙ Settings → 📚 Library → Add from a file</em>. Maaari kang pumili ng ilang file nang sabay-sabay.</li>\n  <li>Bibliya mula sa ibang rehiyon: idinadagdag ito ng language pack nito sa parehong paraan.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 o 11, 64-bit. Ang English edition: KJV, BSB, ang mga tekstong Hebreo at Griyego, na may mga boses na Ingles, Hebreo, at Griyego. Ibang wika: magdagdag ng mga <a href=\"#langpacks\">language pack</a>.",
+      "files": {
+        "windows-setup": "Installer: ini-install ito para sa iyo, walang password ng administrator",
+        "windows": "O: ang app sa isang zip file, tumatakbo mula sa sarili nitong folder"
+      },
+      "steps": "<ol>\n  <li>Ilagay ang installer file sa isang folder. Para sa ibang wika, i-unzip ang isang language pack sa parehong folder, para ang folder na <em>Language packs</em> ay nasa tabi ng installer.</li>\n  <li>Patakbuhin ang installer. Kung babalaan ka ng Windows SmartScreen, piliin ang <em>Higit pang impormasyon</em> → <em>Patakbuhin pa rin</em>.</li>\n  <li>Ipinapakita ng installer ang mga wika sa folder na <em>Language packs</em>: lagyan ng tsek ang mga gusto mo at piliin ang <em>Install</em>. Pagbukas ng app, naka-tsek na ang mga ito sa listahan ng wika nito: kumpirmahin at idadagdag nito ang mga ito. Mamaya: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Para alisin ito: sa Windows, <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Ang zip file: i-right-click ito, piliin ang <em>Extract All</em>, buksan ang folder, at patakbuhin ang <em>Bible Speed Reader.exe</em>; inilalagay ang mga language pack sa tabi nito. Kung may error na bumabanggit sa <code>VCRUNTIME140.dll</code> o <code>MSVCP140.dll</code>, i-install ang <em>Visual C++ Redistributable (x64)</em> ng Microsoft at subukang muli.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mga Mac na may Intel processor, macOS 13 (Ventura) o mas bago. Paparating ang bersyon para sa mga Mac na may Apple Silicon (M1 at mas bago).",
+      "files": {
+        "mac-dmg": "Disk image (.dmg)",
+        "mac-zip": "O: ang app sa isang zip file"
+      },
+      "steps": "<ol>\n  <li>Buksan ang .dmg file at i-drag ang <em>Bible Speed Reader</em> sa <em>Applications</em>. (Mula sa zip file: buksan ito at ilipat ang app sa <em>Applications</em>.)</li>\n  <li>Sa unang pagkakataon, mag-Ctrl-click sa app sa <em>Applications</em>, piliin ang <em>Open</em>, pagkatapos ay <em>Open</em> muli.</li>\n  <li>Kung walang button na <em>Open</em>, subukang buksan ang app nang isang beses, pagkatapos ay pumunta sa <em>System Settings</em> → <em>Privacy &amp; Security</em> at piliin ang <em>Open Anyway</em>.</li>\n</ol>\n<p>Nagbababala ang macOS dahil hindi nakarehistro sa Apple ang app. Suriin muna ang checksum sa ibaba.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Mga 64-bit na PC (x86_64). Piliin ang file para sa iyong system.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Lahat ng distribution (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Gamitin ang linya para sa iyong file: ang una para sa .deb, pagkatapos ay .rpm, pagkatapos ay Arch, pagkatapos ay AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Para sa mga computer na nagpapatakbo ng Tails 7 o mas bago, na may Persistent Storage. Hindi kailangan ng password ng administrator o internet. Nasa loob nito ang mga wika ng mga bansang inuusig ang mga mananampalataya, at ang mga pangunahing wika ng mundo; ikaw ang pipili kung alin ang itatago.",
+      "files": {
+        "tails": "Tails package: ang app at ang install script nito"
+      },
+      "steps": "<ol>\n  <li>Sa Tails, buksan ang <em>Applications → Tails → Persistent Storage</em> at i-on ang <em>Persistent Folder</em> at <em>Dotfiles</em>. I-restart ang Tails at i-unlock ang Persistent Storage.</li>\n  <li>I-download ang package (o kopyahin ito mula sa USB stick), <a href=\"#verify\">suriin ang checksum nito</a>, at buksan ito: nag-e-extract ito sa isang folder.</li>\n  <li>Ilipat ang folder sa <code>Persistent</code>, i-right-click sa loob nito, piliin ang <em>Open in Terminal</em>, pagkatapos ay patakbuhin ang: <code>sh install.sh</code></li>\n  <li>Buksan ang Bible Speed Reader mula sa <em>Applications → Education</em>. Sine-save ang iyong mga tala at bookmark sa naka-encrypt na Persistent Storage.</li>\n</ol>\n<p>Para mag-update, gawin din ito gamit ang mas bagong package. Lahat ng hakbang: <a href=\"tools.html#tails\">Mga computer na may Tails</a>.</p>\n<p>Ibang wika: i-unzip ang isang <a href=\"#langpacks\">language pack</a> sa folder bago patakbuhin ang <code>sh install.sh</code>. Itatanong ng script kung aling mga wika ang ise-save sa Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: isang maliit na Linux system sa USB stick (4 GB o higit pa) para sa halos anumang 64-bit na PC. Diretso itong nagbo-boot sa Bible app, walang network kahit kailan, at kinakalimutan ang lahat kapag pinatay ang computer.",
+      "files": {
+        "live": "Live Linux USB image (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Suriin ang checksum ng image</a>.</li>\n  <li>Isulat ito sa USB stick (mabubura ang stick) gamit ang balenaEtcher (Windows, Mac, Linux), Rufus sa mode na \"DD image\" (Windows), o GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Ilagay ang stick sa computer, i-on ito, at piliin ang USB stick sa boot menu (kadalasan F12, F11, F9, o Esc).</li>\n</ol>\n<p>Isara ang app para sa isang menu na kayang kopyahin ang stick sa iba. Lahat ng hakbang: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Nasa loob nito ang lahat ng Bibliya at lahat ng boses: itinatanong ng unang screen kung aling mga wika ang ipapakita.</p>"
+    },
+    "langpacks": {
+      "title": "Mga language pack",
+      "req": "Ang mga Bibliya at boses ng isang wika, para sa lahat ng edition. Bawat Bibliya ay nilagdaan namin, at bawat boses ay sinusuri ayon sa sariling listahan ng app: tinatanggihan ang anumang binago.",
+      "all": "Lahat ng wika sa isa",
+      "deb": "package para sa Debian at Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: i-unzip ang pack para ang folder nitong <em>Language packs</em> ay nasa tabi ng app (sa tabi ng installer o <em>Bible Speed Reader.exe</em>, ng AppImage file, o ng <em>install.sh</em> ng Tails), pagkatapos ay buksan ang app at lagyan ng tsek ang iyong wika.</li>\n  <li>Telepono o Mac: i-unzip ito, pagkatapos ay piliin ang <em>⚙ Settings → 📚 Library → Add from a file</em> at ang mga .bsr at .bsv file.</li>\n  <li>Debian o Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, pagkatapos ay lagyan ng tsek ang wika sa app.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Mga torrent",
+      "warning": "<p><strong>Bago gumamit ng torrent, alamin kung sino ang makakakita sa iyo.</strong> Kinukuha ng torrent ang file mula sa ibang mayroon nito, at ibinabahagi ito habang nagda-download ka. Ibig sabihin:</p>\n<ul>\n  <li><strong>Makikita ng sinumang nagda-download ng parehong file ang iyong internet address.</strong> May mga gobyerno at kumpanyang nagbabantay sa mga torrent para makita kung sino ang nagda-download ng ano. Nakikita rin ng tracker (ang server na nagpapakilala sa mga nagda-download sa isa't isa) ang iyong address.</li>\n  <li><strong>Inililipat lang ng VPN ang tiwala.</strong> Itinatago nito ang iyong address mula sa iba sa torrent, pero nakikita ng kumpanyang nagbibigay ng VPN kung ano ang ginagawa mo.</li>\n  <li><strong>Kung saan mapanganib ang pagbasa ng Bibliya, huwag gumamit ng karaniwang torrent.</strong> Gamitin ang aming onion site gamit ang Tor Browser, o ang I2P torrent sa loob ng I2P, kung saan hindi nakikita ang iyong totoong address. (Huwag magpatakbo ng torrent sa Tor: maaari nitong ilantad ang iyong address at pinababagal nito ang Tor para sa lahat.)</li>\n  <li><strong>Huwag ipagpatuloy ang pagbabahagi (seeding) mula sa bahay sa bansang may mga paghihigpit.</strong> Ihinto ang torrent kapag tapos na ang download.</li>\n  <li><strong>Laging suriin ang checksum</strong> ng iyong na-download (tingnan ang <a href=\"#verify\">Suriin ang iyong download</a>). Sinusuri ng torrent ang bawat piraso pagdating nito, pero ang nilagdaang listahan ng checksum lang ang nagpapatunay na sa amin ang file.</li>\n</ul>\n<p>Kung saan ligtas para sa iyo ang mga torrent, magandang paraan ang mga ito para tumulong: bawat taong patuloy na nagbabahagi ay nagpapabilis sa pagkuha ng app at nagpapahirap sa pag-block nito.</p>",
+      "req_web": "Buksan ang isang magnet link, o i-download ang .torrent file, sa isang torrent program. Gumagamit ang mga ito ng mga pampublikong tracker at ng mismong torrent network, kaya patuloy silang gumagana kahit ma-block ang mga tracker.",
+      "req_i2p": "Para sa sariling torrent program ng I2P (I2PSnark, sa console ng I2P router): i-download ang .torrent file at idagdag ito roon. Nananatili ang lahat sa loob ng I2P.",
+      "req_onion": "Walang torrent na iniaalok sa onion site: ang pagpapatakbo ng torrent sa Tor ay maaaring maglantad ng iyong address. Mag-download nang direkta rito, o gamitin ang mga torrent ng I2P site sa loob ng I2P.",
+      "magnet": "magnet link",
+      "all": "Lahat ng download sa isang torrent",
+      "not_yet": "Hindi pa handa ang mga torrent para sa bersyong ito."
+    },
+    "bibles": {
+      "title": "Bawat Bibliya nang hiwalay: buuin ang sarili mo",
+      "req": "Bawat Bibliya sa app ay makukuha rin bilang hiwalay na file, nilagdaan tulad ng app. Piliin lang ang kailangan mo: ang app para sa iyong device, pagkatapos ay ang mga Bibliya at boses para sa iyong mga wika. Mas maliliit na download, at walang hindi mo gusto.",
+      "steps": "<ol>\n  <li>I-install ang app para sa iyong device (sa Android, ang Speed Reader Lite ang pinakamaliit) at <a href=\"#verify\">suriin ang checksum nito</a>.</li>\n  <li>Buksan ang iyong wika sa ibaba at i-download ang mga Bibliyang gusto mo, at ang boses nito kung mayroon.</li>\n  <li>Sa app: ⚙ Settings → 📚 Library → <em>Add from a file</em>, at piliin ang lahat ng file nang sabay-sabay. Sinusuri ng app ang bawat file at tinatanggihan ang binago.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Mga boses",
+      "req": "Para sa Speed Reader Lite, o para magdagdag ng isang boses sa anumang edition (may mga boses din ang isang language pack). I-download ang boses para sa iyong wika at idagdag ito sa app: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Sinusuri ng app ang bawat voice file at tinatanggihan ang binago.",
+      "files": {
+        "voice-en": "Ingles (lahat ng boses na Ingles)",
+        "voice-ar-female-arabic-1": "Arabe: boses ng babae",
+        "voice-fa-male-persian-1": "Persiano: boses ng lalaki 1",
+        "voice-fa-male-persian-2": "Persiano: boses ng lalaki 2",
+        "voice-fr-female-french-1": "Pranses: boses ng babae",
+        "voice-grc-female-greek-1": "Griyego: boses ng babae",
+        "voice-he-male-hebrew-1": "Hebreo: boses ng lalaki",
+        "voice-ko-female-korean-1": "Koreano: boses ng babae"
+      },
+      "steps": "<ol>\n  <li>I-download ang voice file (.bsv) sa iyong telepono, o kopyahin ito roon.</li>\n  <li>Sa app, buksan ang ⚙ Settings → 📚 Library → <em>Add from a file</em> at piliin ang file.</li>\n  <li>Kapag nakasulat na ang <em>Added</em>, piliin ang boses sa ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Maaari ring ipadala ang mga boses mula telepono patungo sa telepono gamit ang share button ng app.</p>",
+      "voice": "boses"
+    },
+    "source": {
+      "title": "Ang buong source code",
+      "req": "Lahat ng kailangan para buuin ang bawat edition ng app, ang Tails package, ang Live USB, at ang mga site na ito. Lisensiyang GPL-3.0.",
+      "files": {
+        "source": "Source code (.tar.gz)"
+      },
+      "summary": "Paano ito buuin",
+      "steps": "<ol>\n  <li>I-extract ito: <code>tar -xzf {source}</code></li>\n  <li>Basahin ang <code>README.md</code> sa loob: nakalista roon kung ano ang kailangan ng bawat build (Rust, Node.js, at para sa Android, ang Android SDK at NDK).</li>\n  <li>Buuin gamit ang <code>tools/build-release.sh</code>, halimbawa <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ang mga voice model at speech engine ay hindi namin code, kaya hindi kasama ang mga ito: dina-download ng <code>tools/fetch-voices.sh</code> at <code>tools/fetch-onnxruntime.sh</code> ang mga ito at sinusuri ang bawat file ayon sa mga checksum na nakalista sa source.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone at iPad (iOS) <span class=\"soon-tag\">Malapit na</span></h2>\n<p class=\"req\">Paparating ang bersyon para sa iPhone at iPad, at magiging libre ito tulad ng iba.</p>\n<p>Pansamantala, maaari kang magbasa sa iyong browser gamit ang <a href=\"read/\">Magbasa online</a>.<!--onion--> Sa iPhone, buksan ang site na ito sa <em>Onion Browser</em>, ang browser na inirerekomenda ng Tor Project para sa iOS. Kaya rin nitong magbasa nang malakas, kung pipiliin mong i-download ang boses sa pagbisitang iyon.<!--/onion--><!--i2p--> Walang I2P browser para sa iPhone: sa halip, buksan ang aming onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Nagbabasa rin ito nang malakas gamit ang sariling mga boses ng app, na tumatakbo sa iyong browser.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bibliya",
+    "language": "Wika",
+    "voice": "Boses"
+  },
+  "bibles_menu": {
+    "label": "Mga Bibliya",
+    "bibles": "Mga Bibliyang makukuha",
+    "authentic": "Paano namin pinananatiling hindi nababago ang mga ito",
+    "corrections": "Mga pagwawasto",
+    "bsb": "BSB"
+  }
+}

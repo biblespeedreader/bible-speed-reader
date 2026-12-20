@@ -1,0 +1,36 @@
+<!-- title: داوای وەرگێڕانێک بکە | nav: request | description: داوای وەرگێڕانێکی کتێبی پیرۆز یان زمانێک بکە، یان ڕای خۆت دەربارەی ئەپەکە بنێرە. -->
+<h1>داوای وەرگێڕانێک بکە یان ڕای خۆت بنێرە</h1>
+<p class="lead">پێمان بڵێ چ زمانێک یان چ کتێبێکی پیرۆزت پێویستە، هەڵەیەک ڕابگەیەنە، یان بڵێ چی ئەپەکە باشتر دەکات. داواکارییەکان یارمەتیمان دەدەن بڕیار بدەین دواتر چ کتێبێکی پیرۆز زیاد بکەین. دەتوانیت کۆپییەکی ئەپەکەش ڕابگەیەنیت کە کەسێک دەیفرۆشێت یان وەک هی ئێمە پیشانی دەدات: لە نامەکەتدا بڵێ لە کوێ بینیت.</p>
+
+<div class="note warn">
+  <p><strong>هیچ شتێک مەنووسە کە تۆ یان کەسێکی تر بناسێنێت:</strong> نە ناو، نە ئیمەیڵ، نە ژمارەی تەلەفۆن، نە کڵێسا، نە شوێن. ناتوانین لێرە وەڵامی نامەکان بدەینەوە، و تەنها ئەوەی دەینووسیت و ڕێکەوتەکە هەڵدەگرین.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ئەمە دەربارەی چییە؟</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> وەرگێڕانێکی کتێبی پیرۆز یان زمانێک</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> هەڵەیەک یان کێشەیەک لە ئەپەکەدا</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ڕا دەربارەی ئەپەکە یان ئەم ماڵپەڕە</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> کۆپییەک کە کەسێک دەیفرۆشێت، یان کۆپییەکی گۆڕاو کە ناوی ئێمە بەکاردەهێنێت</label>
+  </fieldset>
+
+  <label for="language">زمان <span class="muted">(بۆ داوای وەرگێڕان)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="بۆ نموونە کوردیی کرمانجی، تیگرینیا، عەرەبی">
+
+  <label for="translation">وەرگێڕان، ئەگەر دەیزانیت <span class="muted">(هەڵبژاردەیی)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="بۆ نموونە کتێبی پیرۆزی کۆنی فارسی 1895">
+
+  <label for="message">نامە <span class="muted">(بۆ داوای وەرگێڕان هەڵبژاردەییە)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">تا 1000 پیت. دەتوانیت بە هەر زمانێک بنووسیت. بۆ هەڵەیەک، بڵێ چیت کرد، چی ڕوویدا، و وەشانی ئەپەکە (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ئەم خانەیە بە بەتاڵی جێبهێڵە</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ناردن</button>
+</form>
+
+<p class="muted small">تەنها کاتێک وەرگێڕانێک زیاد دەکەین کە موڵکی گشتی بێت یان مۆڵەتی ئازادی هەبێت، دڵسۆز بێت و لە سەرچاوەیەکی جێی متمانەوە هاتبێت (بڕوانە <a href="bibles.html">ئەو کتێبە پیرۆزانەی بەکاریان دەهێنین</a>). داوای کتێبێکی پیرۆزی خاوەن مافی چاپ یارمەتیمان دەدات بزانین لە کوێ داوای ڕێگەپێدان لە بڵاوکەرەوەکان بکەین.</p>

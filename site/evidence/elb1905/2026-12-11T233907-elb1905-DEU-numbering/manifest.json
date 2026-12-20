@@ -1,0 +1,85 @@
+{
+ "correction": [
+  {
+   "ref": "DEU 28:69",
+   "kind": "renumber",
+   "was": "DEU 29:1",
+   "before": "DEU 29:1: (028:69) Das sind die Worte des Bundes, welchen Jehova im Lande Moab dem Mose geboten hat, mit den Kindern Israel zu machen, außer dem Bunde, den er am Horeb mit ihnen gemacht hatte.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Das sind die Worte des Bundes, welchen Jehova im Lande Moab dem Mose geboten hat, mit den Kindern Israel zu machen, außer dem Bunde, den er am Horeb mit ihnen gemacht hatte.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the printed verse numbers written in brackets inside the text. In Deuteronomy 28-29 the printed numbering is restored and the brackets removed. The bracket for 29:2 stood in the middle of a sentence (\"Ihr habt alles gesehen, (029:2) was Jehova\"); verse 29:2 is begun at the start of that sentence, as in a second copy of the Elberfelder 1905. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/5_mose/29/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-DEU-numbering"
+  },
+  {
+   "ref": "DEU 29:1",
+   "kind": "renumber",
+   "was": "DEU 29:2",
+   "before": "DEU 29:2: (029:1) Und Mose berief ganz Israel und sprach zu ihnen: Ihr habt alles gesehen, (029:2) was Jehova vor euren Augen im Lande Ägypten getan hat, an dem Pharao und an allen seinen Knechten und an seinem ganzen Lande:",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Mose berief ganz Israel und sprach zu ihnen:",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the printed verse numbers written in brackets inside the text. In Deuteronomy 28-29 the printed numbering is restored and the brackets removed. The bracket for 29:2 stood in the middle of a sentence (\"Ihr habt alles gesehen, (029:2) was Jehova\"); verse 29:2 is begun at the start of that sentence, as in a second copy of the Elberfelder 1905. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/5_mose/29/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-DEU-numbering"
+  },
+  {
+   "ref": "DEU 29:2",
+   "kind": "renumber",
+   "was": "DEU 29:2",
+   "before": "DEU 29:2: (029:1) Und Mose berief ganz Israel und sprach zu ihnen: Ihr habt alles gesehen, (029:2) was Jehova vor euren Augen im Lande Ägypten getan hat, an dem Pharao und an allen seinen Knechten und an seinem ganzen Lande:",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Ihr habt alles gesehen, was Jehova vor euren Augen im Lande Ägypten getan hat, an dem Pharao und an allen seinen Knechten und an seinem ganzen Lande:",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the printed verse numbers written in brackets inside the text. In Deuteronomy 28-29 the printed numbering is restored and the brackets removed. The bracket for 29:2 stood in the middle of a sentence (\"Ihr habt alles gesehen, (029:2) was Jehova\"); verse 29:2 is begun at the start of that sentence, as in a second copy of the Elberfelder 1905. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/5_mose/29/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-DEU-numbering"
+  }
+ ],
+ "kept": "2026-12-11T23:39:08",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/5_mose/29/",
+   "sha256": "3f0fc3102f68e8b8ca954740d954c0432b95146df792458ca25f504a33e48c2c",
+   "bytes": 20913
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "db9f028f5aa0afee9b6b1dd6c7f7f2bbb89d2851fef52e4b958f81b718c2a090",
+   "bytes": 5340
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "b7c4e82074f0b71baf317b65a9b97737a6f9ed2f41e315a1b225921059f219c9",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-DEU-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "64ca7b1e536222a6d534cdee9575317d5a9ba07ecaa30971ab4c7f5164e655aa",
+   "bytes": 1150
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  },
+  {
+   "file": "07-elb1905-DEU-book-before.json",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "0e7d0a612c3d038b74bbc24dc9ff5c056fcd22d8d98d1fdb28b1576d7b35c322",
+   "bytes": 155474
+  }
+ ]
+}

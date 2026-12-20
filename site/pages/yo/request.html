@@ -1,0 +1,36 @@
+<!-- title: Ẹ béèrè ìtumọ̀ | nav: request | description: Ẹ béèrè ìtumọ̀ Bíbélì tàbí èdè kan, tàbí kí ẹ fi èrò ránṣẹ́ nípa áàpù. -->
+<h1>Ẹ béèrè ìtumọ̀ tàbí kí ẹ fi èrò ránṣẹ́</h1>
+<p class="lead">Ẹ sọ fún wa èdè tàbí Bíbélì tí ẹ nílò, ẹ ròyìn àṣìṣe kan, tàbí kí ẹ sọ ohun tí yóò mú áàpù dára sí i. Àwọn ìbéèrè ń ràn wá lọ́wọ́ láti pinnu àwọn Bíbélì tí a ó fi kún un tẹ̀lé. Ẹ tún lè ròyìn ẹ̀dà áàpù tí ẹnìkan ń tà tàbí tí ó ń pè ní tiwa: ẹ sọ nínú ìfiránṣẹ́ yín ibi tí ẹ ti rí i.</p>
+
+<div class="note warn">
+  <p><strong>Ẹ má kọ ohunkóhun tí ó lè fi yín tàbí ẹlòmíràn hàn:</strong> kò sí orúkọ, ímeèlì, nọ́mbà fóònù, ìjọ, tàbí ibi. A kò lè dáhùn àwọn ìfiránṣẹ́ níbí, a sì ń pa ohun tí ẹ tẹ̀ àti ọjọ́ náà mọ́ nìkan.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Nípa kí ni èyí?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Ìtumọ̀ Bíbélì tàbí èdè kan</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Àṣìṣe tàbí ìṣòro nínú áàpù</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Èrò nípa áàpù tàbí ojú-òpó yìí</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Ẹ̀dà tí ẹnìkan ń tà, tàbí ẹ̀dà tí a yí padà tí ó ń lo orúkọ wa</label>
+  </fieldset>
+
+  <label for="language">Èdè <span class="muted">(fún ìbéèrè ìtumọ̀)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="àpẹẹrẹ Páṣíà, Tigrinya, Lárúbáwá">
+
+  <label for="translation">Ìtumọ̀, bí ẹ bá mọ̀ ọ́n <span class="muted">(kò pọn dandan)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="àpẹẹrẹ Bíbélì Páṣíà Àtijọ́ 1895">
+
+  <label for="message">Ìfiránṣẹ́ <span class="muted">(kò pọn dandan fún ìbéèrè ìtumọ̀)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Títí dé àmì 1000. Ẹ lè kọ ọ́ ní èdè èyíkéyìí. Fún àṣìṣe, ẹ sọ ohun tí ẹ ṣe, ohun tí ó ṣẹlẹ̀, àti ẹ̀dà áàpù (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Ẹ fi àyè yìí sílẹ̀ ní òfo</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Fi ránṣẹ́</button>
+</form>
+
+<p class="muted small">A ń fi ìtumọ̀ kún un nìkan nígbà tí ó bá jẹ́ ohun-ìní gbogbo ènìyàn tàbí tí ó ní ìwé-àṣẹ òmìnira, tí ó jẹ́ olóòótọ́, tí ó sì wá láti orísun tí a gbẹ́kẹ̀lé (wo <a href="bibles.html">Àwọn Bíbélì tí a ń lò</a>). Ìbéèrè fún Bíbélì tí ó ní ẹ̀tọ́ àdáàkọ ń ràn wá lọ́wọ́ láti mọ ibi tí a ó ti béèrè ìyọ̀ǹda lọ́wọ́ àwọn olùtẹ̀jáde.</p>

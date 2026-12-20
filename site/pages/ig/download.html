@@ -1,0 +1,44 @@
+<!-- title: Budata | nav: download | description: Budata Bible Speed Reader maka Android, Windows, Mac, Linux na Tails, ma ọ bụ dị ka USB Live. iPhone na iPad n'oge na-adịghị anya. -->
+<h1>Budata Bible Speed Reader</h1>
+<p class="lead">Ụdị {{version}}. N'efu maka onye ọ bụla. Faịlụ ọ bụla nwere Baịbụl na olu nke ya, ya mere mgbe ntinye gasịrị unu achọghị ịntanetị. Mba Ụwa Zuru Ezu na USB Live nwere Baịbụl niile ({{bible_count}}), n'asụsụ {{language_count}}, ya na olu anyị niile. Ngwa Bekee na ngwa kọmputa nwere Baịbụl Bekee, Hibru na Grik ya na olu ha; na kọmputa, a na-etinye asụsụ ndị ọzọ site na ngwugwu asụsụ. Speed Reader Lite nwere Baịbụl Hibru, Grik na Bekee na Baịbụl nke mpaghara ya, na-enweghị olu. Na Android, ngwa Bekee, Mba Ụwa Zuru Ezu na Lite bụ ngwa dị iche iche: unu nwere ike itinye ha n'akụkụ ibe ha, ọ dịghịkwa nke na-anọchi ọzọ.</p>
+
+<div class="note warn">
+  <p><strong>Budatanụ ngwa a naanị site n'otu n'ime saịtị anyị atọ:</strong> saịtị weebụ nkịtị, saịtị onion, ma ọ bụ saịtị I2P (lee <a href="access.html">Otu esi abata</a>). Mbipụta si ebe ọzọ nwere ike ịbụ nke a gbanwere iji nyochaa unu. Tupu unu etinye ya, tụnyere checksum SHA-256 nke faịlụ ahụ na nke e gosiri ebe a (lee <a href="#verify">Lelee ihe unu budatara</a>).</p>
+</div>
+
+<p class="muted small">Ọtụtụ nbudata buru ibu n'ihi na olu dị n'ime ha. Speed Reader Lite dị nta (ihe dịka 40 MB): tinye naanị olu unu chọrọ. Na kọmputa, a na-etinye asụsụ ndị ọzọ site na ngwugwu asụsụ. <!--onion-->Site na Tor, nbudata nwere ike iwe oge; ọ bụrụ na ọ kwụsịrị, malitegharịa ya.<!--/onion--><!--i2p-->Site na I2P, nbudata nwere ike iwe ogologo oge, ọtụtụ mgbe karịa Tor; ọ bụrụ na ọ kwụsịrị, malitegharịa ya.<!--/i2p--> Unu nwekwara ike ịnata mbipụta n'aka onye unu tụkwasịrị obi ma lelee checksum ya ebe a.</p>
+
+{{downloads}}
+
+<h2 id="verify">Lelee ihe unu budatara</h2>
+<p>Checksum dị ka akara mkpịsị aka nke faịlụ. Ọ bụrụ na a gbanwere ọbụna otu byte, checksum ga-adị iche kpamkpam. Tụnyere nsonaazụ ya na checksum e gosiri n'elu maka faịlụ ahụ. Ọ bụrụ na ha adabaghị, unu etinyela ya.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>A na-elele Tails, USB Live na faịlụ olu n'otu ụzọ ahụ, na Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Checksum niile n'otu faịlụ: <a href="files/SHA256SUMS">SHA256SUMS</a>. Na Linux ma ọ bụ Mac, unu nwere ike ilele ihe niile unu budatara n'otu oge: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Ọ bụrụ na checksum adabaghị</h3>
+<p>Checksum dị iche anaghị apụta mgbe niile na mmadụ gbanwere faịlụ ahụ. Ọtụtụ oge, nbudata kwụsịrị n'oge ma ọ bụ mebie, ma faịlụ ahụ si na saịtị weebụ anyị, saịtị onion ma ọ bụ I2P, torrent, ma ọ bụ mbipụta onye nyere unu. Hichapụ faịlụ ahụ, budata ya ọzọ, ma lelee ọzọ.</p>
+<p>Ọ bụrụ na ọ ka adabaghị, unu etinyela ya. Nweta ya site na saịtị anyị ọzọ ma ọ bụ n'aka onye unu tụkwasịrị obi, ma lelee mbipụta ahụ. Ọ bụrụ na nsogbu ahụ anọgide, kpọtụrụ anyị: biblespeedreader@proton.me.</p>
+
+<h3>Lelee na checksum ahụ bụ nke anyị</h3>
+<p>Onye detuo saịtị a n'adreesị adịgboroja nwere ike ịgbanwe faịlụ na checksum ọnụ. Iji gbochie nke a, anyị na-eji igodo onye mbipụta anyị, nke naanị anyị nwere, bịanye aka na ndepụta checksum. Budata <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> na igodo ọha anyị <a href="files/publisher.pem">publisher.pem</a>, wee gbaa (OpenSSL 3 ma ọ bụ nke ọhụrụ karịa; Linux na Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Ọ ga-egosi <em>Signature Verified Successfully</em>. Akara mkpịsị aka igodo ahụ bụ <span class="hash">{{publisher_fp}}</span>, otu ahụ ngwa na-egosi maka Baịbụl ọ bụla bụ ezigbo. Debe mbipụta <code>publisher.pem</code>: ọ bụrụ na e nye unu igodo ọzọ na nleta n'ọdịnihu, unu atụkwasịla ya obi.</p>
+
+<h3>Android: asambodo mbịanye aka</h3>
+<p>Ejiri igodo mwepụta anyị bịanye aka na ngwa Android. Android agaghị ekwe ka e melite ngwa ahụ site na mbipụta onye ọzọ bịanyere aka na ya. Ọ bụrụ na unu nwere kọmputa nwere Android SDK, unu nwere ike ilele asambodo ahụ n'onwe unu:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ejiri otu igodo bịanye aka na mbipụta Android atọ niile.</p>
+<p>SHA-256 digest nke asambodo ahụ ga-abụ:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Ederede Baịbụl dị n'ime ngwa ahụ</h2>
+<p>Ejiri aka bịanye aka na Baịbụl ọ bụla dị n'ime ngwa ahụ. Ngwa ahụ na-elele mbịanye aka ahụ oge ọ bụla o mepere Baịbụl, ma jụ nke ọ bụla a gbanwere. Pịa ✓ n'akụkụ aha nsụgharị ahụ: Baịbụl bụ ezigbo na-egosi <em>Verified</em> ya na akara mkpịsị aka onye mbipụta anyị (<a href="authentic.html">otu o si arụ ọrụ</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Ọ bụrụ na Baịbụl egosi akara mkpịsị aka ọzọ ma ọ bụ <em>Unverified publisher</em>, o sighị n'aka anyị. A na-elele Baịbụl na olu unu tinyere na ⚙ Settings → 📚 Library n'otu ụzọ ahụ: ngwa ahụ na-ajụ nke ọ bụla a gbanwere.</p>
+<p>Koodu isi mmalite nke ngwa ahụ dị na peeji <a href="source.html">Koodu isi mmalite</a>.</p>

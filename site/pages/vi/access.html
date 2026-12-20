@@ -1,0 +1,70 @@
+<!-- title: Cách truy cập | nav: access | description: Ba trang của chúng tôi: trang thường, trang onion cho Tor và trang I2P, và cách đến mỗi trang an toàn. -->
+<h1>Cách truy cập trang này</h1>
+<p class="lead">Bible Speed Reader có ba trang với cùng ứng dụng, cùng các bản Kinh Thánh và cùng các mã kiểm tra có chữ ký. Hãy chọn trang an toàn nhất ở nơi bạn sống.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Bạn đang ở trang thường.</strong> Nếu đọc Kinh Thánh là nguy hiểm ở nơi bạn sống, hãy dùng trang onion hoặc trang I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Bạn đang ở trang onion,</strong> qua Tor. Đây là trang chúng tôi khuyên dùng nếu đọc Kinh Thánh là nguy hiểm ở nơi bạn sống.</p><!--/onion-->
+<!--i2p-->  <p><strong>Bạn đang ở trang I2P,</strong> qua mạng I2P. Nó riêng tư như trang onion, dành cho khi Tor bị chặn hoặc bạn đã dùng I2P.</p><!--/i2p-->
+</div>
+
+<h2>Tôi nên dùng trang nào?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Trang thường</h3>
+    <p><strong>Dành cho:</strong> bất kỳ ai ở nơi Kinh Thánh không bị hạn chế.</p>
+    <p><strong>Cần:</strong> bất kỳ trình duyệt nào.</p>
+    <p><strong>Trình đọc trực tuyến:</strong> đọc to bằng giọng của ứng dụng.</p>
+    <p><strong>Riêng tư:</strong> nhà cung cấp internet có thể thấy bạn vào trang, nhưng không thấy bạn đọc gì.</p>
+  </div>
+  <div class="card">
+    <h3>Trang onion (Tor)</h3>
+    <p><strong>Dành cho:</strong> bất kỳ ai gặp nguy hiểm. <strong>Được khuyên dùng.</strong></p>
+    <p><strong>Cần:</strong> Tor Browser, hoặc Onion Browser trên iPhone.</p>
+    <p><strong>Trình đọc trực tuyến:</strong> không lưu gì. Đọc to nếu bạn muốn, tải giọng đọc mỗi lần truy cập.</p>
+    <p><strong>Riêng tư:</strong> không ai theo dõi có thể thấy ai truy cập, kể cả chúng tôi.</p>
+  </div>
+  <div class="card">
+    <h3>Trang I2P</h3>
+    <p><strong>Dành cho:</strong> bất kỳ ai gặp nguy hiểm ở nơi Tor bị chặn, hoặc đã dùng I2P.</p>
+    <p><strong>Cần:</strong> phần mềm I2P và một trình duyệt được thiết lập cho nó.</p>
+    <p><strong>Trình đọc trực tuyến:</strong> không lưu gì. Đọc to nếu bạn muốn, tải giọng đọc mỗi lần truy cập.</p>
+    <p><strong>Riêng tư:</strong> không ai theo dõi có thể thấy ai truy cập, kể cả chúng tôi.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Địa chỉ của chúng tôi</h2>
+<ul>
+  <li><strong>Trang thường:</strong> {{addr:web}}</li>
+  <li><strong>Trang onion:</strong> {{addr:onion}}</li>
+  <li><strong>Trang I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Bản giả của một trang có thể trông giống hệt trang của chúng tôi.</strong> Hãy so toàn bộ địa chỉ, từng chữ một, với địa chỉ bạn nhận từ người mình tin cậy, và lưu vào dấu trang. Dù dùng trang nào, hãy kiểm tra mã kiểm tra của mọi bản tải: danh sách tải về được ký bằng khóa nhà phát hành của chúng tôi, dấu vân tay <code>{{publisher_fp}}</code>, và giống nhau trên cả ba trang (xem <a href="download.html#verify">Kiểm tra bản tải của bạn</a>). Nếu mã kiểm tra không khớp, trước hết hãy xóa tập tin và tải lại: bản tải bị gián đoạn là nguyên nhân thường gặp nhất. Nếu vẫn không khớp, đừng cài đặt (xem <a href="download.html#mismatch">Nếu mã kiểm tra không khớp</a>).</p>
+</div>
+
+<h2 id="web">Trang thường</h2>
+<p>Mở địa chỉ trong bất kỳ trình duyệt nào. Không cần gì khác.</p>
+<p>Trình đọc trực tuyến tải giọng đọc khi bạn nghe lần đầu (tiếng Anh khoảng 100 MB, Hê-bơ-rơ hoặc Hy Lạp khoảng 65 MB), nên hãy bắt đầu với Wi-Fi. Nó chỉ lưu cài đặt, ghi chú và dấu trang của bạn trong trình duyệt này.</p>
+
+<h2 id="onion">Trang onion, với Tor</h2>
+<ol>
+  <li><strong>Lấy Tor Browser</strong> từ <code>torproject.org</code> (Windows, Mac, Linux và Android). Trên iPhone và iPad, dùng <em>Onion Browser</em>, trình duyệt mà Tor Project khuyên dùng cho iOS.</li>
+  <li><strong>Nếu trang của Tor Project bị chặn,</strong> hãy xin một bản từ dịch vụ GetTor (xem <code>gettor.torproject.org</code>), hoặc nhận từ người bạn tin cậy.</li>
+  <li><strong>Mở Tor Browser và kết nối.</strong> Nếu chính Tor bị chặn ở nơi bạn sống, hãy dùng cầu nối: trong cài đặt kết nối của Tor Browser, chọn cầu nối có sẵn như <em>Snowflake</em> hoặc <em>obfs4</em>.</li>
+  <li><strong>Gõ địa chỉ onion</strong> chính xác và lưu vào dấu trang.</li>
+  <li><strong>Để an toàn tối đa,</strong> đặt mức bảo mật của Tor Browser là <em>Safest</em>. Các trang của chúng tôi chạy ở mức đó. Trình đọc trực tuyến cần JavaScript nên không chạy ở <em>Safest</em>: hãy dùng ứng dụng.</li>
+</ol>
+
+<h2 id="i2p">Trang I2P</h2>
+<ol>
+  <li><strong>Cài I2P</strong> từ <code>geti2p.net</code>, hoặc <em>i2pd</em> nhỏ hơn từ <code>i2pd.website</code>, trên Windows, Mac hoặc Linux. Trên Android, dùng ứng dụng I2P từ cùng trang đó hoặc từ F-Droid. Không có ứng dụng I2P cho iPhone; hãy dùng trang onion với Onion Browser.</li>
+  <li><strong>Khởi động và chờ.</strong> Lần đầu cần vài phút để vào mạng. Hãy để nó chạy.</li>
+  <li><strong>Dùng một trình duyệt chỉ thiết lập cho I2P,</strong> không phải trình duyệt hằng ngày. Trình cài I2P cho Windows có thể thiết lập sẵn một cái cho bạn. Nếu không, hãy tạo một hồ sơ trình duyệt riêng dùng proxy HTTP <code>127.0.0.1</code>, cổng <code>4444</code>.</li>
+  <li><strong>Gõ địa chỉ I2P</strong> chính xác và lưu vào dấu trang.</li>
+  <li><strong>Tắt JavaScript</strong> để an toàn tối đa. Các trang của chúng tôi chạy không cần nó. Trình đọc trực tuyến cần JavaScript; nếu bạn để tắt, hãy dùng ứng dụng.</li>
+</ol>
+<p class="muted small">I2P chậm hơn Tor, nên tải tệp lớn mất nhiều thời gian. Nếu bị dừng, hãy bắt đầu lại.</p>
+
+<h2 id="app">Cách an toàn nhất: ứng dụng</h2>
+<p>Sau khi cài, ứng dụng không cần internet, trang web hay mạng gì cả. Nó có thể chuyển từ người này sang người khác bằng thẻ nhớ hoặc gửi tệp, và mọi bản sao đều có thể kiểm tra bằng các mã kiểm tra có chữ ký. Xem <a href="download.html">Tải về</a> và <a href="security.html#stay-safe">Giữ an toàn</a>.</p>

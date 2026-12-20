@@ -1,0 +1,36 @@
+<!-- title: অনুবাদের অনুরোধ | nav: request | description: একটি বাইবেল অনুবাদ বা ভাষার অনুরোধ করুন, বা অ্যাপ সম্পর্কে মতামত পাঠান। -->
+<h1>অনুবাদের অনুরোধ বা মতামত পাঠান</h1>
+<p class="lead">আমাদের বলুন আপনার কোন ভাষা বা বাইবেল দরকার, কোনো সমস্যা জানান, বা বলুন কী অ্যাপটিকে আরও ভালো করবে। অনুরোধগুলো আমাদের ঠিক করতে সাহায্য করে এরপর কোন বাইবেল যোগ করব। বিক্রি হওয়া বা আমাদের বলে দাবি করা অ্যাপের কপির খবরও দিতে পারেন: বার্তায় লিখুন কোথায় দেখেছেন।</p>
+
+<div class="note warn">
+  <p><strong>এমন কিছু লিখবেন না যা আপনাকে বা অন্য কাউকে চিনিয়ে দিতে পারে:</strong> কোনো নাম, ইমেইল, ফোন নম্বর, মণ্ডলী বা জায়গা নয়। আমরা এখান থেকে বার্তার উত্তর দিতে পারি না, এবং শুধু আপনি যা লেখেন ও তারিখ রাখি।</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>কী বিষয়ে?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> একটি বাইবেল অনুবাদ বা ভাষা</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> অ্যাপে ত্রুটি বা সমস্যা</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> অ্যাপ বা এই সাইট সম্পর্কে মতামত</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> বিক্রি হওয়া কপি, বা আমাদের নাম ব্যবহার করা পরিবর্তিত কপি</label>
+  </fieldset>
+
+  <label for="language">ভাষা <span class="muted">(অনুবাদের অনুরোধের জন্য)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="যেমন ফারসি, তিগ্রিনিয়া, আরবি">
+
+  <label for="translation">অনুবাদ, জানা থাকলে <span class="muted">(ঐচ্ছিক)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="যেমন ১৮৯৫ সালের পুরোনো ফারসি বাইবেল">
+
+  <label for="message">বার্তা <span class="muted">(অনুবাদের অনুরোধে ঐচ্ছিক)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">সর্বোচ্চ ১,০০০ অক্ষর। যেকোনো ভাষায় লিখতে পারেন। ত্রুটির ক্ষেত্রে বলুন আপনি কী করেছিলেন, কী হয়েছিল, এবং অ্যাপের সংস্করণ (Settings → About)।</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">এই ঘরটি খালি রাখুন</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">পাঠান</button>
+</form>
+
+<p class="muted small">আমরা কোনো অনুবাদ যোগ করি শুধু যদি তা পাবলিক ডোমেইনে বা মুক্ত লাইসেন্সে থাকে, বিশ্বস্ত হয়, এবং নির্ভরযোগ্য উৎস থেকে আসে (দেখুন <a href="bibles.html">আমরা যে বাইবেল ব্যবহার করি</a>)। কপিরাইটযুক্ত বাইবেলের অনুরোধ আমাদের জানতে সাহায্য করে কোন প্রকাশকের কাছে অনুমতি চাইতে হবে।</p>

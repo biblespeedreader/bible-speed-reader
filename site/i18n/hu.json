@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Magyar: see en.json. Please have a native-speaking believer check this.",
+  "name": "Magyar",
+  "dir": "ltr",
+  "skip": "Ugrás a tartalomra",
+  "languages": "Nyelv",
+  "site_nav": "Webhely",
+  "nav": {
+    "index": "Kezdőlap",
+    "reading": "Olvasás",
+    "download": "Letöltés",
+    "access": "Elérés",
+    "tools": "Eszközök",
+    "read": "Online olvasás",
+    "security": "Biztonság",
+    "bibles": "Bibliák",
+    "mission": "Küldetés",
+    "editions": "Készülőben",
+    "source": "Forráskód",
+    "request": "Kérések"
+  },
+  "here": {
+    "onion": "az onion webhelyen",
+    "i2p": "az I2P webhelyen",
+    "web": "a hagyományos webhelyen"
+  },
+  "foot": [
+    "<strong>A Bible Speed Reader mindenkinek ingyenes, mindörökké.</strong> Nincs ár, nincs reklám, nincs fiók, nincs követés.",
+    "Most {here} jár. Három webhelyünk van: a hagyományos webhely, egy onion webhely a Torhoz és egy I2P webhely, mindegyiken ugyanaz az alkalmazás és ugyanazok az ellenőrzőösszegek (lásd <a href=\"access.html\">Elérés</a>). Az alkalmazást csak ezek egyikéről töltse le, és ellenőrizze az ellenőrzőösszeget.",
+    "Ez a webhely nem használ JavaScriptet, sütiket és külső forrásokat.",
+    "<a href=\"mission.html#pray\">Imádkozzon értünk</a>."
+  ],
+  "addr_tba": "a címet később tesszük közzé",
+  "how_to_install": "Telepítés",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 vagy újabb, 64 bites telefonon (szinte minden 2017 óta gyártott telefon). Válasszon e kettő közül, vagy lent a Speed Reader Lite-ot régebbi és olcsó telefonokra.",
+      "files": {
+        "android": "Angol kiadás: KJV, BSB, a héber és görög szövegek, angol, héber és görög hangokkal",
+        "android-intl": "Full International: minden Biblia ({language_count} nyelv) és minden hang beépítve. Nagy letöltés"
+      },
+      "steps": "<ol>\n  <li>Töltse le a fájlt a telefonjára, vagy másolja rá számítógépről vagy memóriakártyáról.</li>\n  <li>Nyissa meg a fájlt. Ha az Android kérdezi, engedélyezze a böngészőnek vagy a fájlkezelőnek az <em>ismeretlen alkalmazások telepítését</em>. Ez várható: az alkalmazás nem alkalmazásboltból származik.</li>\n  <li>Koppintson a <em>Telepítés</em> gombra, majd nyissa meg a Bible Speed Readert.</li>\n</ol>\n<p>Az angol kiadás és a Full International külön alkalmazás, ugyanazzal a kulccsal aláírva: mindkettőt telepítheti egymás mellé. Frissítéshez telepítse ugyanannak a kiadásnak az újabb fájlját a régire. A jegyzetei és könyvjelzői megmaradnak.</p>\n<p><strong>A Full Internationalben minden benne van.</strong> Ha csak azt akarja megtartani, amire szüksége van: az alkalmazásban a <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> elrejti azokat a nyelveket, amelyeken nem olvas (semmi sem törlődik). Hely felszabadításához <em>🪶 Slim down</em>: az Android nem tud kisebbé tenni egy telepített alkalmazást, ezért az alkalmazás fájlként menti az Ön nyelveinek Bibliáit és hangjait, és megmutatja a lépéseket: telepítse a Speed Reader Lite-ot, adja hozzá a fájlokat, majd távolítsa el a Full Internationalt.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Kis alkalmazás régebbi és olcsó telefonokra, Android 8.0 vagy újabb. Benne van az a hat Biblia, amely minden kiadásban megtalálható (KJV, BSB, WLC, LXX, SBLGNT, BYZ), és egy régió Bibliái, de hangok nélkül: a kívánt hangokat később adja hozzá. A telefonon a neve <em>Speed Reader</em>, és a többi kiadás mellé települ. Válassza ki a régióját: 64 bites a legtöbb 2017 óta gyártott telefonra, 32 bites a régebbiekre.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Dél-Ázsia",
+        "lite-east-asia": "Kelet- és Délkelet-Ázsia",
+        "lite-middle-east": "Közel-Kelet és Közép-Ázsia",
+        "lite-europe-americas": "Európa és Amerika"
+      },
+      "abi": {
+        "arm64": "64 bites telefonok",
+        "armv7": "32 bites telefonok (régebbiek)"
+      },
+      "steps": "<ol>\n  <li>Nem biztos benne? Először próbálja a 64 biteset. Ha az Android azt írja, hogy az alkalmazás nem kompatibilis, használja a 32 biteset.</li>\n  <li>Telepítse úgy, mint a többi kiadást (lásd fent az Androidot).</li>\n  <li>A hallgatáshoz töltsön le egy hangot a <a href=\"#voices\">Hangok</a> részből vagy egy <a href=\"#langpacks\">nyelvi csomagot</a>, majd válassza a <em>⚙ Settings → 📚 Library → Add from a file</em> lehetőséget. Egyszerre több fájlt is kiválaszthat.</li>\n  <li>Egy másik régió Bibliája: a nyelvi csomagja ugyanígy hozzáadja.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 vagy 11, 64 bites. Az angol kiadás: KJV, BSB, a héber és görög szövegek, angol, héber és görög hangokkal. Más nyelvek: adjon hozzá <a href=\"#langpacks\">nyelvi csomagokat</a>.",
+      "files": {
+        "windows-setup": "Telepítő: telepít Ön helyett, rendszergazdai jelszó nélkül",
+        "windows": "Vagy: az alkalmazás zip fájlban, a saját mappájából fut"
+      },
+      "steps": "<ol>\n  <li>Tegye a telepítőfájlt egy mappába. Más nyelvekhez bontson ki egy nyelvi csomagot ugyanabba a mappába, hogy a <em>Language packs</em> mappa a telepítő mellett legyen.</li>\n  <li>Futtassa a telepítőt. Ha a Windows SmartScreen figyelmezteti, válassza a <em>További információ</em> → <em>Futtatás mindenképp</em> lehetőséget.</li>\n  <li>A telepítő megmutatja a <em>Language packs</em> mappában lévő nyelveket: jelölje be, amelyeket szeretne, és válassza az <em>Install</em> gombot. Amikor az alkalmazás megnyílik, ezek már be vannak jelölve a nyelvlistájában: erősítse meg, és hozzáadja őket. Később: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Eltávolítás: Windowsban <em>Beállítások → Alkalmazások → Bible Speed Reader → Eltávolítás</em>.</li>\n</ol>\n<p>A zip fájl: kattintson rá jobb gombbal, válassza a <em>Az összes kibontása</em> lehetőséget, nyissa meg a mappát, és futtassa a <em>Bible Speed Reader.exe</em> fájlt; a nyelvi csomagok mellé kerülnek. Ha egy hibaüzenet a <code>VCRUNTIME140.dll</code> vagy <code>MSVCP140.dll</code> fájlt említi, telepítse a Microsoft <em>Visual C++ Redistributable (x64)</em> csomagját, és próbálja újra.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel processzoros Mac gépek, macOS 13 (Ventura) vagy újabb. Az Apple Silicon (M1 és újabb) Macekre szánt változat készülőben van.",
+      "files": {
+        "mac-dmg": "Lemezkép (.dmg)",
+        "mac-zip": "Vagy: az alkalmazás zip fájlban"
+      },
+      "steps": "<ol>\n  <li>Nyissa meg a .dmg fájlt, és húzza a <em>Bible Speed Reader</em> alkalmazást az <em>Alkalmazások</em> mappába. (A zip fájlból: nyissa meg, és helyezze át az alkalmazást az <em>Alkalmazások</em> mappába.)</li>\n  <li>Az első alkalommal Ctrl-kattintson az alkalmazásra az <em>Alkalmazások</em> mappában, válassza a <em>Megnyitás</em> lehetőséget, majd ismét a <em>Megnyitás</em> gombot.</li>\n  <li>Ha nincs <em>Megnyitás</em> gomb, próbálja meg egyszer megnyitni az alkalmazást, majd lépjen a <em>Rendszerbeállítások</em> → <em>Adatvédelem és biztonság</em> részre, és válassza a <em>Megnyitás mindenképp</em> lehetőséget.</li>\n</ol>\n<p>A macOS figyelmeztet, mert az alkalmazás nincs regisztrálva az Apple-nél. Először ellenőrizze az alábbi ellenőrzőösszeget.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64 bites PC-k (x86_64). Válassza ki a rendszerének megfelelő fájlt.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Minden disztribúció (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Használja a fájljának megfelelő sort: az elsőt a .deb fájlhoz, majd a .rpm, az Arch és végül az AppImage sorát.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 vagy újabb rendszert futtató, Persistent Storage-dzsal rendelkező számítógépekre. Nem kell rendszergazdai jelszó és internet. Benne vannak azoknak az országoknak a nyelvei, ahol a hívőket üldözik, és a nagy világnyelvek; Ön választja ki, melyeket tartja meg.",
+      "files": {
+        "tails": "Tails csomag: az alkalmazás és a telepítőszkriptje"
+      },
+      "steps": "<ol>\n  <li>A Tailsben nyissa meg az <em>Applications → Tails → Persistent Storage</em> menüt, és kapcsolja be a <em>Persistent Folder</em> és a <em>Dotfiles</em> lehetőséget. Indítsa újra a Tailst, és oldja fel a Persistent Storage-ot.</li>\n  <li>Töltse le a csomagot (vagy másolja USB-kulcsról), <a href=\"#verify\">ellenőrizze az ellenőrzőösszegét</a>, és nyissa meg: egy mappába bontja ki magát.</li>\n  <li>Helyezze át a mappát a <code>Persistent</code> mappába, kattintson benne jobb gombbal, válassza az <em>Open in Terminal</em> lehetőséget, majd futtassa: <code>sh install.sh</code></li>\n  <li>Nyissa meg a Bible Speed Readert az <em>Applications → Education</em> menüből. A jegyzetei és könyvjelzői a titkosított Persistent Storage-ba kerülnek.</li>\n</ol>\n<p>Frissítéshez tegye ugyanezt az újabb csomaggal. Minden lépés: <a href=\"tools.html#tails\">Tails számítógépek</a>.</p>\n<p>Más nyelvek: a <code>sh install.sh</code> futtatása előtt bontson ki egy <a href=\"#langpacks\">nyelvi csomagot</a> a mappába. A szkript megkérdezi, mely nyelveket mentse a Persistent Storage-ba.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: egy kis Linux rendszer USB-kulcson (4 GB vagy nagyobb) szinte bármely 64 bites PC-hez. Egyenesen a Biblia-alkalmazásba indul, egyáltalán nincs hálózata, és mindent elfelejt, amikor a számítógépet kikapcsolják.",
+      "files": {
+        "live": "Live Linux USB lemezkép (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Ellenőrizze a lemezkép ellenőrzőösszegét</a>.</li>\n  <li>Írja USB-kulcsra (a kulcs törlődik) a balenaEtcherrel (Windows, Mac, Linux), a Rufusszal „DD image” módban (Windows) vagy a GNOME Disks → <em>Restore Disk Image</em> funkcióval (Linux).</li>\n  <li>Tegye a kulcsot a számítógépbe, kapcsolja be, és az indítómenüben válassza az USB-kulcsot (általában F12, F11, F9 vagy Esc).</li>\n</ol>\n<p>Zárja be az alkalmazást, és megjelenik egy menü, amely át tudja másolni a kulcsot egy másikra. Minden lépés: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Minden Biblia és minden hang benne van: az első képernyő megkérdezi, mely nyelveket mutassa.</p>"
+    },
+    "langpacks": {
+      "title": "Nyelvi csomagok",
+      "req": "Egy nyelv Bibliái és hangjai, minden kiadáshoz. Minden Bibliát mi írtunk alá, és minden hangot az alkalmazás saját listája alapján ellenőriz: bármit, ami módosult, elutasít.",
+      "all": "Minden nyelv egyben",
+      "deb": "csomag Debianhoz és Ubuntuhoz",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: bontsa ki a csomagot úgy, hogy a <em>Language packs</em> mappája az alkalmazás mellett legyen (a telepítő vagy a <em>Bible Speed Reader.exe</em>, az AppImage fájl vagy a Tails <em>install.sh</em> fájlja mellett), majd nyissa meg az alkalmazást, és jelölje be a nyelvét.</li>\n  <li>Telefon vagy Mac: bontsa ki, majd válassza a <em>⚙ Settings → 📚 Library → Add from a file</em> lehetőséget és a .bsr és .bsv fájlokat.</li>\n  <li>Debian vagy Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, majd jelölje be a nyelvet az alkalmazásban.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrentek",
+      "warning": "<p><strong>Mielőtt torrentet használ, tudja meg, ki láthatja Önt.</strong> A torrent másoktól szerzi be a fájlt, akiknek megvan, és letöltés közben tovább is osztja. Ez azt jelenti:</p>\n<ul>\n  <li><strong>Mindenki, aki ugyanazt a fájlt tölti le, láthatja az Ön internetcímét.</strong> Egyes kormányok és cégek figyelik a torrenteket, hogy lássák, ki mit tölt le. A tracker (a szerver, amely összeismerteti a letöltőket) szintén látja a címét.</li>\n  <li><strong>A VPN csak áthelyezi a bizalmat.</strong> Elrejti a címét a torrent többi résztvevője elől, de a VPN-szolgáltató látja, mit csinál.</li>\n  <li><strong>Ahol a Biblia olvasása veszélyes, ne használja a hagyományos torrentet.</strong> Használja onion webhelyünket a Tor Browserrel, vagy az I2P torrentet az I2P-n belül, ahol a valódi címe nem látszik. (Ne futtasson torrentet Toron keresztül: ez felfedheti a címét, és mindenkinek lassítja a Tort.)</li>\n  <li><strong>Ne folytassa a megosztást (seedelést) otthonról egy korlátozó országban.</strong> Állítsa le a torrentet, ha a letöltés befejeződött.</li>\n  <li><strong>Mindig ellenőrizze az ellenőrzőösszeget</strong> annak, amit letöltött (lásd <a href=\"#verify\">Ellenőrizze a letöltést</a>). A torrent minden darabot ellenőriz, ahogy megérkezik, de csak az aláírt ellenőrzőösszeg-lista bizonyítja, hogy a fájl a miénk.</li>\n</ul>\n<p>Ahol a torrentek biztonságosak Önnek, jó módjai a segítségnek: mindenki, aki tovább oszt, gyorsabbá teszi az alkalmazás beszerzését és nehezebbé a letiltását.</p>",
+      "req_web": "Nyisson meg egy magnet hivatkozást, vagy töltse le a .torrent fájlt, egy torrentprogramban. Nyilvános trackereket és magát a torrenthálózatot használják, így akkor is működnek, ha a trackereket letiltják.",
+      "req_i2p": "Az I2P saját torrentprogramjához (I2PSnark, az I2P router konzoljában): töltse le a .torrent fájlt, és adja hozzá ott. Minden az I2P-n belül marad.",
+      "req_onion": "Az onion webhelyen nem kínálunk torrentet: a torrent futtatása Toron keresztül felfedheti a címét. Töltsön le közvetlenül innen, vagy használja az I2P webhely torrentjeit az I2P-n belül.",
+      "magnet": "magnet hivatkozás",
+      "all": "Minden letöltés egy torrentben",
+      "not_yet": "Ehhez a verzióhoz még nem készültek el a torrentek."
+    },
+    "bibles": {
+      "title": "Minden Biblia külön: állítsa össze a sajátját",
+      "req": "Az alkalmazás minden Bibliája külön fájlként is elérhető, ugyanúgy aláírva, mint az alkalmazás. Csak azt válassza, amire szüksége van: az eszközéhez való alkalmazást, majd a nyelvei Bibliáit és hangjait. Kisebb letöltések, és semmi, amit nem akar.",
+      "steps": "<ol>\n  <li>Telepítse az eszközéhez való alkalmazást (Androidon a Speed Reader Lite a legkisebb), és <a href=\"#verify\">ellenőrizze az ellenőrzőösszegét</a>.</li>\n  <li>Nyissa meg lent a nyelvét, és töltse le a kívánt Bibliákat és a hangját, ha van.</li>\n  <li>Az alkalmazásban: ⚙ Settings → 📚 Library → <em>Add from a file</em>, és jelölje ki egyszerre az összes fájlt. Az alkalmazás minden fájlt ellenőriz, és elutasítja a módosítottat.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Hangok",
+      "req": "A Speed Reader Lite-hoz, vagy egy hang hozzáadásához bármely kiadáshoz (a nyelvi csomagban is benne vannak a hangok). Töltse le a nyelvéhez tartozó hangot, és adja hozzá az alkalmazásban: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Az alkalmazás minden hangfájlt ellenőriz, és elutasítja a módosítottat.",
+      "files": {
+        "voice-en": "Angol (az összes angol hang)",
+        "voice-ar-female-arabic-1": "Arab: női hang",
+        "voice-fa-male-persian-1": "Perzsa: férfihang 1",
+        "voice-fa-male-persian-2": "Perzsa: férfihang 2",
+        "voice-fr-female-french-1": "Francia: női hang",
+        "voice-grc-female-greek-1": "Görög: női hang",
+        "voice-he-male-hebrew-1": "Héber: férfihang",
+        "voice-ko-female-korean-1": "Koreai: női hang"
+      },
+      "steps": "<ol>\n  <li>Töltse le a hangfájlt (.bsv) a telefonjára, vagy másolja rá.</li>\n  <li>Az alkalmazásban nyissa meg a ⚙ Settings → 📚 Library → <em>Add from a file</em> menüt, és válassza ki a fájlt.</li>\n  <li>Amikor megjelenik az <em>Added</em> felirat, válassza ki a hangot a ⚙ Settings → 🔊 Listening menüben.</li>\n</ol>\n<p>A hangok telefonról telefonra is elküldhetők az alkalmazás megosztás gombjával.</p>",
+      "voice": "hang"
+    },
+    "source": {
+      "title": "A teljes forráskód",
+      "req": "Minden, ami az alkalmazás összes kiadásának, a Tails csomagnak, a Live USB-nek és ezeknek a webhelyeknek az elkészítéséhez szükséges. GPL-3.0 licenc.",
+      "files": {
+        "source": "Forráskód (.tar.gz)"
+      },
+      "summary": "Hogyan készítse el",
+      "steps": "<ol>\n  <li>Bontsa ki: <code>tar -xzf {source}</code></li>\n  <li>Olvassa el a benne lévő <code>README.md</code> fájlt: felsorolja, mire van szüksége az egyes buildeknek (Rust, Node.js, Androidhoz pedig Android SDK és NDK).</li>\n  <li>Készítse el a <code>tools/build-release.sh</code> paranccsal, például <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>A hangmodellek és a beszédmotor nem a mi kódunk, ezért nincsenek benne: a <code>tools/fetch-voices.sh</code> és a <code>tools/fetch-onnxruntime.sh</code> letölti őket, és minden fájlt a forráskódban felsorolt ellenőrzőösszegek alapján ellenőriz.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone és iPad (iOS) <span class=\"soon-tag\">Hamarosan</span></h2>\n<p class=\"req\">Készül egy változat iPhone-ra és iPadre, és ugyanúgy ingyenes lesz, mint a többi.</p>\n<p>Addig is olvashat a böngészőjében az <a href=\"read/\">Online olvasás</a> funkcióval.<!--onion--> iPhone-on nyissa meg ezt a webhelyet az <em>Onion Browser</em> alkalmazásban, amelyet a Tor Project iOS-re ajánl. Fel is tud olvasni, ha azon a látogatáson úgy dönt, hogy letölti a hangot.<!--/onion--><!--i2p--> iPhone-ra nincs I2P böngésző: helyette nyissa meg onion webhelyünket az <em>Onion Browser</em> alkalmazásban.<!--/i2p--><!--web--> Fel is olvas, az alkalmazás saját hangjaival, amelyek a böngészőjében futnak.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblia",
+    "language": "Nyelv",
+    "voice": "Hang"
+  },
+  "bibles_menu": {
+    "label": "Bibliák",
+    "bibles": "Elérhető Bibliák",
+    "authentic": "Hogyan őrizzük meg változatlanul",
+    "corrections": "Javítások",
+    "bsb": "BSB"
+  }
+}

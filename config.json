@@ -1,0 +1,8 @@
+{
+  "tor": {
+    "socks": "127.0.0.1:9050",
+    "comment": "All relay traffic goes through Tor. There is no direct-connection fallback."
+  },
+  "relays": [],
+  "relaysComment": "Relay base URLs tried in order, e.g. [\"https://bsr-relay.<you>.workers.dev\", \"http://<56 chars>.onion\"]"
+}

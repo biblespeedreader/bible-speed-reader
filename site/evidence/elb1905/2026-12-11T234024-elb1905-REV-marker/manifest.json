@@ -1,0 +1,53 @@
+{
+ "correction": [
+  {
+   "ref": "REV 13:1",
+   "before": "(12:18) Und ich stand auf dem Sande des Meeres. (13:1) Und ich sah aus dem Meere ein Tier aufsteigen, welches zehn Hörner und sieben Köpfe hatte, und auf seinen Hörnern zehn Diademe, und auf seinen Köpfen Namen der Lästerung.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und ich stand auf dem Sande des Meeres. Und ich sah aus dem Meere ein Tier aufsteigen, welches zehn Hörner und sieben Köpfe hatte, und auf seinen Hörnern zehn Diademe, und auf seinen Köpfen Namen der Lästerung.",
+   "reason": "The eBible digital text of the Elberfelder 1905 has the bracketed verse numbers \"(12:18)\" and \"(13:1)\" inside Revelation 13:1. The Elberfelder reads \"Und ich stand\", the reading of the Greek texts that number these words as part of 13:1, so the sentence is kept there and only the brackets are removed. No word was changed.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/offenbarung/13/ (second copy; it leaves the sentence out) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-REV-marker"
+  }
+ ],
+ "kept": "2026-12-11T23:40:26",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/offenbarung/13/",
+   "sha256": "13cf5d6d34c9275c601ced22fc25259a2b104001e109119994a2251325124f1e",
+   "bytes": 17407
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "2d9f8d280fe93f26bcc0898c5d428255afa05b8f841e653e294054ca53e4327b",
+   "bytes": 5342
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "5a7df445317eb67d38974b1bb8f299f6b0ccd4d75773ecff2f045e03ae4d7f38",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-REV-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "1a0c8da9ddf747fdf303da9cc826a93dc92b17b1a8c216731dd2e402a61d4732",
+   "bytes": 537
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  }
+ ]
+}

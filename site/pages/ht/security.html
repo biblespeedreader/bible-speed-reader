@@ -1,0 +1,67 @@
+<!-- title: Sekirite | nav: security | description: Kijan Bible Speed Reader pwoteje tèks biblik la ak moun ki li l yo. -->
+<h1>Kijan aplikasyon an kenbe w an sekirite</h1>
+<p class="lead">Nou bati aplikasyon sa a pou moun yo ka siveye, fouye oswa pini paske yo li Bib la. Chak pati ladan l fèt pou pwoteje de bagay: Pawòl Bondye, kenbe egzakteman jan chak tradiksyon bay li, ak ou menm, pou yo pa ekspoze w.</p>
+
+<h2>Pa gen tradiksyon yo ka chanje an kachèt</h2>
+<ul class="checks">
+  <li><strong>Chak Bib siyen.</strong> Chak tèks gen yon siyati nimerik (Ed25519). Aplikasyon an verifye l chak fwa li louvri yon Bib, epi li rejte nenpòt kopi kote menm yon sèl lèt chanje.</li>
+  <li><strong>Ou ka wè kiyès ki pibliye l.</strong> Bib nou yo montre <em>✓ Verified</em> ak anprent piblikatè nou an, <span class="hash">{{publisher_fp}}</span>. Yon Bib yon lòt moun siyen make klè <em>Unverified publisher</em>.</li>
+  <li><strong>Yo pa janm modifye tèks yon tradiksyon.</strong> Nou retire sèlman mak fòmataj, pou tèks la ka parèt mo pa mo. Chak Bib note ki kote li soti ak sa yo te fè avè l (<a href="authentic.html">plis</a>).</li>
+</ul>
+
+<h2>Anyen sou ou pa kite aparèy ou</h2>
+<ul class="checks">
+  <li><strong>Mache nèt san entènèt.</strong> Bib yo ak vwa yo nan aplikasyon an (Speed Reader Lite ak aplikasyon òdinatè yo kenbe sa ou ajoute). Apre enstalasyon, ou pa janm bezwen entènèt.</li>
+  <li><strong>Pa gen pèmisyon sou Android.</strong> Depi vèsyon 0.3.6, aplikasyon Android lan pa mande okenn pèmisyon, menm aksè entènèt, kidonk li pa ka voye anyen soti nan telefòn ou. Ou ka verifye sa nan paramèt telefòn ou, anba pèmisyon aplikasyon an.</li>
+  <li><strong>Pa gen kont, pa gen swivi.</strong> Pa gen enskripsyon, pa gen analiz, pa gen piblisite, pa gen rapò pann, anyen pa voye lakay. Nou pa konnen kiyès ki sèvi ak aplikasyon an, epi yo pa ka fòse nou di l.</li>
+  <li><strong>Vwa andedan.</strong> Aplikasyon an li awotvwa ak pwòp vwa li, pa janm ak sèvis pawòl telefòn nan oswa òdinatè a, kidonk pèsonn lòt pa tande sa w ap li.</li>
+  <li><strong>Tor sèlman, si li janm konekte sou entènèt.</strong> Aplikasyon an gen rezo Tor andedan l. Si yo janm ajoute yon fonksyon sou entènèt, li ap konekte sèlman atravè Tor epi li ap pito kanpe pase konekte dirèkteman.</li>
+  <li><strong>Pa gen sovgad nan nyaj (Android).</strong> Lekti, nòt ak siyè ou yo pa janm kopye nan sovgad Google oswa sou yon lòt telefòn.</li>
+</ul>
+
+<h2>Pwoteksyon si yo pran aparèy ou</h2>
+<ul class="checks">
+  <li><strong>Fèmen nòt ou yo.</strong> Nòt ak siyè ka fèmen ak yon fraz sekrè (chifraj AES-256). San fraz sekrè a, yo pa ka li yo.</li>
+  <li><strong>Ekran vi prive (Android).</strong> Limen l pou bloke foto ekran epi montre yon ekran vid nan lis aplikasyon resan yo.</li>
+  <li><strong>Fichye Bib chifre.</strong> Yon Bib ka pataje kòm yon fichye chifre ki louvri sèlman ak yon fraz sekrè, kidonk pèsonn lòt pa ka li yon kopi ki sou yon kat memwa oswa yon telefòn.</li>
+</ul>
+
+<h2>Telechajman otantik</h2>
+<ul class="checks">
+  <li><strong>Aplikasyon Android siyen.</strong> Android aksepte sèlman mizajou ki siyen ak kle piblikasyon nou an (anprent sètifika a sou <a href="download.html#verify">paj telechajman an</a>).</li>
+  <li><strong>Checksum pou chak fichye.</strong> Ou ka konfime telechajman ou se egzakteman fichye nou te pibliye a.</li>
+  <li><strong>Pa gen tras kache.</strong> Fichye ak imaj nou yo pa gen non, kote, ni lòt done kache sou moun ki te fè yo.</li>
+</ul>
+
+<h2>Sit sa a</h2>
+<ul class="checks">
+<!--onion-->  <li>Li disponib sèlman kòm yon sèvis onion, kidonk ni nou menm ni okenn moun k ap siveye rezo a pa ka wè kiyès ki vizite l.</li>
+  <li>Li pa sèvi ak JavaScript, cookies, polis oswa imaj deyò, ni tracker. Li mache ak Tor Browser ki mete sou <em>Safest</em>.</li>
+  <li>Lektè sou entènèt la nan <a href="read/">read/</a> se sèl pati ki bezwen JavaScript. Si Tor Browser ou bloke l, sèvi pito ak aplikasyon an: se li ki chwa ki pi san danje pou lekti regilye kanmenm.</li>
+  <li>Lektè sou entènèt la ka li awotvwa, sèlman si ou chwazi sa. Vwa a telechaje atravè Tor chak vizit epi li rete sèlman nan memwa. Pawòl la fèt nan navigatè w, kidonk anyen w ap li pa voye okenn kote. Li bezwen WebAssembly, ke Tor Browser pèmèt sèlman sou <em>Standard</em>. Aplikasyon an li awotvwa san entènèt, san okenn nan sa.</li><!--/onion-->
+<!--i2p-->  <li>Li disponib sèlman andedan rezo I2P a, kidonk ni nou menm ni okenn moun k ap siveye rezo a pa ka wè kiyès ki vizite l.</li>
+  <li>Li pa sèvi ak JavaScript, cookies, polis oswa imaj deyò, ni tracker. Li mache ak JavaScript etenn.</li>
+  <li>Lektè sou entènèt la nan <a href="read/">read/</a> se sèl pati ki bezwen JavaScript. Si navigatè w bloke l, sèvi pito ak aplikasyon an: se li ki chwa ki pi san danje pou lekti regilye kanmenm.</li>
+  <li>Lektè sou entènèt la ka li awotvwa, sèlman si ou chwazi sa. Vwa a telechaje atravè I2P chak vizit epi li rete sèlman nan memwa. Pawòl la fèt nan navigatè w, kidonk anyen w ap li pa voye okenn kote. Li bezwen JavaScript ak WebAssembly. Aplikasyon an li awotvwa san entènèt, san okenn nan sa.</li>
+  <li>Sèvi ak yon navigatè ki konfigire sèlman pou I2P, pa navigatè ou sèvi chak jou a, pou sit I2P ak sit nòmal pa janm melanje.</li><!--/i2p-->
+<!--web-->  <li>Sa a se sit nòmal la. Founisè entènèt ou ak nenpòt moun k ap siveye rezo a ka wè ou vizite l, men yo pa wè sa w ap li. <strong>Si li Bib la danjere kote ou rete a, sèvi pito ak sit onion nou an ak Tor Browser, oswa sit I2P nou an</strong> (gade <a href="access.html">Aksè</a>).</li>
+  <li>Paj li yo pa sèvi ak JavaScript, cookies, polis oswa imaj deyò, ni tracker.</li>
+  <li>Lektè sou entènèt la nan <a href="read/">read/</a> bezwen JavaScript. Li li awotvwa ak pwòp vwa aplikasyon an ki mache nan navigatè w: vwa a telechaje yon sèl fwa soti nan sit sa a, li verifye, epi navigatè a kenbe l. Sa w ap li pa janm voye okenn kote.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Rete an sekirite kote lafwa limite</h2>
+<p>Pa gen aplikasyon ki ka fè w envizib. Si posede yon Bib danjere kote ou rete a, panse a sa tou:</p>
+<ul>
+  <li><strong>Nenpòt moun ki ka louvri telefòn ou ka wè aplikasyon an enstale.</strong> Sèvi ak yon kòd ki solid, epi panse a kiyès ki ka tcheke aparèy ou, pa egzanp nan fwontyè, nan yon baryè kontwòl, oswa lakay.</li>
+  <li><strong>Pa ekri non nan nòt.</strong> Pa janm ekri non, kote, oswa nimewo telefòn lòt kwayan. Done ki pa egziste pa ka jwenn.</li>
+  <li><strong>Sèvi ak kadna nòt la epi, sou Android, ekran vi prive a.</strong></li>
+  <li><strong>Kenbe aparèy ou chifre e ajou.</strong> Pifò telefòn modèn chifre tèt yo lè gen yon kòd.</li>
+<!--onion-->  <li><strong>Vizite sit sa a sèlman ak Tor Browser,</strong> oswa sit I2P nou an ak yon navigatè ki konfigire pou I2P, epi jwenn aplikasyon an sèlman nan sit nou yo oswa nan men yon moun ou fè konfyans, epi verifye checksum lan.</li><!--/onion--><!--i2p-->  <li><strong>Vizite sit sa a sèlman ak yon navigatè ki konfigire pou I2P,</strong> oswa sit onion nou an ak Tor Browser, epi jwenn aplikasyon an sèlman nan sit nou yo oswa nan men yon moun ou fè konfyans, epi verifye checksum lan.</li><!--/i2p--><!--web-->  <li><strong>Vizite sit onion nou an ak Tor Browser, oswa sit I2P nou an,</strong> pa sit sa a, epi jwenn aplikasyon an sèlman nan sit nou yo oswa nan men yon moun ou fè konfyans, epi verifye checksum lan (gade <a href="access.html">Aksè</a>).</li><!--/web-->
+  <li><strong>Pataje de moun an moun.</strong> Yo ka pase aplikasyon an ak yon kat memwa oswa yon transfè fichye, san magazen aplikasyon ak san entènèt. Magazen aplikasyon ka retire aplikasyon epi anrejistre kiyès ki te enstale yo.</li>
+  <li><strong>Konnen lwa kote ou ye a,</strong> epi mande kwayan lokal ou fè konfyans kijan yo rete an sekirite.</li>
+</ul>
+
+<blockquote class="verse">
+  Pa bliye moun ki nan prizon yo, tankou si nou menm tou nou te nan prizon ansanm ak yo. Pa bliye moun y'ap maltrete yo, paske nou menm tou nou gen yon kò.
+  <cite>Ebre 13:3 (Bib La 1985)</cite>
+</blockquote>

@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "Yorùbá",
+  "dir": "ltr",
+  "skip": "Lọ sí àkóónú",
+  "languages": "Èdè",
+  "site_nav": "Ojú-òpó",
+  "nav": {
+    "index": "Ìbẹ̀rẹ̀",
+    "reading": "Bí a ṣe ń kà",
+    "download": "Gbà sílẹ̀",
+    "access": "Bí a ṣe ń wọlé",
+    "tools": "Àwọn irinṣẹ́",
+    "read": "Kà lórí ayélujára",
+    "security": "Ààbò",
+    "bibles": "Àwọn Bíbélì",
+    "mission": "Iṣẹ́ wa",
+    "editions": "Ní ìpalẹ̀mọ́",
+    "source": "Kóòdù orísun",
+    "request": "Àwọn ìbéèrè"
+  },
+  "here": {
+    "onion": "ojú-òpó onion",
+    "i2p": "ojú-òpó I2P",
+    "web": "ojú-òpó ayélujára lásán"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader jẹ́ ọ̀fẹ́ fún gbogbo ènìyàn, títí láé.</strong> Kò sí owó, kò sí ìpolówó, kò sí àkọọ́lẹ̀, kò sí ìtọpinpin.",
+    "Ẹ wà lórí {here}. A ní mẹ́ta: ojú-òpó ayélujára lásán, ojú-òpó onion fún Tor, àti ojú-òpó I2P, gbogbo wọn ní áàpù kan náà àti checksum kan náà (wo <a href=\"access.html\">Bí a ṣe ń wọlé</a>). Ẹ gba áàpù náà sílẹ̀ láti ọ̀kan nínú àwọn mẹ́ta yìí nìkan, kí ẹ sì ṣàyẹ̀wò checksum rẹ̀.",
+    "Ojú-òpó yìí kò lo JavaScript, cookies, tàbí ohunkóhun láti òde.",
+    "Jọ̀wọ́ <a href=\"mission.html#pray\">ẹ gbàdúrà fún wa</a>."
+  ],
+  "addr_tba": "a ó kéde àdírẹ́sì náà",
+  "how_to_install": "Bí a ṣe ń fi sí i",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 tàbí èyí tó tuntun jù, lórí fóònù 64-bit (fẹ́rẹ̀ẹ́ jẹ́ gbogbo fóònù tí a ṣe láti 2017). Ẹ yan ọ̀kan nínú méjì yìí, tàbí Speed Reader Lite nísàlẹ̀ fún àwọn fóònù àtijọ́ àti àwọn tí kò wọ́n.",
+      "files": {
+        "android": "Ẹ̀dà Gẹ̀ẹ́sì: KJV, BSB, àwọn ọ̀rọ̀ Hébérù àti Gíríìkì, pẹ̀lú ohùn Gẹ̀ẹ́sì, Hébérù àti Gíríìkì",
+        "android-intl": "Àgbáyé Pípé: gbogbo àwọn Bíbélì (èdè {language_count}) àti gbogbo ohùn nínú rẹ̀. Fáìlì ńlá"
+      },
+      "steps": "<ol>\n  <li>Ẹ gba fáìlì náà sílẹ̀ sórí fóònù yín, tàbí kí ẹ dà á sí ibẹ̀ láti kọ̀ǹpútà tàbí káàdì ìrántí.</li>\n  <li>Ẹ ṣí fáìlì náà. Bí Android bá béèrè, ẹ gba aṣàwákiri yín tàbí olùṣàkóso fáìlì yín láàyè láti <em>fi àwọn áàpù tí a kò mọ̀ sí i</em>. Bẹ́ẹ̀ ló yẹ kó rí: áàpù náà kò wá láti ilé ìtajà áàpù.</li>\n  <li>Ẹ tẹ <em>Fi sí i</em>, lẹ́yìn náà ẹ ṣí Bible Speed Reader.</li>\n</ol>\n<p>Ẹ̀dà Gẹ̀ẹ́sì àti Àgbáyé Pípé jẹ́ áàpù méjì ọ̀tọ̀ọ̀tọ̀, tí a fi kọ́kọ́rọ́ kan náà fọwọ́ sí: ẹ lè fi méjèèjì sí i lẹ́gbẹ̀ẹ́ ara wọn. Láti ṣe àtúnṣe, ẹ fi fáìlì tuntun ti ẹ̀dà kan náà sí orí èyí àtijọ́. Àwọn àkọsílẹ̀ àti àmì yín yóò wà níbẹ̀.</p>\n<p><strong>Àgbáyé Pípé ní ohun gbogbo.</strong> Láti pa ohun tí ẹ nílò nìkan mọ́: nínú áàpù, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> ń fi àwọn èdè tí ẹ kò kà pamọ́ (a kò pa nǹkan rẹ́). Láti ní àyè, <em>🪶 Slim down</em>: Android kò lè dín áàpù tí a ti fi sí i kù, nítorí náà áàpù náà ń pa àwọn Bíbélì àti ohùn èdè yín mọ́ bí fáìlì, ó sì ń fi àwọn ìgbésẹ̀ hàn: ẹ fi Speed Reader Lite sí i, ẹ fi àwọn fáìlì náà kún un, lẹ́yìn náà ẹ yọ Àgbáyé Pípé kúrò.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Áàpù kékeré fún àwọn fóònù àtijọ́ àti àwọn tí kò wọ́n, Android 8.0 tàbí èyí tó tuntun jù. Ó ní àwọn Bíbélì mẹ́fà tí ó wà nínú gbogbo ẹ̀dà (KJV, BSB, WLC, LXX, SBLGNT, BYZ) àti àwọn Bíbélì agbègbè kan, láìsí ohùn nínú rẹ̀: ẹ ó fi àwọn ohùn tí ẹ nílò kún un lẹ́yìn náà. Lórí fóònù orúkọ rẹ̀ ni <em>Speed Reader</em>, a sì ń fi sí i lẹ́gbẹ̀ẹ́ àwọn ẹ̀dà mìíràn. Ẹ yan agbègbè yín: 64-bit fún ọ̀pọ̀ fóònù láti 2017, 32-bit fún àwọn àtijọ́.",
+      "regions": {
+        "lite-africa": "Áfíríkà",
+        "lite-south-asia": "Gúúsù Éṣíà",
+        "lite-east-asia": "Ìlà-oòrùn àti Gúúsù-ìlà-oòrùn Éṣíà",
+        "lite-middle-east": "Àárín Ìlà-oòrùn àti Àárín Éṣíà",
+        "lite-europe-americas": "Yúróòpù àti Amẹ́ríkà"
+      },
+      "abi": {
+        "arm64": "Àwọn fóònù 64-bit",
+        "armv7": "Àwọn fóònù 32-bit (àtijọ́)"
+      },
+      "steps": "<ol>\n  <li>Ẹ kò mọ èwo? Ẹ kọ́kọ́ gbìyànjú 64-bit. Bí Android bá sọ pé áàpù náà kò bá a mu, ẹ lo 32-bit.</li>\n  <li>Ẹ fi sí i bí àwọn ẹ̀dà mìíràn (wo Android lókè).</li>\n  <li>Láti gbọ́, ẹ gba ohùn kan sílẹ̀ láti <a href=\"#voices\">Àwọn ohùn</a> tàbí <a href=\"#langpacks\">àpò èdè</a>, lẹ́yìn náà <em>⚙ Settings → 📚 Library → Add from a file</em>. Ẹ lè yan ọ̀pọ̀ fáìlì lẹ́ẹ̀kan.</li>\n  <li>Bíbélì láti agbègbè mìíràn: àpò èdè rẹ̀ ń fi í kún un bákan náà.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 tàbí 11, 64-bit. Ẹ̀dà Gẹ̀ẹ́sì: KJV, BSB, àwọn ọ̀rọ̀ Hébérù àti Gíríìkì, pẹ̀lú ohùn Gẹ̀ẹ́sì, Hébérù àti Gíríìkì. Àwọn èdè mìíràn: ẹ fi <a href=\"#langpacks\">àwọn àpò èdè</a> kún un.",
+      "files": {
+        "windows-setup": "Olùfisí: ó ń fi sí i fún yín, kò nílò ọ̀rọ̀ aṣínà alákòóso",
+        "windows": "Tàbí: áàpù náà nínú fáìlì zip, tí ó ń ṣiṣẹ́ láti inú fódà rẹ̀"
+      },
+      "steps": "<ol>\n  <li>Ẹ fi fáìlì olùfisí sínú fódà kan. Fún àwọn èdè mìíràn, ẹ ṣí àpò èdè sínú fódà kan náà, kí fódà <em>Language packs</em> lè wà lẹ́gbẹ̀ẹ́ olùfisí.</li>\n  <li>Ẹ ṣí olùfisí. Bí Windows SmartScreen bá kìlọ̀, ẹ yan <em>More info</em> → <em>Run anyway</em>.</li>\n  <li>Olùfisí ń fi àwọn èdè inú fódà <em>Language packs</em> hàn: ẹ sàmì sí àwọn tí ẹ fẹ́, lẹ́yìn náà <em>Install</em>. Nígbà tí áàpù bá ṣí, a ti sàmì sí wọn nínú àkójọ èdè rẹ̀: ẹ fìdí rẹ̀ múlẹ̀, yóò sì fi wọ́n kún un. Lẹ́yìn náà: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Láti yọ ọ́ kúrò: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Fáìlì zip: ẹ tẹ ọ̀tún lé e, ẹ yan <em>Extract All</em>, ẹ ṣí fódà náà kí ẹ sì ṣí <em>Bible Speed Reader.exe</em>; a ń fi àwọn àpò èdè sí ẹ̀gbẹ́ rẹ̀. Bí àṣìṣe kan bá dárúkọ <code>VCRUNTIME140.dll</code> tàbí <code>MSVCP140.dll</code>, ẹ fi <em>Visual C++ Redistributable (x64)</em> ti Microsoft sí i kí ẹ sì tún gbìyànjú.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Àwọn Mac tí ó ní ẹ̀rọ Intel àti macOS 13 (Ventura) tàbí èyí tó tuntun jù. Ẹ̀dà kan fún àwọn Mac Apple Silicon (M1 àti èyí tó tuntun jù) ń bọ̀.",
+      "files": {
+        "mac-dmg": "Àwòrán díìsìkì (.dmg)",
+        "mac-zip": "Tàbí: áàpù náà nínú fáìlì zip"
+      },
+      "steps": "<ol>\n  <li>Ẹ ṣí fáìlì .dmg kí ẹ sì fa <em>Bible Speed Reader</em> lọ sí <em>Applications</em>. (Láti zip: ẹ ṣí i, lẹ́yìn náà ẹ gbé áàpù náà lọ sí <em>Applications</em>.)</li>\n  <li>Ní ìgbà àkọ́kọ́, ẹ fi Control tẹ áàpù náà nínú <em>Applications</em>, ẹ yan <em>Open</em>, lẹ́yìn náà <em>Open</em> lẹ́ẹ̀kan sí i.</li>\n  <li>Bí kò bá sí bọ́tìnnì <em>Open</em>, ẹ gbìyànjú láti ṣí áàpù náà lẹ́ẹ̀kan, lẹ́yìn náà ẹ lọ sí <em>System Settings</em> → <em>Privacy &amp; Security</em> kí ẹ sì yan <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS ń kìlọ̀ nítorí pé a kò forúkọ áàpù náà sílẹ̀ lọ́dọ̀ Apple. Ẹ kọ́kọ́ ṣàyẹ̀wò checksum nísàlẹ̀.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Àwọn kọ̀ǹpútà 64-bit (x86_64). Ẹ yan fáìlì fún ètò yín.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Èyíkéyìí (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Ẹ lo ìlà fún fáìlì yín: àkọ́kọ́ fún .deb, lẹ́yìn náà .rpm, lẹ́yìn náà Arch, lẹ́yìn náà AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Fún àwọn kọ̀ǹpútà tí ó ń lo Tails 7 tàbí èyí tó tuntun jù, pẹ̀lú Ibi Ìpamọ́ Títílọ (Persistent Storage). Kò nílò ọ̀rọ̀ aṣínà alákòóso tàbí ayélujára. Ó ní àwọn èdè orílẹ̀-èdè tí a ti ń ṣe inúnibíni sí àwọn onígbàgbọ́ àti àwọn èdè ńlá àgbáyé; ẹ̀yin ni ẹ ó yan èyí tí yóò dúró.",
+      "files": {
+        "tails": "Àpò Tails: áàpù náà àti ìwé-àfọwọ́kọ ìfisí rẹ̀"
+      },
+      "steps": "<ol>\n  <li>Nínú Tails, ẹ ṣí <em>Applications → Tails → Persistent Storage</em> kí ẹ sì tan <em>Persistent Folder</em> àti <em>Dotfiles</em>. Ẹ tún Tails bẹ̀rẹ̀ kí ẹ sì ṣí Ibi Ìpamọ́ Títílọ.</li>\n  <li>Ẹ gba àpò náà sílẹ̀ (tàbí kí ẹ dà á láti fíláàṣì USB), <a href=\"#verify\">ẹ ṣàyẹ̀wò checksum rẹ̀</a> kí ẹ sì ṣí i: yóò di fódà kan.</li>\n  <li>Ẹ gbé fódà náà lọ sí <code>Persistent</code>, ẹ tẹ ọ̀tún nínú rẹ̀ kí ẹ sì yan <em>Open in Terminal</em>, lẹ́yìn náà ẹ ṣe: <code>sh install.sh</code></li>\n  <li>Ẹ ṣí Bible Speed Reader láti <em>Applications → Education</em>. A ń pa àwọn àkọsílẹ̀ àti àmì yín mọ́ nínú Ibi Ìpamọ́ Títílọ tí a fi ọ̀rọ̀ àṣírí dí.</li>\n</ol>\n<p>Láti ṣe àtúnṣe, ẹ ṣe bákan náà pẹ̀lú àpò tuntun. Gbogbo ìgbésẹ̀: <a href=\"tools.html#tails\">Àwọn kọ̀ǹpútà Tails</a>.</p>\n<p>Àwọn èdè mìíràn: kí ẹ tó ṣe <code>sh install.sh</code>, ẹ ṣí <a href=\"#langpacks\">àpò èdè</a> sínú fódà náà. Ìwé-àfọwọ́kọ náà ń béèrè àwọn èdè tí yóò dúró nínú Ibi Ìpamọ́ Títílọ.</p>"
+    },
+    "live": {
+      "title": "Fíláàṣì Live ti Bible Speed Reader (Linux)",
+      "req": "Fíláàṣì Live ti Linux: ètò Linux kékeré lórí fíláàṣì USB (4 GB tàbí jù bẹ́ẹ̀ lọ) fún fẹ́rẹ̀ẹ́ jẹ́ gbogbo kọ̀ǹpútà 64-bit. Ó ń bẹ̀rẹ̀ tààrà sínú áàpù Bíbélì, kò ní nẹ́tíwọ̀ọ̀kì rárá, ó sì ń gbàgbé ohun gbogbo nígbà tí a bá pa kọ̀ǹpútà.",
+      "files": {
+        "live": "Àwòrán fíláàṣì Live ti Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Ẹ ṣàyẹ̀wò checksum àwòrán náà</a>.</li>\n  <li>Ẹ kọ ọ́ sórí fíláàṣì USB (a ó pa fíláàṣì náà rẹ́) pẹ̀lú balenaEtcher (Windows, Mac, Linux), Rufus ní ipò “DD image” (Windows), tàbí GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Ẹ fi fíláàṣì náà sínú kọ̀ǹpútà, ẹ tàn án, kí ẹ sì yan fíláàṣì náà nínú àtòjọ ìbẹ̀rẹ̀ (nígbà púpọ̀ F12, F11, F9 tàbí Esc).</li>\n</ol>\n<p>Ẹ pa áàpù náà dé fún àtòjọ tí ó lè da fíláàṣì náà sí òmíràn. Gbogbo ìgbésẹ̀: <a href=\"tools.html#live\">Fíláàṣì Live</a>.</p>\n<p>Ó ní gbogbo àwọn Bíbélì àti gbogbo ohùn: ojú-ìbojú àkọ́kọ́ ń béèrè àwọn èdè tí yóò fi hàn.</p>"
+    },
+    "langpacks": {
+      "title": "Àwọn àpò èdè",
+      "req": "Àwọn Bíbélì àti ohùn èdè kan, fún ẹ̀dà èyíkéyìí. Àwa ni a fọwọ́ sí gbogbo Bíbélì, a sì ń ṣàyẹ̀wò gbogbo ohùn pẹ̀lú àkójọ ti áàpù fúnra rẹ̀: ohunkóhun tí a bá yí padà ni a ó kọ̀.",
+      "all": "Gbogbo èdè nínú ọ̀kan",
+      "deb": "àpò fún Debian àti Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: ẹ ṣí àpò náà kí fódà rẹ̀ <em>Language packs</em> lè wà lẹ́gbẹ̀ẹ́ áàpù náà (lẹ́gbẹ̀ẹ́ olùfisí tàbí <em>Bible Speed Reader.exe</em>, lẹ́gbẹ̀ẹ́ AppImage, tàbí lẹ́gbẹ̀ẹ́ <em>install.sh</em> fún Tails), lẹ́yìn náà ẹ ṣí áàpù náà kí ẹ sì sàmì sí èdè yín.</li>\n  <li>Fóònù tàbí Mac: ẹ ṣí i, lẹ́yìn náà <em>⚙ Settings → 📚 Library → Add from a file</em> kí ẹ sì yan àwọn fáìlì .bsr àti .bsv.</li>\n  <li>Debian tàbí Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, lẹ́yìn náà ẹ sàmì sí èdè náà nínú áàpù.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Àwọn torrent",
+      "warning": "<p><strong>Kí ẹ tó lo torrent, ẹ mọ ẹni tí ó lè rí yín.</strong> Torrent ń gba fáìlì sílẹ̀ láti ọ̀dọ̀ àwọn ènìyàn mìíràn tí ó ní i, nígbà tí ó sì ń gbà á sílẹ̀, ó ń pín in fún àwọn mìíràn. Èyí túmọ̀ sí:</p>\n<ul>\n  <li><strong>Ẹnikẹ́ni tí ó ń gba fáìlì kan náà sílẹ̀ ń rí àdírẹ́sì ayélujára yín.</strong> Àwọn ìjọba àti ilé-iṣẹ́ kan ń ṣọ́ àwọn torrent láti rí ẹni tí ó ń gba kí ni sílẹ̀. Tracker (sáfà tí ó ń so àwọn olùgbàsílẹ̀ pọ̀) náà ń rí àdírẹ́sì yín.</li>\n  <li><strong>VPN kàn ń gbé ìgbẹ́kẹ̀lé sí ibòmíràn.</strong> Ó ń fi àdírẹ́sì yín pamọ́ fún àwọn mìíràn nínú torrent, ṣùgbọ́n ilé-iṣẹ́ VPN ń rí ohun tí ẹ ń ṣe.</li>\n  <li><strong>Níbi tí kíka Bíbélì ti léwu, ẹ má lo torrent lásán.</strong> Ẹ lo ojú-òpó onion wa nínú Tor Browser, tàbí torrent I2P nínú I2P, níbi tí a kò ti rí àdírẹ́sì gidi yín. (Ẹ má ṣe torrent nípasẹ̀ Tor: ó lè fi àdírẹ́sì yín hàn, ó sì ń mú Tor lọ́ra fún gbogbo ènìyàn.)</li>\n  <li><strong>Ẹ má tẹ̀síwájú láti pín (seed) láti ilé ní orílẹ̀-èdè tí a ti ń dínà.</strong> Nígbà tí ìgbàsílẹ̀ bá parí, ẹ dá torrent náà dúró.</li>\n  <li><strong>Ẹ máa ṣàyẹ̀wò checksum</strong> ohun tí ẹ gbà sílẹ̀ nígbà gbogbo (wo <a href=\"#verify\">Ẹ ṣàyẹ̀wò ohun tí ẹ gbà sílẹ̀</a>). Torrent ń ṣàyẹ̀wò apá kọ̀ọ̀kan bí ó ti ń dé, ṣùgbọ́n àkójọ checksum tí a fọwọ́ sí nìkan ló ń fi hàn pé fáìlì náà wá láti ọ̀dọ̀ wa.</li>\n</ul>\n<p>Níbi tí torrent kò ti léwu fún yín, ó jẹ́ ọ̀nà rere láti ṣèrànwọ́: gbogbo ẹni tí ó bá ń pín in ń mú kí áàpù náà rọrùn láti rí, kí ó sì ṣòro láti dínà.</p>",
+      "req_web": "Ẹ ṣí ìjápọ̀ magnet tàbí kí ẹ gba fáìlì .torrent sílẹ̀ nínú ètò torrent. Wọ́n ń lo àwọn tracker gbogbo ènìyàn àti nẹ́tíwọ́ọ̀kì torrent fúnra rẹ̀, nítorí náà wọ́n ń ṣiṣẹ́ lọ bí wọ́n tilẹ̀ dí àwọn tracker náà.",
+      "req_i2p": "Fún ètò torrent ti I2P fúnra rẹ̀ (I2PSnark, nínú console router I2P): ẹ gba fáìlì .torrent sílẹ̀ kí ẹ sì fi í kún un níbẹ̀. Ohun gbogbo ń dúró nínú I2P.",
+      "req_onion": "Ojú-òpó onion kò pèsè torrent: torrent nípasẹ̀ Tor lè fi àdírẹ́sì yín hàn. Ẹ gbà á sílẹ̀ tààrà níbí, tàbí kí ẹ lo àwọn torrent ojú-òpó I2P nínú I2P.",
+      "magnet": "ìjápọ̀ magnet",
+      "all": "Gbogbo fáìlì nínú torrent kan",
+      "not_yet": "Àwọn torrent fún ẹ̀dà yìí kò tíì ṣetán."
+    },
+    "bibles": {
+      "title": "Bíbélì kọ̀ọ̀kan lọ́tọ̀: ẹ ṣe àkójọ tiyín",
+      "req": "Gbogbo Bíbélì inú áàpù jẹ́ fáìlì tirẹ̀ pẹ̀lú, tí a fọwọ́ sí bí áàpù. Ẹ mú ohun tí ẹ nílò nìkan: áàpù fún ẹ̀rọ yín, lẹ́yìn náà àwọn Bíbélì àti ohùn ní èdè yín. Ìgbàsílẹ̀ kékeré, kò sì sí ohun tí ẹ kò fẹ́.",
+      "steps": "<ol>\n  <li>Ẹ fi áàpù náà sí ẹ̀rọ yín (lórí Android, Speed Reader Lite ló kéré jù) kí ẹ sì <a href=\"#verify\">ṣàyẹ̀wò checksum rẹ̀</a>.</li>\n  <li>Ẹ ṣí èdè yín nísàlẹ̀ kí ẹ sì gba àwọn Bíbélì tí ẹ fẹ́ sílẹ̀, àti ohùn rẹ̀ bí ó bá wà.</li>\n  <li>Nínú áàpù: ⚙ Settings → 📚 Library → <em>Add from a file</em> kí ẹ sì yan gbogbo fáìlì lẹ́ẹ̀kan. Áàpù náà ń ṣàyẹ̀wò fáìlì kọ̀ọ̀kan, ó sì ń kọ èyí tí a ti yí padà.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Àwọn ohùn",
+      "req": "Fún Speed Reader Lite, tàbí láti fi ohùn kan kún ẹ̀dà èyíkéyìí (àpò èdè náà ní ohùn). Ẹ gba ohùn èdè yín sílẹ̀, lẹ́yìn náà ẹ fi í kún un nínú áàpù: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Áàpù náà ń ṣàyẹ̀wò fáìlì ohùn kọ̀ọ̀kan, ó sì ń kọ èyí tí a ti yí padà.",
+      "files": {
+        "voice-en": "Gẹ̀ẹ́sì (gbogbo ohùn Gẹ̀ẹ́sì)",
+        "voice-ar-female-arabic-1": "Lárúbáwá: ohùn obìnrin",
+        "voice-fa-male-persian-1": "Páṣíà: ohùn ọkùnrin 1",
+        "voice-fa-male-persian-2": "Páṣíà: ohùn ọkùnrin 2",
+        "voice-fr-female-french-1": "Faransé: ohùn obìnrin",
+        "voice-grc-female-greek-1": "Gíríìkì: ohùn obìnrin",
+        "voice-he-male-hebrew-1": "Hébérù: ohùn ọkùnrin",
+        "voice-ko-female-korean-1": "Kòríà: ohùn obìnrin"
+      },
+      "steps": "<ol>\n  <li>Ẹ gba fáìlì ohùn (.bsv) sílẹ̀ sórí fóònù yín, tàbí kí ẹ dà á sí ibẹ̀.</li>\n  <li>Nínú áàpù, ẹ ṣí ⚙ Settings → 📚 Library → <em>Add from a file</em> kí ẹ sì yan fáìlì náà.</li>\n  <li>Nígbà tí <em>Added</em> bá farahàn, ẹ yan ohùn náà nínú ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>A tún lè fi àwọn ohùn ránṣẹ́ láti fóònù sí fóònù pẹ̀lú bọ́tìnnì Share inú áàpù.</p>",
+      "voice": "ohùn"
+    },
+    "source": {
+      "title": "Kóòdù orísun pípé",
+      "req": "Ohun gbogbo tí a nílò láti kọ́ gbogbo ẹ̀dà áàpù, àpò Tails, fíláàṣì Live, àti àwọn ojú-òpó wọ̀nyí. Ìwé-àṣẹ GPL-3.0.",
+      "files": {
+        "source": "Kóòdù orísun (.tar.gz)"
+      },
+      "summary": "Bí a ṣe ń kọ́ ọ",
+      "steps": "<ol>\n  <li>Ẹ ṣí i: <code>tar -xzf {source}</code></li>\n  <li>Ẹ ka <code>README.md</code> inú rẹ̀: ó ń ṣe àkójọ ohun tí ìkọ́ kọ̀ọ̀kan nílò (Rust, Node.js, àti fún Android, Android SDK àti NDK).</li>\n  <li>Ẹ kọ́ ọ pẹ̀lú <code>tools/build-release.sh</code>, fún àpẹẹrẹ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Àwọn àwòṣe ohùn àti ẹ̀rọ ọ̀rọ̀ sísọ kì í ṣe kóòdù wa, nítorí náà wọn kò sí nínú rẹ̀: <code>tools/fetch-voices.sh</code> àti <code>tools/fetch-onnxruntime.sh</code> ń gbà wọ́n sílẹ̀, wọ́n sì ń ṣàyẹ̀wò fáìlì kọ̀ọ̀kan pẹ̀lú àwọn checksum tí a kọ sínú kóòdù orísun.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone àti iPad (iOS) <span class=\"soon-tag\">Láìpẹ́</span></h2>\n<p class=\"req\">A ń pèsè ẹ̀dà kan fún iPhone àti iPad, yóò sì jẹ́ ọ̀fẹ́ bí àwọn yòókù.</p>\n<p>Títí di ìgbà náà, ẹ lè kà nínú aṣàwákiri yín pẹ̀lú <a href=\"read/\">Kà lórí ayélujára</a>.<!--onion--> Lórí iPhone, ẹ ṣí ojú-òpó yìí nínú <em>Onion Browser</em>, aṣàwákiri tí Tor Project dámọ̀ràn fún iOS. Ó tún lè kà sókè, bí ẹ bá yàn láti gba ohùn kan sílẹ̀ ní ìbẹ̀wò yìí.<!--/onion--><!--i2p--> Kò sí aṣàwákiri I2P fún iPhone: dípò bẹ́ẹ̀ ẹ ṣí ojú-òpó onion wa nínú <em>Onion Browser</em>.<!--/i2p--><!--web--> Ó tún ń kà sókè, pẹ̀lú àwọn ohùn ti áàpù fúnra rẹ̀ tí ó ń ṣiṣẹ́ nínú aṣàwákiri yín.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bíbélì",
+    "language": "Èdè",
+    "voice": "Ohùn"
+  },
+  "bibles_menu": {
+    "label": "Àwọn Bíbélì",
+    "bibles": "Àwọn Bíbélì tí ó wà",
+    "authentic": "Bí a ṣe ń pa wọ́n mọ́ ní òtítọ́",
+    "corrections": "Àwọn àtúnṣe",
+    "bsb": "BSB"
+  }
+}

@@ -1,0 +1,229 @@
+{
+ "correction": [
+  {
+   "ref": "MRK 2:26",
+   "before": "*അവൻ അബ്യാഥാർമഹാപുരോഹിതന്റെ കാലത്തു ദൈവാലയത്തിൽ ചെന്നു, പുരോഹിതന്മാർക്കല്ലാതെ ആർക്കും തിന്മാൻ വിഹിതമല്ലാത്ത കാഴ്ചയപ്പം തിന്നു കൂടെയുള്ളവർക്കും കൊടുത്തു എന്നു നിങ്ങൾ ഒരിക്കലും വായിച്ചിട്ടില്ലയോ എന്നു ചോദിച്ചു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "അവൻ അബ്യാഥാർമഹാപുരോഹിതന്റെ കാലത്തു ദൈവാലയത്തിൽ ചെന്നു, പുരോഹിതന്മാർക്കല്ലാതെ ആർക്കും തിന്മാൻ വിഹിതമല്ലാത്ത കാഴ്ചയപ്പം തിന്നു കൂടെയുള്ളവർക്കും കൊടുത്തു എന്നു നിങ്ങൾ ഒരിക്കലും വായിച്ചിട്ടില്ലയോ എന്നു ചോദിച്ചു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 3:29",
+   "before": "*പരിശുദ്ധാത്മാവിന്റെ നേരെ ദൂഷണം പറയുന്നവനോ ഒരുനാളും ക്ഷമ കിട്ടാതെ നിത്യശിക്ഷെക്കു യോഗ്യനാകും എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "പരിശുദ്ധാത്മാവിന്റെ നേരെ ദൂഷണം പറയുന്നവനോ ഒരുനാളും ക്ഷമ കിട്ടാതെ നിത്യശിക്ഷെക്കു യോഗ്യനാകും എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 4:29",
+   "before": "*ധാന്യം വിളയുമ്പോൾ കൊയ്ത്തായതുകൊണ്ടു അവൻ ഉടനെ അരിവാൾ വെക്കുന്നു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ധാന്യം വിളയുമ്പോൾ കൊയ്ത്തായതുകൊണ്ടു അവൻ ഉടനെ അരിവാൾ വെക്കുന്നു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 6:11",
+   "before": "*ആരെങ്കിലും നിങ്ങളെ കൈക്കൊള്ളാതെയും നിങ്ങളുടെ വാക്കു കേൾക്കാതെയും ഇരുന്നാൽ അവിടം വിട്ടു പോകുമ്പോൾ നിങ്ങളുടെ കാലിലെ പൊടി അവർക്കു സാക്ഷ്യത്തിന്നായി കുടഞ്ഞുകളവിൻ എന്നും അവരോടു പറഞ്ഞു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ആരെങ്കിലും നിങ്ങളെ കൈക്കൊള്ളാതെയും നിങ്ങളുടെ വാക്കു കേൾക്കാതെയും ഇരുന്നാൽ അവിടം വിട്ടു പോകുമ്പോൾ നിങ്ങളുടെ കാലിലെ പൊടി അവർക്കു സാക്ഷ്യത്തിന്നായി കുടഞ്ഞുകളവിൻ എന്നും അവരോടു പറഞ്ഞു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 8:18",
+   "before": "*കണ്ണു ഉണ്ടായിട്ടും കണുന്നില്ലയോ? ചെവി ഉണ്ടായിട്ടും കേൾക്കുന്നില്ലയോ? ഓർക്കുന്നതുമില്ലയോ?",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "കണ്ണു ഉണ്ടായിട്ടും കണുന്നില്ലയോ? ചെവി ഉണ്ടായിട്ടും കേൾക്കുന്നില്ലയോ? ഓർക്കുന്നതുമില്ലയോ?",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 8:35",
+   "before": "*ആരെങ്കിലും തന്റെ ജീവനെ രക്ഷിപ്പാൻ ഇച്ഛിച്ചാൽ അതിനെ കളയും; ആരെങ്കിലും എന്റെയും സുവിശേഷത്തിന്റെയും നിമിത്തം തന്റെ ജീവനെ കളഞ്ഞാൽ അതിനെ രക്ഷിക്കും.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ആരെങ്കിലും തന്റെ ജീവനെ രക്ഷിപ്പാൻ ഇച്ഛിച്ചാൽ അതിനെ കളയും; ആരെങ്കിലും എന്റെയും സുവിശേഷത്തിന്റെയും നിമിത്തം തന്റെ ജീവനെ കളഞ്ഞാൽ അതിനെ രക്ഷിക്കും.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:40",
+   "before": "*നമുക്കു പ്രതികൂലമല്ലാത്തവൻ നമുക്കു അനുകൂലമല്ലോ.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നമുക്കു പ്രതികൂലമല്ലാത്തവൻ നമുക്കു അനുകൂലമല്ലോ.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:41",
+   "before": "*നിങ്ങൾ ക്രിസ്തുവിന്നുള്ളവർ എന്നീ നാമത്തിൽ ആരെങ്കിലും ഒരു പാനപാത്രം വെള്ളം നിങ്ങൾക്കു കുടിപ്പാൻ തന്നാൽ അവന്നു പ്രതിഫലം കിട്ടാതിരിക്കയില്ല എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നിങ്ങൾ ക്രിസ്തുവിന്നുള്ളവർ എന്നീ നാമത്തിൽ ആരെങ്കിലും ഒരു പാനപാത്രം വെള്ളം നിങ്ങൾക്കു കുടിപ്പാൻ തന്നാൽ അവന്നു പ്രതിഫലം കിട്ടാതിരിക്കയില്ല എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:43",
+   "before": "*നിന്റെ കൈ നിനക്കു ഇടർച്ച വരുത്തിയാൽ അതിനെ വെട്ടിക്കളക:",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നിന്റെ കൈ നിനക്കു ഇടർച്ച വരുത്തിയാൽ അതിനെ വെട്ടിക്കളക:",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:47",
+   "before": "*നിന്റെ കണ്ണു നിനക്കു ഇടർച്ച വരുത്തിയാൽ അതിനെ ചൂന്നുകളക; ഒറ്റക്കണ്ണനായി ദൈവരാജ്യത്തിൽ കടക്കുന്നതു രണ്ടുകണ്ണുള്ളവനായി അഗ്നിനരകത്തിൽ വീഴുന്നതിനെക്കാൾ നിനക്കു നല്ലു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നിന്റെ കണ്ണു നിനക്കു ഇടർച്ച വരുത്തിയാൽ അതിനെ ചൂന്നുകളക; ഒറ്റക്കണ്ണനായി ദൈവരാജ്യത്തിൽ കടക്കുന്നതു രണ്ടുകണ്ണുള്ളവനായി അഗ്നിനരകത്തിൽ വീഴുന്നതിനെക്കാൾ നിനക്കു നല്ലു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:48",
+   "before": "*അവിടെ അവരുടെ പുഴു ചാകുന്നില്ല. തീ കെടുന്നതുമില്ല.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "അവിടെ അവരുടെ പുഴു ചാകുന്നില്ല. തീ കെടുന്നതുമില്ല.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 9:50",
+   "before": "*ഉപ്പു നല്ലതു തന്നേ; ഉപ്പു കാരമില്ലാതെ പോയാലോ എന്തൊന്നിനാൽ അതിന്നു രസം വരുത്തും? നിങ്ങളിൽ തന്നേ ഉപ്പുള്ളവരും അന്യോന്യം സമാധാനമുള്ളവരും ആയിരിപ്പിൻ.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ഉപ്പു നല്ലതു തന്നേ; ഉപ്പു കാരമില്ലാതെ പോയാലോ എന്തൊന്നിനാൽ അതിന്നു രസം വരുത്തും? നിങ്ങളിൽ തന്നേ ഉപ്പുള്ളവരും അന്യോന്യം സമാധാനമുള്ളവരും ആയിരിപ്പിൻ.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:6",
+   "before": "*സൃഷ്ടിയുടെ ആരംഭത്തിങ്കലോ ദൈവം അവരെ ആണും പെണ്ണുമായി ഉണ്ടാക്കി.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "സൃഷ്ടിയുടെ ആരംഭത്തിങ്കലോ ദൈവം അവരെ ആണും പെണ്ണുമായി ഉണ്ടാക്കി.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:7",
+   "before": "*അതുകൊണ്ടു മനുഷ്യൻ അപ്പനെയും അമ്മയെയും വിട്ടു ഭാര്യയോടു പറ്റിച്ചേരും;",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "അതുകൊണ്ടു മനുഷ്യൻ അപ്പനെയും അമ്മയെയും വിട്ടു ഭാര്യയോടു പറ്റിച്ചേരും;",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:15",
+   "before": "*ദൈവരാജ്യത്തെ ശിശു എന്നപോലെ കൈക്കൊള്ളാത്തവൻ ആരും ഒരുനാളും അതിൽ കടക്കയില്ല എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു എന്നു പറഞ്ഞു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ദൈവരാജ്യത്തെ ശിശു എന്നപോലെ കൈക്കൊള്ളാത്തവൻ ആരും ഒരുനാളും അതിൽ കടക്കയില്ല എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു എന്നു പറഞ്ഞു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:19",
+   "before": "*കൊലചെയ്യരുതു, വ്യഭിചാരം ചെയ്യരുതു, മോഷ്ടിക്കരുതു, കള്ളസ്സാക്ഷ്യം പറയരുതു, ചതിക്കരുതു, നിന്റെ അപ്പനെയും അമ്മയെയും ബഹുമാനിക്ക എന്നീ കല്പനകളെ നീ അറിയുന്നുവല്ലോ എന്നു പറഞ്ഞു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "കൊലചെയ്യരുതു, വ്യഭിചാരം ചെയ്യരുതു, മോഷ്ടിക്കരുതു, കള്ളസ്സാക്ഷ്യം പറയരുതു, ചതിക്കരുതു, നിന്റെ അപ്പനെയും അമ്മയെയും ബഹുമാനിക്ക എന്നീ കല്പനകളെ നീ അറിയുന്നുവല്ലോ എന്നു പറഞ്ഞു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:31",
+   "before": "*എങ്കിലും മുമ്പന്മാർ പലരും പിമ്പന്മാരും പിമ്പന്മാർ മുമ്പന്മാരും ആകും എന്നു ഉത്തരം പറഞ്ഞു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "എങ്കിലും മുമ്പന്മാർ പലരും പിമ്പന്മാരും പിമ്പന്മാർ മുമ്പന്മാരും ആകും എന്നു ഉത്തരം പറഞ്ഞു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 10:43",
+   "before": "*നിങ്ങളുടെ ഇടയിൽ അങ്ങനെ അരുതു; നിങ്ങളിൽ മഹാൻ ആകുവാൻ ഇച്ഛിക്കുന്നവൻ എല്ലാം നിങ്ങളുടെ ശുശ്രൂഷക്കാരൻ ആകേണം;",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നിങ്ങളുടെ ഇടയിൽ അങ്ങനെ അരുതു; നിങ്ങളിൽ മഹാൻ ആകുവാൻ ഇച്ഛിക്കുന്നവൻ എല്ലാം നിങ്ങളുടെ ശുശ്രൂഷക്കാരൻ ആകേണം;",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 11:23",
+   "before": "*ആരെങ്കിലും തന്റെ ഹൃദയത്തിൽ സംശയിക്കാതെ താൻ പറയുന്നതു സംഭവിക്കും എന്നു വിശ്വസിച്ചുംകൊണ്ടു ഈ മലയോടു: നീ നീങ്ങി കടലിൽ ചാടിപ്പോക എന്നു പറഞ്ഞാൽ അവൻ പറഞ്ഞതുപോലെ സംഭവിക്കും എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ആരെങ്കിലും തന്റെ ഹൃദയത്തിൽ സംശയിക്കാതെ താൻ പറയുന്നതു സംഭവിക്കും എന്നു വിശ്വസിച്ചുംകൊണ്ടു ഈ മലയോടു: നീ നീങ്ങി കടലിൽ ചാടിപ്പോക എന്നു പറഞ്ഞാൽ അവൻ പറഞ്ഞതുപോലെ സംഭവിക്കും എന്നു ഞാൻ സത്യമായിട്ടു നിങ്ങളോടു പറയുന്നു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 11:25",
+   "before": "*നിങ്ങൾ പ്രാർത്ഥിപ്പാൻ നില്ക്കുമ്പോൾ സ്വർഗ്ഗസ്ഥനായ നിങ്ങളുടെ പിതാവു നിങ്ങളുടെ പിഴകളെയും ക്ഷമിക്കേണ്ടതിന്നു നിങ്ങൾക്കു ആരോടെങ്കിലും വല്ലതും ഉണ്ടെങ്കിൽ അവനോടു ക്ഷമിപ്പിൻ.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "നിങ്ങൾ പ്രാർത്ഥിപ്പാൻ നില്ക്കുമ്പോൾ സ്വർഗ്ഗസ്ഥനായ നിങ്ങളുടെ പിതാവു നിങ്ങളുടെ പിഴകളെയും ക്ഷമിക്കേണ്ടതിന്നു നിങ്ങൾക്കു ആരോടെങ്കിലും വല്ലതും ഉണ്ടെങ്കിൽ അവനോടു ക്ഷമിപ്പിൻ.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  },
+  {
+   "ref": "MRK 14:49",
+   "before": "*ഞാൻ ദിവസേന ദൈവാലയത്തിൽ ഉപദേശിച്ചുകൊണ്ടു നിങ്ങളോടുകൂടെ ഇരുന്നു; നിങ്ങൾ എന്നെ പിടിച്ചില്ല; എങ്കിലും തിരുവെഴുത്തുകൾക്കു നിവൃത്തി വരേണ്ടതിന്നു ഇങ്ങനെ സംഭവിക്കുന്നു എന്നു പറഞ്ഞു.",
+   "source": "https://ebible.org/details.php?id=mal2015",
+   "after": "ഞാൻ ദിവസേന ദൈവാലയത്തിൽ ഉപദേശിച്ചുകൊണ്ടു നിങ്ങളോടുകൂടെ ഇരുന്നു; നിങ്ങൾ എന്നെ പിടിച്ചില്ല; എങ്കിലും തിരുവെഴുത്തുകൾക്കു നിവൃത്തി വരേണ്ടതിന്നു ഇങ്ങനെ സംഭവിക്കുന്നു എന്നു പറഞ്ഞു.",
+   "reason": "The \"*\" at the start of these verses is the closing character of a broken cross-reference code in the source file (the rest of the code is missing), not part of the text. The other eBible copy of the 1910 Sathyavedapusthakam has no \"*\" in these verses. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=mal (the other copy of the 1910 Sathyavedapusthakam: no \"*\" in these verses) and https://ebible.org/details.php?id=mal2015 (our source: the lone \"*\" before \\wj in 47-MRKmal2015.usfm)",
+   "date": "2026-12-14",
+   "proposal": "mal1910-MRK-asterisks"
+  }
+ ],
+ "kept": "2026-12-14T10:41:30",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://ebible.org/details.php?id=mal",
+   "sha256": "30e411d2f73cfe74ec277fa6809392aad84225102f5ccd1856da2a89de48aa42",
+   "bytes": 19261
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=mal2015",
+   "sha256": "e2e340b759c9ff6d6d10adef512a988993ec2de11b47a14f87c1fbc39dd796fe",
+   "bytes": 10797
+  }
+ ]
+}

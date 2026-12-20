@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'">
+  <title>Bible Speed Reader</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1 class="brand"><img class="mark" src="img/mark-dark.webp" alt="" width="32" height="32"><span class="brand-name">Bible Speed Reader</span></h1>
+    <label class="sr-only" for="language">Language</label>
+    <select id="language" title="Language" hidden></select>
+    <label class="sr-only" for="translation">Translation</label>
+    <span class="tr-wrap"><select id="translation" title="Translation"></select><span id="translationShort" class="tr-short" aria-hidden="true"></span></span>
+    <button id="verify" type="button" class="badge" title="About this translation" hidden></button>
+    <button id="selectBtn" type="button" class="badge select-btn" aria-pressed="false" title="Select verses: then drag a box over them" hidden><span aria-hidden="true">⬚</span><span class="ml"> Select</span></button>
+    <span class="spacer"></span>
+    <button id="searchBtn" type="button" class="icon" title="Search the entire Bible (/)" aria-label="Search the entire Bible">🔍</button>
+    <button id="bookmarkBtn" type="button" class="icon bm-toggle" aria-pressed="false" title="Bookmark this verse (B)" aria-label="Bookmark this verse"><img class="ic-bm" src="img/bookmark.svg" alt=""></button>
+    <button id="menuBtn" type="button" class="icon" title="Menu" aria-label="Menu" aria-haspopup="dialog">☰</button>
+    <button id="settingsBtn" type="button" class="icon" title="Settings" aria-label="Settings">⚙️</button>
+    <input id="fileInput" type="file" accept=".bsr,application/octet-stream" hidden>
+    <input id="addonInput" type="file" accept=".bsr,.bsv,application/octet-stream" multiple hidden>
+  </header>
+
+  <nav class="navbar" aria-label="Where and how to read">
+    <button id="refBtn" type="button" class="ref-btn" aria-haspopup="dialog" title="Choose a book and chapter, or go to a verse (G)">…</button>
+    <div class="modes" role="group" aria-label="Reading mode">
+      <button id="modeRsvp" type="button" aria-pressed="true" title="Speed Read: one word at a time (P)"><span class="mi">⚡</span> <span class="ml">Speed<span class="wide-only"> Read</span></span></button>
+      <button id="modePage" type="button" aria-pressed="false" title="Book Mode: the Bible as one continuous page (P)"><span class="mi">📖</span> <span class="ml">Book<span class="wide-only"> Mode</span></span></button>
+      <button id="modeListen" type="button" aria-pressed="false" aria-controls="listenBar" title="Listen: the Bible read aloud, in Book Mode (Space; press again to stop)"><span class="mi">🔊</span> <span class="ml">Listen</span></button>
+    </div>
+  </nav>
+
+  <nav id="bmBar" class="bmbar" aria-label="Bookmarks" hidden>
+    <div id="bmChips" class="bm-chips"></div>
+    <button id="bmManage" type="button" class="bm-manage" title="Manage bookmarks: rename, reorder, choose what's on this toolbar">☰ Edit</button>
+  </nav>
+
+  <button id="barGrip" type="button" class="bar-grip" aria-label="Bars" aria-expanded="true"><span aria-hidden="true"></span></button>
+  <main id="stage" class="stage" tabindex="-1" aria-live="off">
+    <div id="overlay" class="overlay" aria-live="polite"></div>
+    <div class="guide top" aria-hidden="true"></div>
+    <div id="word" class="word"><span class="before"></span><span class="pivot"></span><span class="after"></span></div>
+    <div class="guide bottom" aria-hidden="true"></div>
+    <div id="status" class="status"></div>
+    <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+  </main>
+
+  <!-- Book Mode: the Bible as one continuous page, chapter after chapter. (Internally the mode is called "page".) -->
+  <article id="page" class="page" aria-label="Bible text" hidden>
+    <button id="backToReadingUp" type="button" class="back-to-reading up" hidden>⤒ Back to reading</button>
+    <div id="pageText" class="page-text"></div>
+    <div id="marquee" class="marquee" aria-hidden="true" hidden></div>
+    <button id="backToReading" type="button" class="back-to-reading" hidden>⤓ Back to reading</button>
+    <p class="hint page-hint">Tap a verse to start there. To select verses for a note or to memorize: tap <strong>⬚ Select</strong>, then drag a box over them (with a mouse you can simply drag).</p>
+  </article>
+
+  <section id="context" class="context" aria-label="Current verse" hidden></section>
+
+  <div id="loopBar" class="loopbar" role="status" hidden>
+    <span id="loopText"></span>
+    <button id="loopStop" type="button">Stop</button>
+  </div>
+
+  <div id="selBar" class="selbar" role="group" aria-label="Selected verses" hidden>
+    <span id="selText"></span>
+    <button id="selNote" type="button" class="primary">📝 Add note</button>
+    <button id="selMemo" type="button">🔁 Memorize</button>
+    <button id="selClear" type="button" class="icon" title="Clear the selection (Esc)" aria-label="Clear the selection">✕</button>
+  </div>
+
+  <p id="attribution" class="attribution"></p>
+
+  <button id="dockGrip" type="button" class="bar-grip dock-grip" aria-label="Sound controls" aria-expanded="true"><span aria-hidden="true"></span></button>
+  <footer id="controls" class="controls">
+    <div id="transport" class="transport">
+      <button id="prevChapter" type="button" title="Previous chapter (Shift+←)" aria-label="Previous chapter"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM19 5v14L9 12z"/></svg></button>
+      <button id="prevVerse" type="button" title="Previous verse (←)" aria-label="Previous verse"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M11 5v14L3 12zM21 5v14l-8-7z"/></svg></button>
+      <button id="play" type="button" class="primary" title="Play / pause (Space)" aria-label="Play"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15L19.5 12z"/></svg></button>
+      <button id="nextVerse" type="button" title="Next verse (→)" aria-label="Next verse"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13 5v14l8-7zM3 5v14l8-7z"/></svg></button>
+      <button id="nextChapter" type="button" title="Next chapter (Shift+→)" aria-label="Next chapter"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M5 5v14l10-7zM16 5h2v14h-2z"/></svg></button>
+      <button id="listenTune" type="button" class="icon dock-tune" title="Hide voice, speed and pitch" aria-label="Voice, speed and pitch" aria-pressed="true" aria-controls="listenBar" hidden>🎚️</button>
+      <button id="listenClose" type="button" class="icon dock-close" title="Stop and close the sound controls" aria-label="Close sound controls" hidden>✕</button>
+    </div>
+    <div class="speed" id="speedRsvp">
+      <label for="wpm">Speed</label>
+      <input id="wpm" type="range" min="100" max="1000" step="25" value="300">
+      <output id="wpmOut" for="wpm">300 wpm</output>
+    </div>
+    <!-- Book Mode, after 🔊 Listen: the sound controls (with the ⏮ ⏪ ▶ ⏩ ⏭ row above). -->
+    <div id="listenBar" class="listenbar" role="group" aria-label="Sound controls" hidden>
+      <label class="dock-voice"><span class="sr-only">Voice</span><select id="listenVoice" title="Voice"></select></label>
+      <div class="speed">
+        <label for="rate">Speed</label>
+        <input id="rate" type="range" min="0.5" max="2" step="0.05" value="1">
+        <output id="rateOut" for="rate">1.00×</output>
+      </div>
+      <div class="speed">
+        <label for="listenPitch">Pitch</label>
+        <input id="listenPitch" type="range">
+        <output id="listenPitchOut" for="listenPitch">100%</output>
+      </div>
+      <span id="listenStatus" class="listen-status" role="status" aria-live="polite"></span>
+    </div>
+  </footer>
+
+  <aside id="searchPanel" class="panel" aria-label="Search" hidden>
+    <div class="panel-head">
+      <form id="searchForm" class="field search-field" autocomplete="off">
+        <label class="sr-only" for="search">Search</label>
+        <input id="search" type="search" placeholder="Search the text…" enterkeyhint="search">
+      </form>
+      <button id="closeSearch" type="button" class="icon" aria-label="Close search">✕</button>
+    </div>
+    <p id="searchSummary" class="search-summary"></p>
+    <ol id="results" class="results"></ol>
+  </aside>
+
+  <!-- ☰: things used now and then. -->
+  <dialog id="menuDialog" class="menu" aria-label="Menu">
+    <div class="menu-list">
+      <button id="notesBtn" type="button">📝 My notes</button>
+      <button id="menuBookmarks" type="button"><img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmarks…</button>
+      <button id="memorize" type="button" title="Memorize: repeat verses (M)">🔁 Memorize…</button>
+      <button id="menuInfo" type="button">ℹ️ About this translation</button>
+      <button id="menuBug" type="button">🐞 Report a bug…</button>
+      <button id="openFile" type="button" title="Open a .bsr package from this device">📂 Open a file…</button>
+    </div>
+  </dialog>
+
+  <!-- John 3 ▾: books, then chapters; or type a reference. -->
+  <dialog id="refDialog" class="sheet" aria-labelledby="refTitle">
+    <div class="dialog-body">
+      <div class="sheet-head">
+        <button id="refBack" type="button" class="icon" aria-label="Back to the books" hidden>←</button>
+        <h2 id="refTitle">Go to</h2>
+        <button id="refClose" type="button" class="icon" aria-label="Close">✕</button>
+      </div>
+      <form id="gotoForm" class="field goto-field" autocomplete="off">
+        <label class="sr-only" for="goto">Go to reference</label>
+        <input id="goto" placeholder="Type a verse, e.g. John 3:16" enterkeyhint="go">
+        <button type="submit" class="primary">Go</button>
+      </form>
+      <div id="refTabs" class="ref-tabs" role="tablist" hidden></div>
+      <div id="refBooks" class="ref-grid books"></div>
+      <div id="refChapters" class="ref-grid chapters" hidden></div>
+    </div>
+  </dialog>
+
+  <!-- Settings: sections in a sidebar (a list, then a page, on phones), with a search box. -->
+  <dialog id="settings" class="settings" aria-labelledby="setTitle">
+    <div class="set-head">
+      <button id="setBack" type="button" class="icon" aria-label="All settings" hidden>←</button>
+      <h2 id="setTitle">Settings</h2>
+      <label class="sr-only" for="setSearch">Find a setting</label>
+      <input id="setSearch" type="search" placeholder="Find a setting…" autocomplete="off">
+      <button id="setDone" type="button" class="primary">Done</button>
+    </div>
+    <div class="set-body">
+      <nav id="setNav" class="set-nav" aria-label="Settings sections">
+        <button type="button" data-sec="reading">📖 Reading</button>
+        <button type="button" data-sec="listening">🔊 Listening</button>
+        <button type="button" data-sec="appearance">🎨 Appearance</button>
+        <button type="button" data-sec="features">🧩 Features</button>
+        <button type="button" data-sec="library">📚 Library</button>
+        <button type="button" data-sec="personal"><img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmarks &amp; Notes</button>
+        <button type="button" data-sec="privacy">🔒 Privacy &amp; Security</button>
+        <button type="button" data-sec="about">ℹ️ About</button>
+      </nav>
+      <div class="set-panes">
+        <section class="set-pane" data-sec="reading" data-title="📖 Reading">
+          <h3>⚡ Speed Read</h3>
+          <label class="row">Speed <span><input id="setWpm" type="number" min="100" max="1000" step="25"> wpm</span></label>
+          <div class="row find-speed"><button id="setFindSpeed" type="button">⚡ Find my speed</button> <span class="hint">A short lesson at rising speeds. After each part, you judge how it felt and choose your speed. Your pace changes from day to day: come back any time.</span></div>
+          <label class="row">Word size <input id="setFont" type="range" min="28" max="120" step="2"></label>
+          <label class="row check"><input id="setPunct" type="checkbox"> Pause longer at punctuation</label>
+          <label class="row check"><input id="setChapterPause" type="checkbox"> Pause between chapters</label>
+          <label class="row check"><input id="setContext" type="checkbox"> Show the verse when paused</label>
+          <h3>📖 Book Mode</h3>
+          <label class="row">Text size <input id="setPageSize" type="range" min="14" max="34" step="1"></label>
+          <label class="row check"><input id="setFootnotes" type="checkbox"> Show footnotes <span class="hint">(†, the translators' notes)</span></label>
+          <label class="row check"><input id="setCrossRefs" type="checkbox"> Show cross-references <span class="hint">(⇄, links to other verses)</span></label>
+          <label class="row check"><input id="setHeadings" type="checkbox"> Show section headings <span class="hint">(the publisher's headings, in Book Mode)</span></label>
+          <button type="button" class="link reset" data-reset="reading">Reset reading to defaults</button>
+        </section>
+
+        <section class="set-pane" id="listenSettings" data-sec="listening" data-title="🔊 Listening">
+          <h3>Voice</h3>
+          <div class="row"><label for="setVoice">Voice</label> <span class="voice-pick"><select id="setVoice"></select><button id="voicePreview" type="button">▶ Preview</button></span></div>
+          <p id="voiceNote" class="hint"></p>
+          <label class="row">Style
+            <select id="setPreset">
+              <option value="natural">Natural</option><option value="calm">Calm</option>
+              <option value="custom" disabled>Custom</option>
+            </select>
+          </label>
+          <label class="row">Speed <span class="slider"><input id="setRate" type="range"><output id="setRateOut"></output></span></label>
+          <label class="row">Pitch <span class="slider"><input id="setPitch" type="range"><output id="setPitchOut"></output></span></label>
+          <h3>Pace</h3>
+          <label class="row">Pause between verses <span class="slider"><input id="setPause" type="range"><output id="setPauseOut"></output></span></label>
+          <label class="row" id="setLangRateRow" hidden><span id="setLangRateLabel">Speed for this language</span> <span class="slider"><input id="setLangRate" type="range"><output id="setLangRateOut"></output></span></label>
+          <h3>Highlighting</h3>
+          <label class="row check"><input id="setWordHighlight" type="checkbox"> <span id="setWordHighlightLabel">Highlight each word as it's read</span></label>
+          <label class="row check"><input id="setListenCenter" type="checkbox"> <span>Keep the line being read in the middle of the screen <span class="hint">(the page scrolls smoothly, with what's coming next below it)</span></span></label>
+          <fieldset id="setListenScroll" class="choices">
+            <legend>When I scroll away while listening (ahead or back)</legend>
+            <label class="row check"><input type="radio" name="listenScroll" value="return"> <span>Go back to the line being read after a few seconds</span></label>
+            <label class="row check"><input type="radio" name="listenScroll" value="stay"> <span>Stay where I scroll, as far as I like <span class="hint">(tap Back to reading, ▶ or a verse to follow again)</span></span></label>
+          </fieldset>
+          <h3>Voices &amp; credits</h3>
+          <div id="setVoiceSetup" class="voice-setup"></div>
+          <p class="hint">Audio uses only the voices built into this app, never an online service, so nobody else learns what you're listening to.</p>
+          <button type="button" class="link reset" data-reset="listening">Reset listening to defaults</button>
+        </section>
+
+        <section class="set-pane" data-sec="appearance" data-title="🎨 Appearance">
+          <label class="row">Theme
+            <select id="setTheme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option><option value="light-alt">Light Alt (paper)</option><option value="gold-dark">Gold Dark</option></select>
+          </label>
+          <fieldset id="setCandle" class="choices">
+            <legend>🕯 Candlelight <span class="hint">(dim red light for reading at night; easier on your eyes and sleep, and less glow for others to see)</span></legend>
+            <label class="row check"><input type="radio" name="candle" value="off"> Off</label>
+            <label class="row check"><input type="radio" name="candle" value="on"> On</label>
+            <label class="row check"><input type="radio" name="candle" value="schedule"> On a schedule</label>
+            <div class="row candle-times">From <input type="time" id="setCandleFrom" value="21:00"> to <input type="time" id="setCandleTo" value="06:00"></div>
+          </fieldset>
+          <label class="row">Go to: the list of books
+            <select id="setBookPicker"><option value="headings">Old and New Testament headings</option><option value="tabs">Old and New Testament tabs</option></select>
+          </label>
+          <label class="row">App icon
+            <select id="setAppIcon">
+              <option value="default">Cross in the storm (default)</option>
+              <option value="bible-dark">Bible and cross, dark</option>
+              <option value="bible-light">Bible and cross, light</option>
+              <option value="dove">Dove</option>
+            </select>
+          </label>
+          <fieldset id="setBarsStyle" class="choices">
+            <legend>📖 Book Mode: the bars while you read</legend>
+            <label class="row check"><input type="radio" name="barsStyle" value="handles"> Grip handles <span class="hint">(the default: swipe a handle up or down, or tap it)</span></label>
+            <label class="row check"><input type="radio" name="barsStyle" value="scroll"> Hide when I scroll down <span class="hint">(scroll up or tap to bring them back)</span></label>
+            <label class="row check"><input type="radio" name="barsStyle" value="doubletap"> Hide when I scroll <span class="hint">(double-tap to bring them back)</span></label>
+            <label class="row check"><input type="radio" name="barsStyle" value="off"> Always show them</label>
+          </fieldset>
+          <label class="row check"><input id="setAutoHide" type="checkbox"> ⚡ Speed Read: hide the controls while the words play</label>
+          <label class="row check" id="setBmBarRow"><input id="setBmBar" type="checkbox"> Show the bookmarks bar</label>
+          <button type="button" class="link reset" data-reset="appearance">Reset appearance to defaults</button>
+        </section>
+
+        <section class="set-pane" data-sec="features" data-title="🧩 Features">
+          <p class="hint">Switch off anything you don't use for a simpler screen. Your bookmarks and notes are kept.</p>
+          <div class="features">
+            <label class="row check"><input type="checkbox" data-feature="listen"> 🔊 Listen (read aloud)</label>
+            <label class="row check"><input type="checkbox" data-feature="bookmarks"> <img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmarks</label>
+            <label class="row check"><input type="checkbox" data-feature="notes"> 📝 Personal notes</label>
+            <label class="row check"><input type="checkbox" data-feature="select"> ⬚ Select verses (drag a box)</label>
+            <label class="row check"><input type="checkbox" data-feature="memorize"> 🔁 Memorize</label>
+          </div>
+          <div class="row feature-presets">
+            <button id="featuresOff" type="button">Simplest: all off</button>
+            <button id="featuresOn" type="button">Everything on</button>
+          </div>
+        </section>
+
+        <section class="set-pane" data-sec="library" data-title="📚 Library">
+          <div class="row"><span>This translation</span><button id="setInfo" type="button">ℹ️ About it</button></div>
+          <div class="row"><span>A .bsr file from this device</span><button id="setOpenFile" type="button">📂 Open a file…</button></div>
+          <div class="row" id="siteBiblesRow" hidden><span>Translations in the menu</span><button id="setSiteBibles" type="button">➕ Add translations…</button></div>
+          <p class="hint">✓ means the text is signed by a publisher this app knows and hasn't been altered. ⚠ means it's signed by a key this app doesn't know: only trust it if you know who sent it.</p>
+          <div id="addonBox">
+            <h3>Add Bibles and voices</h3>
+            <p class="hint">Got a Bible (.bsr) or a voice (.bsv) from someone? Add it here and it stays on this device. Voices must be this app's own voices, unchanged, and Bibles must be signed by a publisher this app trusts. Anything altered is refused.</p>
+            <div class="row"><span>A .bsr or .bsv file</span><button id="addAddon" type="button">➕ Add from a file…</button></div>
+            <p id="addonStatus" class="hint" hidden></p>
+            <div id="addonList" class="addon-list"></div>
+          </div>
+          <div id="storageBox">
+            <h3>Languages &amp; storage</h3>
+            <div class="row" id="langRow"><span>Languages in the translation menu</span><button id="setLangs" type="button">🌐 Choose languages…</button></div>
+            <p id="langSummary" class="hint"></p>
+            <p class="hint">Hiding a language deletes nothing: choose it again to bring its Bibles back.</p>
+            <div class="row" id="slimRow" hidden><span>Make this app smaller</span><button id="setSlim" type="button">🪶 Slim down…</button></div>
+            <div class="row" id="shareRow" hidden><span>Give the app to someone nearby</span><button id="shareApp" type="button">📤 Share this app…</button></div>
+          </div>
+        </section>
+
+        <section class="set-pane" id="setPersonal" data-sec="personal" data-title="🔖 Bookmarks &amp; Notes">
+          <div class="row" id="setBookmarksRow"><span>Bookmarks</span><button id="setBookmarks" type="button"><img class="ic-bm" src="img/bookmark.svg" alt=""> Manage bookmarks…</button></div>
+          <div class="row" id="setNotesRow"><span>Notes</span><button id="setNotes" type="button">📝 My notes…</button></div>
+          <p class="hint">Both are kept on this device only. To lock them with a passphrase, see Privacy &amp; Security.</p>
+        </section>
+
+        <section class="set-pane" data-sec="privacy" data-title="🔒 Privacy &amp; Security">
+          <div id="privacyBox" class="privacy"></div>
+        </section>
+
+        <section class="set-pane" data-sec="about" data-title="ℹ️ About">
+          <p><strong>Bible Speed Reader</strong> <span id="aboutVersion"></span></p>
+          <p class="hint ok">This app is free to everyone, always: no price, no ads, nothing to buy. If you paid for it, you were misled. Ask for your money back, and get the genuine app free from our onion site.</p>
+          <p class="hint">Genuine Bibles in this app show ✓ Verified with the publisher fingerprint ce59-9c5a-52fd-422c. The name Bible Speed Reader and its logo belong to the free original: changed or sold copies may not use them.</p>
+          <div class="row"><span class="hint">New here, or want a refresher?</span><button id="tourAgain" type="button">▶ Show the walkthrough</button></div>
+          <div class="row"><span class="hint">Something not working?</span><button id="setBug" type="button">🐞 Report a bug…</button></div>
+          <details class="build-notes">
+            <summary>What's new (build notes)</summary>
+            <div id="buildNotes"></div>
+          </details>
+          <details class="build-notes">
+            <summary>Keyboard shortcuts</summary>
+            <p class="hint">Space play/pause (in Book Mode: the sound controls, then play/pause) · ← → verse · Shift+← → chapter · ↑ ↓ speed · P Speed Read / Book Mode · B bookmark · M memorize · G go to · / search</p>
+          </details>
+        </section>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- First-run walkthrough (tour.js): one step per feature, each with its on/off switch. -->
+  <dialog id="tour" class="tour" aria-labelledby="tourTitle">
+    <form method="dialog" class="dialog-body">
+      <div id="tourArt" class="tour-art" aria-hidden="true"></div>
+      <h2 id="tourTitle"></h2>
+      <p id="tourText"></p>
+      <div id="tourControls" class="tour-controls"></div>
+      <p id="tourLater" class="hint tour-later"></p>
+      <div class="tour-dots" id="tourDots" aria-hidden="true"></div>
+      <div class="actions">
+        <button id="tourSkip" type="button">Skip</button>
+        <span class="spacer"></span>
+        <button id="tourBack" type="button">← Back</button>
+        <button id="tourNext" type="button" class="primary">Next →</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="speedCheck" class="speed-check" aria-labelledby="scTitle"></dialog>
+
+  <dialog id="fnDialog" class="fn-float" aria-labelledby="fnTitle">
+    <div id="fnHead" class="fn-head" title="Drag to move">
+      <h2 id="fnTitle"></h2>
+      <button id="fnClose" type="button" class="fn-x" title="Close" aria-label="Close">✕</button>
+    </div>
+    <div class="fn-body">
+      <ol id="fnList" class="fn-list"></ol>
+      <p id="fnSource" class="hint"></p>
+      <button id="fnBack" type="button" class="primary fn-back" hidden></button>
+    </div>
+  </dialog>
+
+  <dialog id="noteDialog">
+    <form method="dialog" class="dialog-body" id="noteForm">
+      <h2 id="noteTitle"></h2>
+      <blockquote id="notePassage" class="memo-preview"></blockquote>
+      <label class="sr-only" for="noteText">Your note</label>
+      <textarea id="noteText" rows="7" maxlength="10000" placeholder="Write your note…" enterkeyhint="enter"></textarea>
+      <p class="hint">Kept on this device only (not encrypted). Ctrl+Enter saves.</p>
+      <div class="actions">
+        <button id="noteDelete" type="button" class="danger">Delete</button>
+        <span class="spacer"></span>
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="save" class="primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="notesDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>My notes</h2>
+      <p class="hint">Kept on this device only (not encrypted). To add one, select verses in 📖 Book Mode (tap ⬚ Select, then drag a box) and choose 📝 Add note.</p>
+      <ol id="notesList" class="notes-list"></ol>
+      <p id="notesEmpty" class="hint">No notes yet.</p>
+      <div class="actions"><button value="close" class="primary">Done</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="bmDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>Bookmarks</h2>
+      <p class="hint">Kept on this device only. Tap a reference to go there; ticked ones show on the toolbar, in this order.</p>
+      <ol id="bmList" class="bm-list"></ol>
+      <p id="bmEmpty" class="hint">No bookmarks yet. Press <img class="ic-bm" src="img/bookmark.svg" alt=""> (or B) to bookmark the verse you're reading.</p>
+      <label class="row check"><input id="bmShowBar" type="checkbox"> Show the bookmarks toolbar</label>
+      <div class="actions">
+        <button id="bmAddHere" type="button"><img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmark current verse</button>
+        <button value="close" class="primary">Done</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="memoDialog">
+    <form method="dialog" class="dialog-body" id="memoForm">
+      <h2>Memorize</h2>
+      <p id="memoChapter" class="hint"></p>
+      <label class="row">From verse <select id="memoFrom"></select></label>
+      <label class="row">To verse <select id="memoTo"></select></label>
+      <label class="row">Repeat <span><input id="memoTimes" type="number" min="1" max="999" required> times</span></label>
+      <fieldset class="row radios">
+        <legend class="sr-only">Repeat as</legend>
+        <label><input type="radio" name="memoAs" value="rsvp" checked> ⚡ Speed reading</label>
+        <label><input type="radio" name="memoAs" value="listen"> 🔊 Listening</label>
+      </fieldset>
+      <p id="memoVoice" class="hint" hidden></p>
+      <blockquote id="memoPreview" class="memo-preview"></blockquote>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="ok" class="primary">Start</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Android: share the app and added files (addons.js). -->
+  <dialog id="shareDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>📤 Share this app</h2>
+      <p>Choose what to send. Android then lets you pick how: Quick Share, Bluetooth, a file-sharing app, or a memory card.</p>
+      <div id="shareChoices" class="choices"></div>
+      <p class="hint">On the other phone, Android asks to allow installing from the app that received it. To check the copy is genuine, compare this certificate fingerprint with the one in their app (Settings → Library) or on our website:</p>
+      <p class="hint cert"><code id="shareCert"></code></p>
+      <p class="hint warn">Where reading the Bible is dangerous, don't send it through WhatsApp, Facebook or similar apps: they link the file to your phone number and account. Send it directly, phone to phone.</p>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="ok" class="primary" id="shareGo">Share</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Which languages' Bibles show in the menu (storage.js): asked once at the start when there are many. -->
+  <dialog id="langDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>🌐 Choose your languages</h2>
+      <p id="langFirst">This app has Bibles in many languages. Choose the ones you read: the others are kept out of the way. You can change this any time in ⚙ Settings → Library.</p>
+      <div class="row feature-presets"><button id="langAll" type="button">All</button><button id="langNone" type="button">None</button></div>
+      <div id="langChoices" class="choices"></div>
+      <div id="packBox" hidden>
+        <h3>Add more languages</h3>
+        <p class="hint">These language packs came with the app. Tick the ones you want: each adds its Bibles and voices to this computer. Add more later here, or remove them in ⚙ Settings → 📚 Library.</p>
+        <div id="packChoices" class="choices"></div>
+        <p id="packStatus" class="hint" hidden></p>
+      </div>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Show all</button>
+        <button value="ok" class="primary" id="langSave">Done</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- The websites' reader: which Bibles are in the translation menu (main.js, openSiteBibles). -->
+  <dialog id="siteBiblesDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>➕ Add translations</h2>
+      <!-- Wording approved by the publisher 2026-12-17 (Docs/wording-for-approval.md); the last sentence is set in main.js. -->
+      <p class="hint">Tick the Bibles you want in the translation menu. A Bible is downloaded from this site only when you open it, and it is checked before it is shown. Nothing is installed on your device. <span id="siteBiblesKept"></span></p>
+      <div id="siteBibleChoices"></div>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="ok" class="primary" id="siteBiblesSave">Done</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Android, Full International: save the chosen Bibles and voices for the Lite app (storage.js). -->
+  <dialog id="slimDialog">
+    <form method="dialog" class="dialog-body">
+      <h2>🪶 Slim down</h2>
+      <p>This app comes with every Bible and every voice. Android can't make an app smaller once it's installed, so to free the space, keep what you need and move to the small Lite app:</p>
+      <ol class="hint">
+        <li>Choose your languages first (🌐 Choose languages…). Only those are kept.</li>
+        <li>Press <strong>Save the files</strong>, then "Save to Files" (or a memory card) in the share menu.</li>
+        <li>Install <strong>Speed Reader Lite</strong> from the same place you got this app. It installs next to this one.</li>
+        <li>In Lite: ⚙ Settings → Library → ➕ Add from a file, and choose all the saved files at once.</li>
+        <li>When Lite reads them, uninstall this app (press and hold its icon → Uninstall). Your notes and bookmarks are not moved: write down anything you want to keep first.</li>
+      </ol>
+      <p id="slimWhat" class="hint"></p>
+      <p id="slimStatus" class="hint" hidden></p>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Close</button>
+        <button value="ok" class="primary" id="slimGo">Save the files</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="passDialog">
+    <form method="dialog" class="dialog-body" id="passForm">
+      <h2 id="passTitle">Encrypted package</h2>
+      <p id="passMsg">Enter the passphrase you were given for this file.</p>
+      <input id="passInput" type="password" autocomplete="off" required>
+      <div class="actions">
+        <button value="cancel" formnovalidate>Cancel</button>
+        <button value="ok" class="primary" id="passOk">Unlock</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- The onion and I2P sites: the risks of listening, then "Are you sure?" (main.js askVoiceRisks). -->
+  <dialog id="voiceAskDialog" aria-labelledby="voiceAskTitle">
+    <form method="dialog" class="dialog-body voice-ask">
+      <h2 id="voiceAskTitle"></h2>
+      <div id="voiceAskBody"></div>
+      <label class="voice-ask-agree" id="voiceAskAgreeRow"><input type="checkbox" id="voiceAskAgree"> I understand these risks</label>
+      <div class="actions">
+        <button value="cancel" id="voiceAskCancel">Cancel</button>
+        <button value="ok" class="primary" id="voiceAskOk" disabled>Continue</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- A Bible's context statement (its signed meta.context): shown before the reader begins it. -->
+  <dialog id="contextDialog" aria-labelledby="contextTitle">
+    <form method="dialog" class="dialog-body">
+      <h2 id="contextTitle"></h2>
+      <p class="hint">Please read this before you begin.</p>
+      <p id="contextText" class="context-text"></p>
+      <div class="actions"><button value="ok" class="primary" id="contextOk">I understand</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="infoDialog">
+    <form method="dialog" class="dialog-body">
+      <h2 id="infoTitle"></h2>
+      <dl id="infoList" class="info"></dl>
+      <div class="actions"><button value="close" class="primary">Close</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="getDialog">
+    <form method="dialog" class="dialog-body">
+      <h2 id="getTitle"></h2>
+      <p id="getWhy"></p>
+      <ul id="getLinks" class="links"></ul>
+      <p class="hint">Links open in your normal web browser, <strong>not through Tor</strong>.</p>
+      <h3>Can't afford a copy, or is buying one unsafe where you live?</h3>
+      <p>Contact us. We'll help you find a way to read it.</p>
+      <ul id="getContact" class="links"></ul>
+      <p class="hint">Safety: contact us from a device and network you trust. Prefer Signal (with a username, not your
+        phone number) or Tor Browser. Don't use a shared, work or school device. Delete the conversation afterwards if
+        your device could be inspected.</p>
+      <div class="actions"><button value="close" class="primary">Close</button></div>
+    </form>
+  </dialog>
+
+  <!-- 🐞 Anonymous bug report (bugreport.js): the user copies it and pastes it on the onion site. -->
+  <dialog id="bugDialog" aria-labelledby="bugTitle">
+    <form method="dialog" class="dialog-body">
+      <h2 id="bugTitle">🐞 Report a bug</h2>
+      <p>This app never sends anything by itself. Describe the problem below, copy the report, then paste it into the request form on our onion site.</p>
+      <label for="bugText" class="hint">The report. Read it, and change or delete anything before you copy it.</label>
+      <textarea id="bugText" rows="11" spellcheck="false" autocomplete="off"></textarea>
+      <p class="hint" id="bugCount"></p>
+      <ol class="hint bug-steps">
+        <li>Tap <strong>📋 Copy report</strong>.</li>
+        <li id="bugWhere">Open our onion site in Tor Browser and go to <strong>Requests</strong>.</li>
+        <li>Choose <strong>A bug or problem in the app</strong>, paste the report into Message, and send.</li>
+      </ol>
+      <p class="hint">Don't add your name, contacts or location. The report holds only what you see above: the app version, the kind of system, the mode, the translation and recent error messages.</p>
+      <div class="actions">
+        <button id="bugCopy" type="button" class="primary">📋 Copy report</button>
+        <span class="spacer"></span>
+        <button value="close">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

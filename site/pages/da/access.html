@@ -1,0 +1,70 @@
+<!-- title: Adgang | nav: access | description: Vores tre websteder: det almindelige websted, onion-webstedet til Tor og I2P-webstedet, og hvordan du sikkert når hvert af dem. -->
+<h1>Sådan får du adgang til dette websted</h1>
+<p class="lead">Bible Speed Reader har tre websteder med samme app, samme bibler og samme signerede kontrolsummer. Vælg det, der er sikrest, hvor du bor.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Du er på det almindelige websted.</strong> Hvis det er farligt at læse Bibelen, hvor du bor, så brug i stedet onion-webstedet eller I2P-webstedet.</p><!--/web-->
+<!--onion-->  <p><strong>Du er på onion-webstedet,</strong> via Tor. Det er det, vi anbefaler, hvis det er farligt at læse Bibelen, hvor du bor.</p><!--/onion-->
+<!--i2p-->  <p><strong>Du er på I2P-webstedet,</strong> via I2P-netværket. Det er lige så privat som onion-webstedet, til når Tor er blokeret, eller hvis du allerede bruger I2P.</p><!--/i2p-->
+</div>
+
+<h2>Hvilket skal jeg bruge?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Almindeligt websted</h3>
+    <p><strong>Til:</strong> alle, hvor Bibelen ikke er begrænset.</p>
+    <p><strong>Kræver:</strong> en hvilken som helst browser.</p>
+    <p><strong>Online-læseren:</strong> læser højt med appens stemmer.</p>
+    <p><strong>Privatliv:</strong> din internetudbyder kan se, at du besøger det, men ikke hvad du læser.</p>
+  </div>
+  <div class="card">
+    <h3>Onion-websted (Tor)</h3>
+    <p><strong>Til:</strong> alle i fare. <strong>Anbefales.</strong></p>
+    <p><strong>Kræver:</strong> Tor Browser, eller Onion Browser på iPhone.</p>
+    <p><strong>Online-læseren:</strong> intet gemmes. Oplæsning, hvis du vil, med stemmen downloadet ved hvert besøg.</p>
+    <p><strong>Privatliv:</strong> ingen, der overvåger, kan se, hvem der besøger det, og det kan vi heller ikke.</p>
+  </div>
+  <div class="card">
+    <h3>I2P-websted</h3>
+    <p><strong>Til:</strong> alle i fare, hvor Tor er blokeret, eller som allerede bruger I2P.</p>
+    <p><strong>Kræver:</strong> I2P-programmet og en browser, der er sat op til det.</p>
+    <p><strong>Online-læseren:</strong> intet gemmes. Oplæsning, hvis du vil, med stemmen downloadet ved hvert besøg.</p>
+    <p><strong>Privatliv:</strong> ingen, der overvåger, kan se, hvem der besøger det, og det kan vi heller ikke.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Vores adresser</h2>
+<ul>
+  <li><strong>Almindeligt websted:</strong> {{addr:web}}</li>
+  <li><strong>Onion-websted:</strong> {{addr:onion}}</li>
+  <li><strong>I2P-websted:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Falske kopier af et websted kan ligne vores fuldstændig.</strong> Tjek hele adressen, bogstav for bogstav, mod en, du har fået fra en, du stoler på, og gem den som bogmærke. Uanset hvilket websted du bruger, så tjek hver downloads kontrolsum: downloadlisten er signeret med vores udgivernøgle, fingeraftryk <code>{{publisher_fp}}</code>, og den er den samme på alle tre websteder (se <a href="download.html#verify">Tjek din download</a>). Hvis en kontrolsum ikke stemmer, så slet først filen og download den igen: en afbrudt download er den mest almindelige årsag. Hvis den stadig ikke stemmer, så installer den ikke (se <a href="download.html#mismatch">Hvis kontrolsummen ikke stemmer</a>).</p>
+</div>
+
+<h2 id="web">Det almindelige websted</h2>
+<p>Åbn adressen i en hvilken som helst browser. Der skal ikke andet til.</p>
+<p>Online-læseren downloader sine stemmer, første gang du lytter (engelsk ca. 100 MB, hebraisk eller græsk ca. 65 MB), så start på Wi-Fi. Den gemmer dine indstillinger, noter og bogmærker kun i denne browser.</p>
+
+<h2 id="onion">Onion-webstedet, med Tor</h2>
+<ol>
+  <li><strong>Hent Tor Browser</strong> fra <code>torproject.org</code> (Windows, Mac, Linux og Android). På iPhone og iPad skal du bruge <em>Onion Browser</em>, den browser Tor Project anbefaler til iOS.</li>
+  <li><strong>Hvis Tor Projects websted er blokeret,</strong> så bed tjenesten GetTor om en kopi (se <code>gettor.torproject.org</code>), eller få den fra en, du stoler på.</li>
+  <li><strong>Åbn Tor Browser, og opret forbindelse.</strong> Hvis selve Tor er blokeret, hvor du bor, så brug en bro: i Tor Browsers forbindelsesindstillinger skal du vælge en indbygget bro som <em>Snowflake</em> eller <em>obfs4</em>.</li>
+  <li><strong>Skriv onion-adressen</strong> nøjagtigt, og gem den som bogmærke.</li>
+  <li><strong>For størst sikkerhed</strong> skal du sætte Tor Browsers sikkerhedsniveau til <em>Safest</em>. Vores sider virker på det niveau. Online-læseren kræver JavaScript, så den kører ikke på <em>Safest</em>: brug appen i stedet.</li>
+</ol>
+
+<h2 id="i2p">I2P-webstedet</h2>
+<ol>
+  <li><strong>Installer I2P</strong> fra <code>geti2p.net</code>, eller det mindre <em>i2pd</em> fra <code>i2pd.website</code>, på Windows, Mac eller Linux. På Android skal du bruge I2P-appen fra samme websted eller F-Droid. Der findes ingen I2P-app til iPhone; brug onion-webstedet med Onion Browser i stedet.</li>
+  <li><strong>Start det, og vent.</strong> Første gang tager det flere minutter at komme ind på netværket. Lad det køre.</li>
+  <li><strong>Brug en browser, der kun er sat op til I2P,</strong> ikke din daglige browser. I2P-installationen til Windows kan sætte en op for dig. Ellers skal du lave en separat browserprofil, der bruger HTTP-proxyen <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Skriv I2P-adressen</strong> nøjagtigt, og gem den som bogmærke.</li>
+  <li><strong>Slå JavaScript fra</strong> for størst sikkerhed. Vores sider virker uden. Online-læseren kræver JavaScript; hvis du holder det slået fra, så brug appen i stedet.</li>
+</ol>
+<p class="muted small">I2P er langsommere end Tor, så store downloads tager lang tid. Hvis en stopper, så start den igen.</p>
+
+<h2 id="app">Den sikreste måde: appen</h2>
+<p>Når appen først er installeret, kræver den intet internet overhovedet, intet websted og intet netværk. Den kan gives videre fra person til person via hukommelseskort eller filoverførsel, og hver kopi kan tjekkes mod de signerede kontrolsummer. Se <a href="download.html">Download</a> og <a href="security.html#stay-safe">At være sikker</a>.</p>

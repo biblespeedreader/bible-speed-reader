@@ -1,0 +1,44 @@
+<!-- title: Downloaden | nav: download | description: Download Bible Speed Reader voor Android, Windows, Mac, Linux en Tails, of als Live-USB. iPhone en iPad binnenkort. -->
+<h1>Download Bible Speed Reader</h1>
+<p class="lead">Versie {{version}}. Gratis voor iedereen. Elk bestand bevat zijn Bijbels en stemmen, dus na de installatie heb je geen internet meer nodig. Volledig Internationaal en de Live-USB hebben alle {{bible_count}} Bijbels, in {{language_count}} talen, met al onze stemmen. De Engelse app en de computerapps hebben de Engelse, Hebreeuwse en Griekse Bijbels met hun stemmen; op een computer voeg je andere talen toe met een taalpakket. Speed Reader Lite heeft de Hebreeuwse, Griekse en Engelse Bijbels plus de Bijbels van zijn regio, zonder stemmen. Op Android zijn de Engelse app, Volledig Internationaal en Lite aparte apps: je kunt ze naast elkaar installeren, en geen ervan vervangt een andere.</p>
+
+<div class="note warn">
+  <p><strong>Download deze app alleen van een van onze drie sites:</strong> de gewone website, de onion-site of de I2P-site (zie <a href="access.html">Hoe je ons bereikt</a>). Een kopie van ergens anders kan veranderd zijn om je te bespioneren. Vergelijk vóór de installatie de SHA-256-controlesom van het bestand met de controlesom die hier staat (zie <a href="#verify">Controleer je download</a>).</p>
+</div>
+
+<p class="muted small">De meeste downloads zijn groot omdat de stemmen erin zitten. Speed Reader Lite is klein (ongeveer 40 MB): voeg alleen de stemmen toe die je nodig hebt. Op een computer voeg je andere talen toe met een taalpakket. <!--onion-->Via Tor kan downloaden even duren; als het stopt, begin dan opnieuw.<!--/onion--><!--i2p-->Via I2P kan downloaden lang duren, vaak langer dan via Tor; als het stopt, begin dan opnieuw.<!--/i2p--> Je kunt ook een kopie krijgen van iemand die je vertrouwt en hier de controlesom controleren.</p>
+
+{{downloads}}
+
+<h2 id="verify">Controleer je download</h2>
+<p>Een controlesom is als een vingerafdruk van een bestand. Als er ook maar één byte veranderd is, is de controlesom totaal anders. Vergelijk de uitkomst met de controlesom die hierboven bij dat bestand staat. Als ze niet overeenkomen, installeer het dan niet.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, de Live-USB en stembestanden controleer je op dezelfde manier, op Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Alle controlesommen in één bestand: <a href="files/SHA256SUMS">SHA256SUMS</a>. Op Linux of Mac kun je al je downloads tegelijk controleren: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Als de controlesom niet overeenkomt</h3>
+<p>Een andere controlesom betekent niet altijd dat iemand het bestand veranderd heeft. Meestal stopte de download te vroeg of werd hij onderbroken, of het bestand nu van onze website komt, van de onion- of I2P-site, uit een torrent, of uit een kopie die iemand je gaf. Verwijder het bestand, download het opnieuw en controleer nog eens.</p>
+<p>Komt hij nog steeds niet overeen, installeer het dan niet. Haal het van een andere site van ons of van iemand die je vertrouwt, en controleer die kopie. Blijft het probleem, neem dan contact met ons op: biblespeedreader@proton.me.</p>
+
+<h3>Controleer of de controlesommen van ons zijn</h3>
+<p>Iemand die deze site kopieert naar een vals adres, zou de bestanden en de controlesommen samen kunnen veranderen. Om dat te voorkomen ondertekenen we de lijst met controlesommen met onze uitgeverssleutel, die alleen wij hebben. Download <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> en onze publieke sleutel <a href="files/publisher.pem">publisher.pem</a>, en voer dan uit (OpenSSL 3 of nieuwer; Linux en Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Er moet <em>Signature Verified Successfully</em> verschijnen. De vingerafdruk van de sleutel is <span class="hash">{{publisher_fp}}</span>, dezelfde die de app toont voor elke echte Bijbel. Bewaar een kopie van <code>publisher.pem</code>: als je bij een later bezoek een andere sleutel krijgt aangeboden, vertrouw hem dan niet.</p>
+
+<h3>Android: ondertekeningscertificaat</h3>
+<p>De Android-app is ondertekend met onze releasesleutel. Android laat de app niet bijwerken met een kopie die door iemand anders is ondertekend. Heb je een computer met de Android SDK, dan kun je het certificaat zelf controleren:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Alle drie de Android-edities zijn met dezelfde sleutel ondertekend.</p>
+<p>De SHA-256-digest van het certificaat moet zijn:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Bijbelteksten in de app</h2>
+<p>Elke Bijbel in de app is ondertekend. De app controleert de handtekening elke keer dat hij een Bijbel opent, en weigert er een die veranderd is. Tik op de ✓ naast de naam van de vertaling: een echte Bijbel toont <em>Verified</em> en de vingerafdruk van onze uitgever (<a href="authentic.html">hoe dat werkt</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Als een Bijbel ooit een andere vingerafdruk toont of <em>Unverified publisher</em>, komt hij niet van ons. Bijbels en stemmen die je toevoegt in ⚙ Settings → 📚 Library worden op dezelfde manier gecontroleerd: de app weigert er een die veranderd is.</p>
+<p>De broncode van de app staat op de pagina <a href="source.html">Broncode</a>.</p>

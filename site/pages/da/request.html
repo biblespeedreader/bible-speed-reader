@@ -1,0 +1,36 @@
+<!-- title: Ønsk en oversættelse | nav: request | description: Ønsk en bibeloversættelse eller et sprog, eller send feedback om appen. -->
+<h1>Ønsk en oversættelse eller send feedback</h1>
+<p class="lead">Fortæl os, hvilket sprog eller hvilken bibel du har brug for, rapportér en fejl, eller fortæl os, hvad der ville gøre appen bedre. Ønsker hjælper os med at beslutte, hvilke bibler vi tilføjer næste gang. Du kan også fortælle os om en kopi af appen, der sælges eller udgives for at være vores: skriv i beskeden, hvor du så den.</p>
+
+<div class="note warn">
+  <p><strong>Skriv intet, der identificerer dig eller andre:</strong> ingen navne, e-mailadresser, telefonnumre, menigheder eller steder. Vi kan ikke svare på beskeder her, og vi gemmer kun det, du skriver, og datoen.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Hvad drejer det sig om?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> En bibeloversættelse eller et sprog</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> En fejl eller et problem i appen</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Feedback om appen eller dette websted</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> En kopi, der sælges, eller en ændret kopi med vores navn</label>
+  </fieldset>
+
+  <label for="language">Sprog <span class="muted">(til et ønske om en oversættelse)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="f.eks. persisk, tigrinya, arabisk">
+
+  <label for="translation">Oversættelse, hvis du kender den <span class="muted">(valgfrit)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="f.eks. Old Persian Bible 1895">
+
+  <label for="message">Besked <span class="muted">(valgfri ved ønske om en oversættelse)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Op til 1.000 tegn. Du kan skrive på et hvilket som helst sprog. Ved en fejl skal du skrive, hvad du gjorde, hvad der skete, og appens version (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Lad dette felt være tomt</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Send</button>
+</form>
+
+<p class="muted small">Vi tilføjer kun en oversættelse, når den er uden ophavsret eller frit licenseret, tro og fra en pålidelig kilde (se <a href="bibles.html">De bibler, vi bruger</a>). Et ønske om en ophavsretligt beskyttet bibel hjælper os med at vide, hvor vi skal bede forlag om tilladelse.</p>

@@ -1,0 +1,44 @@
+<!-- title: Télécharger | nav: download | description: Téléchargez Bible Speed Reader pour Android, Windows, Mac et Linux. iPhone et iPad bientôt. -->
+<h1>Télécharger Bible Speed Reader</h1>
+<p class="lead">Version {{version}}. Gratuit pour tous. Chaque téléchargement contient ses Bibles et ses voix : une fois l’application installée, vous n’avez plus jamais besoin d’internet. L’application internationale complète et la clé USB Live ont les {{bible_count}} Bibles, en {{language_count}} langues, avec toutes nos voix. L’application anglaise et les applications pour ordinateur ont les Bibles en anglais, en hébreu et en grec avec leurs voix ; sur ordinateur, ajoutez d’autres langues avec un pack de langue. Speed Reader Lite a les Bibles en hébreu, en grec et en anglais, plus celles de sa région, sans voix. Sur Android, l’application anglaise, l’application internationale complète et Lite sont des applications distinctes : vous pouvez les installer côte à côte, aucune ne remplace l’autre.</p>
+
+<div class="note warn">
+  <p><strong>Ne téléchargez cette application que sur l’un de nos trois sites :</strong> le site web habituel, le site onion ou le site I2P (voir <a href="access.html">Comment y accéder</a>). Une copie venant d’ailleurs pourrait avoir été modifiée pour vous espionner. Avant d’installer, comparez la somme de contrôle SHA-256 du fichier avec celle affichée ici (voir <a href="#verify">Vérifier votre téléchargement</a>).</p>
+</div>
+
+<p class="muted small">La plupart des fichiers sont gros parce que les voix sont dedans. Speed Reader Lite est petite (environ 40 Mo) : ajoutez seulement les voix dont vous avez besoin. Sur un ordinateur, ajoutez d’autres langues avec un pack de langue. <!--onion-->Par Tor, un téléchargement peut prendre du temps ; s’il s’arrête, relancez-le.<!--/onion--><!--i2p-->Par I2P, un téléchargement peut être très long, souvent plus que par Tor ; s’il s’arrête, relancez-le.<!--/i2p--> Vous pouvez aussi recevoir une copie de quelqu’un en qui vous avez confiance et vérifier sa somme de contrôle ici.</p>
+
+{{downloads}}
+
+<h2 id="verify">Vérifier votre téléchargement</h2>
+<p>Une somme de contrôle est comme l’empreinte digitale d’un fichier. Si un seul octet a été modifié, la somme est complètement différente. Comparez le résultat avec la somme affichée plus haut pour ce fichier. Si elles ne correspondent pas, ne l’installez pas.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, la clé USB Live et les fichiers de voix se vérifient de la même façon, sous Linux : <code>sha256sum {{file:live}}</code></p>
+<p>Toutes les sommes de contrôle dans un seul fichier : <a href="files/SHA256SUMS">SHA256SUMS</a>. Sous Linux ou sur Mac, vous pouvez vérifier d’un coup tous les fichiers téléchargés : <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3>Vérifier que les sommes de contrôle viennent de nous</h3>
+<p>Quelqu’un qui copierait ce site à une fausse adresse pourrait changer à la fois les fichiers et les sommes de contrôle. Pour l’empêcher, nous signons la liste des sommes avec notre clé d’éditeur, que nous seuls détenons. Téléchargez <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> et notre clé publique <a href="files/publisher.pem">publisher.pem</a>, puis lancez (OpenSSL 3 ou plus récent ; Linux et Mac) :</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Le résultat doit être <em>Signature Verified Successfully</em>. L’empreinte de la clé est <span class="hash">{{publisher_fp}}</span>, la même que l’application montre pour chaque Bible authentique. Gardez une copie de <code>publisher.pem</code> : si une visite ultérieure propose une autre clé, ne lui faites pas confiance.</p>
+
+<h3 id="mismatch">Si la somme de contrôle ne correspond pas</h3>
+<p>Une somme de contrôle différente ne veut pas toujours dire que quelqu’un a modifié le fichier. Le plus souvent, le téléchargement s’est arrêté trop tôt ou a été interrompu, qu’il vienne de notre site web, du site onion ou I2P, d’un torrent ou d’une copie que quelqu’un vous a donnée. Supprimez le fichier, téléchargez-le de nouveau et vérifiez-le encore.</p>
+<p>S’il ne correspond toujours pas, ne l’installez pas. Prenez-le sur un autre de nos sites, ou auprès de quelqu’un de confiance, et vérifiez cette copie. Si vous avez toujours un problème, contactez-nous : biblespeedreader@proton.me.</p>
+
+<h3>Android : le certificat de signature</h3>
+<p>L’application Android est signée avec notre clé de publication. Android refuse de mettre l’application à jour avec une copie signée par quelqu’un d’autre. Si vous avez un ordinateur avec le SDK Android, vous pouvez vérifier vous-même le certificat :</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Les trois éditions Android sont signées avec la même clé.</p>
+<p>L’empreinte SHA-256 du certificat doit être :</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Les textes bibliques dans l’application</h2>
+<p>Chaque Bible dans l’application est signée. L’application vérifie la signature chaque fois qu’elle ouvre une Bible et refuse celle qui a été modifiée. Touchez ✓ à côté du nom de la traduction : une Bible authentique affiche <em>Vérifiée</em> et notre empreinte d’éditeur (<a href="authentic.html">comment cela fonctionne</a>) :</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Si une Bible affiche un jour une autre empreinte, ou <em>Éditeur non vérifié</em>, elle ne vient pas de nous. Les Bibles et les voix ajoutées dans ⚙ Settings → 📚 Library sont vérifiées de la même façon : l’application refuse celles qui ont été modifiées.</p>
+<p>Le code source de l’application est sur la page <a href="source.html">Code source</a>.</p>

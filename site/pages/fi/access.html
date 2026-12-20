@@ -1,0 +1,70 @@
+<!-- title: Pääsy | nav: access | description: Kolme sivustoamme: tavallinen sivusto, onion-sivusto Toria varten ja I2P-sivusto, ja miten kuhunkin pääsee turvallisesti. -->
+<h1>Miten tälle sivustolle pääsee</h1>
+<p class="lead">Bible Speed Readerilla on kolme sivustoa, joilla on sama sovellus, samat raamatut ja samat allekirjoitetut tarkistussummat. Valitse se, joka on turvallisin siellä, missä asut.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Olet tavallisella sivustolla.</strong> Jos Raamatun lukeminen on vaarallista siellä, missä asut, käytä sen sijaan onion-sivustoa tai I2P-sivustoa.</p><!--/web-->
+<!--onion-->  <p><strong>Olet onion-sivustolla,</strong> Torin kautta. Suosittelemme tätä, jos Raamatun lukeminen on vaarallista siellä, missä asut.</p><!--/onion-->
+<!--i2p-->  <p><strong>Olet I2P-sivustolla,</strong> I2P-verkon kautta. Se on yhtä yksityinen kuin onion-sivusto, silloin kun Tor on estetty tai jos käytät jo I2P:tä.</p><!--/i2p-->
+</div>
+
+<h2>Mitä minun pitäisi käyttää?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Tavallinen sivusto</h3>
+    <p><strong>Kenelle:</strong> kaikille, missä Raamattua ei rajoiteta.</p>
+    <p><strong>Tarvitset:</strong> minkä tahansa selaimen.</p>
+    <p><strong>Verkkolukija:</strong> lukee ääneen sovelluksen äänillä.</p>
+    <p><strong>Yksityisyys:</strong> internet-palveluntarjoajasi näkee, että vierailet, mutta ei sitä, mitä luet.</p>
+  </div>
+  <div class="card">
+    <h3>Onion-sivusto (Tor)</h3>
+    <p><strong>Kenelle:</strong> kaikille vaarassa oleville. <strong>Suositeltu.</strong></p>
+    <p><strong>Tarvitset:</strong> Tor Browserin, tai iPhonella Onion Browserin.</p>
+    <p><strong>Verkkolukija:</strong> mitään ei tallenneta. Ääneen lukeminen halutessasi, ääni ladataan joka käynnillä.</p>
+    <p><strong>Yksityisyys:</strong> kukaan valvoja ei näe, kuka vierailee, emmekä mekään.</p>
+  </div>
+  <div class="card">
+    <h3>I2P-sivusto</h3>
+    <p><strong>Kenelle:</strong> kaikille vaarassa oleville, missä Tor on estetty, tai jotka jo käyttävät I2P:tä.</p>
+    <p><strong>Tarvitset:</strong> I2P-ohjelman ja sille asetetun selaimen.</p>
+    <p><strong>Verkkolukija:</strong> mitään ei tallenneta. Ääneen lukeminen halutessasi, ääni ladataan joka käynnillä.</p>
+    <p><strong>Yksityisyys:</strong> kukaan valvoja ei näe, kuka vierailee, emmekä mekään.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Osoitteemme</h2>
+<ul>
+  <li><strong>Tavallinen sivusto:</strong> {{addr:web}}</li>
+  <li><strong>Onion-sivusto:</strong> {{addr:onion}}</li>
+  <li><strong>I2P-sivusto:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Väärennetyt kopiot sivustosta voivat näyttää täsmälleen meidän sivustoltamme.</strong> Tarkista koko osoite kirjain kirjaimelta sellaista vasten, jonka sait joltakulta, johon luotat, ja lisää se kirjanmerkkeihin. Mitä sivustoa käytätkin, tarkista jokaisen latauksen tarkistussumma: latausluettelo on allekirjoitettu julkaisija-avaimellamme, sormenjälki <code>{{publisher_fp}}</code>, ja se on sama kaikilla kolmella sivustolla (katso <a href="download.html#verify">Tarkista latauksesi</a>). Jos tarkistussumma ei täsmää, poista ensin tiedosto ja lataa se uudelleen: keskeytynyt lataus on yleisin syy. Jos se ei vieläkään täsmää, älä asenna sitä (katso <a href="download.html#mismatch">Jos tarkistussumma ei täsmää</a>).</p>
+</div>
+
+<h2 id="web">Tavallinen sivusto</h2>
+<p>Avaa osoite missä tahansa selaimessa. Muuta ei tarvita.</p>
+<p>Verkkolukija lataa äänensä, kun kuuntelet ensimmäisen kerran (englanti noin 100 Mt, heprea tai kreikka noin 65 Mt), joten aloita Wi-Fi-yhteydellä. Se tallentaa asetuksesi, muistiinpanosi ja kirjanmerkkisi vain tähän selaimeen.</p>
+
+<h2 id="onion">Onion-sivusto Torilla</h2>
+<ol>
+  <li><strong>Hanki Tor Browser</strong> osoitteesta <code>torproject.org</code> (Windows, Mac, Linux ja Android). iPhonella ja iPadilla käytä sovellusta <em>Onion Browser</em>, jota Tor Project suosittelee iOS:lle.</li>
+  <li><strong>Jos Tor Projectin sivusto on estetty,</strong> pyydä kopio GetTor-palvelulta (katso <code>gettor.torproject.org</code>) tai hanki se joltakulta, johon luotat.</li>
+  <li><strong>Avaa Tor Browser ja yhdistä.</strong> Jos itse Tor on estetty siellä, missä asut, käytä siltaa: valitse Tor Browserin yhteysasetuksista sisäänrakennettu silta, kuten <em>Snowflake</em> tai <em>obfs4</em>.</li>
+  <li><strong>Kirjoita onion-osoite</strong> tarkasti ja lisää se kirjanmerkkeihin.</li>
+  <li><strong>Parhaan turvallisuuden saat,</strong> kun asetat Tor Browserin suojaustasoksi <em>Safest</em>. Sivumme toimivat sillä tasolla. Verkkolukija tarvitsee JavaScriptiä, joten se ei toimi tasolla <em>Safest</em>: käytä sen sijaan sovellusta.</li>
+</ol>
+
+<h2 id="i2p">I2P-sivusto</h2>
+<ol>
+  <li><strong>Asenna I2P</strong> osoitteesta <code>geti2p.net</code>, tai pienempi <em>i2pd</em> osoitteesta <code>i2pd.website</code>, Windowsiin, Maciin tai Linuxiin. Androidilla käytä I2P-sovellusta samalta sivustolta tai F-Droidista. iPhonelle ei ole I2P-sovellusta; käytä sen sijaan onion-sivustoa Onion Browserilla.</li>
+  <li><strong>Käynnistä se ja odota.</strong> Ensimmäisellä kerralla verkkoon liittyminen kestää useita minuutteja. Anna sen olla käynnissä.</li>
+  <li><strong>Käytä selainta, joka on asetettu vain I2P:lle,</strong> ei arkiselaintasi. Windowsin I2P-asennus voi asettaa sellaisen puolestasi. Muuten tee erillinen selainprofiili, joka käyttää HTTP-välityspalvelinta <code>127.0.0.1</code>, portti <code>4444</code>.</li>
+  <li><strong>Kirjoita I2P-osoite</strong> tarkasti ja lisää se kirjanmerkkeihin.</li>
+  <li><strong>Poista JavaScript käytöstä</strong> parhaan turvallisuuden saamiseksi. Sivumme toimivat ilman sitä. Verkkolukija tarvitsee JavaScriptiä; jos pidät sen poissa käytöstä, käytä sen sijaan sovellusta.</li>
+</ol>
+<p class="muted small">I2P on hitaampi kuin Tor, joten suuret lataukset kestävät kauan. Jos lataus pysähtyy, aloita se uudelleen.</p>
+
+<h2 id="app">Turvallisin tapa: sovellus</h2>
+<p>Kun sovellus on asennettu, se ei tarvitse lainkaan internetiä, sivustoa eikä verkkoa. Sitä voi antaa ihmiseltä toiselle muistikortilla tai tiedostonsiirrolla, ja jokaisen kopion voi tarkistaa allekirjoitettuja tarkistussummia vasten. Katso <a href="download.html">Lataa</a> ja <a href="security.html#stay-safe">Turvassa pysyminen</a>.</p>

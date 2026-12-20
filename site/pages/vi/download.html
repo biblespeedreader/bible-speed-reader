@@ -1,0 +1,44 @@
+<!-- title: Tải về | nav: download | description: Tải Bible Speed Reader cho Android, Windows, Mac, Linux và Tails, hoặc dưới dạng Live USB. iPhone và iPad sắp có. -->
+<h1>Tải Bible Speed Reader</h1>
+<p class="lead">Phiên bản {{version}}. Miễn phí cho mọi người. Mỗi bản tải đều có Kinh Thánh và giọng đọc, nên sau khi cài bạn không bao giờ cần internet. Quốc tế Đầy đủ và Live USB có tất cả {{bible_count}} bản Kinh Thánh, bằng {{language_count}} ngôn ngữ, với mọi giọng đọc của chúng tôi. Ứng dụng tiếng Anh và ứng dụng máy tính có Kinh Thánh tiếng Anh, Hê-bơ-rơ và Hy Lạp với giọng đọc của chúng; trên máy tính, thêm ngôn ngữ khác bằng gói ngôn ngữ. Speed Reader Lite có Kinh Thánh Hê-bơ-rơ, Hy Lạp và tiếng Anh cùng các bản của khu vực bạn, không có giọng đọc. Trên Android, ứng dụng tiếng Anh, Quốc tế Đầy đủ và Lite là các ứng dụng riêng: bạn có thể cài chúng cạnh nhau, và không cái nào thay thế cái nào.</p>
+
+<div class="note warn">
+  <p><strong>Chỉ tải ứng dụng này từ một trong ba trang của chúng tôi:</strong> trang thường, trang onion hoặc trang I2P (xem <a href="access.html">Cách truy cập</a>). Bản sao từ nơi khác có thể đã bị sửa để theo dõi bạn. Trước khi cài, hãy so mã kiểm tra SHA-256 của tệp với mã hiển thị ở đây (xem <a href="#verify">Kiểm tra bản tải của bạn</a>).</p>
+</div>
+
+<p class="muted small">Hầu hết các tệp đều lớn vì có giọng đọc bên trong. Speed Reader Lite nhỏ (khoảng 40 MB): chỉ thêm giọng đọc bạn cần. Trên máy tính, thêm ngôn ngữ khác bằng gói ngôn ngữ. <!--onion-->Qua Tor, việc tải có thể mất thời gian; nếu bị dừng, hãy bắt đầu lại.<!--/onion--><!--i2p-->Qua I2P, việc tải có thể rất lâu, thường lâu hơn Tor; nếu bị dừng, hãy bắt đầu lại.<!--/i2p--> Bạn cũng có thể nhận bản sao từ người mình tin cậy rồi kiểm tra mã kiểm tra ở đây.</p>
+
+{{downloads}}
+
+<h2 id="verify">Kiểm tra bản tải của bạn</h2>
+<p>Mã kiểm tra giống như dấu vân tay của một tệp. Nếu chỉ một byte thay đổi, mã kiểm tra sẽ hoàn toàn khác. So kết quả với mã kiểm tra hiển thị ở trên cho tệp đó. Nếu không khớp, đừng cài.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB và các tệp giọng đọc được kiểm tra cùng cách, trên Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Mọi mã kiểm tra trong một tệp: <a href="files/SHA256SUMS">SHA256SUMS</a>. Trên Linux hoặc Mac bạn có thể kiểm tra mọi tệp đã tải cùng lúc: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3>Kiểm tra mã kiểm tra là của chúng tôi</h3>
+<p>Ai đó chép trang này sang một địa chỉ giả có thể sửa cả tệp lẫn mã kiểm tra. Để ngăn điều đó, chúng tôi ký danh sách mã kiểm tra bằng khóa nhà phát hành, chỉ chúng tôi giữ. Tải <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> và khóa công khai của chúng tôi <a href="files/publisher.pem">publisher.pem</a>, rồi chạy (OpenSSL 3 trở lên; Linux và Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Kết quả phải là <em>Signature Verified Successfully</em>. Dấu vân tay của khóa là <span class="hash">{{publisher_fp}}</span>, giống như ứng dụng hiển thị cho mọi bản Kinh Thánh thật. Hãy giữ một bản <code>publisher.pem</code>: nếu lần sau bạn được đưa một khóa khác, đừng tin nó.</p>
+
+<h3 id="mismatch">Nếu mã kiểm tra không khớp</h3>
+<p>Mã kiểm tra khác không phải lúc nào cũng có nghĩa là ai đó đã thay đổi tập tin. Thường nhất là bản tải đã dừng sớm hoặc bị gián đoạn, dù nó đến từ trang web của chúng tôi, trang onion hay I2P, một torrent, hay một bản sao ai đó đưa cho bạn. Hãy xóa tập tin, tải lại và kiểm tra lại.</p>
+<p>Nếu vẫn không khớp, đừng cài đặt. Hãy lấy nó từ một trang khác của chúng tôi, hoặc từ người bạn tin cậy, rồi kiểm tra bản sao đó. Nếu vẫn gặp trục trặc, hãy liên lạc với chúng tôi: biblespeedreader@proton.me.</p>
+
+<h3>Android: chứng chỉ ký</h3>
+<p>Ứng dụng Android được ký bằng khóa phát hành của chúng tôi. Android sẽ không cho cập nhật ứng dụng bằng bản do người khác ký. Nếu có máy tính với Android SDK, bạn có thể tự kiểm tra chứng chỉ:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Cả ba phiên bản Android đều được ký bằng cùng một khóa.</p>
+<p>Mã băm SHA-256 của chứng chỉ phải là:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Bản văn Kinh Thánh trong ứng dụng</h2>
+<p>Mọi bản Kinh Thánh trong ứng dụng đều có chữ ký. Ứng dụng kiểm tra chữ ký mỗi khi mở một bản Kinh Thánh và từ chối bản đã bị sửa. Chạm vào ✓ cạnh tên bản dịch: bản Kinh Thánh thật hiển thị <em>Verified</em> và dấu vân tay nhà phát hành của chúng tôi (<a href="authentic.html">cách hoạt động</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Nếu một bản Kinh Thánh hiển thị dấu vân tay khác, hoặc <em>Unverified publisher</em>, thì nó không đến từ chúng tôi. Kinh Thánh và giọng đọc thêm qua ⚙ Settings → 📚 Library cũng được kiểm tra như vậy: ứng dụng từ chối bất cứ thứ gì đã bị sửa.</p>
+<p>Mã nguồn của ứng dụng có ở <a href="source.html">Mã nguồn</a>.</p>

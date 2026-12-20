@@ -1,0 +1,36 @@
+<!-- title: Humiling ng salin | nav: request | description: Humiling ng salin ng Bibliya o wika, o magpadala ng puna tungkol sa app. -->
+<h1>Humiling ng salin o magpadala ng puna</h1>
+<p class="lead">Sabihin sa amin kung anong wika o Bibliya ang kailangan mo, mag-ulat ng bug, o sabihin kung ano ang magpapahusay sa app. Tinutulungan kami ng mga kahilingan na magpasya kung aling mga Bibliya ang susunod na idadagdag. Maaari mo ring iulat sa amin ang kopya ng app na ibinebenta o ipinapakilalang amin: isulat sa mensahe kung saan mo ito nakita.</p>
+
+<div class="note warn">
+  <p><strong>Huwag magsulat ng anumang nagpapakilala sa iyo o sa iba:</strong> walang pangalan, email address, numero ng telepono, simbahan, o lugar. Hindi kami makasasagot sa mga mensahe rito, at ang isinulat mo at ang petsa lang ang itinatago namin.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Tungkol saan ito?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Salin ng Bibliya o wika</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Bug o problema sa app</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Puna tungkol sa app o sa site na ito</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopyang ibinebenta, o binagong kopyang gumagamit ng aming pangalan</label>
+  </fieldset>
+
+  <label for="language">Wika <span class="muted">(para sa kahilingan ng salin)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="hal. Persiano, Tigrinya, Arabe">
+
+  <label for="translation">Salin, kung alam mo ito <span class="muted">(opsyonal)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="hal. Old Persian Bible 1895">
+
+  <label for="message">Mensahe <span class="muted">(opsyonal para sa kahilingan ng salin)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Hanggang 1,000 character. Maaari kang sumulat sa anumang wika. Para sa bug, isulat kung ano ang ginagawa mo, ano ang nangyari, at ang bersyon ng app (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Iwanang blangko ang field na ito</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Ipadala</button>
+</form>
+
+<p class="muted small">Nagdadagdag lang kami ng salin kung ito ay walang copyright o malayang lisensiyado, tapat, at mula sa maaasahang pinagmulan (tingnan ang <a href="bibles.html">Ang mga Bibliyang ginagamit namin</a>). Ang kahilingan para sa Bibliyang may copyright ay tumutulong sa aming malaman kung aling mga publisher ang hihingan ng pahintulot.</p>

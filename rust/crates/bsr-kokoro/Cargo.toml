@@ -1,0 +1,19 @@
+[package]
+name = "bsr-kokoro"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Neural voices (Kokoro, Piper; ONNX Runtime loaded at run time) for Bible Speed Reader"
+
+[dependencies]
+bsr-espeak = { path = "../bsr-espeak" }
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "load-dynamic", "api-22"], optional = true }
+serde_json = "1"
+unicode-normalization = "0.1.26"
+
+[features]
+# Running the models with ONNX Runtime (the app). Without it (the website's reader, bsr-webvoice)
+# only the text side is built: phonemes, tokens, voice blends; the browser runs the models.
+default = ["onnx"]
+onnx = ["dep:ort"]

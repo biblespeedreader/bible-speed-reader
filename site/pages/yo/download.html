@@ -1,0 +1,44 @@
+<!-- title: Gbà sílẹ̀ | nav: download | description: Ẹ gba Bible Speed Reader sílẹ̀ fún Android, Windows, Mac, Linux àti Tails, tàbí bí fíláàṣì Live. iPhone àti iPad láìpẹ́. -->
+<h1>Ẹ gba Bible Speed Reader sílẹ̀</h1>
+<p class="lead">Ẹ̀dà {{version}}. Ọ̀fẹ́ fún gbogbo ènìyàn. Fáìlì kọ̀ọ̀kan ní àwọn Bíbélì àti ohùn tirẹ̀, nítorí náà lẹ́yìn ìfisí ẹ kò nílò ayélujára. Àgbáyé Pípé àti fíláàṣì Live ní gbogbo àwọn Bíbélì ({{bible_count}}), ní èdè {{language_count}}, pẹ̀lú gbogbo ohùn wa. Áàpù Gẹ̀ẹ́sì àti àwọn áàpù kọ̀ǹpútà ní àwọn Bíbélì Gẹ̀ẹ́sì, Hébérù àti Gíríìkì pẹ̀lú ohùn wọn; lórí kọ̀ǹpútà, a ń fi àwọn èdè mìíràn kún un pẹ̀lú àpò èdè. Speed Reader Lite ní àwọn Bíbélì Hébérù, Gíríìkì àti Gẹ̀ẹ́sì àti àwọn Bíbélì agbègbè rẹ̀, láìsí ohùn. Lórí Android, áàpù Gẹ̀ẹ́sì, Àgbáyé Pípé àti Lite jẹ́ áàpù ọ̀tọ̀ọ̀tọ̀: ẹ lè fi wọ́n sí i lẹ́gbẹ̀ẹ́ ara wọn, kò sì sí èyí tí ó ń rọ́pò òmíràn.</p>
+
+<div class="note warn">
+  <p><strong>Ẹ gba áàpù yìí sílẹ̀ láti ọ̀kan nínú àwọn ojú-òpó wa mẹ́ta nìkan:</strong> ojú-òpó ayélujára lásán, ojú-òpó onion, tàbí ojú-òpó I2P (wo <a href="access.html">Bí a ṣe ń wọlé</a>). Ẹ̀dà láti ibòmíràn lè ti yí padà láti ṣe amí yín. Kí ẹ tó fi sí i, ẹ fi checksum SHA-256 fáìlì náà wé èyí tí a fi hàn níbí (wo <a href="#verify">Ẹ ṣàyẹ̀wò ohun tí ẹ gbà sílẹ̀</a>).</p>
+</div>
+
+<p class="muted small">Ọ̀pọ̀ ìgbàsílẹ̀ tóbi nítorí pé àwọn ohùn wà nínú wọn. Speed Reader Lite kéré (nǹkan bí 40 MB): ẹ fi àwọn ohùn tí ẹ nílò nìkan kún un. Lórí kọ̀ǹpútà, a ń fi àwọn èdè mìíràn kún un pẹ̀lú àpò èdè. <!--onion-->Nípasẹ̀ Tor, ìgbàsílẹ̀ lè gba àkókò; bí ó bá dúró, ẹ tún bẹ̀rẹ̀.<!--/onion--><!--i2p-->Nípasẹ̀ I2P, ìgbàsílẹ̀ lè gba àkókò gígùn, nígbà púpọ̀ jù Tor lọ; bí ó bá dúró, ẹ tún bẹ̀rẹ̀.<!--/i2p--> Ẹ tún lè gba ẹ̀dà kan lọ́wọ́ ẹni tí ẹ gbẹ́kẹ̀lé kí ẹ sì ṣàyẹ̀wò checksum rẹ̀ níbí.</p>
+
+{{downloads}}
+
+<h2 id="verify">Ẹ ṣàyẹ̀wò ohun tí ẹ gbà sílẹ̀</h2>
+<p>Checksum dà bí àtẹ̀ka fáìlì. Bí a bá yí byte kan ṣoṣo padà, checksum yóò yàtọ̀ pátápátá. Ẹ fi èsì náà wé checksum tí a fi hàn lókè fún fáìlì náà. Bí wọn kò bá bára mu, ẹ má fi sí i.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>A ń ṣàyẹ̀wò Tails, fíláàṣì Live àti àwọn fáìlì ohùn bákan náà, lórí Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Gbogbo checksum nínú fáìlì kan: <a href="files/SHA256SUMS">SHA256SUMS</a>. Lórí Linux tàbí Mac, ẹ lè ṣàyẹ̀wò gbogbo ohun tí ẹ gbà sílẹ̀ lẹ́ẹ̀kan: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Bí checksum kò bá bára mu</h3>
+<p>Checksum tí ó yàtọ̀ kì í fìgbà gbogbo túmọ̀ sí pé ẹnìkan ti yí fáìlì náà padà. Nígbà púpọ̀, ìgbàsílẹ̀ dúró ní kùtùkùtù tàbí ó já, bóyá fáìlì náà wá láti ojú-òpó ayélujára wa, láti ojú-òpó onion tàbí I2P, láti torrent, tàbí láti ẹ̀dà tí ẹnìkan fún yín. Ẹ pa fáìlì náà rẹ́, ẹ tún gbà á sílẹ̀, kí ẹ sì tún ṣàyẹ̀wò.</p>
+<p>Bí kò bá ṣì bára mu, ẹ má fi sí i. Ẹ gbà á láti ojú-òpó wa mìíràn tàbí lọ́wọ́ ẹni tí ẹ gbẹ́kẹ̀lé, kí ẹ sì ṣàyẹ̀wò ẹ̀dà náà. Bí ìṣòro náà bá ń bá a lọ, ẹ kàn sí wa: biblespeedreader@proton.me.</p>
+
+<h3>Ẹ ṣàyẹ̀wò pé àwọn checksum jẹ́ tiwa</h3>
+<p>Ẹnìkan tí ó bá da ojú-òpó yìí sí àdírẹ́sì èké lè yí àwọn fáìlì àti checksum padà papọ̀. Láti dènà èyí, a ń fọwọ́ sí àkójọ checksum pẹ̀lú kọ́kọ́rọ́ olùtẹ̀jáde wa, tí àwa nìkan ní. Ẹ gba <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> àti kọ́kọ́rọ́ gbangba wa <a href="files/publisher.pem">publisher.pem</a> sílẹ̀, lẹ́yìn náà ẹ ṣe (OpenSSL 3 tàbí èyí tó tuntun jù; Linux àti Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Ó gbọ́dọ̀ fi <em>Signature Verified Successfully</em> hàn. Àtẹ̀ka kọ́kọ́rọ́ náà ni <span class="hash">{{publisher_fp}}</span>, èyí kan náà tí áàpù ń fi hàn fún gbogbo Bíbélì ojúlówó. Ẹ pa ẹ̀dà <code>publisher.pem</code> mọ́: bí a bá fún yín ní kọ́kọ́rọ́ mìíràn ní ìbẹ̀wò ọjọ́ iwájú, ẹ má gbẹ́kẹ̀lé e.</p>
+
+<h3>Android: ìwé-ẹ̀rí ìfọwọ́sí</h3>
+<p>A fi kọ́kọ́rọ́ ìtújáde wa fọwọ́ sí áàpù Android. Android kò ní jẹ́ kí a ṣe àtúnṣe áàpù náà pẹ̀lú ẹ̀dà tí ẹlòmíràn fọwọ́ sí. Bí ẹ bá ní kọ̀ǹpútà pẹ̀lú Android SDK, ẹ lè ṣàyẹ̀wò ìwé-ẹ̀rí náà fúnra yín:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Gbogbo ẹ̀dà Android mẹ́tẹ̀ẹ̀ta ni a fi kọ́kọ́rọ́ kan náà fọwọ́ sí.</p>
+<p>SHA-256 digest ìwé-ẹ̀rí náà gbọ́dọ̀ jẹ́:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Àwọn ọ̀rọ̀ Bíbélì inú áàpù</h2>
+<p>Gbogbo Bíbélì inú áàpù ni a fọwọ́ sí. Áàpù náà ń ṣàyẹ̀wò ìfọwọ́sí nígbàkúùgbà tí ó bá ṣí Bíbélì, ó sì ń kọ èyí tí a ti yí padà. Ẹ tẹ ✓ lẹ́gbẹ̀ẹ́ orúkọ ìtumọ̀ náà: Bíbélì ojúlówó ń fi <em>Verified</em> àti àtẹ̀ka olùtẹ̀jáde wa hàn (<a href="authentic.html">bí ó ṣe ń ṣiṣẹ́</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Bí Bíbélì kan bá fi àtẹ̀ka mìíràn tàbí <em>Unverified publisher</em> hàn láé, kò wá láti ọ̀dọ̀ wa. A ń ṣàyẹ̀wò àwọn Bíbélì àti ohùn tí ẹ fi kún un nínú ⚙ Settings → 📚 Library bákan náà: áàpù náà ń kọ èyí tí a ti yí padà.</p>
+<p>Kóòdù orísun áàpù náà wà lójú-ìwé <a href="source.html">Kóòdù orísun</a>.</p>

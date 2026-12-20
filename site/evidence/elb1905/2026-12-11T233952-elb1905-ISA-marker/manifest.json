@@ -1,0 +1,53 @@
+{
+ "correction": [
+  {
+   "ref": "ISA 7:25",
+   "before": "(07:24) Und alle Berge, die mit der Hacke behackt wurden, dahin wirst du nicht kommen, aus Furcht vor Dornen und Disteln; und sie werden ein Ort sein, wohin man Rinder treibt, und welcher vom Kleinvieh zertreten wird.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und alle Berge, die mit der Hacke behackt wurden, dahin wirst du nicht kommen, aus Furcht vor Dornen und Disteln; und sie werden ein Ort sein, wohin man Rinder treibt, und welcher vom Kleinvieh zertreten wird.",
+   "reason": "The eBible digital text of the Elberfelder 1905 has a bracketed verse number \"(07:24)\" at the start of Isaiah 7:25. Hebrew Isaiah 7 has 25 verses numbered as here, and a second copy of the Elberfelder 1905 numbers this verse 25, so the bracket is an error in the digital text. It is removed; the verse is unchanged.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/jesaja/7/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-ISA-marker"
+  }
+ ],
+ "kept": "2026-12-11T23:39:53",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/jesaja/7/",
+   "sha256": "742cbdc051ca1a9dd602c33079169bdc4a7f811e8823663b58aef147410827d5",
+   "bytes": 19411
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "db9f028f5aa0afee9b6b1dd6c7f7f2bbb89d2851fef52e4b958f81b718c2a090",
+   "bytes": 5340
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "55a24a7f05e7812f8272aaa2b01cfffe56b7eb62fd8427cc4a6db28b7573203a",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-ISA-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "ae118b8076b712536f49c568b88f051cb7585feeef00bec8040886fafb5d0f2d",
+   "bytes": 518
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  }
+ ]
+}

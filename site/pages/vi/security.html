@@ -1,0 +1,67 @@
+<!-- title: Bảo mật | nav: security | description: Bible Speed Reader bảo vệ bản văn Kinh Thánh và người đọc như thế nào. -->
+<h1>Ứng dụng bảo vệ bạn thế nào</h1>
+<p class="lead">Chúng tôi làm ứng dụng này cho những người có thể bị theo dõi, lục soát hay trừng phạt vì đọc Kinh Thánh. Mọi phần của nó được thiết kế để bảo vệ hai điều: Lời Đức Chúa Trời, được giữ đúng như mỗi bản dịch truyền đạt, và chính bạn, để bạn không bị lộ.</p>
+
+<h2>Không bản dịch nào có thể bị sửa lén</h2>
+<ul class="checks">
+  <li><strong>Mọi bản Kinh Thánh đều có chữ ký.</strong> Mỗi bản văn mang một chữ ký số (Ed25519). Ứng dụng kiểm tra nó mỗi khi mở một bản Kinh Thánh và từ chối bất kỳ bản sao nào dù chỉ một chữ cái bị sửa.</li>
+  <li><strong>Bạn có thể thấy ai phát hành.</strong> Các bản Kinh Thánh của chúng tôi hiển thị <em>✓ Verified</em> và dấu vân tay nhà phát hành của chúng tôi, <span class="hash">{{publisher_fp}}</span>. Bản Kinh Thánh do người khác ký được đánh dấu rõ là <em>Unverified publisher</em>.</li>
+  <li><strong>Lời của mỗi bản dịch không bao giờ bị biên tập.</strong> Chúng tôi chỉ bỏ các dấu định dạng để bản văn có thể hiển thị từng từ. Mỗi bản Kinh Thánh ghi lại nguồn gốc và những gì đã làm với nó (<a href="authentic.html">thêm</a>).</li>
+</ul>
+
+<h2>Không có gì về bạn rời khỏi thiết bị</h2>
+<ul class="checks">
+  <li><strong>Chạy hoàn toàn ngoại tuyến.</strong> Kinh Thánh và giọng đọc nằm trong ứng dụng (Speed Reader Lite và ứng dụng máy tính giữ những gì bạn thêm vào). Sau khi cài, nó không bao giờ cần internet.</li>
+  <li><strong>Không quyền nào trên Android.</strong> Từ phiên bản 0.3.6, ứng dụng Android không xin quyền nào, kể cả truy cập internet, nên không thể gửi gì từ điện thoại của bạn. Bạn có thể kiểm tra điều này trong cài đặt điện thoại, ở phần quyền của ứng dụng.</li>
+  <li><strong>Không tài khoản, không theo dõi.</strong> Không đăng ký, không phân tích, không quảng cáo, không báo cáo sự cố, không gửi gì về. Chúng tôi không biết ai dùng ứng dụng, và không ai có thể buộc chúng tôi nói ra.</li>
+  <li><strong>Giọng đọc có sẵn.</strong> Ứng dụng đọc to bằng giọng riêng của nó, không bao giờ dùng dịch vụ giọng nói của điện thoại hay máy tính, nên không ai khác nghe được bạn đang đọc gì.</li>
+  <li><strong>Chỉ Tor, nếu có lúc trực tuyến.</strong> Ứng dụng có mạng Tor bên trong. Nếu sau này có thêm tính năng trực tuyến, nó chỉ kết nối qua Tor, và sẽ dừng lại thay vì kết nối trực tiếp.</li>
+  <li><strong>Không sao lưu đám mây (Android).</strong> Việc đọc, ghi chú và dấu trang của bạn không bao giờ được chép vào bản sao lưu Google hay sang điện thoại khác.</li>
+</ul>
+
+<h2>Bảo vệ nếu thiết bị bị lấy đi</h2>
+<ul class="checks">
+  <li><strong>Khóa ghi chú.</strong> Ghi chú và dấu trang có thể khóa bằng cụm mật khẩu (mã hóa AES-256). Không có cụm mật khẩu thì không đọc được.</li>
+  <li><strong>Màn hình riêng tư (Android).</strong> Bật nó để chặn chụp màn hình và hiển thị màn hình trống trong danh sách ứng dụng gần đây.</li>
+  <li><strong>Tệp Kinh Thánh được mã hóa.</strong> Một bản Kinh Thánh có thể được chia sẻ dưới dạng tệp mã hóa chỉ mở bằng cụm mật khẩu, nên bản sao trên thẻ nhớ hay điện thoại không ai khác đọc được.</li>
+</ul>
+
+<h2>Bản tải chính hãng</h2>
+<ul class="checks">
+  <li><strong>Ứng dụng Android có chữ ký.</strong> Android chỉ chấp nhận bản cập nhật ký bằng khóa phát hành của chúng tôi (dấu vân tay chứng chỉ ở <a href="download.html#verify">trang tải về</a>).</li>
+  <li><strong>Mã kiểm tra cho mọi tệp.</strong> Bạn có thể xác nhận bản tải của mình đúng là tệp chúng tôi đã phát hành.</li>
+  <li><strong>Không có dấu vết ẩn.</strong> Các tệp và hình ảnh của chúng tôi không chứa tên, địa điểm hay chi tiết ẩn nào về người làm ra chúng.</li>
+</ul>
+
+<h2>Trang này</h2>
+<ul class="checks">
+<!--onion-->  <li>Trang này chỉ truy cập được dưới dạng dịch vụ onion, nên cả chúng tôi lẫn ai theo dõi mạng đều không thấy ai truy cập.</li>
+  <li>Nó không dùng JavaScript, cookie, phông chữ hay hình ảnh bên ngoài, hay công cụ theo dõi. Nó chạy với Tor Browser ở mức <em>Safest</em>.</li>
+  <li>Trình đọc trực tuyến ở <a href="read/">read/</a> là phần duy nhất cần JavaScript. Nếu Tor Browser chặn nó, hãy dùng ứng dụng: dù sao đó cũng là lựa chọn an toàn nhất để đọc hằng ngày.</li>
+  <li>Trình đọc trực tuyến có thể đọc to, chỉ khi bạn muốn. Giọng đọc được tải qua Tor mỗi lần truy cập và chỉ giữ trong bộ nhớ. Giọng nói được tạo trong trình duyệt của bạn, nên những gì bạn đọc không được gửi đi đâu. Cần WebAssembly, mà Tor Browser chỉ cho phép ở mức <em>Standard</em>. Ứng dụng đọc to ngoại tuyến mà không cần những thứ đó.</li><!--/onion-->
+<!--i2p-->  <li>Trang này chỉ truy cập được bên trong mạng I2P, nên cả chúng tôi lẫn ai theo dõi mạng đều không thấy ai truy cập.</li>
+  <li>Nó không dùng JavaScript, cookie, phông chữ hay hình ảnh bên ngoài, hay công cụ theo dõi. Nó chạy khi tắt JavaScript.</li>
+  <li>Trình đọc trực tuyến ở <a href="read/">read/</a> là phần duy nhất cần JavaScript. Nếu trình duyệt chặn nó, hãy dùng ứng dụng: dù sao đó cũng là lựa chọn an toàn nhất để đọc hằng ngày.</li>
+  <li>Trình đọc trực tuyến có thể đọc to, chỉ khi bạn muốn. Giọng đọc được tải qua I2P mỗi lần truy cập và chỉ giữ trong bộ nhớ. Giọng nói được tạo trong trình duyệt của bạn, nên những gì bạn đọc không được gửi đi đâu. Cần JavaScript và WebAssembly. Ứng dụng đọc to ngoại tuyến mà không cần những thứ đó.</li>
+  <li>Dùng một trình duyệt chỉ thiết lập cho I2P, không phải trình duyệt hằng ngày, để trang I2P và trang thường không bao giờ lẫn với nhau.</li><!--/i2p-->
+<!--web-->  <li>Đây là trang thường. Nhà cung cấp internet, và bất kỳ ai theo dõi mạng, có thể thấy bạn truy cập, nhưng không thấy bạn đọc gì. <strong>Nếu đọc Kinh Thánh là nguy hiểm ở nơi bạn sống, hãy dùng trang onion của chúng tôi với Tor Browser, hoặc trang I2P của chúng tôi</strong> (xem <a href="access.html">Cách truy cập</a>).</li>
+  <li>Các trang của nó không dùng JavaScript, cookie, phông chữ hay hình ảnh bên ngoài, hay công cụ theo dõi.</li>
+  <li>Trình đọc trực tuyến ở <a href="read/">read/</a> cần JavaScript. Nó đọc to bằng chính giọng đọc của ứng dụng, chạy trong trình duyệt của bạn: giọng đọc được tải từ trang này một lần, được kiểm tra và trình duyệt giữ lại. Những gì bạn đọc không bao giờ được gửi đi đâu.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Giữ an toàn nơi đức tin bị hạn chế</h2>
+<p>Không ứng dụng nào có thể làm bạn vô hình. Nếu giữ Kinh Thánh là nguy hiểm ở nơi bạn sống, hãy cân nhắc thêm những điều này:</p>
+<ul>
+  <li><strong>Bất kỳ ai mở được điện thoại của bạn đều có thể thấy ứng dụng đã được cài.</strong> Dùng mật mã mạnh, và nghĩ xem ai có thể kiểm tra thiết bị của bạn, ví dụ ở biên giới, trạm kiểm soát hay ở nhà.</li>
+  <li><strong>Đừng ghi tên trong ghi chú.</strong> Đừng bao giờ ghi tên, địa điểm hay số điện thoại của các tín hữu khác. Thông tin không tồn tại thì không thể bị tìm thấy.</li>
+  <li><strong>Dùng khóa ghi chú và, trên Android, màn hình riêng tư.</strong></li>
+  <li><strong>Giữ thiết bị được mã hóa và cập nhật.</strong> Hầu hết điện thoại hiện đại tự mã hóa khi có đặt mật mã.</li>
+<!--onion-->  <li><strong>Chỉ truy cập trang này bằng Tor Browser,</strong> hoặc trang I2P của chúng tôi bằng trình duyệt thiết lập cho I2P, và chỉ lấy ứng dụng từ các trang của chúng tôi hoặc từ người bạn tin cậy, có kiểm tra mã kiểm tra.</li><!--/onion--><!--i2p-->  <li><strong>Chỉ truy cập trang này bằng trình duyệt thiết lập cho I2P,</strong> hoặc trang onion của chúng tôi bằng Tor Browser, và chỉ lấy ứng dụng từ các trang của chúng tôi hoặc từ người bạn tin cậy, có kiểm tra mã kiểm tra.</li><!--/i2p--><!--web-->  <li><strong>Hãy truy cập trang onion của chúng tôi bằng Tor Browser, hoặc trang I2P của chúng tôi,</strong> thay vì trang này, và chỉ lấy ứng dụng từ các trang của chúng tôi hoặc từ người bạn tin cậy, có kiểm tra mã kiểm tra (xem <a href="access.html">Cách truy cập</a>).</li><!--/web-->
+  <li><strong>Chia sẻ tận tay.</strong> Ứng dụng có thể được chuyển bằng thẻ nhớ hoặc gửi tệp, không cần cửa hàng ứng dụng và không cần internet. Cửa hàng ứng dụng có thể gỡ ứng dụng và ghi lại ai đã cài nó.</li>
+  <li><strong>Biết luật pháp nơi bạn ở,</strong> và hỏi các tín hữu địa phương đáng tin cậy cách họ giữ an toàn.</li>
+</ul>
+
+<blockquote class="verse">
+  Hãy nhớ những kẻ mắc vòng xiềng xích, như mình cùng phải xiềng xích với họ, lại cũng hãy nhớ những kẻ bị ngược đãi, vì mình cũng có thân thể giống như họ.
+  <cite>Hê-bơ-rơ 13:3 (Kinh Thánh 1923)</cite>
+</blockquote>

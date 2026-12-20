@@ -1,0 +1,70 @@
+<!-- title: Pag-access | nav: access | description: Ang aming tatlong site: ang karaniwang site, ang onion site para sa Tor, at ang I2P site, at kung paano ligtas na marating ang bawat isa. -->
+<h1>Paano marating ang site na ito</h1>
+<p class="lead">May tatlong site ang Bible Speed Reader na may parehong app, parehong mga Bibliya, at parehong nilagdaang checksum. Piliin ang pinakaligtas kung saan ka nakatira.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Nasa karaniwang site ka.</strong> Kung mapanganib ang pagbasa ng Bibliya kung saan ka nakatira, gamitin sa halip ang onion site o ang I2P site.</p><!--/web-->
+<!--onion-->  <p><strong>Nasa onion site ka,</strong> sa pamamagitan ng Tor. Ito ang inirerekomenda namin kung mapanganib ang pagbasa ng Bibliya kung saan ka nakatira.</p><!--/onion-->
+<!--i2p-->  <p><strong>Nasa I2P site ka,</strong> sa pamamagitan ng I2P network. Kasing-pribado ito ng onion site, para sa panahong naka-block ang Tor o kung gumagamit ka na ng I2P.</p><!--/i2p-->
+</div>
+
+<h2>Alin ang dapat kong gamitin?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Karaniwang site</h3>
+    <p><strong>Para sa:</strong> lahat, kung saan hindi pinaghihigpitan ang Bibliya.</p>
+    <p><strong>Kailangan:</strong> anumang browser.</p>
+    <p><strong>Ang online reader:</strong> nagbabasa nang malakas gamit ang mga boses ng app.</p>
+    <p><strong>Privacy:</strong> nakikita ng iyong internet provider na binibisita mo ito, pero hindi ang binabasa mo.</p>
+  </div>
+  <div class="card">
+    <h3>Onion site (Tor)</h3>
+    <p><strong>Para sa:</strong> sinumang nasa panganib. <strong>Inirerekomenda.</strong></p>
+    <p><strong>Kailangan:</strong> Tor Browser, o Onion Browser sa iPhone.</p>
+    <p><strong>Ang online reader:</strong> walang sine-save. Pagbasa nang malakas kung gusto mo, na may boses na dina-download sa bawat pagbisita.</p>
+    <p><strong>Privacy:</strong> walang nagbabantay ang makakakita kung sino ang bumibisita, kahit kami.</p>
+  </div>
+  <div class="card">
+    <h3>I2P site</h3>
+    <p><strong>Para sa:</strong> sinumang nasa panganib kung saan naka-block ang Tor, o gumagamit na ng I2P.</p>
+    <p><strong>Kailangan:</strong> ang programang I2P at isang browser na naka-set up para dito.</p>
+    <p><strong>Ang online reader:</strong> walang sine-save. Pagbasa nang malakas kung gusto mo, na may boses na dina-download sa bawat pagbisita.</p>
+    <p><strong>Privacy:</strong> walang nagbabantay ang makakakita kung sino ang bumibisita, kahit kami.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Ang aming mga address</h2>
+<ul>
+  <li><strong>Karaniwang site:</strong> {{addr:web}}</li>
+  <li><strong>Onion site:</strong> {{addr:onion}}</li>
+  <li><strong>I2P site:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Ang mga pekeng kopya ng isang site ay maaaring magmukhang eksaktong katulad ng sa amin.</strong> Suriin ang buong address, titik por titik, laban sa natanggap mo mula sa taong pinagkakatiwalaan mo, at i-bookmark ito. Anumang site ang gamitin mo, suriin ang checksum ng bawat download: ang listahan ng download ay nilagdaan ng aming publisher key, fingerprint <code>{{publisher_fp}}</code>, at pareho ito sa lahat ng tatlong site (tingnan ang <a href="download.html#verify">Suriin ang iyong download</a>). Kung hindi magtugma ang checksum, burahin muna ang file at i-download itong muli: ang naputol na download ang pinakakaraniwang dahilan. Kung hindi pa rin magtugma, huwag itong i-install (tingnan ang <a href="download.html#mismatch">Kung hindi magtugma ang checksum</a>).</p>
+</div>
+
+<h2 id="web">Ang karaniwang site</h2>
+<p>Buksan ang address sa anumang browser. Wala nang iba pang kailangan.</p>
+<p>Dina-download ng online reader ang mga boses nito sa unang beses na makinig ka (Ingles mga 100 MB, Hebreo o Griyego mga 65 MB), kaya magsimula sa Wi-Fi. Itinatago lang nito ang iyong mga setting, tala, at bookmark sa browser na ito.</p>
+
+<h2 id="onion">Ang onion site, gamit ang Tor</h2>
+<ol>
+  <li><strong>Kunin ang Tor Browser</strong> mula sa <code>torproject.org</code> (Windows, Mac, Linux, at Android). Sa iPhone at iPad, gamitin ang <em>Onion Browser</em>, ang browser na inirerekomenda ng Tor Project para sa iOS.</li>
+  <li><strong>Kung naka-block ang site ng Tor Project,</strong> humingi ng kopya mula sa serbisyong GetTor (tingnan ang <code>gettor.torproject.org</code>), o kunin ito mula sa taong pinagkakatiwalaan mo.</li>
+  <li><strong>Buksan ang Tor Browser at kumonekta.</strong> Kung naka-block mismo ang Tor kung saan ka nakatira, gumamit ng bridge: sa mga setting ng koneksyon ng Tor Browser, pumili ng nakapaloob na bridge gaya ng <em>Snowflake</em> o <em>obfs4</em>.</li>
+  <li><strong>I-type ang onion address</strong> nang eksakto, at i-bookmark ito.</li>
+  <li><strong>Para sa pinakamataas na seguridad,</strong> itakda ang security level ng Tor Browser sa <em>Safest</em>. Gumagana ang aming mga pahina sa antas na iyon. Kailangan ng online reader ang JavaScript, kaya hindi ito tumatakbo sa <em>Safest</em>: gamitin sa halip ang app.</li>
+</ol>
+
+<h2 id="i2p">Ang I2P site</h2>
+<ol>
+  <li><strong>I-install ang I2P</strong> mula sa <code>geti2p.net</code>, o ang mas maliit na <em>i2pd</em> mula sa <code>i2pd.website</code>, sa Windows, Mac, o Linux. Sa Android, gamitin ang I2P app mula sa parehong site o mula sa F-Droid. Walang I2P app para sa iPhone; gamitin sa halip ang onion site gamit ang Onion Browser.</li>
+  <li><strong>Simulan ito at maghintay.</strong> Sa unang pagkakataon, ilang minuto ang pagsali sa network. Hayaan itong tumakbo.</li>
+  <li><strong>Gumamit ng browser na naka-set up para lang sa I2P,</strong> hindi ang pang-araw-araw mong browser. Maaaring mag-set up ang I2P installer para sa Windows ng isa para sa iyo. Kung hindi, gumawa ng hiwalay na browser profile na gumagamit ng HTTP proxy na <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>I-type ang I2P address</strong> nang eksakto, at i-bookmark ito.</li>
+  <li><strong>I-off ang JavaScript</strong> para sa pinakamataas na seguridad. Gumagana ang aming mga pahina kahit wala ito. Kailangan ng online reader ang JavaScript; kung pananatilihin mo itong naka-off, gamitin sa halip ang app.</li>
+</ol>
+<p class="muted small">Mas mabagal ang I2P kaysa sa Tor, kaya matagal ang malalaking download. Kung huminto ang isa, simulan itong muli.</p>
+
+<h2 id="app">Ang pinakaligtas na paraan: ang app</h2>
+<p>Pagkatapos i-install, hindi na kailangan ng app ang internet, site, o network kahit kailan. Maaari itong ipasa mula tao sa tao gamit ang memory card o file transfer, at bawat kopya ay masusuri ayon sa mga nilagdaang checksum. Tingnan ang <a href="download.html">I-download</a> at <a href="security.html#stay-safe">Manatiling ligtas</a>.</p>

@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in 日本語: see en.json. Please have a native-speaking believer check this.",
+  "name": "日本語",
+  "dir": "ltr",
+  "skip": "本文へ移動",
+  "languages": "言語",
+  "site_nav": "サイト",
+  "nav": {
+    "index": "ホーム",
+    "reading": "読み方",
+    "download": "ダウンロード",
+    "access": "アクセス",
+    "tools": "ツール",
+    "read": "オンラインで読む",
+    "security": "セキュリティ",
+    "bibles": "聖書",
+    "mission": "使命",
+    "editions": "準備中",
+    "source": "ソースコード",
+    "request": "リクエスト"
+  },
+  "here": {
+    "onion": "onionサイト",
+    "i2p": "I2Pサイト",
+    "web": "通常のウェブサイト"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader は、すべての人に永久に無料です。</strong>料金なし、広告なし、アカウントなし、追跡なし。",
+    "あなたは今、{here}にいます。私たちには3つのサイトがあります。通常のウェブサイト、Tor用のonionサイト、I2Pサイトで、同じアプリと同じチェックサムがあります（<a href=\"access.html\">アクセス</a>を参照）。アプリはこれらのサイトからだけ入手し、チェックサムを確認してください。",
+    "このサイトは JavaScript、Cookie、外部リソースを使いません。",
+    "<a href=\"mission.html#pray\">私たちのために祈ってください</a>。"
+  ],
+  "addr_tba": "アドレスは後日お知らせします",
+  "how_to_install": "インストール方法",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 以上、64ビットのスマートフォン（2017年以降のほぼすべての機種）。次の2つの版から1つを選ぶか、古い機種や安価な機種なら下の Speed Reader Lite を選んでください。",
+      "files": {
+        "android": "英語版：KJV、BSB、ヘブライ語とギリシャ語の本文。英語・ヘブライ語・ギリシャ語の音声付き",
+        "android-intl": "フル・インターナショナル：すべての聖書（{language_count}言語）とすべての音声を内蔵。大きなダウンロード"
+      },
+      "steps": "<ol>\n  <li>ファイルをスマートフォンにダウンロードするか、パソコンやメモリーカードからコピーします。</li>\n  <li>ファイルを開きます。Android に聞かれたら、ブラウザまたはファイルマネージャーに<em>不明なアプリのインストール</em>を許可します。これは普通のことです。アプリはアプリストアから来ていないからです。</li>\n  <li><em>インストール</em>をタップし、Bible Speed Reader を開きます。</li>\n</ol>\n<p>英語版とフル・インターナショナルは、同じ鍵で署名された別々のアプリです。両方を並べてインストールできます。更新するには、同じ版の新しいファイルを古いものの上にインストールします。メモとブックマークは残ります。</p>\n<p><strong>フル・インターナショナルにはすべてが入っています。</strong>必要なものだけ残すには、アプリで <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> を開き、読まない言語を隠します（何も削除されません）。容量を空けるには <em>🪶 Slim down</em>：Android はインストール済みのアプリを小さくできないので、アプリは選んだ言語の聖書と音声をファイルとして保存し、手順を案内します。Speed Reader Lite をインストールし、そのファイルを追加してから、フル・インターナショナルをアンインストールします。</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite（Android）",
+      "req": "古い機種や安価な機種のための小さなアプリ、Android 8.0 以上。すべての版に入っている6つの聖書（KJV、BSB、WLC、LXX、SBLGNT、BYZ）と、1つの地域の聖書が入っています。音声はありません。必要な音声を後から追加してください。スマートフォンでの名前は <em>Speed Reader</em> で、他の版と並べてインストールされます。地域を選んでください。2017年以降のほとんどの機種は64ビット、それより古い機種は32ビットです。",
+      "regions": {
+        "lite-africa": "アフリカ",
+        "lite-south-asia": "南アジア",
+        "lite-east-asia": "東アジア・東南アジア",
+        "lite-middle-east": "中東・中央アジア",
+        "lite-europe-americas": "ヨーロッパ・南北アメリカ"
+      },
+      "abi": {
+        "arm64": "64ビット機種",
+        "armv7": "32ビット機種（古い）"
+      },
+      "steps": "<ol>\n  <li>どちらか分からない場合は、まず64ビットを試してください。Android が互換性がないと言ったら32ビットを使います。</li>\n  <li>他の版と同じようにインストールします（上の Android を参照）。</li>\n  <li>聞くには、<a href=\"#voices\">音声</a>から音声を、または<a href=\"#langpacks\">言語パック</a>をダウンロードし、<em>⚙ Settings → 📚 Library → Add from a file</em> を開きます。複数のファイルを一度に選べます。</li>\n  <li>別の地域の聖書：その言語パックを同じ方法で追加します。</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 または 11、64ビット。英語版：KJV、BSB、ヘブライ語とギリシャ語の本文。英語・ヘブライ語・ギリシャ語の音声付き。他の言語は<a href=\"#langpacks\">言語パック</a>を追加します。",
+      "files": {
+        "windows-setup": "インストーラー：あなたのためにインストール、管理者パスワード不要",
+        "windows": "または：zip に入ったアプリ、そのフォルダーから実行"
+      },
+      "steps": "<ol>\n  <li>セットアップファイルをフォルダーに入れます。ほかの言語を使うには、同じフォルダーに言語パックを展開し、<em>Language packs</em> フォルダーがセットアップの隣にあるようにします。</li>\n  <li>セットアップを実行します。Windows SmartScreen が警告したら、<em>詳細情報</em> → <em>実行</em> を選びます。</li>\n  <li>セットアップは <em>Language packs</em> フォルダーの言語を一覧にします。使いたい言語にチェックを入れて、<em>Install</em> を押します。アプリが開くと、それらの言語は言語一覧ですでにチェックされています。確認すると、アプリが追加します。あとで変えるには：<em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>。</li>\n  <li>削除するには：Windows の <em>設定 → アプリ → Bible Speed Reader → アンインストール</em>。</li>\n</ol>\n<p>zip の場合：右クリックして <em>すべて展開</em> を選び、フォルダーを開いて <em>Bible Speed Reader.exe</em> を実行します。言語パックはその隣に置きます。<code>VCRUNTIME140.dll</code> や <code>MSVCP140.dll</code> についてのエラーが出たら、Microsoft の <em>Visual C++ Redistributable (x64)</em> をインストールして、もう一度お試しください。</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "macOS 13（Ventura）以降の Intel プロセッサー搭載 Mac。Apple シリコン（M1 以降）の Mac 用は近日公開。",
+      "files": {
+        "mac-dmg": "ディスクイメージ（.dmg）",
+        "mac-zip": "または：zip に入ったアプリ"
+      },
+      "steps": "<ol>\n  <li>.dmg ファイルを開き、<em>Bible Speed Reader</em> を <em>Applications</em> にドラッグします。（zip の場合：開いてアプリを <em>Applications</em> に移動します。）</li>\n  <li>初回は、<em>Applications</em> でアプリを Control キーを押しながらクリックし、<em>Open</em> を選び、もう一度 <em>Open</em> を選びます。</li>\n  <li><em>Open</em> ボタンがなければ、一度アプリを開こうとしてから、<em>System Settings</em> → <em>Privacy &amp; Security</em> で <em>Open Anyway</em> を選びます。</li>\n</ol>\n<p>アプリが Apple に登録されていないため、macOS は警告します。まず下のチェックサムを確認してください。</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64ビット（x86_64）のパソコン。あなたのシステム用のファイルを選んでください。",
+      "files": {
+        "deb": "Debian、Ubuntu、Mint（.deb）",
+        "rpm": "Fedora、openSUSE（.rpm）",
+        "arch": "Arch、Manjaro（.pkg.tar.zst）",
+        "appimage": "すべてのディストリビューション（AppImage）"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>ファイルに合った行を使います。1行目が .deb、次が .rpm、次が Arch、最後が AppImage です。</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 以降を使い、永続ストレージ（Persistent Storage）があるパソコン向け。管理パスワードもインターネットも要りません。信者が迫害されている国々の言語と世界の主要言語が入っていて、どれを残すかを選べます。",
+      "files": {
+        "tails": "Tails パッケージ：アプリとインストールスクリプト"
+      },
+      "steps": "<ol>\n  <li>Tails で <em>Applications → Tails → Persistent Storage</em> を開き、<em>Persistent Folder</em> と <em>Dotfiles</em> をオンにします。Tails を再起動し、Persistent Storage のロックを解除します。</li>\n  <li>パッケージをダウンロード（または USB からコピー）し、<a href=\"#verify\">チェックサムを確認</a>してから開きます。フォルダーに展開されます。</li>\n  <li>フォルダーを <code>Persistent</code> に移し、中で右クリックして <em>Open in Terminal</em> を選び、実行します：<code>sh install.sh</code></li>\n  <li><em>Applications → Education</em> から Bible Speed Reader を開きます。メモとブックマークは暗号化された Persistent Storage に保存されます。</li>\n</ol>\n<p>更新するには、新しいパッケージで同じことをします。全手順：<a href=\"tools.html#tails\">Tails パソコン</a>。</p>\n<p>他の言語：<code>sh install.sh</code> を実行する前に、<a href=\"#langpacks\">言語パック</a>をフォルダーに展開します。Persistent Storage にどの言語を残すか聞かれます。</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB（Linux）",
+      "req": "Live Linux USB：USB メモリ（4 GB 以上）に入った小さな Linux システムで、ほとんどどんな 64 ビット PC でも使えます。そのまま聖書アプリで起動し、ネットワークは一切なく、電源を切るとすべてを忘れます。",
+      "files": {
+        "live": "Live Linux USB イメージ（.iso）"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">イメージのチェックサムを確認します</a>。</li>\n  <li>USB メモリーに書き込みます（メモリーの中身は消えます）。balenaEtcher（Windows、Mac、Linux）、\"DD Image\" モードの Rufus（Windows）、または GNOME Disks → <em>Restore Disk Image</em>（Linux）を使います。</li>\n  <li>メモリーをパソコンに挿して電源を入れ、起動メニュー（多くは F12、F11、F9 または Esc）でメモリーを選びます。</li>\n</ol>\n<p>アプリを閉じると、メモリーを別のメモリーにコピーできるメニューが出ます。全手順：<a href=\"tools.html#live\">Live USB</a>。</p>\n<p>すべての聖書とすべての音声が入っています。最初の画面で、どの言語を表示するか聞かれます。</p>"
+    },
+    "langpacks": {
+      "title": "言語パック",
+      "req": "1つの言語の聖書と音声、すべての版用。どの聖書も私たちが署名し、どの音声もアプリ自身のリストで確認されます。改ざんされたものは拒否されます。",
+      "all": "全言語を1つのパックに",
+      "deb": "Debian・Ubuntu パッケージ",
+      "steps": "<ol>\n  <li>Windows、Linux、Tails：パックを展開し、<em>Language packs</em> フォルダーをアプリの隣（インストーラーまたは <em>Bible Speed Reader.exe</em>、AppImage、Tails の <em>install.sh</em> の隣）に置き、アプリを開いて言語にチェックを入れます。</li>\n  <li>スマートフォンまたは Mac：展開してから <em>⚙ Settings → 📚 Library → Add from a file</em> で .bsr と .bsv のファイルを選びます。</li>\n  <li>Debian または Ubuntu：<code>sudo apt install ./bible-speed-reader-lang-….deb</code> を実行し、アプリで言語にチェックを入れます。</li>\n</ol>"
+    },
+    "voices": {
+      "title": "音声",
+      "req": "Speed Reader Lite 用、またはどの版にも音声を追加するため（言語パックにも音声があります）。あなたの言語の音声をダウンロードし、アプリで追加します：⚙ Settings → 📚 Library → <em>Add from a file</em>。アプリはすべての音声ファイルを確認し、改ざんされたものを拒否します。",
+      "files": {
+        "voice-en": "英語（すべての英語音声）",
+        "voice-ar-female-arabic-1": "アラビア語：女性の声",
+        "voice-fa-male-persian-1": "ペルシャ語：男性の声 1",
+        "voice-fa-male-persian-2": "ペルシャ語：男性の声 2",
+        "voice-fr-female-french-1": "フランス語：女性の声",
+        "voice-grc-female-greek-1": "ギリシャ語：女性の声",
+        "voice-he-male-hebrew-1": "ヘブライ語：男性の声",
+        "voice-ko-female-korean-1": "韓国語：女性の声"
+      },
+      "steps": "<ol>\n  <li>音声ファイル（.bsv）をスマートフォンにダウンロードするか、コピーします。</li>\n  <li>アプリで ⚙ Settings → 📚 Library → <em>Add from a file</em> を開き、ファイルを選びます。</li>\n  <li><em>Added</em> と表示されたら、⚙ Settings → 🔊 Listening で音声を選びます。</li>\n</ol>\n<p>音声はアプリの共有ボタンで、スマートフォンからスマートフォンへ渡すこともできます。</p>",
+      "voice": "音声"
+    },
+    "source": {
+      "title": "完全なソースコード",
+      "req": "アプリのすべての版、Tails パッケージ、Live USB、これらのサイトを作るのに必要なものすべて。GPL-3.0 ライセンス。",
+      "files": {
+        "source": "ソースコード（.tar.gz）"
+      },
+      "summary": "ビルド方法",
+      "steps": "<ol>\n  <li>展開します：<code>tar -xzf {source}</code></li>\n  <li>中の <code>README.md</code>（英語）を読みます。各ビルドに必要なもの（Rust、Node.js、Android には Android SDK と NDK）が書いてあります。</li>\n  <li><code>tools/build-release.sh</code> でビルドします。例：<code>tools/build-release.sh linux</code>。</li>\n</ol>\n<p>音声モデルと音声合成エンジンは私たちのコードではないので入っていません。<code>tools/fetch-voices.sh</code> と <code>tools/fetch-onnxruntime.sh</code> がそれらをダウンロードし、ソースに記録されたチェックサムで各ファイルを確認します。</p>"
+    },
+    "bibles": {
+      "title": "聖書を 1 つずつ：自分で選んで組み合わせる",
+      "req": "アプリのすべての聖書は、それぞれ単独のファイルでもあり、アプリと同じように署名されています。必要なものだけを取ってください。お使いの端末用のアプリ、それからご自分の言語の聖書と音声です。ダウンロードは小さく、要らないものは入りません。",
+      "steps": "<ol>\n  <li>お使いの端末用のアプリをインストールし（Android では Speed Reader Lite がいちばん小さい）、<a href=\"#verify\">チェックサムを確認</a>します。</li>\n  <li>下でご自分の言語を開き、必要な聖書と、あればその音声をダウンロードします。</li>\n  <li>アプリで：⚙ Settings → 📚 Library → <em>Add from a file</em> を開き、すべてのファイルを一度に選びます。アプリは各ファイルを確認し、変更されたファイルは受け付けません。</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "トレント",
+      "warning": "<p><strong>トレントを使う前に、誰があなたを見られるかを知ってください。</strong>トレントは、そのファイルを持っているほかの人たちからファイルをダウンロードし、ダウンロード中にそれをほかの人と共有します。つまり：</p>\n<ul>\n  <li><strong>同じファイルをダウンロードしている人は全員、あなたのインターネットアドレスを見ることができます。</strong>政府や企業の中には、誰が何をダウンロードしているかを見るためにトレントを監視しているところがあります。トラッカー（ダウンロードする人どうしを引き合わせるサーバー）もあなたのアドレスを見ます。</li>\n  <li><strong>VPN は信頼する相手を移すだけです。</strong>トレントのほかの人からはアドレスを隠しますが、VPN 会社はあなたのしていることを見られます。</li>\n  <li><strong>聖書を読むことが危険な場所では、ふつうのトレントを使わないでください。</strong>Tor Browser で私たちの onion サイトを使うか、I2P の中で I2P トレントを使ってください。そこでは本当のアドレスは見えません。（Tor 経由でトレントを使わないでください。アドレスが明らかになるおそれがあり、Tor を全員にとって遅くします。）</li>\n  <li><strong>制限のある国では、自宅から共有（シード）を続けないでください。</strong>ダウンロードが終わったら、トレントを止めてください。</li>\n  <li><strong>ダウンロードしたもののチェックサムを必ず確認してください</strong>（<a href=\"#verify\">ダウンロードの確認</a>を参照）。トレントは届いた部分を一つずつ確認しますが、ファイルが私たちのものであることを示すのは、署名されたチェックサム一覧だけです。</li>\n</ul>\n<p>トレントが安全な場所では、トレントはよい助けになります。共有を続ける一人ひとりが、アプリをより速く届け、より止められにくくします。</p>",
+      "req_web": "トレントソフトでマグネットリンクを開くか、.torrent ファイルをダウンロードしてください。公開トラッカーとトレントのネットワークそのものを使うので、トラッカーが遮断されても使い続けられます。",
+      "req_i2p": "I2P 自身のトレントソフト（I2P ルーターコンソールの I2PSnark）向け：.torrent ファイルをダウンロードして、そこに追加してください。すべてが I2P の中にとどまります。",
+      "req_onion": "onion サイトではトレントを提供していません。Tor 経由のトレントはアドレスを明らかにするおそれがあるためです。ここから直接ダウンロードするか、I2P の中で I2P サイトのトレントを使ってください。",
+      "magnet": "マグネットリンク",
+      "all": "すべてのダウンロードを 1 つのトレントで",
+      "not_yet": "このバージョンのトレントはまだ準備できていません。"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone と iPad（iOS） <span class=\"soon-tag\">近日公開</span></h2>\n<p class=\"req\">iPhone と iPad 用の版を準備中です。他の版と同じく無料になります。</p>\n<p>それまでは、ブラウザの<a href=\"read/\">オンラインで読む</a>で読めます。<!--onion--> iPhone では、Tor Project が iOS に勧めるブラウザ <em>Onion Browser</em> でこのサイトを開いてください。その訪問で音声のダウンロードを選べば、読み上げもできます。<!--/onion--><!--i2p--> iPhone 用の I2P ブラウザはありません。私たちの onion サイトを <em>Onion Browser</em> で開いてください。<!--/i2p--><!--web--> アプリ自身の音声をブラウザで動かして、読み上げもします。<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "聖書",
+    "language": "言語",
+    "voice": "音声"
+  },
+  "bibles_menu": {
+    "label": "聖書",
+    "bibles": "利用できる聖書",
+    "authentic": "忠実に保つ方法",
+    "corrections": "訂正",
+    "bsb": "BSB について"
+  }
+}

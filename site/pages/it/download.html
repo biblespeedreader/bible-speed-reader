@@ -1,0 +1,44 @@
+<!-- title: Scarica | nav: download | description: Scarica Bible Speed Reader per Android, Windows, Mac, Linux e Tails, o come chiavetta Live. iPhone e iPad presto disponibili. -->
+<h1>Scarica Bible Speed Reader</h1>
+<p class="lead">Versione {{version}}. Gratuita per tutti. Ogni download include le sue Bibbie e le sue voci, così dopo l’installazione non ti serve più internet. L’Internazionale completa e la chiavetta Live hanno tutte le {{bible_count}} Bibbie, in {{language_count}} lingue, con tutte le voci che abbiamo. L’app inglese e le app per computer hanno le Bibbie inglesi, ebraiche e greche con le loro voci; su un computer, aggiungi altre lingue con un pacchetto lingua. Speed Reader Lite ha le Bibbie ebraiche, greche e inglesi più quelle della sua regione, senza voci. Su Android, l’app inglese, l’Internazionale completa e Lite sono app separate: puoi installarle una accanto all’altra, e nessuna sostituisce l’altra.</p>
+
+<div class="note warn">
+  <p><strong>Scarica questa app solo da uno dei nostri tre siti:</strong> il sito web normale, il sito onion o il sito I2P (vedi <a href="access.html">Come accedere</a>). Una copia presa altrove potrebbe essere stata modificata per spiarti. Prima di installare, confronta il checksum SHA-256 del file con quello mostrato qui (vedi <a href="#verify">Controlla il tuo download</a>).</p>
+</div>
+
+<p class="muted small">La maggior parte dei file è grande perché le voci sono all’interno. Speed Reader Lite è piccola (circa 40 MB): aggiungi solo le voci che ti servono. Su un computer, aggiungi altre lingue con un pacchetto lingua. <!--onion-->Attraverso Tor un download può richiedere un po’ di tempo; se si ferma, ricomincialo.<!--/onion--><!--i2p-->Attraverso I2P un download può richiedere molto tempo, spesso più che attraverso Tor; se si ferma, ricomincialo.<!--/i2p--> Puoi anche avere una copia da qualcuno di cui ti fidi e controllarne qui il checksum.</p>
+
+{{downloads}}
+
+<h2 id="verify">Controlla il tuo download</h2>
+<p>Un checksum è come l’impronta digitale di un file. Se anche un solo byte è stato cambiato, il checksum è completamente diverso. Confronta il risultato con il checksum mostrato sopra per quel file. Se non corrispondono, non installarlo.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminale)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminale)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, la chiavetta Live e i file delle voci si controllano allo stesso modo, su Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Tutti i checksum in un solo file: <a href="files/SHA256SUMS">SHA256SUMS</a>. Su Linux o su un Mac puoi controllare insieme tutti i file scaricati: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Se il checksum non corrisponde</h3>
+<p>Un checksum diverso non significa sempre che qualcuno ha modificato il file. Il più delle volte il download si è fermato troppo presto o è stato interrotto, che venga dal nostro sito web, dal sito onion o I2P, da un torrent o da una copia che qualcuno ti ha dato. Cancella il file, scaricalo di nuovo e controllalo di nuovo.</p>
+<p>Se ancora non corrisponde, non installarlo. Prendilo da un altro dei nostri siti, o da qualcuno di cui ti fidi, e controlla quella copia. Se hai ancora problemi, contattaci: biblespeedreader@proton.me.</p>
+
+<h3>Controlla che i checksum siano nostri</h3>
+<p>Chi copia questo sito su un indirizzo falso potrebbe cambiare insieme i file e i checksum. Per impedirlo, firmiamo l’elenco dei checksum con la nostra chiave di editore, che solo noi possediamo. Scarica <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> e la nostra chiave pubblica <a href="files/publisher.pem">publisher.pem</a>, poi esegui (OpenSSL 3 o più recente; Linux e Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Deve dire <em>Signature Verified Successfully</em>. L’impronta della chiave è <span class="hash">{{publisher_fp}}</span>, la stessa che l’app mostra per ogni Bibbia autentica. Conserva una copia di <code>publisher.pem</code>: se in una visita successiva ti viene offerta una chiave diversa, non fidarti.</p>
+
+<h3>Android: il certificato di firma</h3>
+<p>L’app Android è firmata con la nostra chiave di rilascio. Android rifiuta di aggiornare l’app con una copia firmata da chiunque altro. Se hai un computer con l’Android SDK, puoi controllare tu stesso il certificato:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Tutte e tre le edizioni Android sono firmate con la stessa chiave.</p>
+<p>Il digest SHA-256 del certificato deve essere:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>I testi biblici dentro l’app</h2>
+<p>Ogni Bibbia dentro l’app è firmata. L’app controlla la firma ogni volta che apre una Bibbia e rifiuta quella che è stata modificata. Tocca ✓ accanto al nome della traduzione: una Bibbia autentica mostra <em>Verified</em> e l’impronta del nostro editore (<a href="authentic.html">come funziona</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Se una Bibbia mostrasse un’impronta diversa, o <em>Unverified publisher</em>, non viene da noi. Le Bibbie e le voci aggiunte in ⚙ Settings → 📚 Library si controllano allo stesso modo: l’app rifiuta quelle modificate.</p>
+<p>Il codice sorgente dell’app è in <a href="source.html">Codice sorgente</a>.</p>

@@ -1,0 +1,67 @@
+<!-- title: Biztonság | nav: security | description: Hogyan védi a Bible Speed Reader a bibliai szöveget és az olvasóit. -->
+<h1>Hogyan tartja Önt biztonságban az alkalmazás</h1>
+<p class="lead">Ezt az alkalmazást olyan embereknek készítjük, akiket megfigyelhetnek, átkutathatnak vagy megbüntethetnek a Biblia olvasásáért. Minden része két dolog védelmére készült: Isten igéjére, pontosan úgy megőrizve, ahogy az egyes fordítások visszaadják, és Önre, hogy ne leplezzék le.</p>
+
+<h2>Egyetlen fordítás sem változtatható meg titokban</h2>
+<ul class="checks">
+  <li><strong>Minden Biblia alá van írva.</strong> Minden szöveg digitális aláírást visel (Ed25519). Az alkalmazás minden alkalommal ellenőrzi, amikor megnyit egy Bibliát, és elutasít minden példányt, amelyben akár egyetlen betű is megváltozott.</li>
+  <li><strong>Láthatja, ki adta ki.</strong> Bibliáink a <em>✓ Verified</em> feliratot és kiadói ujjlenyomatunkat mutatják: <span class="hash">{{publisher_fp}}</span>. A más által aláírt Bibliát egyértelműen <em>Unverified publisher</em> jelzi.</li>
+  <li><strong>A fordítás szövegét soha nem szerkesztjük.</strong> Csak a formázási jeleket távolítjuk el, hogy a szöveget szavanként lehessen megjeleníteni. Minden Biblia feltünteti, honnan származik, és mit tettek vele (<a href="authentic.html">bővebben</a>).</li>
+</ul>
+
+<h2>Semmi sem hagyja el az eszközét Önről</h2>
+<ul class="checks">
+  <li><strong>Teljesen internet nélkül működik.</strong> A Bibliák és a hangok az alkalmazásban vannak (a Speed Reader Lite és a számítógépes alkalmazások megtartják, amit hozzáad). Telepítés után soha nincs szüksége internetre.</li>
+  <li><strong>Nincsenek engedélyek Androidon.</strong> A 0.3.6-os verziótól az Android-alkalmazás egyáltalán nem kér engedélyt, még internet-hozzáférést sem, így semmit sem tud elküldeni a telefonjáról. Ezt a telefon beállításaiban, az alkalmazás engedélyei között ellenőrizheti.</li>
+  <li><strong>Nincs fiók, nincs követés.</strong> Nincs regisztráció, nincs analitika, nincs reklám, nincs hibajelentés, semmi sem megy haza. Nem tudjuk, ki használja az alkalmazást, és nem kényszeríthetnek arra, hogy eláruljuk.</li>
+  <li><strong>Beépített hangok.</strong> Az alkalmazás saját hangjaival olvas fel, soha nem a telefon vagy a számítógép beszédszolgáltatásával, így senki más nem hallja, mit olvas.</li>
+  <li><strong>Csak Tor, ha valaha online kapcsolódik.</strong> Az alkalmazásba be van építve a Tor hálózat. Ha valaha online funkció kerül bele, csak Toron keresztül kapcsolódik, és inkább leáll, mintsem közvetlenül kapcsolódjon.</li>
+  <li><strong>Nincs felhőalapú biztonsági mentés (Android).</strong> Az olvasása, jegyzetei és könyvjelzői soha nem kerülnek a Google biztonsági mentéseibe vagy egy másik telefonra.</li>
+</ul>
+
+<h2>Védelem, ha elveszik az eszközét</h2>
+<ul class="checks">
+  <li><strong>Zárja le a jegyzeteit.</strong> A jegyzetek és könyvjelzők jelmondattal lezárhatók (AES-256 titkosítás). A jelmondat nélkül nem olvashatók.</li>
+  <li><strong>Adatvédelmi képernyő (Android).</strong> Kapcsolja be, hogy letiltsa a képernyőképeket, és üres képernyőt mutasson a legutóbbi alkalmazások listájában.</li>
+  <li><strong>Titkosított Biblia-fájlok.</strong> Egy Biblia megosztható titkosított fájlként, amely csak jelmondattal nyílik meg, így egy memóriakártyán vagy telefonon lévő példányt senki más nem tud elolvasni.</li>
+</ul>
+
+<h2>Eredeti letöltések</h2>
+<ul class="checks">
+  <li><strong>Aláírt Android-alkalmazás.</strong> Az Android csak a kiadási kulcsunkkal aláírt frissítéseket fogadja el (a tanúsítvány ujjlenyomata a <a href="download.html#verify">letöltési oldalon</a> található).</li>
+  <li><strong>Ellenőrzőösszeg minden fájlhoz.</strong> Megbizonyosodhat arról, hogy a letöltése pontosan az a fájl, amelyet közzétettünk.</li>
+  <li><strong>Nincsenek rejtett nyomok.</strong> Fájljaink és képeink nem tartalmaznak neveket, helyeket vagy más rejtett adatokat azokról, akik készítették őket.</li>
+</ul>
+
+<h2>Ez a webhely</h2>
+<ul class="checks">
+<!--onion-->  <li>Csak onion szolgáltatásként érhető el, így sem mi, sem senki, aki a hálózatot figyeli, nem látja, ki látogatja.</li>
+  <li>Nem használ JavaScriptet, sütiket, külső betűtípusokat vagy képeket, sem követőket. Működik a <em>Safest</em> szintre állított Tor Browserrel.</li>
+  <li>A <a href="read/">read/</a> címen lévő online olvasó az egyetlen rész, amelynek JavaScript kell. Ha a Tor Browser letiltja, használja helyette az alkalmazást: rendszeres olvasáshoz amúgy is az a biztonságosabb választás.</li>
+  <li>Az online olvasó csak akkor olvas fel, ha Ön ezt választja. A hang minden látogatáskor Toron keresztül töltődik le, és csak a memóriában marad. A beszéd a böngészőjében keletkezik, így semmi, amit olvas, nem kerül el sehova. WebAssembly kell hozzá, amelyet a Tor Browser csak <em>Standard</em> szinten enged. Az alkalmazás internet nélkül olvas fel, mindezek nélkül.</li><!--/onion-->
+<!--i2p-->  <li>Csak az I2P hálózaton belül érhető el, így sem mi, sem senki, aki a hálózatot figyeli, nem látja, ki látogatja.</li>
+  <li>Nem használ JavaScriptet, sütiket, külső betűtípusokat vagy képeket, sem követőket. Kikapcsolt JavaScripttel is működik.</li>
+  <li>A <a href="read/">read/</a> címen lévő online olvasó az egyetlen rész, amelynek JavaScript kell. Ha a böngészője letiltja, használja helyette az alkalmazást: rendszeres olvasáshoz amúgy is az a biztonságosabb választás.</li>
+  <li>Az online olvasó csak akkor olvas fel, ha Ön ezt választja. A hang minden látogatáskor I2P-n keresztül töltődik le, és csak a memóriában marad. A beszéd a böngészőjében keletkezik, így semmi, amit olvas, nem kerül el sehova. JavaScript és WebAssembly kell hozzá. Az alkalmazás internet nélkül olvas fel, mindezek nélkül.</li>
+  <li>Használjon csak I2P-re beállított böngészőt, ne a mindennapi böngészőjét, hogy az I2P webhelyek és a hagyományos webhelyek soha ne keveredjenek.</li><!--/i2p-->
+<!--web-->  <li>Ez a hagyományos webhely. Az internetszolgáltatója és bárki, aki a hálózatot figyeli, láthatja, hogy meglátogatja, de azt nem, hogy mit olvas. <strong>Ha ott, ahol él, veszélyes a Bibliát olvasni, használja helyette onion webhelyünket a Tor Browserrel, vagy I2P webhelyünket</strong> (lásd <a href="access.html">Elérés</a>).</li>
+  <li>Oldalai nem használnak JavaScriptet, sütiket, külső betűtípusokat vagy képeket, sem követőket.</li>
+  <li>A <a href="read/">read/</a> címen lévő online olvasónak JavaScript kell. Az alkalmazás saját hangjaival olvas fel, amelyek a böngészőjében futnak: a hang egyszer töltődik le erről a webhelyről, ellenőrződik, és a böngésző megőrzi. Amit olvas, soha nem kerül el sehova.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Biztonságban maradni ott, ahol a hit korlátozva van</h2>
+<p>Egyetlen alkalmazás sem tudja láthatatlanná tenni Önt. Ha ott, ahol él, veszélyes Bibliát birtokolni, gondoljon erre is:</p>
+<ul>
+  <li><strong>Aki meg tudja nyitni a telefonját, láthatja, hogy az alkalmazás telepítve van.</strong> Használjon erős kódot, és gondolja végig, ki ellenőrizheti az eszközét, például határon, ellenőrzőponton vagy otthon.</li>
+  <li><strong>Ne írjon neveket a jegyzeteibe.</strong> Soha ne írja le más hívők nevét, tartózkodási helyét vagy telefonszámát. Amely adat nem létezik, azt nem lehet megtalálni.</li>
+  <li><strong>Használja a jegyzetzárat és Androidon az adatvédelmi képernyőt.</strong></li>
+  <li><strong>Tartsa az eszközét titkosítva és frissítve.</strong> A legtöbb modern telefon magától titkosít, ha be van állítva kód.</li>
+<!--onion-->  <li><strong>Ezt a webhelyet csak Tor Browserrel látogassa,</strong> vagy I2P webhelyünket I2P-re beállított böngészővel, és az alkalmazást csak webhelyeinkről vagy valakitől szerezze be, akiben megbízik, és ellenőrizze az ellenőrzőösszeget.</li><!--/onion--><!--i2p-->  <li><strong>Ezt a webhelyet csak I2P-re beállított böngészővel látogassa,</strong> vagy onion webhelyünket Tor Browserrel, és az alkalmazást csak webhelyeinkről vagy valakitől szerezze be, akiben megbízik, és ellenőrizze az ellenőrzőösszeget.</li><!--/i2p--><!--web-->  <li><strong>Onion webhelyünket Tor Browserrel látogassa, vagy I2P webhelyünket,</strong> ne ezt a webhelyet, és az alkalmazást csak webhelyeinkről vagy valakitől szerezze be, akiben megbízik, és ellenőrizze az ellenőrzőösszeget (lásd <a href="access.html">Elérés</a>).</li><!--/web-->
+  <li><strong>Ossza meg kézről kézre.</strong> Az alkalmazás továbbadható memóriakártyán vagy fájlátvitellel, alkalmazásbolt és internet nélkül. Az alkalmazásboltok eltávolíthatnak alkalmazásokat, és nyilvántarthatják, ki telepítette őket.</li>
+  <li><strong>Ismerje az ottani törvényeket, ahol van,</strong> és kérdezze meg a megbízható helyi hívőket, hogyan maradnak biztonságban.</li>
+</ul>
+
+<blockquote class="verse">
+  Emlékezzetek meg a foglyokról, mint fogolytársak, a gyötrődőkről, mint a kik magatok is testben vagytok.
+  <cite>Zsidókhoz írt levél 13:3 (Revideált Károli Biblia 1908)</cite>
+</blockquote>

@@ -1,0 +1,207 @@
+/* Bible Speed Reader: onion site. No JavaScript, no web fonts, no outside resources:
+   the pages must work in Tor Browser's "Safest" setting. */
+:root {
+  --bg: #11141a;
+  --panel: #191d25;
+  --panel-2: #20252f;
+  --line: #2d3340;
+  --text: #ebe6da;
+  --muted: #a9a394;
+  --accent: #e0b25a;
+  --accent-ink: #1a1307;
+  --link: #f0c878;
+  --good: #8fc79a;
+  --warn: #e6a072;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.6 var(--sans);
+}
+a { color: var(--link); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+img { max-width: 100%; height: auto; }
+code, .hash { font-family: var(--mono); font-size: 0.86em; }
+code.addr { overflow-wrap: anywhere; }
+.hash { overflow-wrap: anywhere; word-break: break-all; color: var(--muted); }
+
+.skip { position: absolute; inset-inline-start: -9999px; }
+.skip:focus { inset-inline-start: 16px; top: 8px; background: var(--panel); padding: 6px 10px; z-index: 2; }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+
+/* Header */
+.site-head { border-bottom: 1px solid var(--line); background: var(--panel); }
+.site-head .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding-top: 12px; padding-bottom: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 600 19px/1.2 var(--serif); margin-inline-end: auto; }
+.brand img { width: 34px; height: 34px; border-radius: 7px; }
+.nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 15px; }
+.nav a { color: var(--muted); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+.nav a:hover { color: var(--text); }
+.nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--accent); }
+/* The language switcher: each language's name in its own script. */
+/* The language list: a button that opens a list (<details>, no JavaScript). */
+.lang-nav { flex-basis: 100%; display: flex; justify-content: flex-end; font-size: 14px; }
+.langs { position: relative; }
+.langs summary { cursor: pointer; list-style: none; color: var(--muted); padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; }
+.langs summary::-webkit-details-marker { display: none; }
+.langs summary:hover, .langs[open] summary { color: var(--text); border-color: var(--accent); }
+.lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 10; width: min(560px, 92vw); max-height: 70vh; overflow-y: auto;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 2px 8px; padding: 10px;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
+.lang-list a { color: var(--muted); text-decoration: none; padding: 4px 8px; border-radius: 6px; }
+.lang-list a:hover { color: var(--text); background: var(--line); }
+.lang-list a[aria-current="true"] { color: var(--text); outline: 1px solid var(--accent); }
+/* Arabic, Persian and Korean: system fonts for their scripts, a little larger and looser for
+   Arabic script. Latin-only serif faces fall back per character anyway. */
+:lang(ar), :lang(fa) { --serif: "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif; --sans: "Noto Sans Arabic", "Segoe UI", Tahoma, "Geeza Pro", system-ui, sans-serif; }
+html:lang(ar) body, html:lang(fa) body { font-size: 18px; line-height: 1.8; }
+:lang(ko) { --serif: "Noto Serif KR", "Noto Serif CJK KR", "Batang", serif; --sans: "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif; word-break: keep-all; }
+/* Code, checksums and file names stay left-to-right inside right-to-left pages. */
+[dir="rtl"] code, [dir="rtl"] pre, [dir="rtl"] .hash, [dir="rtl"] .muted.small:has(> code) { direction: ltr; unicode-bidi: isolate; }
+[dir="rtl"] pre, [dir="rtl"] .hash { text-align: left; }
+
+/* Type */
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.25; }
+h1 { font-size: clamp(30px, 5vw, 44px); margin: 0 0 14px; }
+h2 { font-size: clamp(23px, 3.4vw, 29px); margin: 44px 0 12px; }
+h3 { font-size: 19px; margin: 24px 0 6px; }
+p, ul, ol { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+.lead { font-size: 19px; color: var(--muted); max-width: 44em; }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+
+main { padding: 36px 0 56px; }
+
+/* Hero */
+.hero { padding: 26px 0 8px; }
+.hero-link { display: block; cursor: zoom-in; }
+.hero h1 { max-width: 18em; }
+.hero-img {
+  display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain;
+  border-radius: 12px; border: 1px solid var(--line); margin: 0 0 26px; background: #0b0e14;
+}
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 6px; }
+.btn {
+  display: inline-block; padding: 11px 20px; border-radius: 8px; text-decoration: none; font-weight: 600;
+  border: 1px solid var(--line); color: var(--text); background: var(--panel-2);
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+
+/* Scripture */
+.verse { margin: 26px 0; padding-block: 4px; padding-inline: 18px 0; border-inline-start: 3px solid var(--accent); font: italic 19px/1.55 var(--serif); }
+.verse cite { display: block; margin-top: 4px; font: normal 14px var(--sans); color: var(--muted); }
+
+/* Free promise */
+.promise {
+  margin: 30px 0; padding: 20px 22px; border-radius: 10px;
+  background: var(--panel); border: 1px solid var(--accent);
+}
+.promise h2 { margin-top: 0; }
+.promise p:last-child { margin-bottom: 0; }
+
+/* Cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 18px 0; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+.card h3 { margin-top: 0; }
+.card p:last-child, .card ul:last-child { margin-bottom: 0; }
+a.card { display: block; color: var(--text); text-decoration: none; }
+a.card:hover { border-color: var(--accent); }
+a.card .more { color: var(--link); font-size: 15px; }
+
+/* Downloads */
+.dl { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 16px 0; }
+.dl > h2 { margin-top: 0; font-size: 24px; }
+.dl .req { color: var(--muted); margin-bottom: 12px; }
+.dl.soon { border-style: dashed; }
+.soon-tag { display: inline-block; vertical-align: middle; margin-inline-start: 8px; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-family: system-ui, sans-serif; font-weight: 600; background: var(--line); color: var(--muted); }
+.ready-tag { display: inline-block; vertical-align: middle; margin-inline-start: 8px; padding: 2px 10px; border-radius: 999px; font-size: 13px; font-family: system-ui, sans-serif; font-weight: 600; background: color-mix(in srgb, var(--good) 18%, transparent); color: var(--text); }
+.file { border-top: 1px solid var(--line); padding: 12px 0; }
+.file:first-of-type { border-top: 0; }
+.file .row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.file .name { font-weight: 600; }
+.file .size { color: var(--muted); font-size: 15px; }
+.file .hash { display: block; margin-top: 4px; font-size: 13px; }
+details { margin-top: 10px; }
+summary { cursor: pointer; color: var(--link); }
+details[open] summary { margin-bottom: 8px; }
+pre {
+  background: var(--panel-2); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px;
+  overflow-x: auto; font: 14px/1.5 var(--mono); margin: 0 0 14px; white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+/* Tables */
+.table-wrap { overflow-x: auto; margin: 12px 0 18px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: start; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 14px; }
+
+/* Notes */
+.note { background: var(--panel-2); border-radius: 8px; padding: 12px 16px; margin: 16px 0; }
+.note.warn { border-inline-start: 3px solid var(--warn); }
+.note.good { border-inline-start: 3px solid var(--good); }
+.note p:last-child { margin-bottom: 0; }
+
+.checks { list-style: none; padding: 0; }
+.checks li { padding-inline-start: 26px; position: relative; }
+.checks li::before { content: "✓"; position: absolute; inset-inline-start: 2px; color: var(--good); font-weight: 700; }
+
+/* Footer */
+.site-foot { border-top: 1px solid var(--line); background: var(--panel); padding: 24px 0 30px; font-size: 15px; color: var(--muted); }
+.site-foot p { margin-bottom: 6px; }
+
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .nav { gap: 2px 12px; font-size: 14px; }
+  .lead { font-size: 17px; }
+  .dl, .card, .promise { padding: 16px; }
+}
+@media print {
+  .site-head .nav, .actions { display: none; }
+  body { background: #fff; color: #000; }
+}
+
+/* Request form (posts to /request; no JavaScript) */
+.form { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; margin: 18px 0; max-width: 640px; }
+.form fieldset { border: 0; padding: 0; margin: 0 0 16px; }
+.form legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+.form label { display: block; font-weight: 600; margin: 14px 0 6px; }
+.form label.choice { font-weight: normal; margin: 6px 0; display: flex; gap: 10px; align-items: center; }
+.form input[type="text"], .form textarea {
+  width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--text); font: inherit;
+}
+.form input[type="text"]:focus, .form textarea:focus { border-color: var(--accent); outline: none; }
+.form textarea { resize: vertical; min-height: 120px; }
+.form .btn { margin-top: 8px; cursor: pointer; font: inherit; font-weight: 600; }
+.trap { position: absolute; inset-inline-start: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Corrections and their evidence (Bibles page, generated by tools/build-site.py). */
+.correction { border: 1px solid var(--line, #8884); border-radius: 8px; padding: .6em 1em; margin: 1em 0; }
+.correction h3 { margin: .2em 0 .5em; }
+.correction dl.info { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0; }
+.correction dt { color: var(--muted); }
+.correction dd { margin: 0; overflow-wrap: anywhere; }
+.correction ul.evidence { margin: 0; padding-left: 1.2em; }
+@media (max-width: 560px) { .correction dl.info { grid-template-columns: 1fr; } .correction dd { margin-bottom: .4em; } }
+/* The menu shared by the Bibles pages. */
+.subnav { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 22px; }
+.subnav a { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--muted); }
+.subnav a:hover { color: var(--text); border-color: var(--muted); }
+.subnav a[aria-current="page"] { color: var(--text); border-color: var(--accent); background: var(--line); }
+
+/* Each Bible on its own: one fold-out per language. */
+details.lang-files { border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; margin: 6px 0; }
+details.lang-files > summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+details.lang-files[open] > summary { margin-bottom: 6px; }

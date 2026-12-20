@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Kiswahili: see en.json. Please have a native-speaking believer check this.",
+  "name": "Kiswahili",
+  "dir": "ltr",
+  "skip": "Ruka hadi maudhui",
+  "languages": "Lugha",
+  "site_nav": "Tovuti",
+  "nav": {
+    "index": "Mwanzo",
+    "reading": "Jinsi ya kusoma",
+    "download": "Pakua",
+    "access": "Ufikiaji",
+    "tools": "Zana",
+    "read": "Soma mtandaoni",
+    "security": "Usalama",
+    "bibles": "Biblia",
+    "mission": "Utume",
+    "editions": "Zinaandaliwa",
+    "source": "Msimbo chanzo",
+    "request": "Ombi"
+  },
+  "here": {
+    "onion": "tovuti ya onion",
+    "i2p": "tovuti ya I2P",
+    "web": "tovuti ya kawaida"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ni bure kwa kila mtu, milele.</strong> Hakuna bei, hakuna matangazo, hakuna akaunti, hakuna ufuatiliaji.",
+    "Uko kwenye {here}. Tuna tovuti tatu: tovuti ya kawaida, tovuti ya onion kwa Tor na tovuti ya I2P, zenye programu ileile na checksum zilezile (ona <a href=\"access.html\">Ufikiaji</a>). Pata programu kutoka kwa mojawapo tu, na uhakiki checksum yake.",
+    "Tovuti hii haitumii JavaScript, vidakuzi wala rasilimali za nje.",
+    "Tafadhali <a href=\"mission.html#pray\">tuombee</a>."
+  ],
+  "addr_tba": "anwani itatangazwa",
+  "how_to_install": "Jinsi ya kusakinisha",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 au mpya zaidi, kwenye simu ya biti 64 (karibu kila simu iliyotengenezwa tangu 2017). Chagua mojawapo ya matoleo haya mawili, au Speed Reader Lite hapa chini kwa simu za zamani au za bei nafuu.",
+      "files": {
+        "android": "Toleo la Kiingereza: KJV, BSB, maandiko ya Kiebrania na Kigiriki, pamoja na sauti za Kiingereza, Kiebrania na Kigiriki",
+        "android-intl": "Kimataifa Kamili: Biblia zote ({language_count} lugha) na sauti zote ndani. Upakuaji mkubwa"
+      },
+      "steps": "<ol>\n  <li>Pakua faili kwenye simu, au inakili kutoka kompyuta au kadi ya kumbukumbu.</li>\n  <li>Fungua faili. Android ikiuliza, ruhusu kivinjari chako au kidhibiti faili <em>kusakinisha programu zisizojulikana</em>. Hili ni kawaida: programu haitoki kwenye duka la programu.</li>\n  <li>Gusa <em>Sakinisha</em>, kisha fungua Bible Speed Reader.</li>\n</ol>\n<p>Toleo la Kiingereza na Kimataifa Kamili ni programu tofauti zilizosainiwa kwa ufunguo mmoja: unaweza kusakinisha zote mbili kando kwa kando. Ili kusasisha, sakinisha faili jipya la toleo lilelile juu ya la zamani. Maelezo yako na alamisho hubaki.</p>\n<p><strong>Kimataifa Kamili ina kila kitu.</strong> Ili kubaki na unachohitaji tu: ndani ya programu, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> huficha lugha usizosoma (hakuna kinachofutwa). Ili kupata nafasi, <em>🪶 Slim down</em>: Android haiwezi kupunguza programu iliyosakinishwa, kwa hiyo programu huhifadhi Biblia na sauti za lugha ulizochagua kama faili na kukuonyesha hatua: sakinisha Speed Reader Lite, ongeza faili hizo, kisha ondoa Kimataifa Kamili.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Programu ndogo kwa simu za zamani au za bei nafuu, Android 8.0 au mpya zaidi. Ina Biblia sita zilizo katika kila toleo (KJV, BSB, WLC, LXX, SBLGNT, BYZ) na Biblia za eneo moja, bila sauti: ongeza sauti unayotaka baadaye. Kwenye simu inaitwa <em>Speed Reader</em> na husakinishwa kando ya matoleo mengine. Chagua eneo lako: biti 64 kwa simu nyingi tangu 2017, biti 32 kwa za zamani zaidi.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Asia Kusini",
+        "lite-east-asia": "Asia Mashariki na Kusini-Mashariki",
+        "lite-middle-east": "Mashariki ya Kati na Asia ya Kati",
+        "lite-europe-americas": "Ulaya na Amerika"
+      },
+      "abi": {
+        "arm64": "simu za biti 64",
+        "armv7": "simu za biti 32 (za zamani)"
+      },
+      "steps": "<ol>\n  <li>Huna uhakika ni ipi? Jaribu biti 64 kwanza. Android ikisema programu haioani, tumia biti 32.</li>\n  <li>Sakinisha kama matoleo mengine (ona Android hapo juu).</li>\n  <li>Ili kusikiliza, pakua sauti kutoka <a href=\"#voices\">Sauti</a> au <a href=\"#langpacks\">kifurushi cha lugha</a>, kisha <em>⚙ Settings → 📚 Library → Add from a file</em>. Unaweza kuchagua faili kadhaa kwa pamoja.</li>\n  <li>Biblia za eneo lingine: kifurushi chake cha lugha huongezwa kwa njia ileile.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 au 11, biti 64. Toleo la Kiingereza: KJV, BSB, maandiko ya Kiebrania na Kigiriki, pamoja na sauti za Kiingereza, Kiebrania na Kigiriki. Lugha nyingine: ongeza <a href=\"#langpacks\">kifurushi cha lugha</a>.",
+      "files": {
+        "windows-setup": "Kisakinishi: hukusakinishia, bila nenosiri la msimamizi",
+        "windows": "Au: programu ndani ya zip, inaendeshwa kutoka folda yake"
+      },
+      "steps": "<ol>\n  <li>Weka faili ya usakinishaji kwenye folda. Kwa lugha nyingine, fungua kifurushi cha lugha ndani ya folda hiyo hiyo, ili folda ya <em>Language packs</em> ikae kando ya setup.</li>\n  <li>Endesha setup. Windows SmartScreen ikikuonya, chagua <em>More info</em> → <em>Run anyway</em>.</li>\n  <li>Setup inaorodhesha lugha zilizo kwenye folda ya <em>Language packs</em>: weka alama kwenye unazotaka, kisha <em>Install</em>. Programu ikifunguka, zitakuwa tayari zimewekewa alama kwenye orodha yake ya lugha: thibitisha, nayo itaziongeza. Baadaye: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Ili kuiondoa: kwenye Windows, <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Zip: bofya kulia juu yake, chagua <em>Extract All</em>, fungua folda kisha endesha <em>Bible Speed Reader.exe</em>; vifurushi vya lugha vinakaa kando yake. Hitilafu ikitaja <code>VCRUNTIME140.dll</code> au <code>MSVCP140.dll</code>, sakinisha <em>Visual C++ Redistributable (x64)</em> ya Microsoft kisha ujaribu tena.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac yenye kichakataji cha Intel na macOS 13 (Ventura) au mpya zaidi. Toleo la Mac za Apple Silicon (M1 na kuendelea) linakuja hivi karibuni.",
+      "files": {
+        "mac-dmg": "Picha ya diski (.dmg)",
+        "mac-zip": "Au: programu ndani ya zip"
+      },
+      "steps": "<ol>\n  <li>Fungua faili la .dmg na uburute <em>Bible Speed Reader</em> hadi <em>Applications</em>. (Kwa zip: ifungue na uhamishe programu hadi <em>Applications</em>.)</li>\n  <li>Mara ya kwanza, kwenye <em>Applications</em> bofya programu huku ukibonyeza Control, chagua <em>Open</em>, kisha <em>Open</em> tena.</li>\n  <li>Kama hakuna kitufe cha <em>Open</em>, jaribu kufungua programu mara moja, kisha nenda <em>System Settings</em> → <em>Privacy &amp; Security</em> na uchague <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS huonya kwa sababu programu haijasajiliwa na Apple. Hakiki checksum hapa chini kwanza.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Kompyuta ya biti 64 (x86_64). Chagua faili la mfumo wako.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Usambazaji wowote (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Tumia mstari wa faili lako: wa kwanza ni wa .deb, kisha .rpm, kisha Arch, kisha AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Kwa kompyuta zinazotumia Tails 7 au mpya zaidi, zenye Persistent Storage. Hakuna nywila ya msimamizi wala mtandao unaohitajika. Inakuja na lugha za mataifa ambako waumini wanateswa na lugha kubwa za dunia; unachagua zipi uzibakize.",
+      "files": {
+        "tails": "Kifurushi cha Tails: programu na hati ya kusakinisha"
+      },
+      "steps": "<ol>\n  <li>Kwenye Tails, fungua <em>Applications → Tails → Persistent Storage</em> na uwashe <em>Persistent Folder</em> na <em>Dotfiles</em>. Washa Tails upya na ufungue Persistent Storage.</li>\n  <li>Pakua kifurushi (au kinakili kutoka USB), <a href=\"#verify\">hakiki checksum yake</a>, na ukifungue: kinafunguka kuwa folda.</li>\n  <li>Hamisha folda hadi <code>Persistent</code>, bofya kulia ndani yake, chagua <em>Open in Terminal</em> na uendeshe: <code>sh install.sh</code></li>\n  <li>Fungua Bible Speed Reader kutoka <em>Applications → Education</em>. Maelezo na alamisho zako hubaki kwenye Persistent Storage iliyosimbwa.</li>\n</ol>\n<p>Ili kusasisha, fanya vivyo hivyo na kifurushi kipya. Hatua zote: <a href=\"tools.html#tails\">Kompyuta za Tails</a>.</p>\n<p>Lugha nyingine: fungua <a href=\"#langpacks\">kifurushi cha lugha</a> ndani ya folda kabla ya kuendesha <code>sh install.sh</code>. Kitauliza ni lugha zipi zibaki kwenye Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live USB ya Linux: mfumo mdogo wa Linux kwenye kifaa cha USB (GB 4 au zaidi) kwa karibu kila PC ya biti 64. Inawaka moja kwa moja kwenye programu ya Biblia, haina mtandao wowote, na inasahau kila kitu kompyuta inapozimwa.",
+      "files": {
+        "live": "Picha ya Live USB ya Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Hakiki checksum ya picha</a>.</li>\n  <li>Iandike kwenye USB (hii hufuta USB) kwa balenaEtcher (Windows, Mac, Linux), Rufus katika hali ya \"DD Image\" (Windows), au GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Chomeka USB kwenye kompyuta, iwashe na uchague USB kwenye menyu ya kuwasha (kwa kawaida F12, F11, F9 au Esc).</li>\n</ol>\n<p>Funga programu upate menyu inayoweza kunakili USB kwenda USB nyingine. Hatua zote: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ina Biblia zote na sauti zote: skrini ya kwanza inauliza lugha zipi zionyeshwe.</p>"
+    },
+    "langpacks": {
+      "title": "Vifurushi vya lugha",
+      "req": "Biblia na sauti za lugha moja, kwa kila toleo. Kila Biblia imesainiwa na sisi na kila sauti hukaguliwa dhidi ya orodha ya programu yenyewe: chochote kilichobadilishwa hukataliwa.",
+      "all": "Lugha zote katika kifurushi kimoja",
+      "deb": "kifurushi cha Debian na Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: fungua kifurushi ili folda ya <em>Language packs</em> iwe kando ya programu (kando ya kisakinishi au <em>Bible Speed Reader.exe</em>, AppImage, au <em>install.sh</em> ya Tails), kisha fungua programu na uweke alama kwenye lugha zako.</li>\n  <li>Simu au Mac: fungua, kisha <em>⚙ Settings → 📚 Library → Add from a file</em> na uchague faili za .bsr na .bsv.</li>\n  <li>Debian au Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, kisha weka alama kwenye lugha ndani ya programu.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Sauti",
+      "req": "Kwa Speed Reader Lite, au kuongeza sauti kwenye toleo lolote (vifurushi vya lugha pia vina sauti). Pakua sauti ya lugha yako kisha uiongeze ndani ya programu: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Programu hukagua kila faili la sauti na kukataa lililobadilishwa.",
+      "files": {
+        "voice-en": "Kiingereza (sauti zote za Kiingereza)",
+        "voice-ar-female-arabic-1": "Kiarabu: sauti ya mwanamke",
+        "voice-fa-male-persian-1": "Kiajemi: sauti ya mwanamume 1",
+        "voice-fa-male-persian-2": "Kiajemi: sauti ya mwanamume 2",
+        "voice-fr-female-french-1": "Kifaransa: sauti ya mwanamke",
+        "voice-grc-female-greek-1": "Kigiriki: sauti ya mwanamke",
+        "voice-he-male-hebrew-1": "Kiebrania: sauti ya mwanamume",
+        "voice-ko-female-korean-1": "Kikorea: sauti ya mwanamke"
+      },
+      "steps": "<ol>\n  <li>Pakua faili la sauti (.bsv) kwenye simu, au ulinakili humo.</li>\n  <li>Ndani ya programu, fungua ⚙ Settings → 📚 Library → <em>Add from a file</em> na uchague faili.</li>\n  <li>Ukiona <em>Added</em>, chagua sauti kwenye ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Sauti pia zinaweza kupita kutoka simu hadi simu kwa kitufe cha Shiriki cha programu.</p>",
+      "voice": "sauti"
+    },
+    "source": {
+      "title": "Msimbo chanzo kamili",
+      "req": "Kila kitu kinachohitajika kujenga kila toleo la programu, kifurushi cha Tails, Live USB na tovuti hizi. Leseni ya GPL-3.0.",
+      "files": {
+        "source": "Msimbo chanzo (.tar.gz)"
+      },
+      "summary": "Jinsi ya kujenga",
+      "steps": "<ol>\n  <li>Fungua: <code>tar -xzf {source}</code></li>\n  <li>Soma <code>README.md</code> iliyo ndani (kwa Kiingereza): inaorodhesha kile kila ujenzi unachohitaji (Rust, Node.js, na kwa Android, Android SDK na NDK).</li>\n  <li>Jenga kwa <code>tools/build-release.sh</code>, kwa mfano <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Miundo ya sauti na injini ya usemi si msimbo wetu, kwa hiyo haimo ndani: <code>tools/fetch-voices.sh</code> na <code>tools/fetch-onnxruntime.sh</code> huzipakua na kukagua kila faili dhidi ya checksum zilizoandikwa kwenye msimbo chanzo.</p>"
+    },
+    "bibles": {
+      "title": "Kila Biblia peke yake: chagua mwenyewe",
+      "req": "Kila Biblia iliyo kwenye programu ni pia faili yake yenyewe, iliyosainiwa kama programu. Chagua unachohitaji tu: programu kwa kifaa chako, kisha Biblia na sauti za lugha zako. Vipakuliwa vidogo zaidi, na hakuna usichotaka.",
+      "steps": "<ol>\n  <li>Sakinisha programu kwa kifaa chako (kwenye Android, Speed Reader Lite ndiyo ndogo zaidi), na <a href=\"#verify\">hakiki checksum yake</a>.</li>\n  <li>Fungua lugha yako hapa chini na upakue Biblia unazotaka, na sauti yake ikiwa ipo.</li>\n  <li>Kwenye programu: ⚙ Settings → 📚 Library → <em>Add from a file</em>, kisha chagua faili zote kwa pamoja. Programu inahakiki kila faili na kukataa iliyobadilishwa.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Kabla ya kutumia torrent, jua nani anaweza kukuona.</strong> Torrent inapakua faili kutoka kwa watu wengine walio nayo, na kuishiriki tena unapopakua. Hii inamaanisha:</p>\n<ul>\n  <li><strong>Kila anayepakua faili hiyo hiyo anaweza kuona anwani yako ya mtandao.</strong> Baadhi ya serikali na makampuni huchunguza torrent kuona nani anapakua nini. Tracker (seva inayowatambulisha wapakuaji kwa kila mmoja) pia inaona anwani yako.</li>\n  <li><strong>VPN inahamisha tu imani yako.</strong> Inaficha anwani yako kwa wengine kwenye torrent, lakini kampuni ya VPN inaweza kuona unachofanya.</li>\n  <li><strong>Mahali ambapo kusoma Biblia ni hatari, usitumie torrent ya kawaida.</strong> Tumia tovuti yetu ya onion kupitia Tor Browser, au torrent ya I2P ndani ya I2P, ambako anwani yako halisi haionyeshwi. (Usiendeshe torrent kupitia Tor: inaweza kufichua anwani yako na inapunguza kasi ya Tor kwa kila mtu.)</li>\n  <li><strong>Usiendelee kushiriki (seeding) ukiwa nyumbani katika nchi yenye vizuizi.</strong> Upakuaji ukimalizika, simamisha torrent.</li>\n  <li><strong>Daima hakiki checksum</strong> ya ulichopakua (tazama <a href=\"#verify\">Hakiki upakuaji wako</a>). Torrent inahakiki kila kipande kinapofika, lakini ni orodha ya checksum iliyosainiwa pekee inayoonyesha kwamba faili ni yetu.</li>\n</ul>\n<p>Mahali ambapo torrent ni salama kwako, ni njia nzuri ya kusaidia: kila mtu anayeendelea kushiriki anafanya programu ipatikane haraka zaidi na iwe ngumu zaidi kuzuiwa.</p>",
+      "req_web": "Fungua kiungo cha magnet, au pakua faili ya .torrent, katika programu ya torrent. Zinatumia tracker za umma na mtandao wa torrent wenyewe, kwa hiyo zinaendelea kufanya kazi hata tracker zikizuiwa.",
+      "req_i2p": "Kwa programu ya torrent ya I2P yenyewe (I2PSnark, kwenye konsoli ya ruta ya I2P): pakua faili ya .torrent kisha uiongeze hapo. Kila kitu kinabaki ndani ya I2P.",
+      "req_onion": "Tovuti ya onion haitoi torrent: kuendesha torrent kupitia Tor kunaweza kufichua anwani yako. Pakua hapa moja kwa moja, au tumia torrent za tovuti ya I2P ndani ya I2P.",
+      "magnet": "kiungo cha magnet",
+      "all": "Vipakuliwa vyote katika torrent moja",
+      "not_yet": "Torrent za toleo hili bado hazijawa tayari."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">Hivi karibuni</span></h2>\n<p class=\"req\">Toleo la iPhone na iPad linaandaliwa, na litakuwa bure kama mengine.</p>\n<p>Kwa sasa unaweza kusoma kwenye kivinjari kwa <a href=\"read/\">Soma mtandaoni</a>.<!--onion--> Kwenye iPhone, fungua tovuti hii kwenye <em>Onion Browser</em>, kivinjari ambacho Tor Project inapendekeza kwa iOS. Kinaweza pia kusoma kwa sauti ukichagua kupakua sauti katika ziara hiyo.<!--/onion--><!--i2p--> Hakuna kivinjari cha I2P kwa iPhone: fungua tovuti yetu ya onion kwenye <em>Onion Browser</em>.<!--/i2p--><!--web--> Pia husoma kwa sauti, kwa sauti za programu zinazoendeshwa ndani ya kivinjari chako.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblia",
+    "language": "Lugha",
+    "voice": "Sauti"
+  },
+  "bibles_menu": {
+    "label": "Biblia",
+    "bibles": "Biblia zilizopo",
+    "authentic": "Jinsi tunavyozilinda",
+    "corrections": "Masahihisho",
+    "bsb": "BSB"
+  }
+}

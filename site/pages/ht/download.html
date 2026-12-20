@@ -1,0 +1,44 @@
+<!-- title: Telechaje | nav: download | description: Telechaje Bible Speed Reader pou Android, Windows, Mac, Linux ak Tails, oswa kòm Live USB. iPhone ak iPad talè. -->
+<h1>Telechaje Bible Speed Reader</h1>
+<p class="lead">Vèsyon {{version}}. Gratis pou tout moun. Chak telechajman gen pwòp Bib ak vwa li, kidonk apre enstalasyon ou p ap janm bezwen entènèt ankò. Full International ak Live USB a gen tout {{bible_count}} Bib yo nan {{language_count}} lang, ak tout vwa nou yo. Aplikasyon angle a ak aplikasyon òdinatè yo gen Bib angle, ebre ak grèk yo ak vwa yo; sou òdinatè, ou ajoute lòt lang ak yon pake lang. Speed Reader Lite gen Bib ebre, grèk ak angle yo ak Bib rejyon li, san vwa. Sou Android, aplikasyon angle a, Full International ak Lite se aplikasyon separe: ou ka enstale yo youn bò lòt, epi okenn pa ranplase yon lòt.</p>
+
+<div class="note warn">
+  <p><strong>Telechaje aplikasyon sa a sèlman nan youn nan twa sit nou yo:</strong> sit nòmal la, sit onion an, oswa sit I2P a (gade <a href="access.html">Aksè</a>). Yon kopi ki soti yon lòt kote ka te chanje pou espyone w. Anvan ou enstale, konpare checksum SHA-256 fichye a ak sa ki parèt isit la (gade <a href="#verify">Verifye telechajman ou</a>).</p>
+</div>
+
+<p class="muted small">Pifò fichye yo gwo paske vwa yo andedan. Speed Reader Lite piti (anviwon 40 MB): ajoute sèlman vwa ou bezwen yo. Sou òdinatè, ou ajoute lòt lang ak yon pake lang. <!--onion-->Atravè Tor, yon telechajman ka pran tan; si l kanpe, rekòmanse l.<!--/onion--><!--i2p-->Atravè I2P, yon telechajman ka pran anpil tan, souvan plis pase atravè Tor; si l kanpe, rekòmanse l.<!--/i2p--> Ou ka jwenn yon kopi tou nan men yon moun ou fè konfyans epi verifye checksum li isit la.</p>
+
+{{downloads}}
+
+<h2 id="verify">Verifye telechajman ou</h2>
+<p>Yon checksum se tankou anprent dwèt yon fichye. Si menm yon sèl byte chanje, checksum lan diferan nèt. Konpare rezilta a ak checksum ki parèt anwo a pou fichye sa a. Si yo pa matche, pa enstale l.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (tèminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB a ak fichye vwa yo verifye menm jan an, sou Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Tout checksum yo nan yon sèl fichye: <a href="files/SHA256SUMS">SHA256SUMS</a>. Sou Linux oswa Mac, ou ka verifye tout fichye ou telechaje yo yon sèl kou: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Si checksum lan pa matche</h3>
+<p>Yon checksum diferan pa toujou vle di yon moun chanje fichye a. Pi souvan, telechajman an te fini twò bonè oswa li te koupe, kit li te soti nan sit nou an, nan sit onion oswa I2P a, nan yon torrent, oswa nan yon kopi yon moun te ba ou. Efase fichye a, telechaje l ankò, epi verifye ankò.</p>
+<p>Si li toujou pa matche, pa enstale l. Jwenn li nan yon lòt sit nou oswa nan men yon moun ou fè konfyans, epi verifye kopi sa a. Si ou toujou gen pwoblèm, kontakte nou: biblespeedreader@proton.me.</p>
+
+<h3>Verifye checksum yo se pa nou</h3>
+<p>Yon moun ki kopye sit sa a sou yon fo adrès ta ka chanje fichye yo ak checksum yo ansanm. Pou anpeche sa, nou siyen lis checksum yo ak kle piblikatè nou an, ke se sèlman nou ki genyen. Telechaje <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a>, ak kle piblik nou an <a href="files/publisher.pem">publisher.pem</a>, epi lanse (OpenSSL 3 oswa pi nouvo; Linux ak Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Li ta dwe ekri <em>Signature Verified Successfully</em>. Anprent kle a se <span class="hash">{{publisher_fp}}</span>, menm sa aplikasyon an montre pou chak Bib otantik. Kenbe yon kopi <code>publisher.pem</code>: si yon vizit pita ofri yon lòt kle, pa fè l konfyans.</p>
+
+<h3>Android: sètifika siyati a</h3>
+<p>Aplikasyon Android lan siyen ak kle piblikasyon nou an. Android refize mete aplikasyon an ajou ak yon kopi yon lòt moun siyen. Si ou gen yon òdinatè ak Android SDK, ou ka verifye sètifika a ou menm:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Tout twa edisyon Android yo siyen ak menm kle a.</p>
+<p>Rezime SHA-256 sètifika a dwe:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Tèks biblik ki nan aplikasyon an</h2>
+<p>Chak Bib ki nan aplikasyon an siyen. Aplikasyon an verifye siyati a chak fwa li louvri yon Bib epi li rejte yon Bib ki chanje. Tape ✓ ki bò kote non tradiksyon an: yon Bib otantik montre <em>Verified</em> ak anprent piblikatè nou an (<a href="authentic.html">kijan sa mache</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Si yon Bib janm montre yon lòt anprent, oswa <em>Unverified publisher</em>, li pa soti nan men nou. Bib ak vwa ki ajoute nan ⚙ Settings → 📚 Library verifye menm jan an: aplikasyon an rejte tout sa ki chanje.</p>
+<p>Kòd sous aplikasyon an nan <a href="source.html">Kòd sous</a>.</p>

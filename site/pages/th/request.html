@@ -1,0 +1,36 @@
+<!-- title: ขอฉบับแปล | nav: request | description: ขอฉบับแปลพระคัมภีร์หรือภาษา หรือส่งความคิดเห็นเกี่ยวกับแอป -->
+<h1>ขอฉบับแปลหรือส่งความคิดเห็น</h1>
+<p class="lead">บอกเราว่าคุณต้องการภาษาหรือพระคัมภีร์ใด แจ้งข้อผิดพลาด หรือบอกสิ่งที่จะทำให้แอปดีขึ้น คำขอช่วยให้เราตัดสินใจว่าจะเพิ่มพระคัมภีร์ฉบับใดต่อไป คุณยังแจ้งเรื่องสำเนาแอปที่มีคนขายหรืออ้างว่าเป็นของเราได้ด้วย โปรดระบุในข้อความว่าพบที่ใด</p>
+
+<div class="note warn">
+  <p><strong>อย่าเขียนสิ่งใดที่อาจระบุตัวคุณหรือคนอื่นได้:</strong> ไม่มีชื่อ อีเมล หมายเลขโทรศัพท์ คริสตจักร หรือสถานที่ เราตอบข้อความที่นี่ไม่ได้ และเราเก็บไว้เพียงสิ่งที่คุณพิมพ์และวันที่</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>เรื่องอะไร?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ฉบับแปลพระคัมภีร์หรือภาษา</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ข้อผิดพลาดหรือปัญหาในแอป</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ความคิดเห็นเกี่ยวกับแอปหรือเว็บไซต์นี้</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> สำเนาที่มีคนขาย หรือสำเนาที่ถูกแก้ไขซึ่งใช้ชื่อของเรา</label>
+  </fieldset>
+
+  <label for="language">ภาษา <span class="muted">(สำหรับคำขอฉบับแปล)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="เช่น เปอร์เซีย, Tigrinya, อาหรับ">
+
+  <label for="translation">ฉบับแปล หากทราบ <span class="muted">(ไม่บังคับ)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="เช่น พระคัมภีร์เปอร์เซียเก่า 1895">
+
+  <label for="message">ข้อความ <span class="muted">(ไม่บังคับสำหรับคำขอฉบับแปล)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">ไม่เกิน 1000 ตัวอักษร เขียนเป็นภาษาใดก็ได้ สำหรับข้อผิดพลาด โปรดบอกว่าคุณทำอะไร เกิดอะไรขึ้น และเวอร์ชันของแอป (Settings → About)</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">เว้นช่องนี้ว่างไว้</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ส่ง</button>
+</form>
+
+<p class="muted small">เราเพิ่มฉบับแปลเฉพาะเมื่อเป็นสาธารณสมบัติหรือมีสัญญาอนุญาตแบบเสรี น่าเชื่อถือ และมาจากแหล่งที่ไว้ใจได้ (ดู <a href="bibles.html">พระคัมภีร์ที่เราใช้</a>) คำขอสำหรับพระคัมภีร์ที่มีลิขสิทธิ์ช่วยให้เรารู้ว่าควรขออนุญาตจากผู้จัดพิมพ์รายใด</p>

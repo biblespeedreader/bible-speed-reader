@@ -1,0 +1,36 @@
+<!-- title: Önska en översättning | nav: request | description: Önska en bibelöversättning eller ett språk, eller skicka synpunkter på appen. -->
+<h1>Önska en översättning eller skicka synpunkter</h1>
+<p class="lead">Berätta vilket språk eller vilken bibel du behöver, rapportera ett fel, eller berätta vad som skulle göra appen bättre. Önskemål hjälper oss att bestämma vilka biblar vi lägger till härnäst. Du kan också berätta om en kopia av appen som säljs eller utges för att vara vår: skriv var du såg den i meddelandet.</p>
+
+<div class="note warn">
+  <p><strong>Skriv inget som identifierar dig eller någon annan:</strong> inga namn, e-postadresser, telefonnummer, församlingar eller platser. Vi kan inte svara på meddelanden här, och vi sparar bara det du skriver och datumet.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Vad gäller det?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> En bibelöversättning eller ett språk</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Ett fel eller problem i appen</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Synpunkter på appen eller den här webbplatsen</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> En kopia som säljs, eller en ändrad kopia med vårt namn</label>
+  </fieldset>
+
+  <label for="language">Språk <span class="muted">(för ett översättningsönskemål)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="t.ex. persiska, tigrinja, arabiska">
+
+  <label for="translation">Översättning, om du vet <span class="muted">(frivilligt)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="t.ex. Old Persian Bible 1895">
+
+  <label for="message">Meddelande <span class="muted">(frivilligt för ett översättningsönskemål)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Upp till 1 000 tecken. Du kan skriva på vilket språk som helst. För ett fel, skriv vad du gjorde, vad som hände och appens version (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Lämna detta tomt</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Skicka</button>
+</form>
+
+<p class="muted small">Vi lägger bara till en översättning när den är fri från upphovsrätt eller fritt licensierad, trogen och från en pålitlig källa (se <a href="bibles.html">Biblarna vi använder</a>). Ett önskemål om en upphovsrättsskyddad bibel hjälper oss att veta var vi ska be förlag om tillstånd.</p>

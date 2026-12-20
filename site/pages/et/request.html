@@ -1,0 +1,36 @@
+<!-- title: Soovi tõlget | nav: request | description: Soovige piiblitõlget või keelt või saatke tagasisidet rakenduse kohta. -->
+<h1>Soovige tõlget või saatke tagasisidet</h1>
+<p class="lead">Öelge meile, millist keelt või Piiblit vajate, teatage veast või öelge, mis teeks rakenduse paremaks. Soovid aitavad meil otsustada, milliseid Piibleid järgmisena lisada. Võite meile teatada ka rakenduse koopiast, mida müüakse või meie omana esitatakse: kirjutage sõnumisse, kus seda nägite.</p>
+
+<div class="note warn">
+  <p><strong>Ärge kirjutage midagi, mis tuvastab teid või teisi:</strong> ei nimesid, e-posti aadresse, telefoninumbreid, kogudusi ega kohti. Me ei saa siinsetele sõnumitele vastata ja salvestame ainult selle, mida kirjutate, ja kuupäeva.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Millest jutt?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Piiblitõlge või keel</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Viga või probleem rakenduses</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Tagasiside rakenduse või selle saidi kohta</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Müüdav koopia või meie nime kasutav muudetud koopia</label>
+  </fieldset>
+
+  <label for="language">Keel <span class="muted">(tõlkesoovi jaoks)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="nt pärsia, tigrinja, araabia">
+
+  <label for="translation">Tõlge, kui seda teate <span class="muted">(valikuline)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="nt Old Persian Bible 1895">
+
+  <label for="message">Sõnum <span class="muted">(tõlkesoovi puhul valikuline)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Kuni 1000 tähemärki. Võite kirjutada mis tahes keeles. Vea puhul kirjutage, mida tegite, mis juhtus ja rakenduse versioon (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Jätke see väli tühjaks</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Saada</button>
+</form>
+
+<p class="muted small">Lisame tõlke ainult siis, kui see on autoriõigusevaba või vaba litsentsiga, ustav ja usaldusväärsest allikast (vt <a href="bibles.html">Piiblid, mida kasutame</a>). Soov autoriõigusega kaitstud Piibli järele aitab meil teada, milliselt väljaandjalt luba küsida.</p>

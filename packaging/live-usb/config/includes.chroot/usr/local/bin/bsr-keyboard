@@ -1,0 +1,51 @@
+#!/bin/bash
+# Choose the keyboard layouts, as on Arch Linux: from every layout the system has (xkb), up to four
+# at a time; Alt+Shift switches between them. Kept in memory only (/run), like everything here.
+set -uo pipefail
+STATE=/run/user/$(id -u)/bsr-keyboard
+LIST=/usr/share/X11/xkb/rules/evdev.lst
+current() { cat "$STATE" 2>/dev/null || echo "us,ara,ir,fr"; }
+
+tutorial() {
+  whiptail --title "The keyboard" --msgbox \
+"Up to four keyboard layouts can be ready at once.
+
+  Alt+Shift      switch to the next layout (press both, then let go)
+
+The layout in use now is the first one, until you switch. The Bible app's
+search and Go to boxes take any of them, for example Arabic or Persian letters.
+
+To choose other layouts: close the Bible (the X at the top right), then
+\"Keyboard layouts\". Tick up to four with the Space bar, then Enter.
+
+Now: $(current | tr ',' ' ')" 18 76
+}
+
+choose() {
+  [[ -r $LIST ]] || { whiptail --msgbox "The list of keyboard layouts is missing." 8 50; return; }
+  local now; now=",$(current),"
+  # "! layout" section of evdev.lst: "  us              English (US)"
+  local args=()
+  while read -r code name; do
+    local on=OFF; [[ $now == *",$code,"* ]] && on=ON
+    args+=("$code" "$name" "$on")
+  done < <(awk '/^! layout/{f=1;next} /^!/{f=0} f && NF {c=$1; $1=""; sub(/^ +/,""); print c, $0}' "$LIST")
+  local picked
+  picked=$(whiptail --title "Keyboard layouts" --separate-output --checklist \
+    "Tick up to four with the Space bar, then press Enter. The first one ticked is used at the start; Alt+Shift switches." \
+    24 76 15 "${args[@]}" 3>&1 1>&2 2>&3) || return
+  mapfile -t sel <<<"$picked"
+  sel=("${sel[@]//[[:space:]]/}")
+  local kept=(); for s in "${sel[@]}"; do [[ -n $s ]] && kept+=("$s"); done
+  if (( ${#kept[@]} == 0 )); then whiptail --msgbox "Nothing was ticked: the keyboard stays as it was." 8 60; return; fi
+  if (( ${#kept[@]} > 4 )); then whiptail --msgbox "Only four can be ready at once: the first four ticked are used (${kept[*]:0:4})." 9 70; kept=("${kept[@]:0:4}"); fi
+  mkdir -p "$(dirname "$STATE")"
+  (IFS=,; echo "${kept[*]}") > "$STATE"
+  whiptail --msgbox "Keyboard: ${kept[*]}. Alt+Shift switches between them. They are used when the Bible opens again." 9 70
+}
+
+case ${1:-menu} in
+  layouts) current ;;
+  tutorial) tutorial ;;
+  *) choose ;;
+esac

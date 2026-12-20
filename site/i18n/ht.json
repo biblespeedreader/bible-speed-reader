@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Kreyòl ayisyen: see en.json. Please have a native-speaking believer check this.",
+  "name": "Kreyòl ayisyen",
+  "dir": "ltr",
+  "skip": "Ale nan kontni an",
+  "languages": "Lang",
+  "site_nav": "Sit",
+  "nav": {
+    "index": "Akèy",
+    "reading": "Lekti",
+    "download": "Telechaje",
+    "access": "Aksè",
+    "tools": "Zouti",
+    "read": "Li sou entènèt",
+    "security": "Sekirite",
+    "bibles": "Bib yo",
+    "mission": "Misyon",
+    "editions": "K ap vini",
+    "source": "Kòd sous",
+    "request": "Demann"
+  },
+  "here": {
+    "onion": "sou sit onion an",
+    "i2p": "sou sit I2P a",
+    "web": "sou sit nòmal la"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader gratis pou tout moun, pou toutan.</strong> Pa gen pri, pa gen piblisite, pa gen kont, pa gen swivi.",
+    "Ou {here}. Nou gen twa sit: sit nòmal la, yon sit onion pou Tor, ak yon sit I2P, tout gen menm aplikasyon an ak menm checksum yo (gade <a href=\"access.html\">Aksè</a>). Telechaje aplikasyon an sèlman nan youn ladan yo, epi verifye checksum lan.",
+    "Sit sa a pa itilize JavaScript, cookies, ni resous deyò.",
+    "<a href=\"mission.html#pray\">Priye pou nou</a>."
+  ],
+  "addr_tba": "n ap pibliye adrès la pita",
+  "how_to_install": "Kijan pou enstale",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 oswa pi nouvo, sou yon telefòn 64 bit (prèske tout telefòn depi 2017). Chwazi youn nan de sa yo, oswa anba a Speed Reader Lite pou telefòn ki pi ansyen ak ki pa chè.",
+      "files": {
+        "android": "Edisyon angle: KJV, BSB, tèks ebre ak grèk yo, ak vwa angle, ebre ak grèk",
+        "android-intl": "Full International: tout Bib yo ({language_count} lang) ak tout vwa yo andedan. Gwo telechajman"
+      },
+      "steps": "<ol>\n  <li>Telechaje fichye a sou telefòn ou, oswa kopye l ladan l soti nan yon òdinatè oswa yon kat memwa.</li>\n  <li>Louvri fichye a. Si Android mande, pèmèt navigatè w oswa jesyonè fichye w la <em>enstale aplikasyon enkoni</em>. Sa nòmal: aplikasyon an pa soti nan yon magazen aplikasyon.</li>\n  <li>Tape <em>Enstale</em>, epi louvri Bible Speed Reader.</li>\n</ol>\n<p>Edisyon angle a ak Full International se de aplikasyon separe ki siyen ak menm kle a: ou ka enstale toude, youn bò lòt. Pou mete l ajou, enstale yon fichye pi nouvo nan menm edisyon an sou ansyen an. Nòt ak siyè ou yo rete.</p>\n<p><strong>Full International gen tout bagay.</strong> Si ou vle kenbe sèlman sa ou bezwen: nan aplikasyon an, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> kache lang ou pa li yo (anyen pa efase). Pou libere plas, <em>🪶 Slim down</em>: Android pa ka fè yon aplikasyon ki enstale vin pi piti, kidonk aplikasyon an sove Bib ak vwa lang ou yo kòm fichye epi li montre w etap yo: enstale Speed Reader Lite, ajoute fichye yo ladan l, epi dezenstale Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Yon ti aplikasyon pou telefòn ki pi ansyen ak ki pa chè, Android 8.0 oswa pi nouvo. Li gen sis Bib ki nan tout edisyon yo (KJV, BSB, WLC, LXX, SBLGNT, BYZ) ak Bib yon rejyon, men san vwa: ajoute vwa ou vle yo pita. Sou telefòn nan, non l se <em>Speed Reader</em> epi li enstale bò kote lòt edisyon yo. Chwazi rejyon w: 64 bit pou pifò telefòn depi 2017, 32 bit pou sa ki pi ansyen.",
+      "regions": {
+        "lite-africa": "Afrik",
+        "lite-south-asia": "Azi di Sid",
+        "lite-east-asia": "Azi de Lès ak Azi di Sidès",
+        "lite-middle-east": "Mwayen Oryan ak Azi Santral",
+        "lite-europe-americas": "Ewòp ak Amerik"
+      },
+      "abi": {
+        "arm64": "Telefòn 64 bit",
+        "armv7": "Telefòn 32 bit (pi ansyen)"
+      },
+      "steps": "<ol>\n  <li>Ou pa sèten? Eseye 64 bit la anvan. Si Android di aplikasyon an pa konpatib, sèvi ak 32 bit la.</li>\n  <li>Enstale l menm jan ak lòt edisyon yo (gade Android anwo a).</li>\n  <li>Pou koute, telechaje yon vwa nan <a href=\"#voices\">Vwa</a> oswa yon <a href=\"#langpacks\">pake lang</a>, epi chwazi <em>⚙ Settings → 📚 Library → Add from a file</em>. Ou ka chwazi plizyè fichye ansanm.</li>\n  <li>Yon Bib ki soti nan yon lòt rejyon: pake lang li a ajoute l menm jan an.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 oswa 11, 64 bit. Edisyon angle a: KJV, BSB, tèks ebre ak grèk yo, ak vwa angle, ebre ak grèk. Lòt lang: ajoute <a href=\"#langpacks\">pake lang</a>.",
+      "files": {
+        "windows-setup": "Enstalatè: li enstale pou ou, san modpas administratè",
+        "windows": "Oswa: aplikasyon an nan yon fichye zip, li mache nan pwòp dosye pa l"
+      },
+      "steps": "<ol>\n  <li>Mete fichye enstalatè a nan yon dosye. Pou lòt lang, dezipe yon pake lang nan menm dosye a, pou dosye <em>Language packs</em> la bò kote enstalatè a.</li>\n  <li>Lanse enstalatè a. Si Windows SmartScreen avèti w, chwazi <em>Plis enfòmasyon</em> → <em>Lanse kanmenm</em>.</li>\n  <li>Enstalatè a montre lang ki nan dosye <em>Language packs</em> la: make sa ou vle yo epi chwazi <em>Install</em>. Lè aplikasyon an louvri, yo deja make nan lis lang li: konfime epi li ajoute yo. Pita: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Pou retire l: nan Windows, <em>Paramèt → Aplikasyon → Bible Speed Reader → Dezenstale</em>.</li>\n</ol>\n<p>Fichye zip la: klike sou li ak bouton dwat, chwazi <em>Ekstrè tout</em>, louvri dosye a, epi lanse <em>Bible Speed Reader.exe</em>; pake lang yo ale bò kote l. Si yon erè pale de <code>VCRUNTIME140.dll</code> oswa <code>MSVCP140.dll</code>, enstale <em>Visual C++ Redistributable (x64)</em> Microsoft la epi eseye ankò.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac ki gen pwosesè Intel, macOS 13 (Ventura) oswa pi nouvo. Yon vèsyon pou Mac ki gen Apple Silicon (M1 ak pi nouvo) ap vini.",
+      "files": {
+        "mac-dmg": "Imaj disk (.dmg)",
+        "mac-zip": "Oswa: aplikasyon an nan yon fichye zip"
+      },
+      "steps": "<ol>\n  <li>Louvri fichye .dmg la epi trennen <em>Bible Speed Reader</em> nan <em>Applications</em>. (Soti nan fichye zip la: louvri l epi deplase aplikasyon an nan <em>Applications</em>.)</li>\n  <li>Premye fwa a, fè Ctrl-klik sou aplikasyon an nan <em>Applications</em>, chwazi <em>Open</em>, epi <em>Open</em> ankò.</li>\n  <li>Si pa gen bouton <em>Open</em>, eseye louvri aplikasyon an yon fwa, epi ale nan <em>System Settings</em> → <em>Privacy &amp; Security</em> epi chwazi <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS avèti paske aplikasyon an pa anrejistre ak Apple. Verifye checksum ki anba a anvan.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Òdinatè 64 bit (x86_64). Chwazi fichye pou sistèm ou an.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Tout distribisyon (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Sèvi ak liy ki pou fichye w la: premye a pou .deb, apre sa .rpm, apre sa Arch, apre sa AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Pou òdinatè ki fè Tails 7 oswa pi nouvo mache, ak Persistent Storage. Ou pa bezwen modpas administratè ni entènèt. Li gen lang peyi kote yo pèsekite kwayan yo, ak gwo lang mondyal yo; se ou ki chwazi sa pou kenbe.",
+      "files": {
+        "tails": "Pake Tails: aplikasyon an ak script enstalasyon li"
+      },
+      "steps": "<ol>\n  <li>Nan Tails, louvri <em>Applications → Tails → Persistent Storage</em> epi limen <em>Persistent Folder</em> ak <em>Dotfiles</em>. Rekòmanse Tails epi debloke Persistent Storage la.</li>\n  <li>Telechaje pake a (oswa kopye l soti nan yon kle USB), <a href=\"#verify\">verifye checksum li</a>, epi louvri l: li ekstrè tèt li nan yon dosye.</li>\n  <li>Deplase dosye a nan <code>Persistent</code>, klike ak bouton dwat andedan l, chwazi <em>Open in Terminal</em>, epi lanse: <code>sh install.sh</code></li>\n  <li>Louvri Bible Speed Reader nan <em>Applications → Education</em>. Nòt ak siyè ou yo sove nan Persistent Storage ki chifre a.</li>\n</ol>\n<p>Pou mete l ajou, fè menm bagay la ak pake ki pi nouvo a. Tout etap yo: <a href=\"tools.html#tails\">Òdinatè ak Tails</a>.</p>\n<p>Lòt lang: dezipe yon <a href=\"#langpacks\">pake lang</a> nan dosye a anvan ou lanse <code>sh install.sh</code>. Script la mande ki lang pou sove nan Persistent Storage la.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: yon ti sistèm Linux sou yon kle USB (4 GB oswa plis) pou prèske nenpòt òdinatè 64 bit. Li demare dirèk nan aplikasyon Bib la, li pa gen rezo ditou, epi li bliye tout bagay lè yo etenn òdinatè a.",
+      "files": {
+        "live": "Imaj Live Linux USB (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Verifye checksum imaj la</a>.</li>\n  <li>Ekri l sou yon kle USB (kle a ap efase) ak balenaEtcher (Windows, Mac, Linux), Rufus nan mòd \"DD image\" (Windows), oswa GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Mete kle a nan òdinatè a, limen l, epi chwazi kle USB a nan meni demaraj la (anjeneral F12, F11, F9 oswa Esc).</li>\n</ol>\n<p>Fèmen aplikasyon an pou jwenn yon meni ki ka kopye kle a sou yon lòt. Tout etap yo: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Li gen tout Bib yo ak tout vwa yo: premye ekran an mande ki lang pou montre.</p>"
+    },
+    "langpacks": {
+      "title": "Pake lang",
+      "req": "Bib ak vwa yon lang, pou tout edisyon yo. Se nou ki siyen chak Bib, epi chak vwa verifye dapre pwòp lis aplikasyon an: tout sa ki chanje rejte.",
+      "all": "Tout lang yo nan yon sèl",
+      "deb": "pake pou Debian ak Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: dezipe pake a pou dosye <em>Language packs</em> li a bò kote aplikasyon an (bò kote enstalatè a oswa <em>Bible Speed Reader.exe</em>, fichye AppImage la, oswa <em>install.sh</em> Tails la), epi louvri aplikasyon an epi make lang ou.</li>\n  <li>Telefòn oswa Mac: dezipe l, epi chwazi <em>⚙ Settings → 📚 Library → Add from a file</em> ak fichye .bsr ak .bsv yo.</li>\n  <li>Debian oswa Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, epi make lang nan nan aplikasyon an.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Anvan ou sèvi ak yon torrent, konnen ki moun ki ka wè w.</strong> Yon torrent pran fichye a nan men lòt moun ki genyen l, epi li pataje l plis pandan w ap telechaje. Sa vle di:</p>\n<ul>\n  <li><strong>Nenpòt moun k ap telechaje menm fichye a ka wè adrès entènèt ou.</strong> Gen gouvènman ak konpayi ki siveye torrent pou wè ki moun k ap telechaje kisa. Tracker a (sèvè ki prezante moun k ap telechaje yo youn bay lòt) wè adrès ou tou.</li>\n  <li><strong>Yon VPN sèlman deplase konfyans lan.</strong> Li kache adrès ou devan lòt moun nan torrent la, men konpayi ki bay VPN nan ka wè sa w ap fè.</li>\n  <li><strong>Kote li Bib la danjere, pa sèvi ak yon torrent nòmal.</strong> Sèvi ak sit onion nou an ak Tor Browser, oswa torrent I2P a andedan I2P, kote yo pa ka wè vrè adrès ou. (Pa fè torrent mache atravè Tor: sa ka devwale adrès ou epi li ralanti Tor pou tout moun.)</li>\n  <li><strong>Pa kontinye pataje (seed) soti lakay ou nan yon peyi ki gen restriksyon.</strong> Kanpe torrent la lè telechajman an fini.</li>\n  <li><strong>Toujou verifye checksum</strong> sa ou telechaje a (gade <a href=\"#verify\">Verifye telechajman ou</a>). Yon torrent verifye chak moso lè l rive, men se sèlman lis checksum ki siyen an ki pwouve fichye a se pa nou.</li>\n</ul>\n<p>Kote torrent san danje pou ou, yo se yon bon fason pou ede: chak moun ki kontinye pataje fè aplikasyon an pi rapid pou jwenn epi pi difisil pou bloke.</p>",
+      "req_web": "Louvri yon lyen magnet, oswa telechaje fichye .torrent la, nan yon pwogram torrent. Yo sèvi ak tracker piblik ak rezo torrent la limenm, kidonk yo kontinye mache menm si yo bloke tracker yo.",
+      "req_i2p": "Pou pwòp pwogram torrent I2P a (I2PSnark, nan konsòl routè I2P a): telechaje fichye .torrent la epi ajoute l la. Tout bagay rete andedan I2P.",
+      "req_onion": "Yo pa ofri torrent sou sit onion an: fè yon torrent mache atravè Tor ka devwale adrès ou. Telechaje dirèkteman isit la, oswa sèvi ak torrent sit I2P a andedan I2P.",
+      "magnet": "lyen magnet",
+      "all": "Tout telechajman yo nan yon sèl torrent",
+      "not_yet": "Torrent pou vèsyon sa a poko pare."
+    },
+    "bibles": {
+      "title": "Chak Bib apa: fè pa w",
+      "req": "Chak Bib ki nan aplikasyon an disponib tou kòm yon fichye apa, siyen menm jan ak aplikasyon an. Chwazi sèlman sa ou bezwen: aplikasyon pou aparèy ou, epi Bib ak vwa pou lang ou yo. Telechajman ki pi piti, e anyen ou pa vle.",
+      "steps": "<ol>\n  <li>Enstale aplikasyon pou aparèy ou (sou Android, Speed Reader Lite se pi piti a) epi <a href=\"#verify\">verifye checksum li</a>.</li>\n  <li>Louvri lang ou anba a epi telechaje Bib ou vle yo, ak vwa li si genyen.</li>\n  <li>Nan aplikasyon an: ⚙ Settings → 📚 Library → <em>Add from a file</em>, epi chwazi tout fichye yo ansanm. Aplikasyon an verifye chak fichye epi li rejte sa ki chanje.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Vwa",
+      "req": "Pou Speed Reader Lite, oswa pou ajoute yon vwa nan nenpòt edisyon (yon pake lang gen vwa yo tou). Telechaje vwa pou lang ou epi ajoute l nan aplikasyon an: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Aplikasyon an verifye chak fichye vwa epi li rejte sa ki chanje.",
+      "files": {
+        "voice-en": "Angle (tout vwa angle yo)",
+        "voice-ar-female-arabic-1": "Arab: vwa fanm",
+        "voice-fa-male-persian-1": "Pèsan: vwa gason 1",
+        "voice-fa-male-persian-2": "Pèsan: vwa gason 2",
+        "voice-fr-female-french-1": "Franse: vwa fanm",
+        "voice-grc-female-greek-1": "Grèk: vwa fanm",
+        "voice-he-male-hebrew-1": "Ebre: vwa gason",
+        "voice-ko-female-korean-1": "Koreyen: vwa fanm"
+      },
+      "steps": "<ol>\n  <li>Telechaje fichye vwa a (.bsv) sou telefòn ou, oswa kopye l ladan l.</li>\n  <li>Nan aplikasyon an, louvri ⚙ Settings → 📚 Library → <em>Add from a file</em> epi chwazi fichye a.</li>\n  <li>Lè li ekri <em>Added</em>, chwazi vwa a nan ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Ou ka voye vwa yo tou soti nan yon telefòn rive nan yon lòt ak bouton pataje aplikasyon an.</p>",
+      "voice": "vwa"
+    },
+    "source": {
+      "title": "Tout kòd sous la",
+      "req": "Tout sa ki nesesè pou bati chak edisyon aplikasyon an, pake Tails la, Live USB a, ak sit sa yo. Lisans GPL-3.0.",
+      "files": {
+        "source": "Kòd sous (.tar.gz)"
+      },
+      "summary": "Kijan pou bati l",
+      "steps": "<ol>\n  <li>Ekstrè l: <code>tar -xzf {source}</code></li>\n  <li>Li <code>README.md</code> ki andedan an: li bay lis sa chak bati bezwen (Rust, Node.js, epi pou Android, Android SDK ak NDK).</li>\n  <li>Bati ak <code>tools/build-release.sh</code>, pa egzanp <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Modèl vwa yo ak motè pawòl la se pa kòd pa nou, kidonk yo pa ladan l: <code>tools/fetch-voices.sh</code> ak <code>tools/fetch-onnxruntime.sh</code> telechaje yo epi verifye chak fichye dapre checksum ki nan lis kòd sous la.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ak iPad (iOS) <span class=\"soon-tag\">Talè</span></h2>\n<p class=\"req\">Yon vèsyon pou iPhone ak iPad ap vini, epi l ap gratis tankou lòt yo.</p>\n<p>Pandan tan sa a, ou ka li nan navigatè w ak <a href=\"read/\">Li sou entènèt</a>.<!--onion--> Sou iPhone, louvri sit sa a nan <em>Onion Browser</em>, navigatè Tor Project rekòmande pou iOS. Li ka li awotvwa tou, si ou chwazi telechaje vwa a pandan vizit sa a.<!--/onion--><!--i2p--> Pa gen navigatè I2P pou iPhone: pito sa, louvri sit onion nou an nan <em>Onion Browser</em>.<!--/i2p--><!--web--> Li li awotvwa tou ak pwòp vwa aplikasyon an, ki mache nan navigatè w.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bib",
+    "language": "Lang",
+    "voice": "Vwa"
+  },
+  "bibles_menu": {
+    "label": "Bib yo",
+    "bibles": "Bib ki disponib",
+    "authentic": "Kijan nou kenbe yo san chanjman",
+    "corrections": "Koreksyon",
+    "bsb": "BSB"
+  }
+}

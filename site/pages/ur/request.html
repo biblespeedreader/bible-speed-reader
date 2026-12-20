@@ -1,0 +1,36 @@
+<!-- title: ترجمے کی درخواست | nav: request | description: بائبل کے ترجمے یا زبان کی درخواست کریں، یا ایپ کے بارے میں رائے بھیجیں۔ -->
+<h1>ترجمے کی درخواست کریں یا رائے بھیجیں</h1>
+<p class="lead">ہمیں بتائیں کہ آپ کو کون سی زبان یا بائبل چاہیے، کوئی خرابی بتائیں، یا بتائیں کہ ایپ کو کیا بہتر بنائے گا۔ درخواستیں ہمیں فیصلہ کرنے میں مدد دیتی ہیں کہ آگے کون سی بائبلیں شامل کریں۔ آپ ایپ کی کسی ایسی نقل کی اطلاع بھی دے سکتے ہیں جو بیچی جا رہی ہو یا ہماری بتا کر دی جا رہی ہو: پیغام میں لکھیں کہ آپ نے اسے کہاں دیکھا۔</p>
+
+<div class="note warn">
+  <p><strong>ایسا کچھ نہ لکھیں جس سے آپ کی یا کسی اور کی پہچان ہو:</strong> نہ نام، نہ ای میل، نہ فون نمبر، نہ کلیسیا، نہ جگہیں۔ ہم یہاں کے پیغامات کا جواب نہیں دے سکتے، اور ہم صرف وہی رکھتے ہیں جو آپ نے لکھا اور تاریخ۔</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>یہ کس بارے میں ہے؟</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> بائبل کا ترجمہ یا زبان</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ایپ میں خرابی یا مسئلہ</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ایپ یا اس سائٹ کے بارے میں رائے</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> بیچی جا رہی نقل، یا ہمارا نام استعمال کرتی بدلی ہوئی نقل</label>
+  </fieldset>
+
+  <label for="language">زبان <span class="muted">(ترجمے کی درخواست کے لیے)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="مثلاً فارسی، تگرینیا، عربی">
+
+  <label for="translation">ترجمہ، اگر معلوم ہو <span class="muted">(اختیاری)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="مثلاً پرانی فارسی بائبل 1895">
+
+  <label for="message">پیغام <span class="muted">(ترجمے کی درخواست میں اختیاری)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">1,000 حروف تک۔ آپ کسی بھی زبان میں لکھ سکتے ہیں۔ خرابی کے لیے بتائیں کہ آپ نے کیا کیا، کیا ہوا، اور ایپ کا ورژن (Settings → About)۔</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">اسے خالی چھوڑیں</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">بھیجیں</button>
+</form>
+
+<p class="muted small">ہم کوئی ترجمہ صرف تب شامل کرتے ہیں جب وہ عوامی ملکیت میں یا آزاد لائسنس والا ہو، وفادار ہو اور قابلِ اعتماد ماخذ سے ہو (دیکھیں <a href="bibles.html">ہماری بائبلیں</a>)۔ کاپی رائٹ والی بائبل کی درخواست ہمیں جاننے میں مدد دیتی ہے کہ کن ناشرین سے اجازت مانگیں۔</p>

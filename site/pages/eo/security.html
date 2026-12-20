@@ -1,0 +1,67 @@
+<!-- title: Sekureco | nav: security | description: Kiel Bible Speed Reader protektas la Biblian tekston kaj tiujn, kiuj legas ĝin. -->
+<h1>Kiel la aplikaĵo tenas vin sekura</h1>
+<p class="lead">Ni konstruas ĉi tiun aplikaĵon por homoj, kiuj povas esti observataj, traserĉataj aŭ punataj pro legado de la Biblio. Ĉiu parto de ĝi estas farita por protekti du aferojn: la Vorton de Dio, konservitan ekzakte kiel ĉiu traduko donas ĝin, kaj vin, por ke vi ne estu malkaŝita.</p>
+
+<h2>Neniu traduko povas esti sekrete ŝanĝita</h2>
+<ul class="checks">
+  <li><strong>Ĉiu Biblio estas subskribita.</strong> Ĉiu teksto portas ciferecan subskribon (Ed25519). La aplikaĵo kontrolas ĝin ĉiufoje kiam ĝi malfermas Biblion kaj rifuzas ajnan kopion, en kiu eĉ unu litero estis ŝanĝita.</li>
+  <li><strong>Vi povas vidi, kiu eldonis ĝin.</strong> Niaj Biblioj montras <em>✓ Verified</em> kaj nian eldonistan fingrospuron, <span class="hash">{{publisher_fp}}</span>. Biblio subskribita de iu alia estas klare markita <em>Unverified publisher</em>.</li>
+  <li><strong>La teksto de traduko neniam estas redaktata.</strong> Ni forigas nur formatajn markojn, por ke la teksto povu esti montrata vorton post vorto. Ĉiu Biblio notas, de kie ĝi venas kaj kio estis farita al ĝi (<a href="authentic.html">pli</a>).</li>
+</ul>
+
+<h2>Nenio pri vi forlasas vian aparaton</h2>
+<ul class="checks">
+  <li><strong>Funkcias tute sen interreto.</strong> La Biblioj kaj voĉoj estas en la aplikaĵo (Speed Reader Lite kaj la komputilaj aplikaĵoj konservas tiujn, kiujn vi aldonas). Post la instalo, interreto neniam necesas.</li>
+  <li><strong>Neniuj permesoj sur Android.</strong> Ekde versio 0.3.6, la Android-aplikaĵo petas neniujn permesojn, eĉ ne aliron al interreto, do ĝi ne povas sendi ion ajn el via telefono. Vi povas kontroli tion en la agordoj de via telefono, sub la permesoj de la aplikaĵo.</li>
+  <li><strong>Sen kontoj, sen spurado.</strong> Sen registriĝo, sen analizoj, sen reklamoj, sen kraŝraportoj, nenio sendata hejmen. Ni ne scias, kiu uzas la aplikaĵon, kaj oni ne povas devigi nin diri tion.</li>
+  <li><strong>Enkonstruitaj voĉoj.</strong> La aplikaĵo laŭtlegas per siaj propraj voĉoj, neniam per la parolservo de la telefono aŭ komputilo, do neniu alia aŭdas, kion vi legas.</li>
+  <li><strong>Nur Tor, se ĝi iam konektiĝos rete.</strong> La aplikaĵo havas la Tor-reton enkonstruita. Se reta funkcio iam estos aldonita, ĝi konektiĝos nur tra Tor kaj prefere haltos ol konektiĝi rekte.</li>
+  <li><strong>Sen nubaj sekurkopioj (Android).</strong> Via legado, notoj kaj legosignoj neniam estas kopiataj al la sekurkopioj de Google aŭ al alia telefono.</li>
+</ul>
+
+<h2>Protekto se via aparato estas prenita</h2>
+<ul class="checks">
+  <li><strong>Ŝlosu viajn notojn.</strong> Notoj kaj legosignoj povas esti ŝlositaj per pasfrazo (AES-256-ĉifrado). Sen la pasfrazo ili ne povas esti legataj.</li>
+  <li><strong>Privateca ekrano (Android).</strong> Ŝaltu ĝin por bloki ekrankopiojn kaj montri malplenan ekranon en la listo de lastatempaj aplikaĵoj.</li>
+  <li><strong>Ĉifritaj Bibliaj dosieroj.</strong> Biblio povas esti dividita kiel ĉifrita dosiero, kiu malfermiĝas nur per pasfrazo, do kopion sur memorkarto aŭ telefono neniu alia povas legi.</li>
+</ul>
+
+<h2>Aŭtentikaj elŝutoj</h2>
+<ul class="checks">
+  <li><strong>Subskribita Android-aplikaĵo.</strong> Android akceptas nur ĝisdatigojn subskribitajn per nia eldona ŝlosilo (la fingrospuro de la atestilo estas sur la <a href="download.html#verify">elŝuta paĝo</a>).</li>
+  <li><strong>Kontrolsumoj por ĉiu dosiero.</strong> Vi povas konfirmi, ke via elŝuto estas ekzakte la dosiero, kiun ni publikigis.</li>
+  <li><strong>Neniuj kaŝitaj spuroj.</strong> Niaj dosieroj kaj bildoj ne enhavas nomojn, lokojn aŭ aliajn kaŝitajn datumojn pri tiuj, kiuj faris ilin.</li>
+</ul>
+
+<h2>Ĉi tiu retejo</h2>
+<ul class="checks">
+<!--onion-->  <li>Ĝi estas disponebla nur kiel onion-servo, do nek ni nek iu ajn, kiu observas la reton, povas vidi, kiu vizitas ĝin.</li>
+  <li>Ĝi uzas neniun JavaScript, kuketojn, eksterajn tiparojn aŭ bildojn, aŭ spurilojn. Ĝi funkcias kun Tor Browser agordita al <em>Safest</em>.</li>
+  <li>La reta legilo ĉe <a href="read/">read/</a> estas la sola parto, kiu bezonas JavaScript. Se via Tor Browser blokas ĝin, uzu anstataŭe la aplikaĵon: ĝi estas ĉiuokaze la pli sekura elekto por regula legado.</li>
+  <li>La reta legilo povas laŭtlegi, nur se vi elektas tion. La voĉo estas elŝutita tra Tor ĉe ĉiu vizito kaj tenata nur en la memoro. La parolo estas farata en via retumilo, do nenio, kion vi legas, estas sendata ien ajn. Ĝi bezonas WebAssembly, kiun Tor Browser permesas nur ĉe <em>Standard</em>. La aplikaĵo laŭtlegas sen interreto, sen io ajn el tio.</li><!--/onion-->
+<!--i2p-->  <li>Ĝi estas disponebla nur ene de la I2P-reto, do nek ni nek iu ajn, kiu observas la reton, povas vidi, kiu vizitas ĝin.</li>
+  <li>Ĝi uzas neniun JavaScript, kuketojn, eksterajn tiparojn aŭ bildojn, aŭ spurilojn. Ĝi funkcias kun JavaScript malŝaltita.</li>
+  <li>La reta legilo ĉe <a href="read/">read/</a> estas la sola parto, kiu bezonas JavaScript. Se via retumilo blokas ĝin, uzu anstataŭe la aplikaĵon: ĝi estas ĉiuokaze la pli sekura elekto por regula legado.</li>
+  <li>La reta legilo povas laŭtlegi, nur se vi elektas tion. La voĉo estas elŝutita tra I2P ĉe ĉiu vizito kaj tenata nur en la memoro. La parolo estas farata en via retumilo, do nenio, kion vi legas, estas sendata ien ajn. Ĝi bezonas JavaScript kaj WebAssembly. La aplikaĵo laŭtlegas sen interreto, sen io ajn el tio.</li>
+  <li>Uzu retumilon agorditan nur por I2P, ne vian ĉiutagan retumilon, por ke I2P-retejoj kaj ordinaraj retejoj neniam miksiĝu.</li><!--/i2p-->
+<!--web-->  <li>Ĉi tio estas la ordinara retejo. Via interreta provizanto kaj ĉiu, kiu observas la reton, povas vidi, ke vi vizitas ĝin, sed ne kion vi legas. <strong>Se legi la Biblion estas danĝere tie, kie vi vivas, uzu anstataŭe nian onion-retejon per Tor Browser, aŭ nian I2P-retejon</strong> (vidu <a href="access.html">Aliro</a>).</li>
+  <li>Ĝiaj paĝoj uzas neniun JavaScript, kuketojn, eksterajn tiparojn aŭ bildojn, aŭ spurilojn.</li>
+  <li>La reta legilo ĉe <a href="read/">read/</a> bezonas JavaScript. Ĝi laŭtlegas per la propraj voĉoj de la aplikaĵo, kiuj funkcias en via retumilo: la voĉo estas elŝutita el ĉi tiu retejo unufoje, kontrolita, kaj konservita de la retumilo. Tio, kion vi legas, neniam estas sendata ien ajn.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Restu sekura kie la kredo estas limigita</h2>
+<p>Neniu aplikaĵo povas fari vin nevidebla. Se posedi Biblion estas danĝere tie, kie vi vivas, pripensu ankaŭ ĉi tion:</p>
+<ul>
+  <li><strong>Ĉiu, kiu povas malfermi vian telefonon, povas vidi, ke la aplikaĵo estas instalita.</strong> Uzu fortan pasvorton kaj pripensu, kiu povus kontroli vian aparaton, ekzemple ĉe landlimo, kontrolpunkto aŭ hejme.</li>
+  <li><strong>Ne skribu nomojn en notojn.</strong> Neniam notu nomojn, lokojn aŭ telefonnumerojn de aliaj kredantoj. Datumoj, kiuj ne ekzistas, ne povas esti trovitaj.</li>
+  <li><strong>Uzu la notoŝlosilon kaj, sur Android, la privatecan ekranon.</strong></li>
+  <li><strong>Tenu vian aparaton ĉifrita kaj ĝisdatigita.</strong> La plej multaj modernaj telefonoj ĉifras sin mem, kiam pasvorto estas agordita.</li>
+<!--onion-->  <li><strong>Vizitu ĉi tiun retejon nur per Tor Browser,</strong> aŭ nian I2P-retejon per retumilo agordita por I2P, kaj akiru la aplikaĵon nur el niaj retejoj aŭ de iu, al kiu vi fidas, kaj kontrolu la kontrolsumon.</li><!--/onion--><!--i2p-->  <li><strong>Vizitu ĉi tiun retejon nur per retumilo agordita por I2P,</strong> aŭ nian onion-retejon per Tor Browser, kaj akiru la aplikaĵon nur el niaj retejoj aŭ de iu, al kiu vi fidas, kaj kontrolu la kontrolsumon.</li><!--/i2p--><!--web-->  <li><strong>Vizitu nian onion-retejon per Tor Browser, aŭ nian I2P-retejon,</strong> ne ĉi tiun retejon, kaj akiru la aplikaĵon nur el niaj retejoj aŭ de iu, al kiu vi fidas, kaj kontrolu la kontrolsumon (vidu <a href="access.html">Aliro</a>).</li><!--/web-->
+  <li><strong>Dividu de persono al persono.</strong> La aplikaĵo povas esti transdonita per memorkarto aŭ dosiertransigo, sen aplikaĵvendejo kaj sen interreto. Aplikaĵvendejoj povas forigi aplikaĵojn kaj registri, kiu instalis ilin.</li>
+  <li><strong>Konu la leĝojn tie, kie vi estas,</strong> kaj demandu fidindajn lokajn kredantojn, kiel ili restas sekuraj.</li>
+</ul>
+
+<blockquote class="verse">
+  Memoru la katenitojn, kvazaŭ vi ankaŭ estus katenitaj, kaj la suferantojn, ĉar vi ankaŭ estas en la korpo.
+  <cite>Hebroj 13:3 (La Sankta Biblio — Londona Biblio)</cite>
+</blockquote>

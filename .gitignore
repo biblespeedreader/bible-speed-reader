@@ -1,0 +1,23 @@
+# Never commit any key material (dev keys, encrypted release keys, keystores, backups)
+keys/
+# Intermediate / downloaded source texts
+data/
+sources/
+node_modules/
+# Rust build output and Tauri-generated schemas
+rust/target/
+rust/crates/bsr-app/gen/schemas/
+# The Android project is committed (it carries our manifest hardening); its build output isn't.
+rust/crates/bsr-app/gen/android/**/build/
+rust/crates/bsr-app/gen/android/.gradle/
+rust/crates/bsr-app/gen/android/app/src/main/jniLibs/
+rust/crates/bsr-app/gen/android/local.properties
+# Locally built installers (never committed; not distributed)
+dist/
+/models/
+# ONNX Runtime fetched by tools/fetch-onnxruntime.sh (pinned hash; not committed)
+rust/crates/bsr-app/android-native/
+rust/crates/bsr-app/voices-bundle/
+rust/crates/bsr-app/linux-native/
+rust/crates/bsr-app/windows-native/
+rust/crates/bsr-app/macos-native/

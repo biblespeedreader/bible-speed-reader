@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "Hausa",
+  "dir": "ltr",
+  "skip": "Tsallaka zuwa abin da ke ciki",
+  "languages": "Harshe",
+  "site_nav": "Shafi",
+  "nav": {
+    "index": "Gida",
+    "reading": "Yadda ake karatu",
+    "download": "Sauke",
+    "access": "Yadda ake shiga",
+    "tools": "Kayan aiki",
+    "read": "Karanta a intanet",
+    "security": "Tsaro",
+    "bibles": "Littattafai Masu Tsarki",
+    "mission": "Manufa",
+    "editions": "Ana shiryawa",
+    "source": "Lambar tushe",
+    "request": "Buƙatu"
+  },
+  "here": {
+    "onion": "shafin onion",
+    "i2p": "shafin I2P",
+    "web": "shafin intanet na yau da kullum"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader kyauta ne ga kowa, har abada.</strong> Babu kuɗi, babu talla, babu asusu, babu bin diddigi.",
+    "Kuna kan {here}. Muna da shafuka uku: shafin intanet na yau da kullum, shafin onion don Tor, da shafin I2P, dukansu da manhaja ɗaya da checksum iri ɗaya (duba <a href=\"access.html\">Yadda ake shiga</a>). Ku sauke manhajar daga ɗaya daga cikin waɗannan uku kawai, ku kuma duba checksum ɗinta.",
+    "Wannan shafi ba ya amfani da JavaScript, cookies, ko wani abu daga waje.",
+    "Don Allah <a href=\"mission.html#pray\">ku yi mana addu’a</a>."
+  ],
+  "addr_tba": "za a sanar da adireshin",
+  "how_to_install": "Yadda ake girkawa",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 ko sabo, a wayar 64-bit (kusan kowace waya da aka ƙera tun 2017). Ku zaɓi ɗaya daga cikin waɗannan biyu, ko Speed Reader Lite da ke ƙasa don tsofaffin wayoyi da masu araha.",
+      "files": {
+        "android": "Bugun Turanci: KJV, BSB, rubuce-rubucen Ibrananci da Hellenanci, tare da muryoyin Turanci, Ibrananci da Hellenanci",
+        "android-intl": "Na Ƙasa da Ƙasa Cikakke: dukan Littattafai Masu Tsarki (harsuna {language_count}) da dukan muryoyi a ciki. Babban fayil"
+      },
+      "steps": "<ol>\n  <li>Ku sauke fayil ɗin a wayarku, ko ku kwafa shi zuwa can daga kwamfuta ko katin ƙwaƙwalwa.</li>\n  <li>Ku buɗe fayil ɗin. Idan Android ta tambaya, ku ba burauzarku ko mai sarrafa fayilolinku izinin <em>girka manhajojin da ba a sani ba</em>. Haka ake so: manhajar ba ta fito daga shagon manhajoji ba.</li>\n  <li>Ku taɓa <em>Girka</em>, sannan ku buɗe Bible Speed Reader.</li>\n</ol>\n<p>Bugun Turanci da Na Ƙasa da Ƙasa Cikakke manhajoji ne daban-daban, an sa musu hannu da mabuɗi ɗaya: kuna iya girka su duka biyu gefe da gefe. Don sabuntawa, ku girka sabon fayil na bugun ɗaya a kan tsohon. Bayananku da alamominku za su kasance.</p>\n<p><strong>Na Ƙasa da Ƙasa Cikakke yana da komai.</strong> Don ku riƙe abin da kuke buƙata kawai: a cikin manhajar, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> yana ɓoye harsunan da ba ku karantawa (ba a goge komai). Don samun sarari, <em>🪶 Slim down</em>: Android ba za ta iya rage girman manhajar da aka girka ba, don haka manhajar tana ajiye Littattafai Masu Tsarki da muryoyin harsunanku a matsayin fayiloli, ta kuma nuna matakan: ku girka Speed Reader Lite, ku ƙara masa waɗannan fayiloli, sannan ku cire Na Ƙasa da Ƙasa Cikakke.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Ƙaramar manhaja don tsofaffin wayoyi da masu araha, Android 8.0 ko sabo. Tana da Littattafai Masu Tsarki shida da ke cikin kowane bugu (KJV, BSB, WLC, LXX, SBLGNT, BYZ) da Littattafai Masu Tsarki na yanki ɗaya, ba tare da muryoyi a ciki ba: muryoyin da kuke buƙata za ku ƙara daga baya. A wayar sunanta <em>Speed Reader</em> ne, kuma ana girka ta gefen sauran bugu. Ku zaɓi yankinku: 64-bit don yawancin wayoyi tun 2017, 32-bit don tsofaffi.",
+      "regions": {
+        "lite-africa": "Afirka",
+        "lite-south-asia": "Kudancin Asiya",
+        "lite-east-asia": "Gabashi da Kudu maso Gabashin Asiya",
+        "lite-middle-east": "Gabas ta Tsakiya da Tsakiyar Asiya",
+        "lite-europe-americas": "Turai da Amurka"
+      },
+      "abi": {
+        "arm64": "Wayoyin 64-bit",
+        "armv7": "Wayoyin 32-bit (tsofaffi)"
+      },
+      "steps": "<ol>\n  <li>Ba ku san wanne ba? Ku fara gwada 64-bit. Idan Android ta ce manhajar ba ta dace ba, ku yi amfani da 32-bit.</li>\n  <li>Ku girka ta kamar sauran bugu (duba Android a sama).</li>\n  <li>Don sauraro, ku sauke murya daga <a href=\"#voices\">Muryoyi</a> ko <a href=\"#langpacks\">fakitin harshe</a>, sannan <em>⚙ Settings → 📚 Library → Add from a file</em>. Kuna iya zaɓar fayiloli da yawa lokaci ɗaya.</li>\n  <li>Littafi Mai Tsarki daga wani yanki: fakitin harshensa yana ƙara shi haka nan.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 ko 11, 64-bit. Bugun Turanci: KJV, BSB, rubuce-rubucen Ibrananci da Hellenanci, tare da muryoyin Turanci, Ibrananci da Hellenanci. Sauran harsuna: ku ƙara <a href=\"#langpacks\">fakitin harshe</a>.",
+      "files": {
+        "windows-setup": "Mai girkawa: yana girka muku, ba a buƙatar kalmar sirrin mai gudanarwa",
+        "windows": "Ko: manhajar a cikin fayil na zip, tana aiki daga babban fayil ɗinta"
+      },
+      "steps": "<ol>\n  <li>Ku sa fayil ɗin mai girkawa a cikin babban fayil. Don sauran harsuna, ku buɗe fakitin harshe a cikin babban fayil ɗin, don babban fayil <em>Language packs</em> ya kasance gefen mai girkawa.</li>\n  <li>Ku kunna mai girkawa. Idan Windows SmartScreen ta yi gargaɗi, ku zaɓi <em>Ƙarin bayani</em> → <em>Kunna ko da haka</em>.</li>\n  <li>Mai girkawa yana nuna harsunan da ke cikin <em>Language packs</em>: ku yi alama a kan waɗanda kuke so, sannan <em>Install</em>. Idan manhajar ta buɗe, an riga an yi musu alama a jerin harsunanta: ku tabbatar, za ta ƙara su. Daga baya: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Don cirewa: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Fayil na zip: ku danna dama a kansa, ku zaɓi <em>Extract All</em>, ku buɗe babban fayil ɗin ku kunna <em>Bible Speed Reader.exe</em>; ana ajiye fakitin harshe a gefensa. Idan kuskure ya ambaci <code>VCRUNTIME140.dll</code> ko <code>MSVCP140.dll</code>, ku girka <em>Visual C++ Redistributable (x64)</em> na Microsoft ku sake gwadawa.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Kwamfutocin Mac masu processor na Intel da macOS 13 (Ventura) ko sabo. Akwai sigar Mac masu Apple Silicon (M1 da sababbi) a hanya.",
+      "files": {
+        "mac-dmg": "Hoton faifai (.dmg)",
+        "mac-zip": "Ko: manhajar a cikin fayil na zip"
+      },
+      "steps": "<ol>\n  <li>Ku buɗe fayil ɗin .dmg ku ja <em>Bible Speed Reader</em> zuwa <em>Applications</em>. (Daga zip: ku buɗe shi, sannan ku matsar da manhajar zuwa <em>Applications</em>.)</li>\n  <li>A karon farko, ku danna manhajar da Control a cikin <em>Applications</em>, ku zaɓi <em>Open</em>, sannan <em>Open</em> kuma.</li>\n  <li>Idan babu maɓallin <em>Open</em>, ku gwada buɗe manhajar sau ɗaya, sannan ku je <em>System Settings</em> → <em>Privacy &amp; Security</em> ku zaɓi <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS tana yin gargaɗi saboda ba a yi wa manhajar rajista a Apple ba. Ku fara duba checksum da ke ƙasa.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Kwamfutocin 64-bit (x86_64). Ku zaɓi fayil na tsarinku.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Kowane rarraba (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Ku yi amfani da layin fayil ɗinku: na farko don .deb, sannan .rpm, sannan Arch, sannan AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Don kwamfutocin da ke amfani da Tails 7 ko sabo, tare da Ma’ajiya ta Dindindin (Persistent Storage). Ba a buƙatar kalmar sirrin mai gudanarwa ko intanet. Yana da harsunan al’ummai da ake tsananta wa masu bi a cikinsu da manyan harsunan duniya; ku ne za ku zaɓi waɗanda za su zauna.",
+      "files": {
+        "tails": "Fakitin Tails: manhajar da rubutun girkawarta"
+      },
+      "steps": "<ol>\n  <li>A cikin Tails, ku buɗe <em>Applications → Tails → Persistent Storage</em> ku kunna <em>Persistent Folder</em> da <em>Dotfiles</em>. Ku sake kunna Tails ku buɗe Ma’ajiya ta Dindindin.</li>\n  <li>Ku sauke fakitin (ko ku kwafa shi daga flash), <a href=\"#verify\">ku duba checksum ɗinsa</a> ku buɗe shi: zai fito a matsayin babban fayil.</li>\n  <li>Ku matsar da babban fayil ɗin zuwa <code>Persistent</code>, ku danna dama a ciki ku zaɓi <em>Open in Terminal</em>, sannan ku kunna: <code>sh install.sh</code></li>\n  <li>Ku buɗe Bible Speed Reader daga <em>Applications → Education</em>. Ana ajiye bayananku da alamominku a cikin Ma’ajiya ta Dindindin mai ɓoyewa.</li>\n</ol>\n<p>Don sabuntawa, ku yi haka nan da sabon fakiti. Dukan matakai: <a href=\"tools.html#tails\">Kwamfutocin Tails</a>.</p>\n<p>Sauran harsuna: kafin ku kunna <code>sh install.sh</code>, ku buɗe <a href=\"#langpacks\">fakitin harshe</a> a cikin babban fayil ɗin. Rubutun yana tambayar harsunan da za a riƙe a Ma’ajiya ta Dindindin.</p>"
+    },
+    "live": {
+      "title": "Flash na Live na Bible Speed Reader (Linux)",
+      "req": "Flash na Live na Linux: ƙaramin tsarin Linux a kan flash (4 GB ko fiye) don kusan kowace kwamfutar 64-bit. Yana farawa kai tsaye a cikin manhajar Littafi Mai Tsarki, ba shi da hanyar sadarwa ko kaɗan, kuma yana manta da komai idan aka kashe kwamfutar.",
+      "files": {
+        "live": "Hoton flash na Live na Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Ku duba checksum na hoton</a>.</li>\n  <li>Ku rubuta shi a kan flash (za a goge flash ɗin) da balenaEtcher (Windows, Mac, Linux), Rufus a yanayin “DD image” (Windows), ko GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Ku saka flash ɗin a kwamfuta, ku kunna ta, ku zaɓi flash ɗin a menu na farawa (yawanci F12, F11, F9 ko Esc).</li>\n</ol>\n<p>Ku rufe manhajar don menu da zai iya kwafa flash ɗin zuwa wani. Dukan matakai: <a href=\"tools.html#live\">Flash na Live</a>.</p>\n<p>Yana da dukan Littattafai Masu Tsarki da dukan muryoyi: allon farko yana tambayar harsunan da za a nuna.</p>"
+    },
+    "langpacks": {
+      "title": "Fakitin harshe",
+      "req": "Littattafai Masu Tsarki da muryoyin harshe ɗaya, don kowane bugu. Mun sa hannu a kan kowane Littafi Mai Tsarki, kuma ana duba kowace murya da jerin manhajar kanta: duk abin da aka canja ana ƙi shi.",
+      "all": "Dukan harsuna cikin ɗaya",
+      "deb": "fakiti don Debian da Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: ku buɗe fakitin don babban fayil ɗinsa <em>Language packs</em> ya kasance gefen manhajar (gefen mai girkawa ko <em>Bible Speed Reader.exe</em>, gefen AppImage, ko gefen <em>install.sh</em> don Tails), sannan ku buɗe manhajar ku yi alama a kan harshenku.</li>\n  <li>Waya ko Mac: ku buɗe shi, sannan <em>⚙ Settings → 📚 Library → Add from a file</em> ku zaɓi fayilolin .bsr da .bsv.</li>\n  <li>Debian ko Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, sannan ku yi alama a kan harshen a cikin manhajar.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Kafin ku yi amfani da torrent, ku san wanda zai iya ganinku.</strong> Torrent yana sauke fayil daga wasu mutane da ke da shi, kuma yayin saukewa yana raba shi ga wasu. Wannan yana nufin:</p>\n<ul>\n  <li><strong>Duk wanda ke sauke fayil ɗin ɗaya yana ganin adireshin intanet ɗinku.</strong> Wasu gwamnatoci da kamfanoni suna sa ido kan torrent don ganin wa ke sauke me. Tracker (sabar da ke haɗa masu saukewa) ma yana ganin adireshinku.</li>\n  <li><strong>VPN yana canja amana ne kawai.</strong> Yana ɓoye adireshinku daga sauran masu torrent, amma kamfanin VPN yana ganin abin da kuke yi.</li>\n  <li><strong>Inda karanta Littafi Mai Tsarki yake da haɗari, kada ku yi amfani da torrent na yau da kullum.</strong> Ku yi amfani da shafin onion ɗinmu a Tor Browser, ko torrent na I2P a cikin I2P, inda ba a ganin ainihin adireshinku. (Kada ku kunna torrent ta Tor: zai iya bayyana adireshinku kuma yana rage gudun Tor ga kowa.)</li>\n  <li><strong>Kada ku ci gaba da rabawa (seed) daga gida a ƙasa mai takunkumi.</strong> Idan saukewa ta ƙare, ku dakatar da torrent.</li>\n  <li><strong>Kullum ku duba checksum</strong> na abin da kuka sauke (duba <a href=\"#verify\">Ku duba abin da kuka sauke</a>). Torrent yana duba kowane yanki idan ya iso, amma jerin checksum da aka sa wa hannu ne kaɗai ke nuna cewa fayil ɗin daga gare mu yake.</li>\n</ul>\n<p>Inda torrent ke da lafiya gare ku, hanya ce mai kyau ta taimako: duk wanda ya ci gaba da rabawa yana sa manhajar ta fi sauƙin samu kuma ta fi wuyar toshewa.</p>",
+      "req_web": "Ku buɗe mahaɗin magnet ko ku sauke fayil ɗin .torrent a shirin torrent. Suna amfani da tracker na jama’a da kuma hanyar sadarwar torrent kanta, don haka suna ci gaba da aiki ko da an toshe tracker ɗin.",
+      "req_i2p": "Don shirin torrent na I2P kansa (I2PSnark, a cikin console na router na I2P): ku sauke fayil ɗin .torrent ku ƙara shi a can. Komai yana zama a cikin I2P.",
+      "req_onion": "Shafin onion ba ya bayar da torrent: torrent ta Tor zai iya bayyana adireshinku. Ku sauke kai tsaye a nan, ko ku yi amfani da torrent na shafin I2P a cikin I2P.",
+      "magnet": "mahaɗin magnet",
+      "all": "Dukan fayiloli cikin torrent ɗaya",
+      "not_yet": "Torrent na wannan sigar ba su shirya ba tukuna."
+    },
+    "bibles": {
+      "title": "Kowane Littafi Mai Tsarki daban: ku haɗa naku",
+      "req": "Kowane Littafi Mai Tsarki a cikin manhajar fayil ne na kansa ma, an sa masa hannu kamar manhajar. Ku ɗauki abin da kuke buƙata kawai: manhajar don na’urarku, sannan Littattafai Masu Tsarki da muryoyi a harsunanku. Ƙananan saukewa, babu abin da ba ku so.",
+      "steps": "<ol>\n  <li>Ku girka manhajar don na’urarku (a Android, Speed Reader Lite ne mafi ƙanƙanta) ku <a href=\"#verify\">duba checksum ɗinta</a>.</li>\n  <li>Ku buɗe harshenku a ƙasa ku sauke Littattafai Masu Tsarki da kuke so, da muryarsa idan akwai.</li>\n  <li>A cikin manhajar: ⚙ Settings → 📚 Library → <em>Add from a file</em> ku zaɓi dukan fayilolin lokaci ɗaya. Manhajar tana duba kowane fayil kuma tana ƙin wanda aka canja.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Muryoyi",
+      "req": "Don Speed Reader Lite, ko don ƙara murya ɗaya ga kowane bugu (fakitin harshe ma yana da muryoyi). Ku sauke muryar harshenku, sannan ku ƙara ta a cikin manhajar: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Manhajar tana duba kowane fayil na murya kuma tana ƙin wanda aka canja.",
+      "files": {
+        "voice-en": "Turanci (dukan muryoyin Turanci)",
+        "voice-ar-female-arabic-1": "Larabci: muryar mace",
+        "voice-fa-male-persian-1": "Farisanci: muryar namiji 1",
+        "voice-fa-male-persian-2": "Farisanci: muryar namiji 2",
+        "voice-fr-female-french-1": "Faransanci: muryar mace",
+        "voice-grc-female-greek-1": "Hellenanci: muryar mace",
+        "voice-he-male-hebrew-1": "Ibrananci: muryar namiji",
+        "voice-ko-female-korean-1": "Koriyanci: muryar mace"
+      },
+      "steps": "<ol>\n  <li>Ku sauke fayil ɗin murya (.bsv) a wayarku, ko ku kwafa shi zuwa can.</li>\n  <li>A cikin manhajar, ku buɗe ⚙ Settings → 📚 Library → <em>Add from a file</em> ku zaɓi fayil ɗin.</li>\n  <li>Idan <em>Added</em> ya bayyana, ku zaɓi muryar a ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Ana iya miƙa muryoyi daga waya zuwa waya da maɓallin Share na manhajar.</p>",
+      "voice": "murya"
+    },
+    "source": {
+      "title": "Cikakkiyar lambar tushe",
+      "req": "Duk abin da ake buƙata don gina kowane bugun manhajar, fakitin Tails, flash na Live, da waɗannan shafuka. Lasisin GPL-3.0.",
+      "files": {
+        "source": "Lambar tushe (.tar.gz)"
+      },
+      "summary": "Yadda ake gina ta",
+      "steps": "<ol>\n  <li>Ku buɗe ta: <code>tar -xzf {source}</code></li>\n  <li>Ku karanta <code>README.md</code> da ke ciki: yana lissafa abin da kowane gini yake buƙata (Rust, Node.js, kuma don Android, Android SDK da NDK).</li>\n  <li>Ku gina da <code>tools/build-release.sh</code>, misali <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Samfuran murya da injin magana ba lambarmu ba ne, don haka ba sa ciki: <code>tools/fetch-voices.sh</code> da <code>tools/fetch-onnxruntime.sh</code> suna sauke su kuma suna duba kowane fayil da checksum da aka rubuta a cikin lambar tushe.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone da iPad (iOS) <span class=\"soon-tag\">Nan ba da jimawa ba</span></h2>\n<p class=\"req\">Muna shirya sigar iPhone da iPad, kuma za ta zama kyauta kamar sauran.</p>\n<p>Kafin nan, kuna iya karantawa a burauzarku da <a href=\"read/\">Karanta a intanet</a>.<!--onion--> A iPhone, ku buɗe wannan shafi a <em>Onion Browser</em>, burauzar da Tor Project ke ba da shawara don iOS. Tana iya karantawa da babbar murya ma, idan kun zaɓi ku sauke murya a wannan ziyara.<!--/onion--><!--i2p--> Babu burauzar I2P don iPhone: maimakon haka ku buɗe shafin onion ɗinmu a <em>Onion Browser</em>.<!--/i2p--><!--web--> Tana karantawa da babbar murya ma, da muryoyin manhajar kanta da ke aiki a burauzarku.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Littafi Mai Tsarki",
+    "language": "Harshe",
+    "voice": "Murya"
+  },
+  "bibles_menu": {
+    "label": "Littattafai Masu Tsarki",
+    "bibles": "Littattafai Masu Tsarki da ake da su",
+    "authentic": "Yadda muke kiyaye amincinsu",
+    "corrections": "Gyare-gyare",
+    "bsb": "BSB"
+  }
+}

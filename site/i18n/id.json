@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Bahasa Indonesia: see en.json. Please have a native-speaking believer check this.",
+  "name": "Bahasa Indonesia",
+  "dir": "ltr",
+  "skip": "Langsung ke isi",
+  "languages": "Bahasa",
+  "site_nav": "Situs",
+  "nav": {
+    "index": "Beranda",
+    "reading": "Cara membaca",
+    "download": "Unduh",
+    "access": "Cara mengakses",
+    "tools": "Perangkat",
+    "read": "Baca daring",
+    "security": "Keamanan",
+    "bibles": "Alkitab",
+    "mission": "Misi",
+    "editions": "Sedang dikembangkan",
+    "source": "Kode sumber",
+    "request": "Permintaan"
+  },
+  "here": {
+    "onion": "di situs onion",
+    "i2p": "di situs I2P",
+    "web": "di situs biasa"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader gratis untuk semua orang, selamanya.</strong> Tanpa harga, tanpa iklan, tanpa akun, tanpa pelacakan.",
+    "Anda sedang berada {here}. Kami punya tiga: situs biasa, situs onion untuk Tor, dan situs I2P, semuanya dengan aplikasi yang sama dan checksum yang sama (lihat <a href=\"access.html\">Cara mengakses</a>). Ambil aplikasi hanya dari salah satunya, dan periksa checksum-nya.",
+    "Situs ini tidak memakai JavaScript, cookie, atau sumber dari luar.",
+    "Mohon <a href=\"mission.html#pray\">doakan kami</a>."
+  ],
+  "addr_tba": "alamat akan diumumkan",
+  "how_to_install": "Cara memasang",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 atau lebih baru, di ponsel 64-bit (hampir semua ponsel buatan sejak 2017). Pilih salah satu dari dua edisi ini, atau Speed Reader Lite di bawah untuk ponsel lama atau murah.",
+      "files": {
+        "android": "Edisi bahasa Inggris: KJV, BSB, teks Ibrani dan Yunani, dengan suara bahasa Inggris, Ibrani, dan Yunani",
+        "android-intl": "Internasional Lengkap: semua Alkitab ({language_count} bahasa) dan semua suara di dalamnya. Unduhan besar"
+      },
+      "steps": "<ol>\n  <li>Unduh berkas ke ponsel, atau salin ke sana dari komputer atau kartu memori.</li>\n  <li>Buka berkasnya. Jika Android meminta, izinkan peramban atau pengelola berkas Anda untuk <em>menginstal aplikasi tak dikenal</em>. Ini wajar: aplikasi ini tidak berasal dari toko aplikasi.</li>\n  <li>Ketuk <em>Instal</em>, lalu buka Bible Speed Reader.</li>\n</ol>\n<p>Edisi bahasa Inggris dan Internasional Lengkap adalah aplikasi terpisah yang ditandatangani dengan kunci yang sama: Anda bisa memasang keduanya berdampingan. Untuk memperbarui, pasang berkas yang lebih baru dari edisi yang sama di atas yang lama. Catatan dan penanda Anda tetap ada.</p>\n<p><strong>Internasional Lengkap berisi semuanya.</strong> Untuk menyimpan hanya yang Anda perlukan: di aplikasi, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> menyembunyikan bahasa yang tidak Anda baca (tidak ada yang dihapus). Untuk mengosongkan ruang, <em>🪶 Slim down</em>: Android tidak bisa mengecilkan aplikasi yang sudah terpasang, jadi aplikasi menyimpan Alkitab dan suara bahasa Anda sebagai berkas lalu menunjukkan langkah-langkahnya: pasang Speed Reader Lite, tambahkan berkas-berkas itu, lalu copot Internasional Lengkap.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Aplikasi kecil untuk ponsel lama atau murah, Android 8.0 atau lebih baru. Berisi enam Alkitab yang ada di setiap edisi (KJV, BSB, WLC, LXX, SBLGNT, BYZ) dan Alkitab satu wilayah, tanpa suara: tambahkan suara yang Anda inginkan kemudian. Di ponsel namanya <em>Speed Reader</em> dan terpasang berdampingan dengan edisi lain. Pilih wilayah Anda: 64-bit untuk kebanyakan ponsel buatan sejak 2017, 32-bit untuk yang lebih lama.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Asia Selatan",
+        "lite-east-asia": "Asia Timur dan Tenggara",
+        "lite-middle-east": "Timur Tengah dan Asia Tengah",
+        "lite-europe-americas": "Eropa dan Amerika"
+      },
+      "abi": {
+        "arm64": "ponsel 64-bit",
+        "armv7": "ponsel 32-bit (lama)"
+      },
+      "steps": "<ol>\n  <li>Tidak yakin yang mana? Coba 64-bit dulu. Jika Android mengatakan aplikasi tidak kompatibel, pakai 32-bit.</li>\n  <li>Pasang seperti edisi lain (lihat Android di atas).</li>\n  <li>Untuk mendengarkan, unduh suara dari <a href=\"#voices\">Suara</a> atau <a href=\"#langpacks\">paket bahasa</a>, lalu <em>⚙ Settings → 📚 Library → Add from a file</em>. Anda bisa memilih beberapa berkas sekaligus.</li>\n  <li>Alkitab dari wilayah lain: paket bahasanya menambahkannya dengan cara yang sama.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 atau 11, 64-bit. Edisi bahasa Inggris: KJV, BSB, teks Ibrani dan Yunani, dengan suara bahasa Inggris, Ibrani, dan Yunani. Bahasa lain: tambahkan <a href=\"#langpacks\">paket bahasa</a>.",
+      "files": {
+        "windows-setup": "Penginstal: memasang untuk Anda, tanpa kata sandi admin",
+        "windows": "Atau: aplikasi dalam zip, berjalan dari foldernya sendiri"
+      },
+      "steps": "<ol>\n  <li>Taruh berkas setup di sebuah folder. Untuk bahasa lain, ekstrak paket bahasa ke folder yang sama, sehingga folder <em>Language packs</em> ada di samping setup.</li>\n  <li>Jalankan setup. Jika Windows SmartScreen memberi peringatan, pilih <em>Info selengkapnya</em> → <em>Tetap jalankan</em>.</li>\n  <li>Setup menampilkan bahasa-bahasa di folder <em>Language packs</em>: centang yang Anda inginkan, lalu <em>Install</em>. Saat aplikasi terbuka, bahasa-bahasa itu sudah dicentang di daftar bahasanya: konfirmasikan, dan aplikasi menambahkannya. Nanti: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Untuk menghapusnya: di Windows, <em>Pengaturan → Aplikasi → Bible Speed Reader → Hapus instalan</em>.</li>\n</ol>\n<p>Zip: klik kanan, pilih <em>Ekstrak Semua</em>, buka foldernya dan jalankan <em>Bible Speed Reader.exe</em>; paket bahasa ditaruh di sampingnya. Jika ada galat yang menyebut <code>VCRUNTIME140.dll</code> atau <code>MSVCP140.dll</code>, pasang <em>Visual C++ Redistributable (x64)</em> dari Microsoft lalu coba lagi.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac dengan prosesor Intel dan macOS 13 (Ventura) atau lebih baru. Versi untuk Mac Apple Silicon (M1 dan lebih baru) akan datang.",
+      "files": {
+        "mac-dmg": "Image disk (.dmg)",
+        "mac-zip": "Atau: aplikasi dalam zip"
+      },
+      "steps": "<ol>\n  <li>Buka .dmg lalu seret <em>Bible Speed Reader</em> ke <em>Applications</em>. (Dengan zip: buka, lalu pindahkan aplikasi ke <em>Applications</em>.)</li>\n  <li>Pertama kali, klik aplikasi di <em>Applications</em> sambil menekan Control, pilih <em>Open</em>, lalu <em>Open</em> lagi.</li>\n  <li>Jika tidak ada tombol <em>Open</em>, coba buka aplikasi sekali, lalu buka <em>System Settings</em> → <em>Privacy &amp; Security</em> dan pilih <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS memperingatkan karena aplikasi tidak terdaftar di Apple. Periksa dulu checksum di bawah.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "PC 64-bit (x86_64). Pilih berkas untuk sistem Anda.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Distribusi apa pun (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Pakai baris untuk berkas Anda: pertama untuk .deb, lalu .rpm, lalu Arch, lalu AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Untuk komputer dengan Tails 7 atau lebih baru, dengan Persistent Storage. Tidak perlu kata sandi administrasi dan tidak perlu internet. Sudah berisi bahasa-bahasa bangsa yang orang percayanya dianiaya dan bahasa-bahasa besar dunia; Anda memilih mana yang disimpan.",
+      "files": {
+        "tails": "Paket Tails: aplikasi dan skrip pemasangnya"
+      },
+      "steps": "<ol>\n  <li>Di Tails, buka <em>Applications → Tails → Persistent Storage</em> dan aktifkan <em>Persistent Folder</em> dan <em>Dotfiles</em>. Mulai ulang Tails dan buka kunci Persistent Storage.</li>\n  <li>Unduh paket (atau salin dari USB), <a href=\"#verify\">periksa checksum-nya</a>, dan buka: paket terekstrak menjadi sebuah folder.</li>\n  <li>Pindahkan folder ke <code>Persistent</code>, klik kanan di dalamnya, pilih <em>Open in Terminal</em>, dan jalankan: <code>sh install.sh</code></li>\n  <li>Buka Bible Speed Reader dari <em>Applications → Education</em>. Catatan dan penanda Anda tersimpan di Persistent Storage yang terenkripsi.</li>\n</ol>\n<p>Untuk memperbarui, lakukan hal yang sama dengan paket yang lebih baru. Langkah lengkap: <a href=\"tools.html#tails\">Komputer Tails</a>.</p>\n<p>Bahasa lain: ekstrak <a href=\"#langpacks\">paket bahasa</a> ke folder sebelum menjalankan <code>sh install.sh</code>. Skrip akan menanyakan bahasa mana yang disimpan di Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live USB Linux: sistem Linux kecil di dalam USB (4 GB atau lebih) untuk hampir semua PC 64-bit. USB ini langsung menyala ke aplikasi Alkitab, sama sekali tidak memakai jaringan, dan melupakan semuanya saat komputer dimatikan.",
+      "files": {
+        "live": "Image Live USB Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Periksa checksum image</a>.</li>\n  <li>Tulis ke flashdisk (ini menghapus isi flashdisk) dengan balenaEtcher (Windows, Mac, Linux), Rufus dalam mode \"DD Image\" (Windows), atau GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Colokkan flashdisk ke komputer, nyalakan, dan pilih flashdisk dari menu boot (biasanya F12, F11, F9, atau Esc).</li>\n</ol>\n<p>Tutup aplikasi untuk melihat menu yang bisa menyalin flashdisk ke flashdisk lain. Langkah lengkap: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Berisi semua Alkitab dan semua suara: layar pertama menanyakan bahasa mana yang ditampilkan.</p>"
+    },
+    "langpacks": {
+      "title": "Paket bahasa",
+      "req": "Alkitab dan suara satu bahasa, untuk edisi mana pun. Setiap Alkitab ditandatangani oleh kami dan setiap suara diperiksa dengan daftar milik aplikasi: apa pun yang diubah akan ditolak.",
+      "all": "Semua bahasa dalam satu paket",
+      "deb": "paket Debian dan Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: ekstrak paket sehingga folder <em>Language packs</em> ada di sebelah aplikasi (di sebelah penginstal atau <em>Bible Speed Reader.exe</em>, AppImage, atau <em>install.sh</em> Tails), lalu buka aplikasi dan centang bahasa Anda.</li>\n  <li>Ponsel atau Mac: ekstrak, lalu <em>⚙ Settings → 📚 Library → Add from a file</em> dan pilih berkas .bsr dan .bsv.</li>\n  <li>Debian atau Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, lalu centang bahasa di aplikasi.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Suara",
+      "req": "Untuk Speed Reader Lite, atau untuk menambahkan suara ke edisi mana pun (paket bahasa juga berisi suara). Unduh suara untuk bahasa Anda lalu tambahkan di aplikasi: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Aplikasi memeriksa setiap berkas suara dan menolak yang telah diubah.",
+      "files": {
+        "voice-en": "Bahasa Inggris (semua suara bahasa Inggris)",
+        "voice-ar-female-arabic-1": "Arab: suara perempuan",
+        "voice-fa-male-persian-1": "Persia: suara laki-laki 1",
+        "voice-fa-male-persian-2": "Persia: suara laki-laki 2",
+        "voice-fr-female-french-1": "Prancis: suara perempuan",
+        "voice-grc-female-greek-1": "Yunani: suara perempuan",
+        "voice-he-male-hebrew-1": "Ibrani: suara laki-laki",
+        "voice-ko-female-korean-1": "Korea: suara perempuan"
+      },
+      "steps": "<ol>\n  <li>Unduh berkas suara (.bsv) ke ponsel, atau salin ke sana.</li>\n  <li>Di aplikasi, buka ⚙ Settings → 📚 Library → <em>Add from a file</em> dan pilih berkasnya.</li>\n  <li>Saat muncul <em>Added</em>, pilih suara di ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Suara juga bisa berpindah dari ponsel ke ponsel dengan tombol Bagikan di aplikasi.</p>",
+      "voice": "suara"
+    },
+    "source": {
+      "title": "Kode sumber lengkap",
+      "req": "Semua yang diperlukan untuk membangun setiap edisi aplikasi, paket Tails, Live USB, dan situs-situs ini. Lisensi GPL-3.0.",
+      "files": {
+        "source": "Kode sumber (.tar.gz)"
+      },
+      "summary": "Cara membangun",
+      "steps": "<ol>\n  <li>Ekstrak: <code>tar -xzf {source}</code></li>\n  <li>Baca <code>README.md</code> di dalamnya (dalam bahasa Inggris): isinya daftar yang diperlukan setiap build (Rust, Node.js, dan untuk Android, Android SDK dan NDK).</li>\n  <li>Bangun dengan <code>tools/build-release.sh</code>, misalnya <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Model suara dan mesin ucapan bukan kode kami, jadi tidak disertakan: <code>tools/fetch-voices.sh</code> dan <code>tools/fetch-onnxruntime.sh</code> mengunduhnya dan memeriksa setiap berkas dengan checksum yang tertulis di kode sumber.</p>"
+    },
+    "bibles": {
+      "title": "Setiap Alkitab tersendiri: susun pilihan Anda sendiri",
+      "req": "Setiap Alkitab di aplikasi ini juga tersedia sebagai berkas tersendiri, ditandatangani seperti aplikasinya. Pilih hanya yang Anda perlukan: aplikasi untuk perangkat Anda, lalu Alkitab dan suara untuk bahasa Anda. Unduhan lebih kecil, dan tidak ada yang tidak Anda inginkan.",
+      "steps": "<ol>\n  <li>Pasang aplikasi untuk perangkat Anda (di Android, Speed Reader Lite yang paling kecil), dan <a href=\"#verify\">periksa checksum-nya</a>.</li>\n  <li>Buka bahasa Anda di bawah dan unduh Alkitab yang Anda inginkan, serta suaranya jika ada.</li>\n  <li>Di aplikasi: ⚙ Settings → 📚 Library → <em>Add from a file</em>, lalu pilih semua berkas sekaligus. Aplikasi memeriksa setiap berkas dan menolak berkas yang telah diubah.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Sebelum memakai torrent, ketahuilah siapa yang bisa melihat Anda.</strong> Torrent mengunduh berkas dari orang lain yang memilikinya, dan membagikannya kembali selama Anda mengunduh. Artinya:</p>\n<ul>\n  <li><strong>Semua orang yang mengunduh berkas yang sama bisa melihat alamat internet Anda.</strong> Sebagian pemerintah dan perusahaan mengawasi torrent untuk melihat siapa mengunduh apa. Tracker (server yang memperkenalkan para pengunduh satu sama lain) juga melihat alamat Anda.</li>\n  <li><strong>VPN hanya memindahkan kepercayaan.</strong> VPN menyembunyikan alamat Anda dari orang lain di torrent, tetapi perusahaan VPN bisa melihat apa yang Anda lakukan.</li>\n  <li><strong>Di tempat membaca Alkitab itu berbahaya, jangan pakai torrent biasa.</strong> Pakailah situs onion kami lewat Tor Browser, atau torrent I2P di dalam I2P, di mana alamat asli Anda tidak terlihat. (Jangan jalankan torrent lewat Tor: itu bisa membuka alamat Anda dan memperlambat Tor bagi semua orang.)</li>\n  <li><strong>Jangan terus membagikan (seeding) dari rumah di negara yang dibatasi.</strong> Setelah unduhan selesai, hentikan torrent-nya.</li>\n  <li><strong>Selalu periksa checksum</strong> dari apa yang Anda unduh (lihat <a href=\"#verify\">Periksa unduhan Anda</a>). Torrent memeriksa setiap bagian saat tiba, tetapi hanya daftar checksum yang ditandatangani yang menunjukkan bahwa berkas itu dari kami.</li>\n</ul>\n<p>Di tempat torrent aman bagi Anda, torrent adalah cara yang baik untuk membantu: setiap orang yang terus membagikan membuat aplikasi ini lebih cepat didapat dan lebih sulit diblokir.</p>",
+      "req_web": "Buka tautan magnet, atau unduh berkas .torrent, di program torrent. Torrent ini memakai tracker publik dan jaringan torrent itu sendiri, jadi tetap berfungsi meskipun tracker diblokir.",
+      "req_i2p": "Untuk program torrent milik I2P sendiri (I2PSnark, di konsol router I2P): unduh berkas .torrent lalu tambahkan di sana. Semuanya tetap di dalam I2P.",
+      "req_onion": "Situs onion tidak menyediakan torrent: menjalankan torrent lewat Tor bisa membuka alamat Anda. Unduh langsung di sini, atau pakai torrent dari situs I2P di dalam I2P.",
+      "magnet": "tautan magnet",
+      "all": "Semua unduhan dalam satu torrent",
+      "not_yet": "Torrent untuk versi ini belum siap."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone dan iPad (iOS) <span class=\"soon-tag\">Segera hadir</span></h2>\n<p class=\"req\">Versi untuk iPhone dan iPad sedang disiapkan, dan akan gratis seperti yang lain.</p>\n<p>Sementara itu, Anda bisa membaca di peramban dengan <a href=\"read/\">Baca daring</a>.<!--onion--> Di iPhone, buka situs ini di <em>Onion Browser</em>, peramban yang direkomendasikan Tor Project untuk iOS. Ia juga bisa membacakan dengan suara jika Anda memilih mengunduh suara pada kunjungan itu.<!--/onion--><!--i2p--> Tidak ada peramban I2P untuk iPhone: buka situs onion kami di <em>Onion Browser</em>.<!--/i2p--><!--web--> Ia juga membacakan dengan suara, memakai suara milik aplikasi yang berjalan di peramban Anda.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Alkitab",
+    "language": "Bahasa",
+    "voice": "Suara"
+  },
+  "bibles_menu": {
+    "label": "Alkitab",
+    "bibles": "Alkitab yang tersedia",
+    "authentic": "Cara kami menjaganya tetap setia",
+    "corrections": "Koreksi",
+    "bsb": "BSB"
+  }
+}

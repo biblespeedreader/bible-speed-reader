@@ -1,0 +1,16 @@
+[package]
+name = "bsr-speechtext"
+description = "Verse text → the pieces the voices speak (phonemes, word numbers, pauses): shared by the app and the website's reader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+bsr-kokoro = { path = "../bsr-kokoro", default-features = false }
+unicode-normalization = "0.1.26"
+
+[dev-dependencies]
+serde_json = "1"
+bsr-kokoro = { path = "../bsr-kokoro" }
+bsr-espeak = { path = "../bsr-espeak" }

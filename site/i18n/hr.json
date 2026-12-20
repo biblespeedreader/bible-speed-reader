@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Hrvatski: see en.json. Please have a native-speaking believer check this.",
+  "name": "Hrvatski",
+  "dir": "ltr",
+  "skip": "Preskoči na sadržaj",
+  "languages": "Jezik",
+  "site_nav": "Stranica",
+  "nav": {
+    "index": "Početna",
+    "reading": "Čitanje",
+    "download": "Preuzimanje",
+    "access": "Pristup",
+    "tools": "Alati",
+    "read": "Čitaj online",
+    "security": "Sigurnost",
+    "bibles": "Biblije",
+    "mission": "Poslanje",
+    "editions": "U pripremi",
+    "source": "Izvorni kod",
+    "request": "Zahtjevi"
+  },
+  "here": {
+    "onion": "na onion stranici",
+    "i2p": "na I2P stranici",
+    "web": "na običnoj stranici"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader besplatan je za svakoga, zauvijek.</strong> Bez cijene, bez oglasa, bez računa, bez praćenja.",
+    "Nalazite se {here}. Imamo tri stranice: običnu stranicu, onion stranicu za Tor i I2P stranicu, sve s istom aplikacijom i istim kontrolnim zbrojevima (vidi <a href=\"access.html\">Pristup</a>). Aplikaciju preuzimajte samo s jedne od njih i provjerite kontrolni zbroj.",
+    "Ova stranica ne koristi JavaScript, kolačiće ni vanjske izvore.",
+    "<a href=\"mission.html#pray\">Molite za nas</a>."
+  ],
+  "addr_tba": "adresa će biti objavljena kasnije",
+  "how_to_install": "Kako instalirati",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 ili noviji, na 64-bitnom telefonu (gotovo svi telefoni od 2017.). Odaberite jednu od ove dvije, ili niže Speed Reader Lite za starije i jeftine telefone.",
+      "files": {
+        "android": "Englesko izdanje: KJV, BSB, hebrejski i grčki tekstovi, s engleskim, hebrejskim i grčkim glasovima",
+        "android-intl": "Full International: sve Biblije ({language_count} jezika) i svi glasovi ugrađeni. Veliko preuzimanje"
+      },
+      "steps": "<ol>\n  <li>Preuzmite datoteku na telefon, ili je kopirajte na njega s računala ili memorijske kartice.</li>\n  <li>Otvorite datoteku. Ako Android pita, dopustite pregledniku ili upravitelju datoteka da <em>instalira nepoznate aplikacije</em>. To je očekivano: aplikacija ne dolazi iz trgovine aplikacija.</li>\n  <li>Dodirnite <em>Instaliraj</em>, zatim otvorite Bible Speed Reader.</li>\n</ol>\n<p>Englesko izdanje i Full International zasebne su aplikacije potpisane istim ključem: možete instalirati obje, jednu uz drugu. Za ažuriranje instalirajte noviju datoteku istog izdanja preko stare. Vaše bilješke i oznake ostaju.</p>\n<p><strong>Full International sadrži sve.</strong> Ako želite zadržati samo ono što trebate: u aplikaciji <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> skriva jezike koje ne čitate (ništa se ne briše). Za oslobađanje prostora <em>🪶 Slim down</em>: Android ne može smanjiti instaliranu aplikaciju, pa aplikacija sprema Biblije i glasove vaših jezika kao datoteke i pokazuje korake: instalirajte Speed Reader Lite, dodajte joj datoteke, zatim deinstalirajte Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Mala aplikacija za starije i jeftine telefone, Android 8.0 ili noviji. Ima šest Biblija koje imaju sva izdanja (KJV, BSB, WLC, LXX, SBLGNT, BYZ) i Biblije jedne regije, ali bez glasova: glasove koje želite dodajte kasnije. Na telefonu se zove <em>Speed Reader</em> i instalira se uz ostala izdanja. Odaberite svoju regiju: 64-bitna za većinu telefona od 2017., 32-bitna za starije.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Južna Azija",
+        "lite-east-asia": "Istočna i jugoistočna Azija",
+        "lite-middle-east": "Bliski istok i središnja Azija",
+        "lite-europe-americas": "Europa i Amerika"
+      },
+      "abi": {
+        "arm64": "64-bitni telefoni",
+        "armv7": "32-bitni telefoni (stariji)"
+      },
+      "steps": "<ol>\n  <li>Niste sigurni? Prvo probajte 64-bitnu. Ako Android kaže da aplikacija nije kompatibilna, upotrijebite 32-bitnu.</li>\n  <li>Instalirajte je kao ostala izdanja (vidi Android gore).</li>\n  <li>Za slušanje preuzmite glas u odjeljku <a href=\"#voices\">Glasovi</a> ili <a href=\"#langpacks\">jezični paket</a>, zatim odaberite <em>⚙ Settings → 📚 Library → Add from a file</em>. Možete odabrati više datoteka odjednom.</li>\n  <li>Biblija iz druge regije: njezin jezični paket dodaje je na isti način.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 ili 11, 64-bitni. Englesko izdanje: KJV, BSB, hebrejski i grčki tekstovi, s engleskim, hebrejskim i grčkim glasovima. Drugi jezici: dodajte <a href=\"#langpacks\">jezične pakete</a>.",
+      "files": {
+        "windows-setup": "Instalacijski program: instalira umjesto vas, bez administratorske lozinke",
+        "windows": "Ili: aplikacija u zip datoteci, pokreće se iz svoje mape"
+      },
+      "steps": "<ol>\n  <li>Stavite instalacijsku datoteku u mapu. Za druge jezike raspakirajte jezični paket u istu mapu, tako da mapa <em>Language packs</em> bude uz instalacijski program.</li>\n  <li>Pokrenite instalacijski program. Ako vas Windows SmartScreen upozori, odaberite <em>Više informacija</em> → <em>Svejedno pokreni</em>.</li>\n  <li>Instalacijski program prikazuje jezike u mapi <em>Language packs</em>: označite one koje želite i odaberite <em>Install</em>. Kad se aplikacija otvori, već su označeni u njezinu popisu jezika: potvrdite i ona ih dodaje. Kasnije: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Uklanjanje: u Windowsima <em>Postavke → Aplikacije → Bible Speed Reader → Deinstaliraj</em>.</li>\n</ol>\n<p>Zip datoteka: kliknite je desnom tipkom, odaberite <em>Izdvoji sve</em>, otvorite mapu i pokrenite <em>Bible Speed Reader.exe</em>; jezični paketi idu uz nju. Ako pogreška spominje <code>VCRUNTIME140.dll</code> ili <code>MSVCP140.dll</code>, instalirajte Microsoftov <em>Visual C++ Redistributable (x64)</em> i pokušajte ponovno.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac računala s Intelovim procesorom, macOS 13 (Ventura) ili noviji. Verzija za Mac s Apple Siliconom (M1 i noviji) je u pripremi.",
+      "files": {
+        "mac-dmg": "Slika diska (.dmg)",
+        "mac-zip": "Ili: aplikacija u zip datoteci"
+      },
+      "steps": "<ol>\n  <li>Otvorite .dmg datoteku i povucite <em>Bible Speed Reader</em> u <em>Aplikacije</em>. (Iz zip datoteke: otvorite je i premjestite aplikaciju u <em>Aplikacije</em>.)</li>\n  <li>Prvi put kliknite aplikaciju u <em>Aplikacijama</em> držeći Ctrl, odaberite <em>Otvori</em>, zatim ponovno <em>Otvori</em>.</li>\n  <li>Ako nema gumba <em>Otvori</em>, pokušajte jednom otvoriti aplikaciju, zatim idite u <em>Postavke sustava</em> → <em>Privatnost i sigurnost</em> i odaberite <em>Svejedno otvori</em>.</li>\n</ol>\n<p>macOS upozorava jer aplikacija nije registrirana kod Applea. Najprije provjerite kontrolni zbroj u nastavku.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bitna računala (x86_64). Odaberite datoteku za svoj sustav.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Sve distribucije (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Upotrijebite redak za svoju datoteku: prvi za .deb, zatim .rpm, zatim Arch, zatim AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Za računala s Tailsom 7 ili novijim, s Persistent Storageom. Nije potrebna administratorska lozinka ni internet. Sadrži jezike zemalja u kojima su vjernici progonjeni i glavne svjetske jezike; vi birate koje ćete zadržati.",
+      "files": {
+        "tails": "Paket za Tails: aplikacija i njezina instalacijska skripta"
+      },
+      "steps": "<ol>\n  <li>U Tailsu otvorite <em>Applications → Tails → Persistent Storage</em> i uključite <em>Persistent Folder</em> i <em>Dotfiles</em>. Ponovno pokrenite Tails i otključajte Persistent Storage.</li>\n  <li>Preuzmite paket (ili ga kopirajte s USB sticka), <a href=\"#verify\">provjerite njegov kontrolni zbroj</a> i otvorite ga: raspakira se u mapu.</li>\n  <li>Premjestite mapu u <code>Persistent</code>, kliknite desnom tipkom unutar nje, odaberite <em>Open in Terminal</em>, zatim pokrenite: <code>sh install.sh</code></li>\n  <li>Otvorite Bible Speed Reader iz <em>Applications → Education</em>. Vaše bilješke i oznake spremaju se u šifrirani Persistent Storage.</li>\n</ol>\n<p>Za ažuriranje učinite isto s novijim paketom. Svi koraci: <a href=\"tools.html#tails\">Računala s Tailsom</a>.</p>\n<p>Drugi jezici: prije pokretanja <code>sh install.sh</code> raspakirajte <a href=\"#langpacks\">jezični paket</a> u mapu. Skripta pita koje jezike spremiti u Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: mali Linux sustav na USB sticku (4 GB ili više) za gotovo svako 64-bitno računalo. Pokreće se ravno u aplikaciju Biblije, uopće nema mreže i sve zaboravlja kad se računalo isključi.",
+      "files": {
+        "live": "Live Linux USB slika (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Provjerite kontrolni zbroj slike</a>.</li>\n  <li>Zapišite je na USB stick (stick se briše) pomoću balenaEtchera (Windows, Mac, Linux), Rufusa u načinu „DD image” (Windows) ili GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Stavite stick u računalo, uključite ga i u izborniku za pokretanje odaberite USB stick (obično F12, F11, F9 ili Esc).</li>\n</ol>\n<p>Zatvorite aplikaciju za izbornik koji može kopirati stick na drugi. Svi koraci: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ima sve Biblije i sve glasove: prvi zaslon pita koje jezike prikazati.</p>"
+    },
+    "langpacks": {
+      "title": "Jezični paketi",
+      "req": "Biblije i glasovi jednog jezika, za sva izdanja. Svaku Bibliju potpisali smo mi, a svaki se glas provjerava prema vlastitom popisu aplikacije: sve što je izmijenjeno odbija se.",
+      "all": "Svi jezici u jednom",
+      "deb": "paket za Debian i Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: raspakirajte paket tako da njegova mapa <em>Language packs</em> bude uz aplikaciju (uz instalacijski program ili <em>Bible Speed Reader.exe</em>, AppImage datoteku ili Tailsov <em>install.sh</em>), zatim otvorite aplikaciju i označite svoj jezik.</li>\n  <li>Telefon ili Mac: raspakirajte ga, zatim odaberite <em>⚙ Settings → 📚 Library → Add from a file</em> i .bsr i .bsv datoteke.</li>\n  <li>Debian ili Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, zatim označite jezik u aplikaciji.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrenti",
+      "warning": "<p><strong>Prije nego upotrijebite torrent, znajte tko vas može vidjeti.</strong> Torrent dohvaća datoteku od drugih koji je imaju i dijeli je dalje dok preuzimate. To znači:</p>\n<ul>\n  <li><strong>Svatko tko preuzima istu datoteku može vidjeti vašu internetsku adresu.</strong> Neke vlade i tvrtke prate torrente kako bi vidjele tko što preuzima. Tracker (poslužitelj koji preuzimatelje međusobno upoznaje) također vidi vašu adresu.</li>\n  <li><strong>VPN samo premješta povjerenje.</strong> Skriva vašu adresu od drugih u torrentu, ali tvrtka koja pruža VPN može vidjeti što radite.</li>\n  <li><strong>Gdje je čitanje Biblije opasno, ne koristite obični torrent.</strong> Koristite našu onion stranicu kroz Tor Browser, ili I2P torrent unutar I2P-a, gdje se vaša stvarna adresa ne vidi. (Ne pokrećite torrente kroz Tor: to može otkriti vašu adresu i usporava Tor svima.)</li>\n  <li><strong>Ne nastavljajte dijeliti (seedati) od kuće u zemlji s ograničenjima.</strong> Zaustavite torrent kad preuzimanje završi.</li>\n  <li><strong>Uvijek provjerite kontrolni zbroj</strong> onoga što ste preuzeli (vidi <a href=\"#verify\">Provjerite svoje preuzimanje</a>). Torrent provjerava svaki dio kako stiže, ali samo potpisani popis kontrolnih zbrojeva dokazuje da je datoteka naša.</li>\n</ul>\n<p>Gdje su torrenti za vas sigurni, dobar su način pomoći: svatko tko nastavi dijeliti čini aplikaciju bržom za dobiti i težom za blokirati.</p>",
+      "req_web": "Otvorite magnet poveznicu, ili preuzmite .torrent datoteku, u torrent programu. Koriste javne trackere i samu torrent mrežu, pa rade i ako se trackeri blokiraju.",
+      "req_i2p": "Za I2P-ov vlastiti torrent program (I2PSnark, u konzoli I2P routera): preuzmite .torrent datoteku i dodajte je ondje. Sve ostaje unutar I2P-a.",
+      "req_onion": "Na onion stranici torrenti se ne nude: pokretanje torrenta kroz Tor može otkriti vašu adresu. Preuzmite izravno ovdje, ili koristite torrente I2P stranice unutar I2P-a.",
+      "magnet": "magnet poveznica",
+      "all": "Sva preuzimanja u jednom torrentu",
+      "not_yet": "Torrenti za ovu verziju još nisu spremni."
+    },
+    "bibles": {
+      "title": "Svaka Biblija zasebno: složite svoju",
+      "req": "Svaka Biblija u aplikaciji dostupna je i kao zasebna datoteka, potpisana kao i aplikacija. Odaberite samo ono što trebate: aplikaciju za svoj uređaj, zatim Biblije i glasove za svoje jezike. Manja preuzimanja i ništa što ne želite.",
+      "steps": "<ol>\n  <li>Instalirajte aplikaciju za svoj uređaj (na Androidu je najmanja Speed Reader Lite) i <a href=\"#verify\">provjerite njezin kontrolni zbroj</a>.</li>\n  <li>Otvorite svoj jezik u nastavku i preuzmite Biblije koje želite, i njegov glas ako postoji.</li>\n  <li>U aplikaciji: ⚙ Settings → 📚 Library → <em>Add from a file</em>, i odaberite sve datoteke odjednom. Aplikacija provjerava svaku datoteku i odbija izmijenjenu.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Glasovi",
+      "req": "Za Speed Reader Lite, ili za dodavanje jednog glasa bilo kojem izdanju (jezični paket također sadrži glasove). Preuzmite glas za svoj jezik i dodajte ga u aplikaciji: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Aplikacija provjerava svaku glasovnu datoteku i odbija izmijenjenu.",
+      "files": {
+        "voice-en": "Engleski (svi engleski glasovi)",
+        "voice-ar-female-arabic-1": "Arapski: ženski glas",
+        "voice-fa-male-persian-1": "Perzijski: muški glas 1",
+        "voice-fa-male-persian-2": "Perzijski: muški glas 2",
+        "voice-fr-female-french-1": "Francuski: ženski glas",
+        "voice-grc-female-greek-1": "Grčki: ženski glas",
+        "voice-he-male-hebrew-1": "Hebrejski: muški glas",
+        "voice-ko-female-korean-1": "Korejski: ženski glas"
+      },
+      "steps": "<ol>\n  <li>Preuzmite glasovnu datoteku (.bsv) na telefon, ili je kopirajte na njega.</li>\n  <li>U aplikaciji otvorite ⚙ Settings → 📚 Library → <em>Add from a file</em> i odaberite datoteku.</li>\n  <li>Kad piše <em>Added</em>, odaberite glas u ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Glasovi se mogu slati i s telefona na telefon gumbom za dijeljenje u aplikaciji.</p>",
+      "voice": "glas"
+    },
+    "source": {
+      "title": "Cjelovit izvorni kod",
+      "req": "Sve što je potrebno za izgradnju svih izdanja aplikacije, paketa za Tails, Live USB-a i ovih stranica. Licencija GPL-3.0.",
+      "files": {
+        "source": "Izvorni kod (.tar.gz)"
+      },
+      "summary": "Kako ga izgraditi",
+      "steps": "<ol>\n  <li>Raspakirajte ga: <code>tar -xzf {source}</code></li>\n  <li>Pročitajte <code>README.md</code> unutra: navodi što svaka izgradnja treba (Rust, Node.js, a za Android Android SDK i NDK).</li>\n  <li>Izgradite pomoću <code>tools/build-release.sh</code>, na primjer <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Glasovni modeli i govorni pogon nisu naš kod, pa nisu uključeni: <code>tools/fetch-voices.sh</code> i <code>tools/fetch-onnxruntime.sh</code> dohvaćaju ih i provjeravaju svaku datoteku prema kontrolnim zbrojevima navedenim u izvornom kodu.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone i iPad (iOS) <span class=\"soon-tag\">Uskoro</span></h2>\n<p class=\"req\">Verzija za iPhone i iPad je u pripremi i bit će besplatna kao i ostale.</p>\n<p>U međuvremenu možete čitati u pregledniku pomoću <a href=\"read/\">Čitaj online</a>.<!--onion--> Na iPhoneu otvorite ovu stranicu u <em>Onion Browseru</em>, pregledniku koji Tor Project preporučuje za iOS. Može i čitati naglas, ako pri tom posjetu odlučite preuzeti glas.<!--/onion--><!--i2p--> Za iPhone ne postoji I2P preglednik: umjesto toga otvorite našu onion stranicu u <em>Onion Browseru</em>.<!--/i2p--><!--web--> Također čita naglas vlastitim glasovima aplikacije, koji rade u vašem pregledniku.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblija",
+    "language": "Jezik",
+    "voice": "Glas"
+  },
+  "bibles_menu": {
+    "label": "Biblije",
+    "bibles": "Dostupne Biblije",
+    "authentic": "Kako ih čuvamo nepromijenjenima",
+    "corrections": "Ispravci",
+    "bsb": "BSB"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "ગુજરાતી",
+  "dir": "ltr",
+  "skip": "સામગ્રી પર જાઓ",
+  "languages": "ભાષાઓ",
+  "site_nav": "સાઇટ",
+  "nav": {
+    "index": "મુખપૃષ્ઠ",
+    "reading": "કેવી રીતે વાંચવું",
+    "download": "ડાઉનલોડ",
+    "access": "કેવી રીતે પહોંચવું",
+    "tools": "સાધનો",
+    "read": "ઑનલાઇન વાંચો",
+    "security": "સુરક્ષા",
+    "bibles": "બાઇબલ",
+    "mission": "અમારું સેવાકાર્ય",
+    "editions": "તૈયાર થઈ રહ્યાં છે",
+    "source": "સોર્સ કોડ",
+    "request": "વિનંતીઓ"
+  },
+  "here": {
+    "onion": "onion સાઇટ",
+    "i2p": "I2P સાઇટ",
+    "web": "સામાન્ય વેબસાઇટ"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader સૌ માટે હંમેશાં મફત છે.</strong> પૈસા નહીં, જાહેરાતો નહીં, ખાતાં નહીં, ટ્રેકિંગ નહીં.",
+    "તમે હાલ {here} પર છો. અમારી ત્રણ સાઇટ્સ છે: સામાન્ય વેબસાઇટ, Tor માટે onion સાઇટ અને I2P સાઇટ. ત્રણેય પર એ જ ઍપ અને એ જ checksum છે (<a href=\"access.html\">કેવી રીતે પહોંચવું</a> જુઓ). ઍપ ફક્ત આ ત્રણ સાઇટ્સમાંથી કોઈ એક પરથી જ ડાઉનલોડ કરો અને checksum તપાસો.",
+    "આ સાઇટ JavaScript, cookies કે બહારનું કશું વાપરતી નથી.",
+    "કૃપા કરીને <a href=\"mission.html#pray\">અમારા માટે પ્રાર્થના કરો</a>."
+  ],
+  "addr_tba": "સરનામું પછીથી જણાવાશે",
+  "how_to_install": "ઇન્સ્ટોલ કેવી રીતે કરવું",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 કે નવું, 64-bit ફોન પર (2017 પછીના લગભગ બધા ફોન). આ બેમાંથી એક પસંદ કરો, અથવા જૂના અને સસ્તા ફોન માટે નીચે Speed Reader Lite.",
+      "files": {
+        "android": "અંગ્રેજી આવૃત્તિ: KJV, BSB અને હિબ્રૂ તથા ગ્રીક મૂળ ગ્રંથો, અંગ્રેજી, હિબ્રૂ અને ગ્રીક અવાજો સાથે",
+        "android-intl": "પૂર્ણ આંતરરાષ્ટ્રીય આવૃત્તિ: બધાં બાઇબલ ({language_count} ભાષાઓ) અને બધા અવાજો અંદર. મોટી ફાઇલ."
+      },
+      "steps": "<ol>\n  <li>ફાઇલ ફોન પર ડાઉનલોડ કરો, અથવા કમ્પ્યુટર કે મેમરી કાર્ડમાંથી કૉપિ કરો.</li>\n  <li>ફાઇલ ખોલો. Android પૂછે તો, બ્રાઉઝર કે ફાઇલ મેનેજરને <em>અજાણી ઍપ્સ ઇન્સ્ટોલ કરવાની</em> પરવાનગી આપો. ઍપ app store માંથી નથી આવતી એટલે આ સામાન્ય છે.</li>\n  <li><em>ઇન્સ્ટોલ</em> દબાવો અને Bible Speed Reader ખોલો.</li>\n</ol>\n<p>અંગ્રેજી આવૃત્તિ અને પૂર્ણ આંતરરાષ્ટ્રીય આવૃત્તિ એક જ કી થી સહી કરેલી બે અલગ ઍપ્સ છે. બંને બાજુબાજુમાં ઇન્સ્ટોલ થઈ શકે છે. અપડેટ કરવા, એ જ આવૃત્તિની નવી ફાઇલ જૂની પર ઇન્સ્ટોલ કરો; તમારી નોંધો અને બુકમાર્ક જેમના તેમ રહે છે.</p>\n<p><strong>પૂર્ણ આંતરરાષ્ટ્રીય આવૃત્તિમાં બધું જ છે.</strong> ફક્ત જરૂરી રાખવા: ઍપમાં <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> તમે ન વાંચતા હો તે ભાષાઓ છુપાવે છે (કશું ભૂંસાતું નથી). જગ્યા જોઈએ તો <em>🪶 Slim down</em>: ઇન્સ્ટોલ થયેલી ઍપ Android નાની કરી શકતું નથી, તેથી ઍપ તમારી ભાષાઓનાં બાઇબલ અને અવાજો ફાઇલો તરીકે સેવ કરે છે અને પગલાં બતાવે છે: Speed Reader Lite ઇન્સ્ટોલ કરો, એ ફાઇલો ઉમેરો અને પૂર્ણ આંતરરાષ્ટ્રીય આવૃત્તિ અનઇન્સ્ટોલ કરો.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "જૂના અને સસ્તા ફોન માટે નાની ઍપ. Android 8.0 કે નવું. બધી આવૃત્તિઓમાંનાં છ બાઇબલ (KJV, BSB, WLC, LXX, SBLGNT, BYZ) અને એક પ્રદેશનાં બાઇબલ છે. અંદર અવાજો નથી; જોઈતો અવાજ પછી ઉમેરો. ફોન પર તેનું નામ <em>Speed Reader</em> છે અને તે બીજી આવૃત્તિઓની બાજુમાં ઇન્સ્ટોલ થાય છે. તમારો પ્રદેશ પસંદ કરો: 2017 પછીના મોટાભાગના ફોન માટે 64-bit, જૂના માટે 32-bit.",
+      "regions": {
+        "lite-africa": "આફ્રિકા",
+        "lite-south-asia": "દક્ષિણ એશિયા",
+        "lite-east-asia": "પૂર્વ અને દક્ષિણપૂર્વ એશિયા",
+        "lite-middle-east": "મધ્યપૂર્વ અને મધ્ય એશિયા",
+        "lite-europe-americas": "યુરોપ અને અમેરિકા"
+      },
+      "abi": {
+        "arm64": "64-bit ફોન",
+        "armv7": "32-bit ફોન (જૂના)"
+      },
+      "steps": "<ol>\n  <li>ખાતરી નથી? પહેલાં 64-bit અજમાવો. Android કહે કે ઍપ સુસંગત નથી, તો 32-bit વાપરો.</li>\n  <li>બીજી આવૃત્તિઓની જેમ જ ઇન્સ્ટોલ કરો (ઉપર Android જુઓ).</li>\n  <li>સાંભળવા, <a href=\"#voices\">અવાજો</a> માંથી કે <a href=\"#langpacks\">ભાષા પૅક</a> માંથી અવાજ ડાઉનલોડ કરો, અને <em>⚙ Settings → 📚 Library → Add from a file</em> પર જાઓ. એકસાથે ઘણી ફાઇલો પસંદ કરી શકાય છે.</li>\n  <li>બીજા પ્રદેશનું બાઇબલ: તેનો ભાષા પૅક એ જ રીતે તેને ઉમેરે છે.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 કે 11, 64-bit. અંગ્રેજી આવૃત્તિ: KJV, BSB અને હિબ્રૂ તથા ગ્રીક મૂળ ગ્રંથો, અંગ્રેજી, હિબ્રૂ અને ગ્રીક અવાજો સાથે. બીજી ભાષાઓ: એક <a href=\"#langpacks\">ભાષા પૅક</a> ઉમેરો.",
+      "files": {
+        "windows-setup": "ઇન્સ્ટોલર: ફક્ત તમારા માટે ઇન્સ્ટોલ કરે છે. ઍડમિનિસ્ટ્રેટર પાસવર્ડની જરૂર નથી.",
+        "windows": "અથવા: પોતાના ફોલ્ડરમાંથી ચાલતી zip માંની ઍપ"
+      },
+      "steps": "<ol>\n  <li>ઇન્સ્ટોલર એક ફોલ્ડરમાં મૂકો. બીજી ભાષાઓ માટે, ભાષા પૅક એ જ ફોલ્ડરમાં અનઝિપ કરો, જેથી <em>Language packs</em> ફોલ્ડર ઇન્સ્ટોલરની બાજુમાં હોય.</li>\n  <li>ઇન્સ્ટોલર ખોલો. Windows SmartScreen ચેતવણી આપે, તો <em>More info</em> → <em>Run anyway</em> પસંદ કરો.</li>\n  <li>ઇન્સ્ટોલર <em>Language packs</em> ફોલ્ડરની ભાષાઓ બતાવે છે: જોઈતી ટિક કરો અને <em>Install</em> દબાવો. ઍપ ખુલે ત્યારે, એ ભાષાઓ તેની ભાષા યાદીમાં પહેલેથી ટિક થયેલી હોય છે; પુષ્ટિ કરો અને ઍપ તેમને ઉમેરે છે. પછીથી: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>દૂર કરવા: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>zip ફાઇલ: રાઇટ-ક્લિક કરી <em>Extract All</em> પસંદ કરો, ફોલ્ડર ખોલો અને <em>Bible Speed Reader.exe</em> ચલાવો; ભાષા પૅક તેની બાજુમાં મૂકો. <code>VCRUNTIME140.dll</code> કે <code>MSVCP140.dll</code> વિશે ભૂલ આવે, તો Microsoft નું <em>Visual C++ Redistributable (x64)</em> ઇન્સ્ટોલ કરી ફરી પ્રયાસ કરો.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel પ્રોસેસર અને macOS 13 (Ventura) કે નવું ધરાવતું Mac. Apple Silicon (M1 અને નવા) Mac માટેની આવૃત્તિ આવી રહી છે.",
+      "files": {
+        "mac-dmg": "ડિસ્ક ઇમેજ (.dmg)",
+        "mac-zip": "અથવા: zip માંની ઍપ"
+      },
+      "steps": "<ol>\n  <li>.dmg ફાઇલ ખોલો અને <em>Bible Speed Reader</em> ને <em>Applications</em> માં ખેંચો. (zip માંથી: અનઝિપ કરો અને ઍપ <em>Applications</em> માં ખસેડો.)</li>\n  <li>પહેલી વાર, <em>Applications</em> માં ઍપ પર Control દબાવી રાખીને ક્લિક કરો, <em>Open</em> પસંદ કરો અને ફરી <em>Open</em> દબાવો.</li>\n  <li><em>Open</em> બટન ન હોય, તો ઍપ એક વાર ખોલવાનો પ્રયાસ કરો, પછી <em>System Settings</em> → <em>Privacy &amp; Security</em> પર જઈ <em>Open Anyway</em> પસંદ કરો.</li>\n</ol>\n<p>ઍપ Apple પાસે નોંધાયેલી નથી એટલે macOS ચેતવણી આપે છે. પહેલાં નીચેનો checksum તપાસો.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bit (x86_64) કમ્પ્યુટર. તમારી સિસ્ટમ માટેની ફાઇલ પસંદ કરો.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "કોઈ પણ સિસ્ટમ (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>તમારી ફાઇલને મળતી લીટી વાપરો: પહેલી .deb માટે, પછીની .rpm માટે, પછી Arch, પછી AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Persistent Storage સાથે Tails 7 કે નવું ચલાવતાં કમ્પ્યુટર માટે. ઍડમિનિસ્ટ્રેટર પાસવર્ડ કે ઇન્ટરનેટની જરૂર નથી. જ્યાં વિશ્વાસીઓની સતાવણી થાય છે એ દેશોની ભાષાઓ અને વિશ્વની મુખ્ય ભાષાઓ છે; કઈ રાખવી તે તમે પસંદ કરો.",
+      "files": {
+        "tails": "Tails પૅકેજ: ઍપ અને ઇન્સ્ટોલ સ્ક્રિપ્ટ"
+      },
+      "steps": "<ol>\n  <li>Tails માં <em>Applications → Tails → Persistent Storage</em> ખોલો અને <em>Persistent Folder</em> તથા <em>Dotfiles</em> ચાલુ કરો. Tails રીસ્ટાર્ટ કરો અને Persistent Storage અનલૉક કરો.</li>\n  <li>પૅકેજ ડાઉનલોડ કરો (અથવા USB માંથી કૉપિ કરો), <a href=\"#verify\">checksum તપાસો</a> અને અનઝિપ કરો. એક ફોલ્ડર મળશે.</li>\n  <li>ફોલ્ડર <code>Persistent</code> માં ખસેડો. ફોલ્ડરની અંદર રાઇટ-ક્લિક કરો, <em>Open in Terminal</em> પસંદ કરો અને ચલાવો: <code>sh install.sh</code></li>\n  <li><em>Applications → Education</em> માંથી Bible Speed Reader ખોલો. તમારી નોંધો અને બુકમાર્ક એન્ક્રિપ્ટ કરેલા Persistent Storage માં રહે છે.</li>\n</ol>\n<p>અપડેટ કરવા, નવા પૅકેજ સાથે આ જ કરો. બધાં પગલાં: <a href=\"tools.html#tails\">Tails કમ્પ્યુટર</a>.</p>\n<p>બીજી ભાષાઓ: <code>sh install.sh</code> ચલાવતાં પહેલાં, એક <a href=\"#langpacks\">ભાષા પૅક</a> ફોલ્ડરમાં અનઝિપ કરો. Persistent Storage માં કઈ ભાષાઓ રાખવી તે સ્ક્રિપ્ટ પૂછે છે.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Linux Live USB: USB પર (4 GB કે વધુ) એક નાની Linux સિસ્ટમ, લગભગ કોઈ પણ 64-bit કમ્પ્યુટર માટે. સીધી બાઇબલ ઍપમાં શરૂ થાય છે, નેટવર્ક બિલકુલ નહીં, અને બંધ કરતાં બધું ભૂલી જાય છે.",
+      "files": {
+        "live": "Linux Live USB ઇમેજ (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">ઇમેજનો checksum તપાસો</a>.</li>\n  <li>USB પર લખો (USB ભૂંસાઈ જશે): balenaEtcher (Windows, Mac, Linux), “DD image” મોડમાં Rufus (Windows), અથવા GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>USB લગાવો, કમ્પ્યુટર ચાલુ કરો અને બૂટ મેનુમાં USB પસંદ કરો (સામાન્ય રીતે F12, F11, F9 કે Esc).</li>\n</ol>\n<p>ઍપ બંધ કરતાં, USB ને બીજી USB પર કૉપિ કરતું મેનુ ખૂલે છે. બધાં પગલાં: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>બધાં બાઇબલ અને બધા અવાજો છે. પહેલી સ્ક્રીન કઈ ભાષાઓ બતાવવી તે પૂછે છે.</p>"
+    },
+    "langpacks": {
+      "title": "ભાષા પૅક",
+      "req": "એક ભાષાનાં બાઇબલ અને અવાજો, કોઈ પણ આવૃત્તિ માટે. દરેક બાઇબલ પર અમે સહી કરીએ છીએ, અને દરેક અવાજ ઍપની પોતાની યાદી સાથે મેળવાય છે. બદલાયેલું કશું પણ નકારાય છે.",
+      "all": "બધી ભાષાઓ એક ફાઇલમાં",
+      "deb": "Debian અને Ubuntu માટે પૅકેજ",
+      "steps": "<ol>\n  <li>Windows, Linux અને Tails: ભાષા પૅક એ રીતે અનઝિપ કરો કે <em>Language packs</em> ફોલ્ડર ઍપની બાજુમાં હોય (ઇન્સ્ટોલર કે <em>Bible Speed Reader.exe</em> ની બાજુમાં, AppImage ની બાજુમાં, અથવા Tails માટે <em>install.sh</em> ની બાજુમાં). પછી ઍપ ખોલો અને તમારી ભાષાઓ ટિક કરો.</li>\n  <li>ફોન કે Mac: અનઝિપ કરો, <em>⚙ Settings → 📚 Library → Add from a file</em> પર જાઓ અને .bsr તથા .bsv ફાઇલો પસંદ કરો.</li>\n  <li>Debian કે Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, પછી ઍપમાં ભાષા ટિક કરો.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "ટોરેન્ટ",
+      "warning": "<p><strong>ટોરેન્ટ વાપરતાં પહેલાં, તમને કોણ જોઈ શકે તે જાણો.</strong> ટોરેન્ટ ફાઇલ જેમની પાસે છે એવા બીજા લોકો પાસેથી ડાઉનલોડ કરે છે, અને ડાઉનલોડ કરતી વખતે બીજાઓ સાથે શેર પણ કરે છે. એનો અર્થ:</p>\n<ul>\n  <li><strong>એ જ ફાઇલ ડાઉનલોડ કરનાર દરેક જણ તમારું ઇન્ટરનેટ સરનામું જુએ છે.</strong> કોણ શું ડાઉનલોડ કરે છે તે જાણવા સરકારો અને કેટલીક કંપનીઓ ટોરેન્ટ પર નજર રાખે છે. tracker (ડાઉનલોડ કરનારાઓને જોડતું સર્વર) પણ તમારું સરનામું જુએ છે.</li>\n  <li><strong>VPN ફક્ત ભરોસો બીજે ખસેડે છે.</strong> તે ટોરેન્ટના બીજાઓથી તમારું સરનામું છુપાવે છે, પણ VPN કંપની તમે શું કરો છો તે જુએ છે.</li>\n  <li><strong>જ્યાં બાઇબલ વાંચવું જોખમી છે, ત્યાં સામાન્ય ટોરેન્ટ ન વાપરો.</strong> Tor Browser માં અમારી onion સાઇટ, અથવા I2P ની અંદર I2P ટોરેન્ટ વાપરો; તે તમારું સાચું સરનામું બતાવતાં નથી. (Tor દ્વારા ટોરેન્ટ ન વાપરો: તેનાથી તમારું સરનામું ખુલ્લું પડી શકે અને સૌ માટે Tor ધીમું થાય.)</li>\n  <li><strong>પ્રતિબંધ ધરાવતા દેશમાં ઘરેથી શેર (seed) ન કરો.</strong> ડાઉનલોડ પૂરું થાય એટલે ટોરેન્ટ બંધ કરો.</li>\n  <li><strong>ડાઉનલોડ કરેલાનો checksum હંમેશાં તપાસો</strong> (<a href=\"#verify\">ડાઉનલોડ તપાસો</a> જુઓ). ટોરેન્ટ દરેક ભાગ આવે ત્યારે તપાસે છે, પણ ફાઇલ અમારી તરફથી છે એ ફક્ત અમે સહી કરેલી checksum યાદી જ સાબિત કરે છે.</li>\n</ul>\n<p>જ્યાં ટોરેન્ટ તમારા માટે સલામત છે, ત્યાં મદદ કરવાની આ સારી રીત છે: શેર કરનાર દરેક જણ ઍપ શોધવી સહેલી અને રોકવી અઘરી બનાવે છે.</p>",
+      "req_web": "magnet લિંક ખોલો, અથવા .torrent ફાઇલ ડાઉનલોડ કરી ટોરેન્ટ પ્રોગ્રામમાં ખોલો. જાહેર tracker અને ખુદ ટોરેન્ટ નેટવર્ક વાપરે છે, તેથી tracker બ્લૉક થાય તો પણ કામ કરતા રહે છે.",
+      "req_i2p": "I2P ના પોતાના ટોરેન્ટ પ્રોગ્રામ માટે (I2P router console માંનું I2PSnark): .torrent ફાઇલ ડાઉનલોડ કરી ત્યાં ઉમેરો. બધું I2P ની અંદર જ રહે છે.",
+      "req_onion": "onion સાઇટ પર ટોરેન્ટ નથી: Tor દ્વારા ટોરેન્ટ તમારું સરનામું ખુલ્લું પાડી શકે. અહીંથી સીધું ડાઉનલોડ કરો, અથવા I2P સાઇટના ટોરેન્ટ I2P ની અંદર વાપરો.",
+      "magnet": "magnet લિંક",
+      "all": "બધી ફાઇલો એક ટોરેન્ટમાં",
+      "not_yet": "આ આવૃત્તિ માટે ટોરેન્ટ હજુ તૈયાર નથી."
+    },
+    "bibles": {
+      "title": "અલગ બાઇબલ: તમારો પોતાનો સેટ બનાવો",
+      "req": "ઍપમાંનું દરેક બાઇબલ અલગ ફાઇલ તરીકે પણ છે, ઍપની જેમ જ સહી કરેલું. ફક્ત જરૂરી લો: તમારા ઉપકરણ માટે ઍપ, અને તમારી ભાષાઓનાં બાઇબલ અને અવાજો. નાનું ડાઉનલોડ, અને ન જોઈતું કશું નહીં.",
+      "steps": "<ol>\n  <li>તમારા ઉપકરણ પર ઍપ ઇન્સ્ટોલ કરો (Android પર Speed Reader Lite સૌથી નાની છે) અને <a href=\"#verify\">checksum તપાસો</a>.</li>\n  <li>નીચે તમારી ભાષા ખોલો અને જોઈતાં બાઇબલ ડાઉનલોડ કરો, અને હોય તો અવાજ પણ.</li>\n  <li>ઍપમાં: ⚙ Settings → 📚 Library → <em>Add from a file</em>, અને બધી ફાઇલો એકસાથે પસંદ કરો. ઍપ દરેક તપાસે છે અને બદલાયેલી નકારે છે.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "અવાજો",
+      "req": "Speed Reader Lite માટે, અથવા કોઈ પણ આવૃત્તિમાં અવાજ ઉમેરવા (ભાષા પૅકમાં પહેલેથી અવાજો છે). તમારી ભાષા માટે અવાજ ડાઉનલોડ કરો અને ઍપમાં ઉમેરો: ⚙ Settings → 📚 Library → <em>Add from a file</em>. ઍપ દરેક અવાજ ફાઇલ તપાસે છે અને બદલાયેલી નકારે છે.",
+      "files": {
+        "voice-en": "અંગ્રેજી (બધા અંગ્રેજી અવાજો)",
+        "voice-ar-female-arabic-1": "અરબી: સ્ત્રી અવાજ",
+        "voice-fa-male-persian-1": "ફારસી: પુરુષ અવાજ 1",
+        "voice-fa-male-persian-2": "ફારસી: પુરુષ અવાજ 2",
+        "voice-fr-female-french-1": "ફ્રેન્ચ: સ્ત્રી અવાજ",
+        "voice-grc-female-greek-1": "ગ્રીક: સ્ત્રી અવાજ",
+        "voice-he-male-hebrew-1": "હિબ્રૂ: પુરુષ અવાજ",
+        "voice-ko-female-korean-1": "કોરિયન: સ્ત્રી અવાજ"
+      },
+      "steps": "<ol>\n  <li>અવાજ ફાઇલ (.bsv) ફોન પર ડાઉનલોડ કરો, અથવા કૉપિ કરો.</li>\n  <li>ઍપમાં ⚙ Settings → 📚 Library → <em>Add from a file</em> ખોલો અને ફાઇલ પસંદ કરો.</li>\n  <li><em>Added</em> દેખાય ત્યારે, ⚙ Settings → 🔊 Listening માં અવાજ પસંદ કરો.</li>\n</ol>\n<p>ઍપના Share બટનથી અવાજો ફોનથી ફોન પર પણ મોકલી શકાય છે.</p>",
+      "voice": "અવાજ"
+    },
+    "source": {
+      "title": "પૂર્ણ સોર્સ કોડ",
+      "req": "દરેક આવૃત્તિ, Tails પૅકેજ, Live USB અને આ સાઇટ્સ બનાવવા માટે જોઈતું બધું. લાઇસન્સ GPL-3.0.",
+      "files": {
+        "source": "સોર્સ કોડ (.tar.gz)"
+      },
+      "summary": "કેવી રીતે બનાવવું",
+      "steps": "<ol>\n  <li>અનપૅક કરો: <code>tar -xzf {source}</code></li>\n  <li>અંદરનું <code>README.md</code> વાંચો. દરેક બિલ્ડ માટે શું જોઈએ તે તેમાં છે (Rust, Node.js, અને Android માટે Android SDK તથા NDK).</li>\n  <li><code>tools/build-release.sh</code> થી બનાવો, ઉદાહરણ તરીકે <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>અવાજ મૉડેલ અને વાણી એન્જિન અમારો કોડ નથી, તેથી સમાવિષ્ટ નથી. <code>tools/fetch-voices.sh</code> અને <code>tools/fetch-onnxruntime.sh</code> તેમને ડાઉનલોડ કરે છે અને દરેક ફાઇલને સોર્સ કોડમાં નોંધેલા checksum સાથે તપાસે છે.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone અને iPad (iOS) <span class=\"soon-tag\">ટૂંક સમયમાં</span></h2>\n<p class=\"req\">iPhone અને iPad માટેની આવૃત્તિ તૈયાર થઈ રહી છે. બીજી આવૃત્તિઓની જેમ તે પણ મફત હશે.</p>\n<p>ત્યાં સુધી, <a href=\"read/\">ઑનલાઇન વાંચો</a> દ્વારા બ્રાઉઝરમાં વાંચી શકો છો.<!--onion--> iPhone પર, આ સાઇટ <em>Onion Browser</em> માં ખોલો; iOS માટે Tor Project ભલામણ કરે છે તે બ્રાઉઝર આ જ છે. એ મુલાકાતમાં અવાજ ડાઉનલોડ કરવાનું પસંદ કરો તો તે મોટેથી વાંચી પણ સંભળાવે છે.<!--/onion--><!--i2p--> iPhone માટે I2P બ્રાઉઝર નથી; તેને બદલે અમારી onion સાઇટ <em>Onion Browser</em> માં ખોલો.<!--/i2p--><!--web--> તમારા બ્રાઉઝરમાં ચાલતી ઍપના પોતાના અવાજોમાં તે મોટેથી વાંચી પણ સંભળાવે છે.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "બાઇબલ",
+    "language": "ભાષા",
+    "voice": "અવાજ"
+  },
+  "bibles_menu": {
+    "label": "બાઇબલ",
+    "bibles": "ઉપલબ્ધ બાઇબલ",
+    "authentic": "અમે તેમને ચોક્કસ કેવી રીતે રાખીએ છીએ",
+    "corrections": "સુધારા",
+    "bsb": "BSB"
+  }
+}

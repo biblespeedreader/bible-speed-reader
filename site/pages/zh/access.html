@@ -1,0 +1,70 @@
+<!-- title: 如何访问 | nav: access | description: 我们的三个网站：普通网站、供 Tor 使用的洋葱网站和 I2P 网站，以及如何安全地访问每一个。 -->
+<h1>如何访问本网站</h1>
+<p class="lead">Bible Speed Reader 有三个网站，提供相同的应用、相同的圣经和相同的已签名校验和。请选择在您所在之处最安全的那一个。</p>
+
+<div class="note good">
+<!--web-->  <p><strong>您现在在普通网站上。</strong>如果在您所在之处读圣经有危险，请改用洋葱网站或 I2P 网站。</p><!--/web-->
+<!--onion-->  <p><strong>您现在在洋葱网站上，</strong>通过 Tor 访问。如果在您所在之处读圣经有危险，我们推荐这个网站。</p><!--/onion-->
+<!--i2p-->  <p><strong>您现在在 I2P 网站上，</strong>通过 I2P 网络访问。它和洋葱网站一样私密，适合 Tor 被封锁或您已经在用 I2P 的情况。</p><!--/i2p-->
+</div>
+
+<h2>我应该用哪一个？</h2>
+<div class="grid">
+  <div class="card">
+    <h3>普通网站</h3>
+    <p><strong>适合：</strong>圣经不受限制之处的任何人。</p>
+    <p><strong>需要：</strong>任何网页浏览器。</p>
+    <p><strong>在线阅读器：</strong>用应用的语音朗读。</p>
+    <p><strong>隐私：</strong>您的网络服务商可以看到您访问它，但看不到您读什么。</p>
+  </div>
+  <div class="card">
+    <h3>洋葱网站（Tor）</h3>
+    <p><strong>适合：</strong>任何处于危险中的人。<strong>推荐。</strong></p>
+    <p><strong>需要：</strong>Tor Browser，或 iPhone 上的 Onion Browser。</p>
+    <p><strong>在线阅读器：</strong>不保存任何内容。如您选择可以朗读，每次访问都要下载语音。</p>
+    <p><strong>隐私：</strong>监视者看不到谁在访问，我们也看不到。</p>
+  </div>
+  <div class="card">
+    <h3>I2P 网站</h3>
+    <p><strong>适合：</strong>Tor 被封锁之处处于危险中的人，或已经在用 I2P 的人。</p>
+    <p><strong>需要：</strong>I2P 程序和为它设置好的浏览器。</p>
+    <p><strong>在线阅读器：</strong>不保存任何内容。如您选择可以朗读，每次访问都要下载语音。</p>
+    <p><strong>隐私：</strong>监视者看不到谁在访问，我们也看不到。</p>
+  </div>
+</div>
+
+<h2 id="addresses">我们的地址</h2>
+<ul>
+  <li><strong>普通网站：</strong>{{addr:web}}</li>
+  <li><strong>洋葱网站：</strong>{{addr:onion}}</li>
+  <li><strong>I2P 网站：</strong>{{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>假冒的网站可能看起来和我们的一模一样。</strong>请逐字核对整个地址，与您从信任的人那里得到的地址比较，并加入书签。无论用哪个网站，都要核对每个下载的校验和：下载清单由我们的发布者密钥签名，指纹为 <code>{{publisher_fp}}</code>，三个网站上的清单都相同（见<a href="download.html#verify">核对您的下载</a>）。 如果校验和不一致，请先删除文件并重新下载：下载中断是最常见的原因。如果仍然不一致，请不要安装（见<a href="download.html#mismatch">如果校验和不一致</a>）。</p>
+</div>
+
+<h2 id="web">普通网站</h2>
+<p>在任何浏览器中打开地址即可，不需要别的。</p>
+<p>在线阅读器在您第一次收听时下载语音（英语约 100 MB，希伯来语或希腊语约 65 MB），所以请先连上 Wi-Fi。它只在这个浏览器中保存您的设置、笔记和书签。</p>
+
+<h2 id="onion">洋葱网站，使用 Tor</h2>
+<ol>
+  <li><strong>获取 Tor Browser：</strong>从 <code>torproject.org</code> 下载（Windows、Mac、Linux 和 Android）。在 iPhone 和 iPad 上，请用 <em>Onion Browser</em>，这是 Tor 项目为 iOS 推荐的浏览器。</li>
+  <li><strong>如果 Tor 项目的网站被封锁，</strong>请向它的 GetTor 服务索取副本（见 <code>gettor.torproject.org</code>），或从您信任的人那里获取。</li>
+  <li><strong>打开 Tor Browser 并连接。</strong>如果您所在之处 Tor 本身被封锁，请使用网桥：在 Tor Browser 的连接设置中，选择内置网桥，如 <em>Snowflake</em> 或 <em>obfs4</em>。</li>
+  <li><strong>准确输入洋葱地址，</strong>并加入书签。</li>
+  <li><strong>为了最大的安全，</strong>把 Tor Browser 的安全级别设为 <em>Safest</em>（最安全）。我们的页面在这个级别下可以使用。在线阅读器需要 JavaScript，所以在 <em>Safest</em> 下无法运行：请改用应用。</li>
+</ol>
+
+<h2 id="i2p">I2P 网站</h2>
+<ol>
+  <li><strong>安装 I2P：</strong>从 <code>geti2p.net</code> 下载，或从 <code>i2pd.website</code> 下载较小的 <em>i2pd</em>，适用于 Windows、Mac 或 Linux。在 Android 上，使用同一网站或 F-Droid 上的 I2P 应用。iPhone 没有 I2P 应用；请改用 Onion Browser 访问洋葱网站。</li>
+  <li><strong>启动它并等待。</strong>第一次需要几分钟才能加入网络。让它保持运行。</li>
+  <li><strong>使用只为 I2P 设置的浏览器，</strong>不要用您平时的浏览器。Windows 版的 I2P 安装程序可以为您设置一个。否则，请另建一个浏览器配置文件，使用 HTTP 代理 <code>127.0.0.1</code>，端口 <code>4444</code>。</li>
+  <li><strong>准确输入 I2P 地址，</strong>并加入书签。</li>
+  <li><strong>为了最大的安全，关闭 JavaScript。</strong>我们的页面不需要它也能用。在线阅读器需要 JavaScript；如果您保持关闭，请改用应用。</li>
+</ol>
+<p class="muted small">I2P 比 Tor 慢，所以大文件下载需要很长时间。如果中断，请重新开始。</p>
+
+<h2 id="app">最安全的方式：应用</h2>
+<p>应用安装后完全不需要互联网、网站或任何网络。它可以通过存储卡或文件传输在人与人之间传递，每个副本都可以用已签名的校验和核对。见<a href="download.html">下载</a>和<a href="security.html#stay-safe">保持安全</a>。</p>

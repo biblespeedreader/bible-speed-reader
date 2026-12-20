@@ -1,0 +1,83 @@
+# Maintainer: Your Name <you at example dot org>
+#
+# NOT PUBLISHED. Before submitting to the AUR (only when the project owner decides to distribute):
+#   1. set _owner below and push a signed tag v${pkgver} (see docs/SIGNING.md)
+#   2. run `updpkgsums` to pin the tarball checksum, then `makepkg --printsrcinfo > .SRCINFO`
+pkgname=bible-speed-reader
+pkgver=0.3.18
+pkgrel=1
+pkgdesc="RSVP (one word at a time) Bible reader with signed texts in English, Hebrew and Greek"
+arch=('x86_64' 'aarch64')
+_owner=CHANGE-ME
+url="https://github.com/${_owner}/bible-speed-reader"
+license=('GPL-3.0-or-later')
+depends=('webkit2gtk-4.1' 'gtk3' 'glib2' 'cairo' 'pango' 'gdk-pixbuf2' 'libsoup3' 'sqlite' 'hicolor-icon-theme' 'gcc-libs' 'glibc'
+         'onnxruntime>=1.22')  # runs the built-in voices (Arch: onnxruntime-cpu)
+optdepends=('noto-fonts-cjk: Chinese, Japanese and Korean Bibles')
+makedepends=('cargo')
+# makepkg's C-level LTO turns bundled C code (ring, SQLite, zstd) into GCC bitcode that Rust's
+# linker can't read. Rust still applies its own thin LTO (rust/Cargo.toml).
+options=('!lto')
+# The built-in voices (see voices/voices.json), pinned: Kokoro v1.0 (Apache-2.0) and two Piper
+# voices from a fixed commit of rhasspy/piper-voices (both licensed for NON-COMMERCIAL use only).
+_kokoro=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+_piper=https://huggingface.co/rhasspy/piper-voices/resolve/613b6e5ad36ddca4e70e171957291483dc244d9f
+source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/v${pkgver}.tar.gz"
+        "${_kokoro}/kokoro-v1.0.int8.onnx"
+        "${_kokoro}/voices-v1.0.bin"
+        "${_piper}/he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx"
+        "${_piper}/he/he_IL/saspeech/medium/he_IL-saspeech-medium.onnx.json"
+        "${_piper}/el/el_GR/joy/medium/el_GR-joy-medium.onnx"
+        "${_piper}/el/el_GR/joy/medium/el_GR-joy-medium.onnx.json")
+sha256sums=('SKIP' # replaced by `updpkgsums` once the tag exists
+            '6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb'
+            'bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d'
+            '45a5fe1f4dc027fdd39d3a2ce80242580f234ae6319b6e8c67f6966e4cc4fe23'
+            '8890c2f49f9deb82ec8bc8f4a4df36abeb0fc31383be638bbb0977ed96457cbe'
+            '31b1d51dc72dd43a5429b67798e27599f8cdcfce8a80265bc6f50d932bf144bc'
+            '451a8885a0ea72e4432fffe22e65a75bbd2e65f6757273d1a5a9ed8a3419852e')
+# Tauri looks for resources in /usr/lib/<productName>/.
+_resources="usr/lib/Bible Speed Reader"
+
+prepare() {
+  cd "${pkgname}-${pkgver}/rust"
+  export RUSTUP_TOOLCHAIN=stable
+  cargo fetch --locked --target "$(rustc -vV | sed -n 's/host: //p')"
+}
+
+build() {
+  cd "${pkgname}-${pkgver}/rust"
+  export RUSTUP_TOOLCHAIN=stable
+  export CARGO_TARGET_DIR=target
+  # The voices and ONNX Runtime are installed by package() (ONNX Runtime from Arch's own package),
+  # not bundled by Tauri: drop the Linux bundle's resource list (tauri.linux.conf.json).
+  export TAURI_CONFIG='{"bundle":{"resources":[]}}'
+  # custom-protocol = production mode: the UI is embedded in the binary.
+  cargo build --frozen --release -p bible-speed-reader --features custom-protocol
+  cargo build --frozen --release -p bsr
+  # The English voices' table: the voices the presets use, from Kokoro's voice file.
+  target/release/bsr kvx ../voices/voices.json --voices "${srcdir}/voices-v1.0.bin" --out "${srcdir}/kokoro.kvx"
+}
+
+check() {
+  cd "${pkgname}-${pkgver}/rust"
+  export RUSTUP_TOOLCHAIN=stable
+  export CARGO_TARGET_DIR=target
+  # Package format, key files, text cleanup, JS↔Rust compatibility, Tor client guards.
+  cargo test --frozen --release -p bsr-core -p bsr-net
+}
+
+package() {
+  cd "${pkgname}-${pkgver}"
+  install -Dm755 rust/target/release/bible-speed-reader "${pkgdir}/usr/bin/bible-speed-reader"
+  install -Dm755 rust/target/release/bsr "${pkgdir}/usr/bin/bible-speed-reader-cli"
+  install -Dm644 packaging/linux/bible-speed-reader.desktop "${pkgdir}/usr/share/applications/bible-speed-reader.desktop"
+  for s in 32 64 128 256 512; do
+    install -Dm644 "rust/crates/bsr-app/icons/${s}x${s}.png" "${pkgdir}/usr/share/icons/hicolor/${s}x${s}/apps/bible-speed-reader.png"
+  done
+  install -Dm644 "${srcdir}/kokoro-v1.0.int8.onnx" "${pkgdir}/${_resources}/voices/kokoro.onnx"
+  install -Dm644 "${srcdir}/kokoro.kvx" -t "${pkgdir}/${_resources}/voices/"
+  install -Dm644 "${srcdir}"/{he_IL-saspeech-medium,el_GR-joy-medium}.onnx{,.json} -t "${pkgdir}/${_resources}/voices/"
+  install -Dm644 README.md docs/SIGNING.md voices/voices.json -t "${pkgdir}/usr/share/doc/${pkgname}/"
+  install -Dm644 LICENSE "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

@@ -1,0 +1,36 @@
+<!-- title: ਅਨੁਵਾਦ ਦੀ ਬੇਨਤੀ ਕਰੋ | nav: request | description: ਬਾਈਬਲ ਅਨੁਵਾਦ ਜਾਂ ਭਾਸ਼ਾ ਦੀ ਬੇਨਤੀ ਕਰੋ, ਜਾਂ ਐਪ ਬਾਰੇ ਫੀਡਬੈਕ ਭੇਜੋ। -->
+<h1>ਅਨੁਵਾਦ ਦੀ ਬੇਨਤੀ ਕਰੋ ਜਾਂ ਫੀਡਬੈਕ ਭੇਜੋ</h1>
+<p class="lead">ਸਾਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਨੂੰ ਕਿਹੜੀ ਭਾਸ਼ਾ ਜਾਂ ਬਾਈਬਲ ਚਾਹੀਦੀ ਹੈ, ਗਲਤੀ ਦੀ ਰਿਪੋਰਟ ਕਰੋ, ਜਾਂ ਦੱਸੋ ਕਿ ਐਪ ਕਿਵੇਂ ਬਿਹਤਰ ਹੋ ਸਕਦੀ ਹੈ। ਅੱਗੇ ਕਿਹੜੀਆਂ ਬਾਈਬਲਾਂ ਜੋੜੀਏ ਇਹ ਤੈਅ ਕਰਨ ਵਿੱਚ ਬੇਨਤੀਆਂ ਮਦਦ ਕਰਦੀਆਂ ਹਨ। ਤੁਸੀਂ ਕਿਸੇ ਦੀ ਵੇਚੀ ਜਾ ਰਹੀ ਜਾਂ ਸਾਡੀ ਹੋਣ ਦਾ ਦਾਅਵਾ ਕਰਦੀ ਐਪ ਦੀ ਕਾਪੀ ਦੀ ਰਿਪੋਰਟ ਵੀ ਕਰ ਸਕਦੇ ਹੋ; ਸੁਨੇਹੇ ਵਿੱਚ ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਇਹ ਕਿੱਥੇ ਵੇਖੀ।</p>
+
+<div class="note warn">
+  <p><strong>ਕੁਝ ਵੀ ਅਜਿਹਾ ਨਾ ਲਿਖੋ ਜਿਸ ਨਾਲ ਤੁਹਾਡੀ ਜਾਂ ਕਿਸੇ ਹੋਰ ਦੀ ਪਛਾਣ ਹੋ ਸਕੇ:</strong> ਨਾਮ, ਈਮੇਲ, ਫ਼ੋਨ ਨੰਬਰ, ਕਲੀਸਿਯਾਵਾਂ ਜਾਂ ਥਾਵਾਂ ਨਹੀਂ। ਇੱਥੇ ਆਏ ਸੁਨੇਹਿਆਂ ਦਾ ਅਸੀਂ ਜਵਾਬ ਨਹੀਂ ਦੇ ਸਕਦੇ, ਅਤੇ ਤੁਸੀਂ ਜੋ ਟਾਈਪ ਕਰਦੇ ਹੋ ਅਤੇ ਤਾਰੀਖ਼ ਤੋਂ ਇਲਾਵਾ ਕੁਝ ਨਹੀਂ ਰੱਖਦੇ।</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ਇਹ ਕਿਸ ਬਾਰੇ ਹੈ?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ਬਾਈਬਲ ਅਨੁਵਾਦ ਜਾਂ ਭਾਸ਼ਾ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ਐਪ ਵਿੱਚ ਗਲਤੀ ਜਾਂ ਸਮੱਸਿਆ</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ਐਪ ਜਾਂ ਇਸ ਸਾਈਟ ਬਾਰੇ ਫੀਡਬੈਕ</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> ਕਿਸੇ ਦੀ ਵੇਚੀ ਜਾ ਰਹੀ ਕਾਪੀ, ਜਾਂ ਸਾਡਾ ਨਾਮ ਵਰਤਦੀ ਬਦਲੀ ਹੋਈ ਕਾਪੀ</label>
+  </fieldset>
+
+  <label for="language">ਭਾਸ਼ਾ <span class="muted">(ਅਨੁਵਾਦ ਬੇਨਤੀਆਂ ਲਈ)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ਜਿਵੇਂ ਫ਼ਾਰਸੀ, Tigrinya, ਅਰਬੀ">
+
+  <label for="translation">ਅਨੁਵਾਦ, ਜੇ ਪਤਾ ਹੋਵੇ <span class="muted">(ਵਿਕਲਪਿਕ)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ਜਿਵੇਂ ਪੁਰਾਣੀ ਫ਼ਾਰਸੀ ਬਾਈਬਲ 1895">
+
+  <label for="message">ਸੁਨੇਹਾ <span class="muted">(ਅਨੁਵਾਦ ਬੇਨਤੀਆਂ ਲਈ ਵਿਕਲਪਿਕ)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">ਵੱਧ ਤੋਂ ਵੱਧ 1000 ਅੱਖਰ। ਕਿਸੇ ਵੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੋ। ਗਲਤੀ ਲਈ, ਦੱਸੋ ਕਿ ਤੁਸੀਂ ਕੀ ਕੀਤਾ, ਕੀ ਹੋਇਆ ਅਤੇ ਐਪ ਦਾ ਸੰਸਕਰਣ (Settings → About)।</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ਇਹ ਖ਼ਾਨਾ ਖ਼ਾਲੀ ਛੱਡੋ</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ਭੇਜੋ</button>
+</form>
+
+<p class="muted small">ਅਸੀਂ ਸਿਰਫ਼ ਜਨਤਕ ਖੇਤਰ ਦੇ ਜਾਂ ਆਜ਼ਾਦ ਲਾਇਸੈਂਸ ਵਾਲੇ, ਭਰੋਸੇਯੋਗ ਅਤੇ ਵਿਸ਼ਵਾਸਯੋਗ ਸਰੋਤ ਤੋਂ ਆਏ ਅਨੁਵਾਦ ਜੋੜਦੇ ਹਾਂ (<a href="bibles.html">ਅਸੀਂ ਜੋ ਬਾਈਬਲਾਂ ਵਰਤਦੇ ਹਾਂ</a> ਵੇਖੋ)। ਕਾਪੀਰਾਈਟ ਵਾਲੀਆਂ ਬਾਈਬਲਾਂ ਲਈ ਬੇਨਤੀਆਂ ਸਾਨੂੰ ਇਹ ਜਾਣਨ ਵਿੱਚ ਮਦਦ ਕਰਦੀਆਂ ਹਨ ਕਿ ਕਿਹੜੇ ਪ੍ਰਕਾਸ਼ਕਾਂ ਤੋਂ ਇਜਾਜ਼ਤ ਮੰਗੀਏ।</p>

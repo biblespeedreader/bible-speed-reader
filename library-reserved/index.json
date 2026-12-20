@@ -1,0 +1,636 @@
+{
+  "packages": [
+    {
+      "abbr": "RV1909",
+      "encrypted": false,
+      "file": "rv1909.bsr",
+      "id": "rv1909",
+      "lang": "es",
+      "name": "Santa Biblia — Reina-Valera 1909 (Spanish)"
+    },
+    {
+      "abbr": "和合本",
+      "encrypted": false,
+      "file": "cuvs.bsr",
+      "id": "cuvs",
+      "lang": "zh",
+      "name": "圣经 和合本 (Chinese Union Version, simplified)"
+    },
+    {
+      "abbr": "和合本T",
+      "encrypted": false,
+      "file": "cuvt.bsr",
+      "id": "cuvt",
+      "lang": "zh",
+      "name": "聖經 和合本 (Chinese Union Version, traditional)"
+    },
+    {
+      "abbr": "СП",
+      "encrypted": false,
+      "file": "synod.bsr",
+      "id": "synod",
+      "lang": "ru",
+      "name": "Библия — Синодальный перевод (Russian Synodal)"
+    },
+    {
+      "abbr": "КУЛ",
+      "encrypted": false,
+      "file": "kulish.bsr",
+      "id": "kulish",
+      "lang": "uk",
+      "name": "Біблія — переклад Куліша та Пулюя, 1905 (Ukrainian)"
+    },
+    {
+      "abbr": "ДК",
+      "encrypted": false,
+      "file": "dk1868.bsr",
+      "id": "dk1868",
+      "lang": "sr",
+      "name": "Свето писмо — Даничић-Караџић (Serbian)"
+    },
+    {
+      "abbr": "BKR",
+      "encrypted": false,
+      "file": "bkr.bsr",
+      "id": "bkr",
+      "lang": "cs",
+      "name": "Bible kralická 1613 (Czech)"
+    },
+    {
+      "abbr": "LUT1912",
+      "encrypted": false,
+      "file": "luther1912.bsr",
+      "id": "luther1912",
+      "lang": "de",
+      "name": "Lutherbibel 1912 (German)"
+    },
+    {
+      "abbr": "ELB1905",
+      "encrypted": false,
+      "file": "elb1905.bsr",
+      "id": "elb1905",
+      "lang": "de",
+      "name": "Elberfelder Bibel 1905 (German)"
+    },
+    {
+      "abbr": "NBV",
+      "encrypted": false,
+      "file": "nbv.bsr",
+      "id": "nbv",
+      "lang": "es",
+      "name": "Biblica® Open Nueva Biblia Viva 2008 (Spanish)"
+    },
+    {
+      "abbr": "当代译本",
+      "encrypted": false,
+      "file": "ccbs.bsr",
+      "id": "ccbs",
+      "lang": "zh",
+      "name": "Biblica® 圣经当代译本™开放资源 (Chinese Contemporary Bible, simplified)"
+    },
+    {
+      "abbr": "當代譯本",
+      "encrypted": false,
+      "file": "ccbt.bsr",
+      "id": "ccbt",
+      "lang": "zh",
+      "name": "Biblica® 聖經當代譯本™開放資源 (Chinese Contemporary Bible, traditional)"
+    },
+    {
+      "abbr": "НСП",
+      "encrypted": false,
+      "file": "nspc.bsr",
+      "id": "nspc",
+      "lang": "sr",
+      "name": "Biblica® Нови српски превод, слободна права (Serbian, Cyrillic)"
+    },
+    {
+      "abbr": "NSP",
+      "encrypted": false,
+      "file": "nspl.bsr",
+      "id": "nspl",
+      "lang": "sr",
+      "name": "Biblica® Novi srpski prevod, slobodna prava (Serbian, Latin)"
+    },
+    {
+      "abbr": "SŻ",
+      "encrypted": false,
+      "file": "psz.bsr",
+      "id": "psz",
+      "lang": "pl",
+      "name": "Biblica® Słowo Życia, otwarty dostęp (Polish New Testament)"
+    },
+    {
+      "abbr": "SNC",
+      "encrypted": false,
+      "file": "snc.bsr",
+      "id": "snc",
+      "lang": "cs",
+      "name": "Biblica® Open Slovo na cestu (Czech New Testament)"
+    },
+    {
+      "abbr": "NPK",
+      "encrypted": false,
+      "file": "npk.bsr",
+      "id": "npk",
+      "lang": "sk",
+      "name": "Biblica® Nádej pre každého, verejne dostupné (Slovak New Testament)"
+    },
+    {
+      "abbr": "KOK",
+      "encrypted": false,
+      "file": "kok.bsr",
+      "id": "kok",
+      "lang": "hr",
+      "name": "Biblica® Open Knjiga o Kristu (Croatian New Testament)"
+    },
+    {
+      "abbr": "НПУ",
+      "encrypted": false,
+      "file": "nup.bsr",
+      "id": "nup",
+      "lang": "uk",
+      "name": "Biblica® Відкрита Новий Переклад Українською (Ukrainian New Testament)"
+    },
+    {
+      "abbr": "BLIVRE",
+      "encrypted": false,
+      "file": "blivre.bsr",
+      "id": "blivre",
+      "lang": "pt",
+      "name": "Bíblia Livre (Portuguese)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "hinirv.bsr",
+      "id": "hinirv",
+      "lang": "hi",
+      "name": "इंडियन रिवाइज्ड वर्जन (IRV) हिंदी - 2019 (Hindi)"
+    },
+    {
+      "abbr": "NENO",
+      "encrypted": false,
+      "file": "neno.bsr",
+      "id": "neno",
+      "lang": "sw",
+      "name": "Biblica® Toleo Wazi Neno: Bibilia Takatifu™ (Swahili)"
+    },
+    {
+      "abbr": "AYT",
+      "encrypted": false,
+      "file": "ayt.bsr",
+      "id": "ayt",
+      "lang": "id",
+      "name": "Alkitab Yang Terbuka (Indonesian)"
+    },
+    {
+      "abbr": "ULB",
+      "encrypted": false,
+      "file": "tglulb.bsr",
+      "id": "tglulb",
+      "lang": "tl",
+      "name": "Banal na Bibliya — Unlocked Literal Bible (Tagalog)"
+    },
+    {
+      "abbr": "KT1923",
+      "encrypted": false,
+      "file": "vie1923.bsr",
+      "id": "vie1923",
+      "lang": "vi",
+      "name": "Kinh Thánh 1923 (Vietnamese)"
+    },
+    {
+      "abbr": "RIV",
+      "encrypted": false,
+      "file": "riveduta.bsr",
+      "id": "riveduta",
+      "lang": "it",
+      "name": "Riveduta Bibbia 1927 (Italian)"
+    },
+    {
+      "abbr": "DIO",
+      "encrypted": false,
+      "file": "diodati.bsr",
+      "id": "diodati",
+      "lang": "it",
+      "name": "Diodati Bibbia 1885 (Italian)"
+    },
+    {
+      "abbr": "BCV",
+      "encrypted": false,
+      "file": "bncv.bsr",
+      "id": "bncv",
+      "lang": "bn",
+      "name": "Biblica® মুক্তভাবে বাংলা সমকালীন সংস্করণের (Bengali)"
+    },
+    {
+      "abbr": "YCB",
+      "encrypted": false,
+      "file": "yorcb.bsr",
+      "id": "yorcb",
+      "lang": "yo",
+      "name": "Biblica® Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní (Yoruba)"
+    },
+    {
+      "abbr": "ICB",
+      "encrypted": false,
+      "file": "ibocb.bsr",
+      "id": "ibocb",
+      "lang": "ig",
+      "name": "Biblica® Baịbụlụ Nsọ nʼIgbo Ndị Ugbu a (Igbo)"
+    },
+    {
+      "abbr": "SRDK",
+      "encrypted": false,
+      "file": "haucb.bsr",
+      "id": "haucb",
+      "lang": "ha",
+      "name": "Biblica® Buɗaɗɗen Littafi Mai Tsarki, Sabon Rai Don Kowa™ (Hausa)"
+    },
+    {
+      "abbr": "MMC",
+      "encrypted": false,
+      "file": "nyacb.bsr",
+      "id": "nyacb",
+      "lang": "ny",
+      "name": "Biblica® Mawu a Mulungu mu Chichewa Chalero (Chichewa)"
+    },
+    {
+      "abbr": "SCB",
+      "encrypted": false,
+      "file": "snacb.bsr",
+      "id": "snacb",
+      "lang": "sn",
+      "name": "Biblica® Bhaibheri Dzvene MuChiShona Chanhasi (Shona)"
+    },
+    {
+      "abbr": "LCB",
+      "encrypted": false,
+      "file": "lincb.bsr",
+      "id": "lincb",
+      "lang": "ln",
+      "name": "Biblica® Mokanda na Bomoi (Lingala)"
+    },
+    {
+      "abbr": "KQA",
+      "encrypted": false,
+      "file": "somali.bsr",
+      "id": "somali",
+      "lang": "so",
+      "name": "Kitaabka Quduuska Ah (Somali)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "tamirv.bsr",
+      "id": "tamirv",
+      "lang": "ta",
+      "name": "இண்டியன் ரிவைஸ்டு வெர்ஸன் (IRV) - தமிழ் (Tamil)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "telirv.bsr",
+      "id": "telirv",
+      "lang": "te",
+      "name": "ఇండియన్ రివైజ్డ్ వెర్షన్ (IRV) - తెలుగు (Telugu)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "malirv.bsr",
+      "id": "malirv",
+      "lang": "ml",
+      "name": "ഇന്ത്യൻ റിവൈസ്ഡ് വേർഷൻ (IRV) - മലയാളം (Malayalam)"
+    },
+    {
+      "abbr": "MAL1910",
+      "encrypted": false,
+      "file": "mal1910.bsr",
+      "id": "mal1910",
+      "lang": "ml",
+      "name": "മലയാളം സത്യവേദപുസ്തകം 1910 (Malayalam 1910, contemporary spelling)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "marirv.bsr",
+      "id": "marirv",
+      "lang": "mr",
+      "name": "इंडियन रीवाइज्ड वर्जन (IRV) - मराठी (Marathi)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "gujirv.bsr",
+      "id": "gujirv",
+      "lang": "gu",
+      "name": "ઇન્ડિયન રીવાઇઝ્ડ વર્ઝન ગુજરાતી - 2019 (Gujarati)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "panirv.bsr",
+      "id": "panirv",
+      "lang": "pa",
+      "name": "ਇੰਡਿਅਨ ਰਿਵਾਇਜ਼ਡ ਵਰਜ਼ਨ (IRV) - ਪੰਜਾਬੀ (Punjabi)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "kanirv.bsr",
+      "id": "kanirv",
+      "lang": "kn",
+      "name": "ಇಂಡಿಯನ್ ರಿವೈಜ್ಡ್ ವರ್ಸನ್ (IRV) - ಕನ್ನಡ (Kannada)"
+    },
+    {
+      "abbr": "IRV",
+      "encrypted": false,
+      "file": "oryirv.bsr",
+      "id": "oryirv",
+      "lang": "or",
+      "name": "ଇଣ୍ଡିୟାନ ରିୱାଇସ୍ଡ୍ ୱରସନ୍ ଓଡିଆ (Odia)"
+    },
+    {
+      "abbr": "UCV",
+      "encrypted": false,
+      "file": "urducv.bsr",
+      "id": "urducv",
+      "lang": "ur",
+      "name": "Biblica® آزادانہ اردو ہم عصر ترجمہ (Urdu)"
+    },
+    {
+      "abbr": "JBV",
+      "encrypted": false,
+      "file": "judson.bsr",
+      "id": "judson",
+      "lang": "my",
+      "name": "မြန်မာကျမ်းစာ — Judson (Burmese)"
+    },
+    {
+      "abbr": "HS1917",
+      "encrypted": false,
+      "file": "nld1917.bsr",
+      "id": "nld1917",
+      "lang": "nl",
+      "name": "De Heilige Schrift 1917 (Dutch)"
+    },
+    {
+      "abbr": "BIBLA",
+      "encrypted": false,
+      "file": "hat1985.bsr",
+      "id": "hat1985",
+      "lang": "ht",
+      "name": "Bib La 1985 (Haitian Creole)"
+    },
+    {
+      "abbr": "NCV",
+      "encrypted": false,
+      "file": "nepcv.bsr",
+      "id": "nepcv",
+      "lang": "ne",
+      "name": "Biblica® नेपाली समकालीन सर्वसुलभ संस्करण (Nepali)"
+    },
+    {
+      "abbr": "KSS",
+      "encrypted": false,
+      "file": "ckbsv.bsr",
+      "id": "ckbsv",
+      "lang": "ckb",
+      "name": "Biblica® وەشانی بێبەرامبەری کوردیی سۆرانیی ستاندەر (Kurdish Sorani)"
+    },
+    {
+      "abbr": "TKJV",
+      "encrypted": false,
+      "file": "thakjv.bsr",
+      "id": "thakjv",
+      "lang": "th",
+      "name": "พระคัมภีร์ภาษาไทยฉบับ KJV (Thai)"
+    },
+    {
+      "abbr": "TTİ",
+      "encrypted": false,
+      "file": "turobt.bsr",
+      "id": "turobt",
+      "lang": "tr",
+      "name": "Açık Lisans Temel Türkçe Tercüme İncil (Turkish New Testament)"
+    },
+    {
+      "abbr": "ÚSZ",
+      "encrypted": false,
+      "file": "hunnt.bsr",
+      "id": "hunnt",
+      "lang": "hu",
+      "name": "Biblica® Nyitott Újszövetség: élet, igazság és világosság (Hungarian New Testament)"
+    },
+    {
+      "abbr": "新改訳",
+      "encrypted": false,
+      "file": "shinkai1965.bsr",
+      "id": "shinkai1965",
+      "lang": "ja",
+      "name": "新改訳新約聖書 1965年版 (Japanese New Testament)"
+    },
+    {
+      "abbr": "FBV",
+      "encrypted": false,
+      "file": "fbv.bsr",
+      "id": "fbv",
+      "lang": "en",
+      "name": "Free Bible Version (English)"
+    },
+    {
+      "abbr": "AGS",
+      "encrypted": false,
+      "file": "indags.bsr",
+      "id": "indags",
+      "lang": "id",
+      "name": "Alkitab Gratis untuk Semua (Indonesian New Testament, draft translation)"
+    },
+    {
+      "abbr": "BLT",
+      "encrypted": false,
+      "file": "porblt.bsr",
+      "id": "porblt",
+      "lang": "pt",
+      "name": "Bíblia Livre Para Todos (Portuguese New Testament)"
+    },
+    {
+      "abbr": "VBL",
+      "encrypted": false,
+      "file": "vbl.bsr",
+      "id": "vbl",
+      "lang": "es",
+      "name": "Versión Biblia Libre (Spanish)"
+    },
+    {
+      "abbr": "BDL",
+      "encrypted": false,
+      "file": "itafb.bsr",
+      "id": "itafb",
+      "lang": "it",
+      "name": "Bibbia della libertà (Italian, draft translation)"
+    },
+    {
+      "abbr": "FB",
+      "encrypted": false,
+      "file": "jpnfb.bsr",
+      "id": "jpnfb",
+      "lang": "ja",
+      "name": "フリーダム・バイブル (Japanese Freedom Bible, draft translation)"
+    },
+    {
+      "abbr": "БС",
+      "encrypted": false,
+      "file": "rusfb.bsr",
+      "id": "rusfb",
+      "lang": "ru",
+      "name": "Библия свободы (Russian Freedom Bible, draft translation)"
+    },
+    {
+      "abbr": "FB",
+      "encrypted": false,
+      "file": "thafb.bsr",
+      "id": "thafb",
+      "lang": "th",
+      "name": "พระคัมภีร์แห่งเสรีภาพ (Thai Freedom Bible, draft translation)"
+    },
+    {
+      "abbr": "БС",
+      "encrypted": false,
+      "file": "ukrfb.bsr",
+      "id": "ukrfb",
+      "lang": "uk",
+      "name": "Біблія свободи (Ukrainian Freedom Bible, Kulish–Puluj text)"
+    },
+    {
+      "abbr": "ASV",
+      "encrypted": false,
+      "file": "asv.bsr",
+      "id": "asv",
+      "lang": "en",
+      "name": "American Standard Version (1901)"
+    },
+    {
+      "abbr": "DA1871",
+      "encrypted": false,
+      "file": "dan1871.bsr",
+      "id": "dan1871",
+      "lang": "da",
+      "name": "Bibelen 1871/1907 (Danish)"
+    },
+    {
+      "abbr": "GM",
+      "encrypted": false,
+      "file": "dawro.bsr",
+      "id": "dawro",
+      "lang": "dwr",
+      "name": "Geeshsha Mas'aafaa (Dawro)"
+    },
+    {
+      "abbr": "EKK",
+      "encrypted": false,
+      "file": "estnt.bsr",
+      "id": "estnt",
+      "lang": "et",
+      "name": "Biblica® Vaba kasutusega Uus Testament (Estonian New Testament)"
+    },
+    {
+      "abbr": "GM",
+      "encrypted": false,
+      "file": "gamo.bsr",
+      "id": "gamo",
+      "lang": "gmv",
+      "name": "Geeshsha Mexaafa (Gamo)"
+    },
+    {
+      "abbr": "HABH",
+      "encrypted": false,
+      "file": "gazcb.bsr",
+      "id": "gazcb",
+      "lang": "om",
+      "name": "Biblica® Kitaaba Qulqulluu, Hiikkaa Ammayyaa Banamaa Haaraa (Oromo)"
+    },
+    {
+      "abbr": "GM",
+      "encrypted": false,
+      "file": "gofa.bsr",
+      "id": "gofa",
+      "lang": "gof",
+      "name": "Geeshsha Maxaafa (Gofa)"
+    },
+    {
+      "abbr": "RÚF1908",
+      "encrypted": false,
+      "file": "karoli.bsr",
+      "id": "karoli",
+      "lang": "hu",
+      "name": "Revideált Károli Biblia 1908 (Hungarian)"
+    },
+    {
+      "abbr": "LB",
+      "encrypted": false,
+      "file": "londona.bsr",
+      "id": "londona",
+      "lang": "eo",
+      "name": "La Sankta Biblio — Londona Biblio (Esperanto)"
+    },
+    {
+      "abbr": "SVE1917",
+      "encrypted": false,
+      "file": "swe1917.bsr",
+      "id": "swe1917",
+      "lang": "sv",
+      "name": "Bibeln 1917 (Swedish)"
+    },
+    {
+      "abbr": "VUL",
+      "encrypted": false,
+      "file": "vulgate.bsr",
+      "id": "vulgate",
+      "lang": "la",
+      "name": "Biblia Sacra Vulgata Clementina (Clementine Vulgate, Latin)"
+    },
+    {
+      "abbr": "KR38",
+      "encrypted": false,
+      "file": "finpr.bsr",
+      "id": "finpr",
+      "lang": "fi",
+      "name": "Pyhä Raamattu 1933/1938 (Finnish)"
+    },
+    {
+      "abbr": "BG",
+      "encrypted": false,
+      "file": "gdanska.bsr",
+      "id": "gdanska",
+      "lang": "pl",
+      "name": "Biblia Gdańska (Polish, 1632; 1881 edition)"
+    },
+    {
+      "abbr": "ADB1905",
+      "encrypted": false,
+      "file": "angbiblia.bsr",
+      "id": "angbiblia",
+      "lang": "tl",
+      "name": "Ang Biblia 1905 (Tagalog)"
+    },
+    {
+      "abbr": "HORNER",
+      "encrypted": false,
+      "file": "horner.bsr",
+      "id": "horner",
+      "lang": "cop",
+      "name": "Sahidic Coptic New Testament (Horner, 1911–1924)"
+    },
+    {
+      "abbr": "ULB",
+      "encrypted": false,
+      "file": "cebulb.bsr",
+      "id": "cebulb",
+      "lang": "ceb",
+      "name": "Balaan nga Bibliya — Unlocked Literal Bible (Cebuano)"
+    }
+  ]
+}

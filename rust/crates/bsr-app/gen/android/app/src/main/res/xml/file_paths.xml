@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What the app can hand to other apps: its cache (Tauri's file chooser, and the copy of the APK
+     made for "Share this app") and the Bibles and voices the reader added. Never shared storage. -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+  <cache-path name="cache" path="." />
+  <files-path name="addons" path="addons/" />
+</paths>

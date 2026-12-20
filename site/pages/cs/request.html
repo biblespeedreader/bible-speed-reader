@@ -1,0 +1,36 @@
+<!-- title: Požádat o překlad | nav: request | description: Požádejte o překlad Bible nebo jazyk, nebo pošlete zpětnou vazbu k aplikaci. -->
+<h1>Požádat o překlad nebo poslat zpětnou vazbu</h1>
+<p class="lead">Řekněte nám, jaký jazyk nebo Bibli potřebujete, nahlaste chybu, nebo nám řekněte, co by aplikaci zlepšilo. Žádosti nám pomáhají rozhodnout, které Bible přidat příště. Můžete nám také oznámit kopii aplikace, která se prodává nebo vydává za naši: ve zprávě napište, kde jste ji viděli.</p>
+
+<div class="note warn">
+  <p><strong>Nepište nic, co by identifikovalo vás nebo ostatní:</strong> žádná jména, e-mailové adresy, telefonní čísla, sbory ani místa. Na zprávy zde nemůžeme odpovídat a ukládáme jen to, co napíšete, a datum.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>O co jde?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Překlad Bible nebo jazyk</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Chyba nebo problém v aplikaci</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Zpětná vazba k aplikaci nebo tomuto webu</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopie na prodej, nebo změněná kopie s naším jménem</label>
+  </fieldset>
+
+  <label for="language">Jazyk <span class="muted">(pro žádost o překlad)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="např. perština, tigrajština, arabština">
+
+  <label for="translation">Překlad, pokud ho znáte <span class="muted">(nepovinné)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="např. Old Persian Bible 1895">
+
+  <label for="message">Zpráva <span class="muted">(u žádosti o překlad nepovinná)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Až 1 000 znaků. Můžete psát v jakémkoli jazyce. U chyby napište, co jste dělali, co se stalo a verzi aplikace (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Toto pole nechte prázdné</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Odeslat</button>
+</form>
+
+<p class="muted small">Překlad přidáme jen tehdy, když je bez autorských práv nebo pod svobodnou licencí, věrný a z důvěryhodného zdroje (viz <a href="bibles.html">Bible, které používáme</a>). Žádost o Bibli chráněnou autorským právem nám pomůže vědět, které vydavatele požádat o svolení.</p>

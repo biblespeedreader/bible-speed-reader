@@ -1,0 +1,36 @@
+<!-- title: भाषांतराची विनंती करा | nav: request | description: बायबल भाषांतर किंवा भाषेची विनंती करा, किंवा ॲपबद्दल अभिप्राय पाठवा. -->
+<h1>भाषांतराची विनंती करा किंवा अभिप्राय पाठवा</h1>
+<p class="lead">तुम्हाला कोणती भाषा किंवा बायबल हवे ते सांगा, त्रुटी कळवा, किंवा ॲप कसे सुधारेल ते सांगा. पुढे कोणती बायबल जोडायची हे ठरवण्यास विनंत्या मदत करतात. कोणी विकत असलेली किंवा आमची असल्याचा दावा करणारी ॲपची प्रतही कळवू शकता; ती कुठे पाहिली ते संदेशात सांगा.</p>
+
+<div class="note warn">
+  <p><strong>तुम्हाला किंवा इतर कोणाला ओळखता येईल असे काहीही लिहू नका:</strong> नावे, ईमेल, फोन नंबर, मंडळ्या किंवा ठिकाणे नकोत. इथल्या संदेशांना आम्ही उत्तर देऊ शकत नाही, आणि तुम्ही टाइप केलेले आणि तारीख याशिवाय काहीही ठेवत नाही.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>हे कशाबद्दल आहे?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> बायबल भाषांतर किंवा भाषा</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ॲपमधील त्रुटी किंवा समस्या</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ॲप किंवा या साइटबद्दल अभिप्राय</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> कोणी विकत असलेली प्रत, किंवा आमचे नाव वापरणारी बदललेली प्रत</label>
+  </fieldset>
+
+  <label for="language">भाषा <span class="muted">(भाषांतर विनंत्यांसाठी)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="उदा. फारसी, Tigrinya, अरबी">
+
+  <label for="translation">भाषांतर, माहीत असल्यास <span class="muted">(ऐच्छिक)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="उदा. जुने फारसी बायबल 1895">
+
+  <label for="message">संदेश <span class="muted">(भाषांतर विनंत्यांसाठी ऐच्छिक)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">जास्तीत जास्त 1000 अक्षरे. कोणत्याही भाषेत लिहा. त्रुटीसाठी, तुम्ही काय केले, काय झाले आणि ॲपची आवृत्ती (Settings → About) सांगा.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">हे क्षेत्र रिकामे ठेवा</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">पाठवा</button>
+</form>
+
+<p class="muted small">आम्ही फक्त सार्वजनिक क्षेत्रातील किंवा मुक्त परवान्याची, विश्वसनीय आणि विश्वासू स्रोताकडून आलेली भाषांतरे जोडतो (<a href="bibles.html">आम्ही वापरतो ती बायबल</a> पाहा). कॉपीराइट असलेल्या बायबलसाठीच्या विनंत्या, कोणत्या प्रकाशकांकडे परवानगी मागावी हे कळण्यास मदत करतात.</p>

@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Svenska: see en.json. Please have a native-speaking believer check this.",
+  "name": "Svenska",
+  "dir": "ltr",
+  "skip": "Hoppa till innehållet",
+  "languages": "Språk",
+  "site_nav": "Webbplats",
+  "nav": {
+    "index": "Start",
+    "reading": "Så läser du",
+    "download": "Ladda ner",
+    "access": "Åtkomst",
+    "tools": "Verktyg",
+    "read": "Läs online",
+    "security": "Säkerhet",
+    "bibles": "Biblarna",
+    "mission": "Uppdrag",
+    "editions": "Under utveckling",
+    "source": "Källkod",
+    "request": "Önskemål"
+  },
+  "here": {
+    "onion": "onion-webbplatsen",
+    "i2p": "I2P-webbplatsen",
+    "web": "den vanliga webbplatsen"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader är gratis för alla, alltid.</strong> Inget pris, ingen reklam, inga konton, ingen spårning.",
+    "Du är på {here}. Vi har tre: den vanliga webbplatsen, en onion-webbplats för Tor och en I2P-webbplats, alla med samma app och samma kontrollsummor (se <a href=\"access.html\">Åtkomst</a>). Hämta appen bara från någon av dem, och kontrollera kontrollsumman.",
+    "Den här webbplatsen använder inget JavaScript, inga kakor och inga externa resurser.",
+    "<a href=\"mission.html#pray\">Be för oss</a>."
+  ],
+  "addr_tba": "adressen meddelas senare",
+  "how_to_install": "Så installerar du",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 eller nyare, på en 64-bitars telefon (nästan alla telefoner sedan 2017). Välj en av dessa två, eller Speed Reader Lite nedan för äldre och billiga telefoner.",
+      "files": {
+        "android": "Engelsk utgåva: KJV, BSB, de hebreiska och grekiska texterna, med engelska, hebreiska och grekiska röster",
+        "android-intl": "Full International: alla biblar ({language_count} språk) och alla röster inbyggda. En stor nedladdning"
+      },
+      "steps": "<ol>\n  <li>Ladda ner filen på telefonen, eller kopiera den dit från en dator eller ett minneskort.</li>\n  <li>Öppna filen. Om Android frågar, låt din webbläsare eller filhanterare <em>installera okända appar</em>. Det är väntat: appen kommer inte från en appbutik.</li>\n  <li>Tryck på <em>Installera</em> och öppna sedan Bible Speed Reader.</li>\n</ol>\n<p>Den engelska utgåvan och Full International är separata appar, signerade med samma nyckel: du kan installera båda, sida vid sida. För att uppdatera, installera den nyare filen av samma utgåva över den gamla. Dina anteckningar och bokmärken finns kvar.</p>\n<p><strong>Full International har allt med sig.</strong> För att bara behålla det du behöver: i appen döljer <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> de språk du inte läser (inget raderas). För att frigöra utrymme, <em>🪶 Slim down</em>: Android kan inte göra en installerad app mindre, så appen sparar biblarna och rösterna för dina språk som filer och visar stegen: installera Speed Reader Lite, lägg till filerna där, och avinstallera sedan Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "En liten app för äldre och billiga telefoner, Android 8.0 eller nyare. Den har de sex biblar som alla utgåvor har (KJV, BSB, WLC, LXX, SBLGNT, BYZ) och en regions biblar, men inga röster: lägg till de röster du vill ha senare. På telefonen heter den <em>Speed Reader</em>, och den installeras bredvid de andra utgåvorna. Välj din region: 64-bitars för de flesta telefoner sedan 2017, 32-bitars för äldre.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Sydasien",
+        "lite-east-asia": "Öst- och Sydostasien",
+        "lite-middle-east": "Mellanöstern och Centralasien",
+        "lite-europe-americas": "Europa och Amerika"
+      },
+      "abi": {
+        "arm64": "64-bitars telefoner",
+        "armv7": "32-bitars telefoner (äldre)"
+      },
+      "steps": "<ol>\n  <li>Osäker? Prova 64-bitars först. Om Android säger att appen inte är kompatibel, använd 32-bitars.</li>\n  <li>Installera den som de andra utgåvorna (se Android ovan).</li>\n  <li>För att lyssna, ladda ner en röst från <a href=\"#voices\">Röster</a> eller ett <a href=\"#langpacks\">språkpaket</a>, och välj sedan <em>⚙ Settings → 📚 Library → Add from a file</em>. Du kan välja flera filer på en gång.</li>\n  <li>En bibel från en annan region: dess språkpaket lägger till den på samma sätt.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 eller 11, 64-bitars. Den engelska utgåvan: KJV, BSB, de hebreiska och grekiska texterna, med engelska, hebreiska och grekiska röster. Andra språk: lägg till <a href=\"#langpacks\">språkpaket</a>.",
+      "files": {
+        "windows-setup": "Installationsprogram: installerar för dig, inget administratörslösenord",
+        "windows": "Eller: appen i en zip-fil, körs från sin mapp"
+      },
+      "steps": "<ol>\n  <li>Lägg installationsfilen i en mapp. För andra språk, packa upp ett språkpaket i samma mapp, så att mappen <em>Language packs</em> ligger bredvid installationsprogrammet.</li>\n  <li>Kör installationsprogrammet. Om Windows SmartScreen varnar, välj <em>Mer information</em> → <em>Kör ändå</em>.</li>\n  <li>Installationsprogrammet visar språken i mappen <em>Language packs</em>: kryssa i dem du vill ha och välj <em>Install</em>. När appen öppnas är de redan ikryssade i dess språklista: bekräfta, så lägger den till dem. Senare: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>För att ta bort den: Windows <em>Inställningar → Appar → Bible Speed Reader → Avinstallera</em>.</li>\n</ol>\n<p>Zip-filen: högerklicka på den, välj <em>Extrahera alla</em>, öppna mappen och kör <em>Bible Speed Reader.exe</em>; språkpaket läggs bredvid den. Om ett fel nämner <code>VCRUNTIME140.dll</code> eller <code>MSVCP140.dll</code>, installera Microsofts <em>Visual C++ Redistributable (x64)</em> och försök igen.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac-datorer med Intel-processor och macOS 13 (Ventura) eller nyare. En version för Mac med Apple Silicon (M1 och nyare) kommer.",
+      "files": {
+        "mac-dmg": "Skivavbild (.dmg)",
+        "mac-zip": "Eller: appen i en zip-fil"
+      },
+      "steps": "<ol>\n  <li>Öppna .dmg-filen och dra <em>Bible Speed Reader</em> till <em>Program</em>. (Från zip-filen: öppna den och flytta appen till <em>Program</em>.)</li>\n  <li>Första gången, Ctrl-klicka på appen i <em>Program</em>, välj <em>Öppna</em> och sedan <em>Öppna</em> igen.</li>\n  <li>Om det inte finns någon <em>Öppna</em>-knapp, försök öppna appen en gång, gå sedan till <em>Systeminställningar</em> → <em>Integritet och säkerhet</em> och välj <em>Öppna ändå</em>.</li>\n</ol>\n<p>macOS varnar eftersom appen inte är registrerad hos Apple. Kontrollera kontrollsumman nedan först.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bitars datorer (x86_64). Välj filen för ditt system.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Alla distributioner (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Använd raden för din fil: den första för .deb, sedan .rpm, sedan Arch, sedan AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "För datorer som kör Tails 7 eller nyare, med Persistent Storage. Inget administrationslösenord och inget internet behövs. Har med sig språken i länder där troende förföljs och de stora världsspråken; du väljer vilka du behåller.",
+      "files": {
+        "tails": "Tails-paket: appen och dess installationsskript"
+      },
+      "steps": "<ol>\n  <li>I Tails, öppna <em>Applications → Tails → Persistent Storage</em> och slå på <em>Persistent Folder</em> och <em>Dotfiles</em>. Starta om Tails och lås upp din Persistent Storage.</li>\n  <li>Ladda ner paketet (eller kopiera det från ett USB-minne), <a href=\"#verify\">kontrollera dess kontrollsumma</a> och öppna det: det packas upp i en mapp.</li>\n  <li>Flytta mappen till <code>Persistent</code>, högerklicka inuti den och välj <em>Open in Terminal</em>, och kör sedan: <code>sh install.sh</code></li>\n  <li>Öppna Bible Speed Reader från <em>Applications → Education</em>. Dina anteckningar och bokmärken sparas i din krypterade Persistent Storage.</li>\n</ol>\n<p>För att uppdatera, gör samma sak med det nyare paketet. Alla steg: <a href=\"tools.html#tails\">Tails-datorer</a>.</p>\n<p>Andra språk: packa upp ett <a href=\"#langpacks\">språkpaket</a> i mappen innan du kör <code>sh install.sh</code>. Det frågar vilka språk som ska sparas i din Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Ett Live Linux-USB: ett litet Linux-system på ett USB-minne (4 GB eller mer) för nästan alla 64-bitars datorer. Det startar direkt i bibelappen, har inget nätverk alls och glömmer allt när datorn stängs av.",
+      "files": {
+        "live": "Live Linux-USB-avbild (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Kontrollera avbildens kontrollsumma</a>.</li>\n  <li>Skriv den till ett USB-minne (minnet raderas) med balenaEtcher (Windows, Mac, Linux), Rufus i läget \"DD image\" (Windows) eller GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Sätt i minnet i datorn, slå på den och välj USB-minnet i startmenyn (oftast F12, F11, F9 eller Esc).</li>\n</ol>\n<p>Stäng appen för en meny som kan kopiera minnet till ett annat. Alla steg: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Det har alla biblar och alla röster: den första skärmen frågar vilka språk som ska visas.</p>"
+    },
+    "langpacks": {
+      "title": "Språkpaket",
+      "req": "Biblarna och rösterna för ett språk, för alla utgåvor. Varje bibel är signerad av oss och varje röst kontrolleras mot appens egen lista: allt som har ändrats avvisas.",
+      "all": "Alla språk i ett",
+      "deb": "paket för Debian och Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: packa upp paketet så att dess mapp <em>Language packs</em> ligger bredvid appen (bredvid installationsprogrammet eller <em>Bible Speed Reader.exe</em>, AppImage-filen eller Tails <em>install.sh</em>), öppna sedan appen och kryssa i ditt språk.</li>\n  <li>Telefon eller Mac: packa upp det, och välj sedan <em>⚙ Settings → 📚 Library → Add from a file</em> och .bsr- och .bsv-filerna.</li>\n  <li>Debian eller Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, kryssa sedan i språket i appen.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrenter",
+      "warning": "<p><strong>Innan du använder en torrent, tänk på vem som kan se dig.</strong> En torrent laddar ner filen från andra som har den, och delar den vidare medan du laddar ner. Det betyder:</p>\n<ul>\n  <li><strong>Alla som laddar ner samma fil kan se din internetadress.</strong> Vissa regeringar och företag övervakar torrenter för att se vem som laddar ner vad. Trackern (servern som presenterar nedladdarna för varandra) ser också din adress.</li>\n  <li><strong>Ett VPN flyttar bara förtroendet.</strong> Det döljer din adress för andra i torrenten, men VPN-företaget kan se vad du gör.</li>\n  <li><strong>Där det är farligt att läsa Bibeln, använd inte den vanliga torrenten.</strong> Använd vår onion-webbplats genom Tor Browser, eller I2P-torrenten inuti I2P, där din verkliga adress inte visas. (Kör inte torrenter genom Tor: det kan avslöja din adress och gör Tor långsammare för alla.)</li>\n  <li><strong>Fortsätt inte dela (seeda) hemifrån i ett land med restriktioner.</strong> Stoppa torrenten när nedladdningen är klar.</li>\n  <li><strong>Kontrollera alltid kontrollsumman</strong> för det du laddat ner (se <a href=\"#verify\">Kontrollera din nedladdning</a>). Torrenten kontrollerar varje bit när den kommer, men bara den signerade kontrollsummelistan visar att filen är vår.</li>\n</ul>\n<p>Där torrenter är säkra för dig är de ett bra sätt att hjälpa till: varje person som fortsätter dela gör appen snabbare att få tag på och svårare att blockera.</p>",
+      "req_web": "Öppna en magnetlänk, eller ladda ner .torrent-filen, i ett torrentprogram. De använder offentliga trackers och själva torrentnätverket, så de fortsätter att fungera även om trackerna blockeras.",
+      "req_i2p": "För I2P:s eget torrentprogram (I2PSnark, i I2P-routerns konsol): ladda ner .torrent-filen och lägg till den där. Allt stannar inuti I2P.",
+      "req_onion": "Torrenter erbjuds inte på onion-webbplatsen: att köra en torrent genom Tor kan avslöja din adress. Ladda ner direkt här, eller använd I2P-webbplatsens torrenter inuti I2P.",
+      "magnet": "magnetlänk",
+      "all": "Alla nedladdningar i en torrent",
+      "not_yet": "Torrenterna för den här versionen är inte klara än."
+    },
+    "bibles": {
+      "title": "Varje bibel för sig: sätt ihop din egen",
+      "req": "Varje bibel i appen finns också som en egen fil, signerad som appen. Välj bara det du behöver: appen för din enhet, sedan biblarna och rösterna för dina språk. Mindre nedladdningar, och inget du inte vill ha.",
+      "steps": "<ol>\n  <li>Installera appen för din enhet (på Android är Speed Reader Lite minst), och <a href=\"#verify\">kontrollera dess kontrollsumma</a>.</li>\n  <li>Öppna ditt språk nedan och ladda ner de biblar du vill ha, och dess röst om det finns en.</li>\n  <li>I appen: ⚙ Settings → 📚 Library → <em>Add from a file</em>, och välj alla filer på en gång. Appen kontrollerar varje fil och avvisar en som har ändrats.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Röster",
+      "req": "För Speed Reader Lite, eller för att lägga till en röst i vilken utgåva som helst (ett språkpaket har också rösterna). Ladda ner rösten för ditt språk och lägg till den i appen: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Appen kontrollerar varje röstfil och avvisar en som har ändrats.",
+      "files": {
+        "voice-en": "Engelska (alla engelska röster)",
+        "voice-ar-female-arabic-1": "Arabiska: kvinnoröst",
+        "voice-fa-male-persian-1": "Persiska: mansröst 1",
+        "voice-fa-male-persian-2": "Persiska: mansröst 2",
+        "voice-fr-female-french-1": "Franska: kvinnoröst",
+        "voice-grc-female-greek-1": "Grekiska: kvinnoröst",
+        "voice-he-male-hebrew-1": "Hebreiska: mansröst",
+        "voice-ko-female-korean-1": "Koreanska: kvinnoröst"
+      },
+      "steps": "<ol>\n  <li>Ladda ner röstfilen (.bsv) på telefonen, eller kopiera den dit.</li>\n  <li>I appen, öppna ⚙ Settings → 📚 Library → <em>Add from a file</em>, och välj filen.</li>\n  <li>När det står <em>Added</em>, välj rösten i ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Röster kan också skickas från telefon till telefon med appens delningsknapp.</p>",
+      "voice": "röst"
+    },
+    "source": {
+      "title": "Den fullständiga källkoden",
+      "req": "Allt som behövs för att bygga alla utgåvor av appen, Tails-paketet, Live USB och dessa webbplatser. GPL-3.0-licens.",
+      "files": {
+        "source": "Källkod (.tar.gz)"
+      },
+      "summary": "Så bygger du den",
+      "steps": "<ol>\n  <li>Packa upp den: <code>tar -xzf {source}</code></li>\n  <li>Läs <code>README.md</code> inuti: den listar vad varje bygge behöver (Rust, Node.js, och för Android Android SDK och NDK).</li>\n  <li>Bygg med <code>tools/build-release.sh</code>, till exempel <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Röstmodellerna och talmotorn är inte vår kod, så de finns inte med: <code>tools/fetch-voices.sh</code> och <code>tools/fetch-onnxruntime.sh</code> laddar ner dem och kontrollerar varje fil mot kontrollsummorna som står i källkoden.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone och iPad (iOS) <span class=\"soon-tag\">Kommer snart</span></h2>\n<p class=\"req\">En version för iPhone och iPad förbereds, och den blir gratis som de andra.</p>\n<p>Tills dess kan du läsa i webbläsaren med <a href=\"read/\">Läs online</a>.<!--onion--> På en iPhone, öppna den här webbplatsen i <em>Onion Browser</em>, webbläsaren som Tor Project rekommenderar för iOS. Den kan också läsa högt, om du väljer att ladda ner rösten vid det besöket.<!--/onion--><!--i2p--> Det finns ingen I2P-webbläsare för iPhone: öppna vår onion-webbplats i <em>Onion Browser</em> i stället.<!--/i2p--><!--web--> Den läser också högt, med appens egna röster som körs i din webbläsare.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bibel",
+    "language": "Språk",
+    "voice": "Röst"
+  },
+  "bibles_menu": {
+    "label": "Biblarna",
+    "bibles": "Tillgängliga biblar",
+    "authentic": "Så håller vi dem oförändrade",
+    "corrections": "Rättelser",
+    "bsb": "BSB"
+  }
+}

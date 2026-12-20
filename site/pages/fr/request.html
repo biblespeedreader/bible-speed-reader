@@ -1,0 +1,36 @@
+<!-- title: Demander une traduction | nav: request | description: Demandez une traduction de la Bible ou une langue, ou donnez votre avis sur l’application. -->
+<h1>Demander une traduction ou donner votre avis</h1>
+<p class="lead">Dites-nous de quelle langue ou de quelle Bible vous avez besoin, signalez un bogue, ou dites-nous ce qui rendrait l’application meilleure. Les demandes nous aident à choisir les prochaines Bibles à ajouter. Vous pouvez aussi nous signaler une copie de l’application vendue ou présentée comme la nôtre : indiquez dans le message où vous l’avez vue.</p>
+
+<div class="note warn">
+  <p><strong>N’écrivez rien qui permette de vous identifier, vous ou quelqu’un d’autre :</strong> ni noms, ni adresses e-mail, ni numéros de téléphone, ni églises, ni lieux. Nous ne pouvons pas répondre aux messages ici, et nous ne gardons que ce que vous tapez et la date.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>De quoi s’agit-il ?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Une traduction de la Bible ou une langue</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Un bogue ou un problème dans l’application</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Un avis sur l’application ou sur ce site</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Une copie vendue, ou une copie modifiée qui utilise notre nom</label>
+  </fieldset>
+
+  <label for="language">Langue <span class="muted">(pour une demande de traduction)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="p. ex. persan, tigrinya, arabe">
+
+  <label for="translation">Traduction, si vous la connaissez <span class="muted">(facultatif)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="p. ex. Ancienne Bible persane 1895">
+
+  <label for="message">Message <span class="muted">(facultatif pour une demande de traduction)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Jusqu’à 1 000 caractères. Vous pouvez écrire dans n’importe quelle langue. Pour un bogue, dites ce que vous avez fait, ce qui s’est passé, et la version de l’application (Réglages → À propos).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Laissez ce champ vide</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Envoyer</button>
+</form>
+
+<p class="muted small">Nous n’ajoutons une traduction que si elle est du domaine public ou sous licence libre, fidèle, et issue d’une source fiable (voir <a href="bibles.html">Les Bibles que nous utilisons</a>). Une demande pour une Bible protégée par le droit d’auteur nous aide à savoir à quels éditeurs demander une autorisation.</p>

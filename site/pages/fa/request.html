@@ -1,0 +1,36 @@
+<!-- title: درخواست ترجمه | nav: request | description: ترجمه یا زبانی از کتاب‌مقدس درخواست کنید، یا نظر خود را دربارهٔ برنامه بفرستید. -->
+<h1>درخواست ترجمه یا فرستادن نظر</h1>
+<p class="lead">به ما بگویید به چه زبان یا کدام کتاب‌مقدس نیاز دارید، اشکالی را گزارش کنید، یا بگویید چه چیزی برنامه را بهتر می‌کند. درخواست‌ها به ما کمک می‌کنند تصمیم بگیریم کدام کتاب‌مقدس‌ها را بعداً اضافه کنیم. همچنین می‌توانید دربارهٔ نسخه‌ای از برنامه که فروخته می‌شود یا به نام ما جا زده می‌شود به ما خبر دهید: در پیام بنویسید کجا آن را دیدید.</p>
+
+<div class="note warn">
+  <p><strong>چیزی ننویسید که شما یا کس دیگری را شناسایی کند:</strong> نه نام، نه نشانی ایمیل، نه شمارهٔ تلفن، نه کلیسا و نه مکان. ما نمی‌توانیم اینجا به پیام‌ها پاسخ دهیم و فقط آنچه می‌نویسید و تاریخ را نگه می‌داریم.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>موضوع پیام چیست؟</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ترجمه یا زبانی از کتاب‌مقدس</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> اشکال یا مشکلی در برنامه</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> نظر دربارهٔ برنامه یا این سایت</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> نسخه‌ای که فروخته می‌شود، یا نسخهٔ تغییریافته‌ای که نام ما را به کار می‌برد</label>
+  </fieldset>
+
+  <label for="language">زبان <span class="muted">(برای درخواست ترجمه)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="مثلاً فارسی، دری، پشتو">
+
+  <label for="translation">ترجمه، اگر می‌دانید <span class="muted">(اختیاری)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="مثلاً ترجمهٔ قدیم ۱۸۹۵">
+
+  <label for="message">پیام <span class="muted">(برای درخواست ترجمه اختیاری است)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">تا ۱٬۰۰۰ نویسه. به هر زبانی می‌توانید بنویسید. برای گزارش اشکال، بگویید چه کردید، چه پیش آمد و نسخهٔ برنامه چیست (تنظیمات ← درباره).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">این را خالی بگذارید</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">فرستادن</button>
+</form>
+
+<p class="muted small">ما فقط ترجمه‌ای را اضافه می‌کنیم که مالکیت عمومی داشته باشد یا مجوز آزاد داشته باشد، امین باشد و از منبعی معتبر بیاید (<a href="bibles.html">کتاب‌مقدس‌هایی که به کار می‌بریم</a> را ببینید). درخواست برای کتاب‌مقدسی که حق نشر دارد به ما کمک می‌کند بدانیم از کدام ناشران اجازه بخواهیم.</p>

@@ -1,0 +1,33 @@
+{
+ "correction": [
+  {
+   "ref": "EST 2:20",
+   "before": "以斯帖照着末底改所囑咐的，還沒有將籍貫宗族告訴人；因為以斯帖遵*末底改的命，如撫養她的時候一樣。",
+   "source": "https://ebible.org/details.php?id=cmn-cu89t",
+   "after": "以斯帖照着末底改所囑咐的，還沒有將籍貫宗族告訴人；因為以斯帖遵末底改的命，如撫養她的時候一樣。",
+   "reason": "A \"*\" sits inside the text of Esther 2:20 and 7:2; it is not a character of the text and points to no footnote. The same edition in Simplified characters has no mark in either verse, and the Union Version on Wikisource has none. Only the two marks are removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=cmn-cu89s (same edition, Simplified: EST 2:20 and 7:2 have no mark) and https://zh.wikisource.org/wiki/聖經_(和合本)/以斯帖記 (no mark)",
+   "date": "2026-12-14",
+   "proposal": "cuvt-EST-asterisks"
+  },
+  {
+   "ref": "EST 7:2",
+   "before": "這第二次在酒席筵前，王又問以斯帖說：「王后以斯帖啊，你要甚麼，我必賜給你；你求甚麼，*就是國的一半也必為你成就。」",
+   "source": "https://ebible.org/details.php?id=cmn-cu89t",
+   "after": "這第二次在酒席筵前，王又問以斯帖說：「王后以斯帖啊，你要甚麼，我必賜給你；你求甚麼，就是國的一半也必為你成就。」",
+   "reason": "A \"*\" sits inside the text of Esther 2:20 and 7:2; it is not a character of the text and points to no footnote. The same edition in Simplified characters has no mark in either verse, and the Union Version on Wikisource has none. Only the two marks are removed; the wording is unchanged.",
+   "verified_from": "https://ebible.org/details.php?id=cmn-cu89s (same edition, Simplified: EST 2:20 and 7:2 have no mark) and https://zh.wikisource.org/wiki/聖經_(和合本)/以斯帖記 (no mark)",
+   "date": "2026-12-14",
+   "proposal": "cuvt-EST-asterisks"
+  }
+ ],
+ "kept": "2026-12-14T10:40:00",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://ebible.org/details.php?id=cmn-cu89s",
+   "sha256": "369617b3c1a3c6142fcc2b0992ea316f010d2d9ae2a61edcf398a843feecd11c",
+   "bytes": 17002
+  }
+ ]
+}

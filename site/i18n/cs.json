@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Čeština: see en.json. Please have a native-speaking believer check this.",
+  "name": "Čeština",
+  "dir": "ltr",
+  "skip": "Přejít na obsah",
+  "languages": "Jazyk",
+  "site_nav": "Web",
+  "nav": {
+    "index": "Domů",
+    "reading": "Čtení",
+    "download": "Stáhnout",
+    "access": "Přístup",
+    "tools": "Nástroje",
+    "read": "Číst online",
+    "security": "Bezpečnost",
+    "bibles": "Bible",
+    "mission": "Poslání",
+    "editions": "Připravujeme",
+    "source": "Zdrojový kód",
+    "request": "Žádosti"
+  },
+  "here": {
+    "onion": "na onion webu",
+    "i2p": "na webu I2P",
+    "web": "na běžném webu"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader je zdarma pro každého, navždy.</strong> Žádná cena, žádné reklamy, žádné účty, žádné sledování.",
+    "Jste {here}. Máme tři weby: běžný web, onion web pro Tor a web I2P, všechny se stejnou aplikací a stejnými kontrolními součty (viz <a href=\"access.html\">Přístup</a>). Aplikaci stahujte jen z některého z nich a ověřte kontrolní součet.",
+    "Tento web nepoužívá JavaScript, cookies ani externí zdroje.",
+    "<a href=\"mission.html#pray\">Modlete se za nás</a>."
+  ],
+  "addr_tba": "adresa bude zveřejněna později",
+  "how_to_install": "Jak nainstalovat",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 nebo novější, na 64bitovém telefonu (téměř všechny telefony od roku 2017). Vyberte si jednu z těchto dvou, nebo níže Speed Reader Lite pro starší a levné telefony.",
+      "files": {
+        "android": "Anglická edice: KJV, BSB, hebrejské a řecké texty, s anglickými, hebrejskými a řeckými hlasy",
+        "android-intl": "Full International: všechny Bible ({language_count} jazyků) a všechny hlasy v aplikaci. Velké stahování"
+      },
+      "steps": "<ol>\n  <li>Stáhněte soubor do telefonu, nebo ho tam zkopírujte z počítače či paměťové karty.</li>\n  <li>Otevřete soubor. Pokud se Android zeptá, povolte prohlížeči nebo správci souborů <em>instalovat neznámé aplikace</em>. To je očekávané: aplikace nepochází z obchodu s aplikacemi.</li>\n  <li>Klepněte na <em>Instalovat</em> a pak otevřete Bible Speed Reader.</li>\n</ol>\n<p>Anglická edice a Full International jsou samostatné aplikace podepsané stejným klíčem: můžete nainstalovat obě vedle sebe. Pro aktualizaci nainstalujte novější soubor téže edice přes starý. Vaše poznámky a záložky zůstanou.</p>\n<p><strong>Full International obsahuje vše.</strong> Chcete-li ponechat jen to, co potřebujete: v aplikaci <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> skryje jazyky, které nečtete (nic se nesmaže). Pro uvolnění místa <em>🪶 Slim down</em>: Android neumí zmenšit nainstalovanou aplikaci, proto aplikace uloží Bible a hlasy vašich jazyků jako soubory a ukáže postup: nainstalujte Speed Reader Lite, přidejte do ní soubory a pak odinstalujte Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Malá aplikace pro starší a levné telefony, Android 8.0 nebo novější. Obsahuje šest Biblí, které mají všechny edice (KJV, BSB, WLC, LXX, SBLGNT, BYZ), a Bible jednoho regionu, ale žádné hlasy: hlasy, které chcete, přidejte později. V telefonu se jmenuje <em>Speed Reader</em> a instaluje se vedle ostatních edic. Vyberte svůj region: 64bitová pro většinu telefonů od roku 2017, 32bitová pro starší.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Jižní Asie",
+        "lite-east-asia": "Východní a jihovýchodní Asie",
+        "lite-middle-east": "Blízký východ a Střední Asie",
+        "lite-europe-americas": "Evropa a Amerika"
+      },
+      "abi": {
+        "arm64": "64bitové telefony",
+        "armv7": "32bitové telefony (starší)"
+      },
+      "steps": "<ol>\n  <li>Nejste si jisti? Zkuste nejdřív 64bitovou. Pokud Android řekne, že aplikace není kompatibilní, použijte 32bitovou.</li>\n  <li>Nainstalujte ji jako ostatní edice (viz Android výše).</li>\n  <li>Chcete-li poslouchat, stáhněte hlas v části <a href=\"#voices\">Hlasy</a> nebo <a href=\"#langpacks\">jazykový balíček</a> a pak zvolte <em>⚙ Settings → 📚 Library → Add from a file</em>. Můžete vybrat více souborů najednou.</li>\n  <li>Bible z jiného regionu: její jazykový balíček ji přidá stejným způsobem.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 nebo 11, 64bitové. Anglická edice: KJV, BSB, hebrejské a řecké texty, s anglickými, hebrejskými a řeckými hlasy. Další jazyky: přidejte <a href=\"#langpacks\">jazykové balíčky</a>.",
+      "files": {
+        "windows-setup": "Instalátor: nainstaluje za vás, bez hesla správce",
+        "windows": "Nebo: aplikace v souboru zip, běží ze své složky"
+      },
+      "steps": "<ol>\n  <li>Dejte instalační soubor do složky. Pro další jazyky rozbalte do téže složky jazykový balíček, aby složka <em>Language packs</em> byla vedle instalátoru.</li>\n  <li>Spusťte instalátor. Pokud vás Windows SmartScreen varuje, zvolte <em>Další informace</em> → <em>Přesto spustit</em>.</li>\n  <li>Instalátor ukáže jazyky ve složce <em>Language packs</em>: zaškrtněte ty, které chcete, a zvolte <em>Install</em>. Když se aplikace otevře, jsou už zaškrtnuté v jejím seznamu jazyků: potvrďte a ona je přidá. Později: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Odebrání: ve Windows <em>Nastavení → Aplikace → Bible Speed Reader → Odinstalovat</em>.</li>\n</ol>\n<p>Soubor zip: klikněte na něj pravým tlačítkem, zvolte <em>Extrahovat vše</em>, otevřete složku a spusťte <em>Bible Speed Reader.exe</em>; jazykové balíčky patří vedle něj. Pokud chyba zmiňuje <code>VCRUNTIME140.dll</code> nebo <code>MSVCP140.dll</code>, nainstalujte <em>Visual C++ Redistributable (x64)</em> od Microsoftu a zkuste to znovu.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Počítače Mac s procesorem Intel a macOS 13 (Ventura) nebo novějším. Verze pro Mac s Apple Silicon (M1 a novější) se připravuje.",
+      "files": {
+        "mac-dmg": "Obraz disku (.dmg)",
+        "mac-zip": "Nebo: aplikace v souboru zip"
+      },
+      "steps": "<ol>\n  <li>Otevřete soubor .dmg a přetáhněte <em>Bible Speed Reader</em> do <em>Aplikací</em>. (Ze souboru zip: otevřete ho a přesuňte aplikaci do <em>Aplikací</em>.)</li>\n  <li>Poprvé klikněte na aplikaci v <em>Aplikacích</em> se stisknutým Ctrl, zvolte <em>Otevřít</em> a pak znovu <em>Otevřít</em>.</li>\n  <li>Pokud tlačítko <em>Otevřít</em> chybí, zkuste aplikaci jednou otevřít, pak jděte do <em>Nastavení systému</em> → <em>Soukromí a zabezpečení</em> a zvolte <em>Přesto otevřít</em>.</li>\n</ol>\n<p>macOS varuje, protože aplikace není registrovaná u Applu. Nejprve ověřte kontrolní součet níže.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64bitová PC (x86_64). Vyberte soubor pro svůj systém.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Všechny distribuce (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Použijte řádek pro svůj soubor: první pro .deb, pak .rpm, pak Arch, pak AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Pro počítače s Tails 7 nebo novějším a s Persistent Storage. Není potřeba heslo správce ani internet. Obsahuje jazyky zemí, kde jsou věřící pronásledováni, a hlavní světové jazyky; vy vyberete, které si ponecháte.",
+      "files": {
+        "tails": "Balíček pro Tails: aplikace a její instalační skript"
+      },
+      "steps": "<ol>\n  <li>V Tails otevřete <em>Applications → Tails → Persistent Storage</em> a zapněte <em>Persistent Folder</em> a <em>Dotfiles</em>. Restartujte Tails a odemkněte Persistent Storage.</li>\n  <li>Stáhněte balíček (nebo ho zkopírujte z USB disku), <a href=\"#verify\">ověřte jeho kontrolní součet</a> a otevřete ho: rozbalí se do složky.</li>\n  <li>Přesuňte složku do <code>Persistent</code>, klikněte v ní pravým tlačítkem, zvolte <em>Open in Terminal</em> a spusťte: <code>sh install.sh</code></li>\n  <li>Otevřete Bible Speed Reader z <em>Applications → Education</em>. Vaše poznámky a záložky se ukládají do šifrovaného Persistent Storage.</li>\n</ol>\n<p>Pro aktualizaci udělejte totéž s novějším balíčkem. Všechny kroky: <a href=\"tools.html#tails\">Počítače s Tails</a>.</p>\n<p>Další jazyky: před spuštěním <code>sh install.sh</code> rozbalte do složky <a href=\"#langpacks\">jazykový balíček</a>. Skript se zeptá, které jazyky uložit do Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: malý systém Linux na USB disku (4 GB nebo více) pro téměř jakékoli 64bitové PC. Spustí se přímo do aplikace Bible, nemá vůbec žádnou síť a po vypnutí počítače vše zapomene.",
+      "files": {
+        "live": "Obraz Live Linux USB (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Ověřte kontrolní součet obrazu</a>.</li>\n  <li>Zapište ho na USB disk (disk se vymaže) pomocí balenaEtcher (Windows, Mac, Linux), Rufus v režimu „DD image“ (Windows) nebo GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Vložte disk do počítače, zapněte ho a ve spouštěcí nabídce vyberte USB disk (obvykle F12, F11, F9 nebo Esc).</li>\n</ol>\n<p>Zavřete aplikaci a zobrazí se nabídka, která umí disk zkopírovat na jiný. Všechny kroky: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Obsahuje všechny Bible a všechny hlasy: první obrazovka se zeptá, které jazyky zobrazit.</p>"
+    },
+    "langpacks": {
+      "title": "Jazykové balíčky",
+      "req": "Bible a hlasy jednoho jazyka, pro všechny edice. Každá Bible je námi podepsaná a každý hlas se kontroluje proti vlastnímu seznamu aplikace: cokoli změněného je odmítnuto.",
+      "all": "Všechny jazyky v jednom",
+      "deb": "balíček pro Debian a Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: rozbalte balíček tak, aby jeho složka <em>Language packs</em> byla vedle aplikace (vedle instalátoru nebo <em>Bible Speed Reader.exe</em>, souboru AppImage nebo <em>install.sh</em> v Tails), pak otevřete aplikaci a zaškrtněte svůj jazyk.</li>\n  <li>Telefon nebo Mac: rozbalte ho, pak zvolte <em>⚙ Settings → 📚 Library → Add from a file</em> a soubory .bsr a .bsv.</li>\n  <li>Debian nebo Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, pak zaškrtněte jazyk v aplikaci.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrenty",
+      "warning": "<p><strong>Než použijete torrent, vězte, kdo vás může vidět.</strong> Torrent získává soubor od ostatních, kteří ho mají, a během stahování ho sdílí dál. To znamená:</p>\n<ul>\n  <li><strong>Každý, kdo stahuje stejný soubor, vidí vaši internetovou adresu.</strong> Některé vlády a firmy sledují torrenty, aby viděly, kdo co stahuje. Tracker (server, který stahující navzájem seznamuje) vidí vaši adresu také.</li>\n  <li><strong>VPN jen přesouvá důvěru.</strong> Skryje vaši adresu před ostatními v torrentu, ale firma provozující VPN vidí, co děláte.</li>\n  <li><strong>Kde je čtení Bible nebezpečné, nepoužívejte běžný torrent.</strong> Použijte náš onion web přes Tor Browser, nebo torrent I2P uvnitř I2P, kde se vaše skutečná adresa neukazuje. (Nespouštějte torrenty přes Tor: může to prozradit vaši adresu a zpomaluje to Tor pro všechny.)</li>\n  <li><strong>Nepokračujte ve sdílení (seedování) z domova v zemi s omezeními.</strong> Po dokončení stahování torrent zastavte.</li>\n  <li><strong>Vždy ověřte kontrolní součet</strong> toho, co jste stáhli (viz <a href=\"#verify\">Ověřte své stažení</a>). Torrent kontroluje každý kousek, jak přichází, ale jen podepsaný seznam kontrolních součtů dokazuje, že soubor je náš.</li>\n</ul>\n<p>Kde jsou pro vás torrenty bezpečné, jsou dobrým způsobem, jak pomoci: každý, kdo dál sdílí, zrychluje získání aplikace a ztěžuje její blokování.</p>",
+      "req_web": "Otevřete magnet odkaz, nebo stáhněte soubor .torrent, v torrentovém programu. Používají veřejné trackery i samotnou torrentovou síť, takže fungují, i když jsou trackery zablokované.",
+      "req_i2p": "Pro vlastní torrentový program I2P (I2PSnark, v konzoli routeru I2P): stáhněte soubor .torrent a přidejte ho tam. Vše zůstává uvnitř I2P.",
+      "req_onion": "Na onion webu se torrenty nenabízejí: spuštění torrentu přes Tor může prozradit vaši adresu. Stahujte přímo zde, nebo použijte torrenty webu I2P uvnitř I2P.",
+      "magnet": "magnet odkaz",
+      "all": "Všechna stažení v jednom torrentu",
+      "not_yet": "Torrenty pro tuto verzi ještě nejsou připravené."
+    },
+    "bibles": {
+      "title": "Každá Bible zvlášť: sestavte si vlastní",
+      "req": "Každá Bible v aplikaci je k dispozici i jako samostatný soubor, podepsaný stejně jako aplikace. Vyberte jen to, co potřebujete: aplikaci pro své zařízení, pak Bible a hlasy pro své jazyky. Menší stahování a nic, co nechcete.",
+      "steps": "<ol>\n  <li>Nainstalujte aplikaci pro své zařízení (na Androidu je nejmenší Speed Reader Lite) a <a href=\"#verify\">ověřte její kontrolní součet</a>.</li>\n  <li>Níže otevřete svůj jazyk a stáhněte Bible, které chcete, a jeho hlas, pokud existuje.</li>\n  <li>V aplikaci: ⚙ Settings → 📚 Library → <em>Add from a file</em>, a vyberte všechny soubory najednou. Aplikace každý soubor zkontroluje a změněný odmítne.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Hlasy",
+      "req": "Pro Speed Reader Lite, nebo pro přidání jednoho hlasu do kterékoli edice (jazykový balíček hlasy také obsahuje). Stáhněte hlas pro svůj jazyk a přidejte ho v aplikaci: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Aplikace každý hlasový soubor zkontroluje a změněný odmítne.",
+      "files": {
+        "voice-en": "Angličtina (všechny anglické hlasy)",
+        "voice-ar-female-arabic-1": "Arabština: ženský hlas",
+        "voice-fa-male-persian-1": "Perština: mužský hlas 1",
+        "voice-fa-male-persian-2": "Perština: mužský hlas 2",
+        "voice-fr-female-french-1": "Francouzština: ženský hlas",
+        "voice-grc-female-greek-1": "Řečtina: ženský hlas",
+        "voice-he-male-hebrew-1": "Hebrejština: mužský hlas",
+        "voice-ko-female-korean-1": "Korejština: ženský hlas"
+      },
+      "steps": "<ol>\n  <li>Stáhněte hlasový soubor (.bsv) do telefonu, nebo ho tam zkopírujte.</li>\n  <li>V aplikaci otevřete ⚙ Settings → 📚 Library → <em>Add from a file</em> a vyberte soubor.</li>\n  <li>Když se zobrazí <em>Added</em>, vyberte hlas v ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Hlasy lze také posílat z telefonu do telefonu tlačítkem sdílení v aplikaci.</p>",
+      "voice": "hlas"
+    },
+    "source": {
+      "title": "Úplný zdrojový kód",
+      "req": "Vše potřebné k sestavení všech edic aplikace, balíčku pro Tails, Live USB a těchto webů. Licence GPL-3.0.",
+      "files": {
+        "source": "Zdrojový kód (.tar.gz)"
+      },
+      "summary": "Jak ho sestavit",
+      "steps": "<ol>\n  <li>Rozbalte ho: <code>tar -xzf {source}</code></li>\n  <li>Přečtěte si uvnitř <code>README.md</code>: uvádí, co které sestavení potřebuje (Rust, Node.js a pro Android Android SDK a NDK).</li>\n  <li>Sestavte pomocí <code>tools/build-release.sh</code>, například <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Hlasové modely a řečový engine nejsou náš kód, proto nejsou zahrnuty: <code>tools/fetch-voices.sh</code> a <code>tools/fetch-onnxruntime.sh</code> je stáhnou a každý soubor zkontrolují proti kontrolním součtům uvedeným ve zdrojovém kódu.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone a iPad (iOS) <span class=\"soon-tag\">Již brzy</span></h2>\n<p class=\"req\">Verze pro iPhone a iPad se připravuje a bude zdarma jako ostatní.</p>\n<p>Mezitím můžete číst v prohlížeči pomocí <a href=\"read/\">Číst online</a>.<!--onion--> Na iPhonu otevřete tento web v <em>Onion Browser</em>, prohlížeči, který Tor Project doporučuje pro iOS. Umí i předčítat, pokud se při té návštěvě rozhodnete stáhnout hlas.<!--/onion--><!--i2p--> Pro iPhone neexistuje prohlížeč I2P: otevřete místo toho náš onion web v <em>Onion Browser</em>.<!--/i2p--><!--web--> Také předčítá vlastními hlasy aplikace, které běží ve vašem prohlížeči.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bible",
+    "language": "Jazyk",
+    "voice": "Hlas"
+  },
+  "bibles_menu": {
+    "label": "Bible",
+    "bibles": "Dostupné Bible",
+    "authentic": "Jak je udržujeme beze změn",
+    "corrections": "Opravy",
+    "bsb": "BSB"
+  }
+}

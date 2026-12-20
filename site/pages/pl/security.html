@@ -1,0 +1,67 @@
+<!-- title: Bezpieczeństwo | nav: security | description: Jak Bible Speed Reader chroni tekst Biblii i ludzi, którzy ją czytają. -->
+<h1>Jak aplikacja cię chroni</h1>
+<p class="lead">Tworzymy tę aplikację dla ludzi, którzy mogą być obserwowani, przeszukiwani lub karani za czytanie Biblii. Każda jej część ma chronić dwie rzeczy: Słowo Boże, zachowane dokładnie tak, jak podaje je każdy przekład, oraz ciebie przed zdemaskowaniem.</p>
+
+<h2>Żadnego przekładu nie można potajemnie zmienić</h2>
+<ul class="checks">
+  <li><strong>Każda Biblia jest podpisana.</strong> Każdy tekst ma podpis cyfrowy (Ed25519). Aplikacja sprawdza go za każdym razem, gdy otwiera Biblię, i odrzuca każdą kopię, w której zmieniono choćby jedną literę.</li>
+  <li><strong>Widzisz, kto ją wydał.</strong> Nasze Biblie pokazują <em>✓ Verified</em> i odcisk naszego wydawcy, <span class="hash">{{publisher_fp}}</span>. Biblia podpisana przez kogokolwiek innego jest wyraźnie oznaczona <em>Unverified publisher</em>.</li>
+  <li><strong>Tekst żadnego przekładu nie jest nigdy redagowany.</strong> Usuwamy tylko znaki formatowania, aby tekst można było pokazywać słowo po słowie. Każda Biblia zapisuje, skąd pochodzi i co z nią zrobiono (<a href="authentic.html">więcej</a>).</li>
+</ul>
+
+<h2>Nic o tobie nie opuszcza twojego urządzenia</h2>
+<ul class="checks">
+  <li><strong>Działa całkowicie bez internetu.</strong> Biblie i głosy są w aplikacji (Speed Reader Lite i aplikacje na komputer przechowują te, które dodasz). Po zainstalowaniu nigdy nie potrzebuje internetu.</li>
+  <li><strong>Żadnych uprawnień na Androidzie.</strong> Od wersji 0.3.6 aplikacja na Androida nie prosi o żadne uprawnienia, nawet o dostęp do internetu, więc nie może niczego wysłać z twojego telefonu. Możesz to sprawdzić w ustawieniach telefonu, w uprawnieniach aplikacji.</li>
+  <li><strong>Bez konta, bez śledzenia.</strong> Bez rejestracji, bez statystyk, bez reklam, bez raportów o awariach, nic nie jest wysyłane do nas. Nie wiemy, kto używa aplikacji, i nikt nie może nas zmusić, byśmy to powiedzieli.</li>
+  <li><strong>Wbudowane głosy.</strong> Aplikacja czyta na głos własnymi głosami, nigdy usługą mowy twojego telefonu czy komputera, więc nikt inny nie słyszy, co czytasz.</li>
+  <li><strong>Tylko Tor, jeśli kiedykolwiek online.</strong> Aplikacja ma wbudowaną sieć Tor. Jeśli kiedyś zostanie dodana funkcja online, będzie łączyć się tylko przez Tora i raczej się zatrzyma, niż połączy bezpośrednio.</li>
+  <li><strong>Bez kopii w chmurze (Android).</strong> Twoje czytanie, notatki i zakładki nigdy nie są kopiowane do kopii zapasowych Google ani na inny telefon.</li>
+</ul>
+
+<h2>Ochrona, jeśli twoje urządzenie zostanie zabrane</h2>
+<ul class="checks">
+  <li><strong>Zablokuj notatki.</strong> Notatki i zakładki można zablokować hasłem (szyfrowanie AES-256). Bez hasła nie da się ich przeczytać.</li>
+  <li><strong>Ekran prywatności (Android).</strong> Włącz go, aby blokować zrzuty ekranu i pokazywać pusty ekran na liście ostatnich aplikacji.</li>
+  <li><strong>Zaszyfrowane pliki Biblii.</strong> Biblię można udostępnić jako zaszyfrowany plik, który otwiera się tylko hasłem, więc kopii na karcie pamięci czy telefonie nie przeczyta nikt inny.</li>
+</ul>
+
+<h2>Prawdziwe pliki do pobrania</h2>
+<ul class="checks">
+  <li><strong>Podpisana aplikacja na Androida.</strong> Android przyjmuje tylko aktualizacje podpisane naszym kluczem wydania (odcisk certyfikatu na <a href="download.html#verify">stronie pobierania</a>).</li>
+  <li><strong>Sumy kontrolne dla każdego pliku.</strong> Możesz potwierdzić, że pobrałeś dokładnie ten plik, który opublikowaliśmy.</li>
+  <li><strong>Żadnych ukrytych śladów.</strong> Nasze pliki i obrazy nie zawierają imion, miejsc ani innych ukrytych szczegółów o ludziach, którzy je stworzyli.</li>
+</ul>
+
+<h2>Ta strona</h2>
+<ul class="checks">
+<!--onion-->  <li>Jest dostępna tylko jako usługa onion, więc ani my, ani nikt, kto obserwuje sieć, nie widzi, kto ją odwiedza.</li>
+  <li>Nie używa JavaScriptu, plików cookie, zewnętrznych czcionek ani obrazów, ani trackerów. Działa z Tor Browser ustawionym na <em>Safest</em>.</li>
+  <li>Czytnik online pod <a href="read/">read/</a> to jedyna część, która potrzebuje JavaScriptu. Jeśli twój Tor Browser go blokuje, użyj zamiast niego aplikacji: do regularnego czytania i tak jest bezpieczniejszym wyborem.</li>
+  <li>Czytnik online może czytać na głos, tylko jeśli tego chcesz. Głos jest pobierany przez Tora przy każdej wizycie i przechowywany tylko w pamięci. Mowa powstaje w twojej przeglądarce, więc nic z tego, co czytasz, nie jest nigdzie wysyłane. Potrzebuje WebAssembly, na który Tor Browser pozwala tylko na poziomie <em>Standard</em>. Aplikacja czyta na głos bez internetu i bez tego wszystkiego.</li><!--/onion-->
+<!--i2p-->  <li>Jest dostępna tylko wewnątrz sieci I2P, więc ani my, ani nikt, kto obserwuje sieć, nie widzi, kto ją odwiedza.</li>
+  <li>Nie używa JavaScriptu, plików cookie, zewnętrznych czcionek ani obrazów, ani trackerów. Działa z wyłączonym JavaScriptem.</li>
+  <li>Czytnik online pod <a href="read/">read/</a> to jedyna część, która potrzebuje JavaScriptu. Jeśli twoja przeglądarka go blokuje, użyj zamiast niego aplikacji: do regularnego czytania i tak jest bezpieczniejszym wyborem.</li>
+  <li>Czytnik online może czytać na głos, tylko jeśli tego chcesz. Głos jest pobierany przez I2P przy każdej wizycie i przechowywany tylko w pamięci. Mowa powstaje w twojej przeglądarce, więc nic z tego, co czytasz, nie jest nigdzie wysyłane. Potrzebuje JavaScriptu i WebAssembly. Aplikacja czyta na głos bez internetu i bez tego wszystkiego.</li>
+  <li>Używaj przeglądarki ustawionej tylko do I2P, nie swojej codziennej, żeby strony I2P i zwykłe strony nigdy się nie mieszały.</li><!--/i2p-->
+<!--web-->  <li>To zwykła strona internetowa. Twój dostawca internetu i każdy, kto obserwuje sieć, widzi, że ją odwiedzasz, choć nie widzi, co czytasz. <strong>Jeśli tam, gdzie mieszkasz, czytanie Biblii jest niebezpieczne, używaj zamiast niej naszej strony onion przez Tor Browser albo naszej strony I2P</strong> (zob. <a href="access.html">Jak wejść</a>).</li>
+  <li>Jej strony nie używają JavaScriptu, plików cookie, zewnętrznych czcionek ani obrazów, ani trackerów.</li>
+  <li>Czytnik online pod <a href="read/">read/</a> potrzebuje JavaScriptu. Czyta na głos głosami samej aplikacji, działającymi w twojej przeglądarce: głos jest pobierany z tej strony jeden raz, sprawdzany i przechowywany przez przeglądarkę. To, co czytasz, nigdy nie jest nigdzie wysyłane.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Jak zachować bezpieczeństwo tam, gdzie wiara jest ograniczana</h2>
+<p>Żadna aplikacja nie uczyni cię niewidzialnym. Jeśli tam, gdzie mieszkasz, posiadanie Biblii jest niebezpieczne, pomyśl, prosimy, także o tym:</p>
+<ul>
+  <li><strong>Każdy, kto może otworzyć twój telefon, zobaczy, że aplikacja jest zainstalowana.</strong> Używaj silnego kodu blokady i pomyśl, kto mógłby sprawdzić twoje urządzenie, na przykład na granicy, w punkcie kontrolnym czy w domu.</li>
+  <li><strong>Nie zapisuj imion w notatkach.</strong> Nigdy nie zapisuj imion, miejsc ani numerów telefonów innych wierzących. Informacji, której nie ma, nie da się znaleźć.</li>
+  <li><strong>Używaj blokady notatek, a na Androidzie ekranu prywatności.</strong></li>
+  <li><strong>Utrzymuj urządzenie zaszyfrowane i aktualne.</strong> Większość nowoczesnych telefonów szyfruje się sama, gdy ustawiony jest kod blokady.</li>
+<!--onion-->  <li><strong>Odwiedzaj tę stronę tylko przez Tor Browser</strong> albo naszą stronę I2P przez przeglądarkę ustawioną do I2P, i bierz aplikację tylko z naszych stron lub od kogoś zaufanego, sprawdzając sumę kontrolną.</li><!--/onion--><!--i2p-->  <li><strong>Odwiedzaj tę stronę tylko przez przeglądarkę ustawioną do I2P</strong> albo naszą stronę onion przez Tor Browser, i bierz aplikację tylko z naszych stron lub od kogoś zaufanego, sprawdzając sumę kontrolną.</li><!--/i2p--><!--web-->  <li><strong>Odwiedzaj naszą stronę onion przez Tor Browser albo naszą stronę I2P,</strong> nie tę stronę internetową, i bierz aplikację tylko z naszych stron lub od kogoś zaufanego, sprawdzając sumę kontrolną (zob. <a href="access.html">Jak wejść</a>).</li><!--/web-->
+  <li><strong>Przekazuj z rąk do rąk.</strong> Aplikację można przekazać na karcie pamięci lub przez przesyłanie plików, bez sklepu z aplikacjami i bez internetu. Sklepy z aplikacjami mogą usuwać aplikacje i zapisywać, kto je zainstalował.</li>
+  <li><strong>Znaj prawo tam, gdzie jesteś,</strong> i zapytaj zaufanych miejscowych wierzących, jak dbają o swoje bezpieczeństwo.</li>
+</ul>
+
+<blockquote class="verse">
+  Pamiętajcie na więźniów, jakobyście spółwięźniami byli; na utrapionych, jako ci, którzy też w ciele jesteście.
+  <cite>Żydów 13:3 (Biblia Gdańska)</cite>
+</blockquote>

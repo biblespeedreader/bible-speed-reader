@@ -1,0 +1,67 @@
+<!-- title: Seguridad | nav: security | description: Paano pinoprotektahan ng Bible Speed Reader ang teksto ng Bibliya at ang mga bumabasa nito. -->
+<h1>Paano ka pinananatiling ligtas ng app</h1>
+<p class="lead">Ginagawa namin ang app na ito para sa mga taong maaaring bantayan, halughugin, o parusahan dahil sa pagbasa ng Bibliya. Bawat bahagi nito ay ginawa para protektahan ang dalawang bagay: ang Salita ng Diyos, iniingatan nang eksakto gaya ng pagbibigay ng bawat salin, at ikaw, para hindi ka malantad.</p>
+
+<h2>Walang salin na maaaring palihim na baguhin</h2>
+<ul class="checks">
+  <li><strong>Bawat Bibliya ay nilagdaan.</strong> May dalang digital signature (Ed25519) ang bawat teksto. Sinusuri ito ng app tuwing nagbubukas ito ng Bibliya, at tinatanggihan ang anumang kopyang may binagong kahit isang titik.</li>
+  <li><strong>Makikita mo kung sino ang naglathala nito.</strong> Ipinapakita ng aming mga Bibliya ang <em>✓ Verified</em> at ang aming publisher fingerprint, <span class="hash">{{publisher_fp}}</span>. Ang Bibliyang nilagdaan ng iba ay malinaw na may markang <em>Unverified publisher</em>.</li>
+  <li><strong>Hindi kailanman ine-edit ang teksto ng salin.</strong> Inaalis lang namin ang mga marka ng formatting, para maipakita ang teksto nang salita por salita. Nakasaad sa bawat Bibliya kung saan ito galing at ano ang ginawa rito (<a href="authentic.html">higit pa</a>).</li>
+</ul>
+
+<h2>Walang anuman tungkol sa iyo ang umaalis sa iyong device</h2>
+<ul class="checks">
+  <li><strong>Gumagana nang ganap na walang internet.</strong> Nasa app ang mga Bibliya at boses (itinatago ng Speed Reader Lite at ng mga computer app ang mga idinadagdag mo). Pagkatapos i-install, hindi na kailangan ng internet kailanman.</li>
+  <li><strong>Walang permission sa Android.</strong> Mula bersyon 0.3.6, walang hinihinging permission ang Android app, kahit internet access, kaya wala itong maipapadala mula sa iyong telepono. Masusuri mo ito sa mga setting ng iyong telepono, sa ilalim ng mga permission ng app.</li>
+  <li><strong>Walang account, walang pagsubaybay.</strong> Walang pag-sign up, walang analytics, walang ad, walang crash report, walang ipinapadala pauwi. Hindi namin alam kung sino ang gumagamit ng app, at hindi kami mapipilit na sabihin ito.</li>
+  <li><strong>Mga nakapaloob na boses.</strong> Nagbabasa nang malakas ang app gamit ang sarili nitong mga boses, hindi kailanman ang speech service ng telepono o computer, kaya walang ibang nakaririnig kung ano ang binabasa mo.</li>
+  <li><strong>Tor lang, kung kumonekta man ito online.</strong> May nakapaloob na Tor network ang app. Kung madagdagan man ng online na feature, kokonekta lang ito sa Tor at mas pipiliing huminto kaysa kumonekta nang direkta.</li>
+  <li><strong>Walang cloud backup (Android).</strong> Ang iyong pagbasa, tala, at bookmark ay hindi kailanman kinokopya sa mga backup ng Google o sa ibang telepono.</li>
+</ul>
+
+<h2>Proteksyon kung kunin ang iyong device</h2>
+<ul class="checks">
+  <li><strong>I-lock ang iyong mga tala.</strong> Maaaring i-lock ang mga tala at bookmark gamit ang passphrase (AES-256 encryption). Kung walang passphrase, hindi mababasa ang mga ito.</li>
+  <li><strong>Privacy screen (Android).</strong> I-on ito para i-block ang mga screenshot at magpakita ng blangkong screen sa listahan ng mga kamakailang app.</li>
+  <li><strong>Mga naka-encrypt na Bible file.</strong> Maaaring ibahagi ang Bibliya bilang naka-encrypt na file na bumubukas lang gamit ang passphrase, kaya hindi mababasa ng iba ang kopya sa memory card o telepono.</li>
+</ul>
+
+<h2>Mga tunay na download</h2>
+<ul class="checks">
+  <li><strong>Nilagdaang Android app.</strong> Tinatanggap lang ng Android ang mga update na nilagdaan ng aming release key (nasa <a href="download.html#verify">pahina ng download</a> ang fingerprint ng certificate).</li>
+  <li><strong>Mga checksum para sa bawat file.</strong> Makukumpirma mong ang iyong download ay eksaktong ang file na inilathala namin.</li>
+  <li><strong>Walang nakatagong bakas.</strong> Ang aming mga file at larawan ay walang pangalan, lokasyon, o iba pang nakatagong datos tungkol sa mga gumawa nito.</li>
+</ul>
+
+<h2>Ang site na ito</h2>
+<ul class="checks">
+<!--onion-->  <li>Makukuha lang ito bilang onion service, kaya hindi namin o ng sinumang nagbabantay sa network makikita kung sino ang bumibisita.</li>
+  <li>Hindi ito gumagamit ng JavaScript, cookies, panlabas na font o larawan, o tracker. Gumagana ito sa Tor Browser na nakatakda sa <em>Safest</em>.</li>
+  <li>Ang online reader sa <a href="read/">read/</a> ang tanging bahaging nangangailangan ng JavaScript. Kung i-block ito ng iyong Tor Browser, gamitin sa halip ang app: ito naman ang mas ligtas na pagpipilian para sa regular na pagbasa.</li>
+  <li>Kaya ng online reader na magbasa nang malakas, kung pipiliin mo lang. Dina-download ang boses sa Tor sa bawat pagbisita at itinatago lang sa memory. Ginagawa ang pagsasalita sa iyong browser, kaya walang anumang binabasa mo ang ipinapadala kahit saan. Kailangan nito ng WebAssembly, na pinapayagan lang ng Tor Browser sa <em>Standard</em>. Nagbabasa nang malakas ang app nang walang internet, nang wala ang alinman dito.</li><!--/onion-->
+<!--i2p-->  <li>Makukuha lang ito sa loob ng I2P network, kaya hindi namin o ng sinumang nagbabantay sa network makikita kung sino ang bumibisita.</li>
+  <li>Hindi ito gumagamit ng JavaScript, cookies, panlabas na font o larawan, o tracker. Gumagana ito nang naka-off ang JavaScript.</li>
+  <li>Ang online reader sa <a href="read/">read/</a> ang tanging bahaging nangangailangan ng JavaScript. Kung i-block ito ng iyong browser, gamitin sa halip ang app: ito naman ang mas ligtas na pagpipilian para sa regular na pagbasa.</li>
+  <li>Kaya ng online reader na magbasa nang malakas, kung pipiliin mo lang. Dina-download ang boses sa I2P sa bawat pagbisita at itinatago lang sa memory. Ginagawa ang pagsasalita sa iyong browser, kaya walang anumang binabasa mo ang ipinapadala kahit saan. Kailangan nito ng JavaScript at WebAssembly. Nagbabasa nang malakas ang app nang walang internet, nang wala ang alinman dito.</li>
+  <li>Gumamit ng browser na naka-set up para lang sa I2P, hindi ang pang-araw-araw mong browser, para hindi kailanman magkahalo ang mga I2P site at karaniwang site.</li><!--/i2p-->
+<!--web-->  <li>Ito ang karaniwang site. Nakikita ng iyong internet provider at ng sinumang nagbabantay sa network na binibisita mo ito, pero hindi ang binabasa mo. <strong>Kung mapanganib ang pagbasa ng Bibliya kung saan ka nakatira, gamitin sa halip ang aming onion site gamit ang Tor Browser, o ang aming I2P site</strong> (tingnan ang <a href="access.html">Pag-access</a>).</li>
+  <li>Hindi gumagamit ang mga pahina nito ng JavaScript, cookies, panlabas na font o larawan, o tracker.</li>
+  <li>Kailangan ng JavaScript ang online reader sa <a href="read/">read/</a>. Nagbabasa ito nang malakas gamit ang sariling mga boses ng app na tumatakbo sa iyong browser: minsan lang dina-download ang boses mula sa site na ito, sinusuri, at itinatago ng browser. Ang binabasa mo ay hindi kailanman ipinapadala kahit saan.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Manatiling ligtas kung saan may paghihigpit sa pananampalataya</h2>
+<p>Walang app na makapagpapawala sa iyo sa paningin. Kung mapanganib ang pagkakaroon ng Bibliya kung saan ka nakatira, isipin din ito:</p>
+<ul>
+  <li><strong>Makikita ng sinumang makapagbubukas ng iyong telepono na naka-install ang app.</strong> Gumamit ng matibay na passcode, at isipin kung sino ang maaaring sumuri sa iyong device, halimbawa sa hangganan, checkpoint, o sa bahay.</li>
+  <li><strong>Huwag magsulat ng mga pangalan sa mga tala.</strong> Huwag kailanman isulat ang mga pangalan, lokasyon, o numero ng telepono ng ibang mananampalataya. Ang datos na wala ay hindi matatagpuan.</li>
+  <li><strong>Gamitin ang lock ng tala at, sa Android, ang privacy screen.</strong></li>
+  <li><strong>Panatilihing naka-encrypt at updated ang iyong device.</strong> Karamihan sa mga modernong telepono ay kusang nag-e-encrypt kapag may passcode.</li>
+<!--onion-->  <li><strong>Bisitahin lang ang site na ito gamit ang Tor Browser,</strong> o ang aming I2P site gamit ang browser na naka-set up para sa I2P, at kunin lang ang app mula sa aming mga site o sa taong pinagkakatiwalaan mo, at suriin ang checksum.</li><!--/onion--><!--i2p-->  <li><strong>Bisitahin lang ang site na ito gamit ang browser na naka-set up para sa I2P,</strong> o ang aming onion site gamit ang Tor Browser, at kunin lang ang app mula sa aming mga site o sa taong pinagkakatiwalaan mo, at suriin ang checksum.</li><!--/i2p--><!--web-->  <li><strong>Bisitahin ang aming onion site gamit ang Tor Browser, o ang aming I2P site,</strong> hindi ang site na ito, at kunin lang ang app mula sa aming mga site o sa taong pinagkakatiwalaan mo, at suriin ang checksum (tingnan ang <a href="access.html">Pag-access</a>).</li><!--/web-->
+  <li><strong>Magbahagi mula tao sa tao.</strong> Maaaring ipasa ang app gamit ang memory card o file transfer, nang walang app store at walang internet. Maaaring alisin ng mga app store ang mga app at itala kung sino ang nag-install ng mga ito.</li>
+  <li><strong>Alamin ang mga batas kung nasaan ka,</strong> at tanungin ang mga pinagkakatiwalaang lokal na mananampalataya kung paano sila nananatiling ligtas.</li>
+</ul>
+
+<blockquote class="verse">
+  Alalahanin ninyo ang mga may tanikala, gaya ng kayo'y nangagagapos na kasama nila; ang mga tinatampalasan na gaya ng kayo naman ay tinatampalasan sa katawan.
+  <cite>Mga Hebreo 13:3 (Ang Biblia 1905)</cite>
+</blockquote>

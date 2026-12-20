@@ -1,0 +1,67 @@
+<!-- title: Turvalisus | nav: security | description: Kuidas Bible Speed Reader kaitseb piibliteksti ja neid, kes seda loevad. -->
+<h1>Kuidas rakendus teid kaitseb</h1>
+<p class="lead">Ehitame seda rakendust inimestele, keda võidakse Piibli lugemise eest jälgida, läbi otsida või karistada. Iga selle osa on tehtud kaitsma kahte asja: Jumala Sõna, säilitatuna täpselt nii, nagu iga tõlge selle annab, ja teid, et teid ei paljastataks.</p>
+
+<h2>Ühtegi tõlget ei saa salaja muuta</h2>
+<ul class="checks">
+  <li><strong>Iga Piibel on allkirjastatud.</strong> Igal tekstil on digitaalallkiri (Ed25519). Rakendus kontrollib seda iga kord, kui see Piibli avab, ja lükkab tagasi iga koopia, milles on muudetud kas või üks täht.</li>
+  <li><strong>Näete, kes selle avaldas.</strong> Meie Piiblid näitavad <em>✓ Verified</em> ja meie väljaandja sõrmejälge, <span class="hash">{{publisher_fp}}</span>. Kellegi teise allkirjastatud Piibel on selgelt märgitud <em>Unverified publisher</em>.</li>
+  <li><strong>Tõlke teksti ei toimetata kunagi.</strong> Eemaldame ainult vorminduse märgid, et teksti saaks näidata sõna-sõnalt. Iga Piibel märgib, kust see pärineb ja mida sellega tehti (<a href="authentic.html">lisateave</a>).</li>
+</ul>
+
+<h2>Miski teie kohta ei lahku teie seadmest</h2>
+<ul class="checks">
+  <li><strong>Töötab täiesti ilma internetita.</strong> Piiblid ja hääled on rakenduses (Speed Reader Lite ja arvutirakendused hoiavad alles need, mille lisate). Pärast paigaldamist pole kunagi internetti vaja.</li>
+  <li><strong>Androidis pole õigusi.</strong> Alates versioonist 0.3.6 ei küsi Androidi rakendus üldse õigusi, isegi mitte internetiühendust, nii et see ei saa teie telefonist midagi saata. Seda saate kontrollida telefoni sätetes, rakenduse õiguste all.</li>
+  <li><strong>Ei kontosid, ei jälgimist.</strong> Ei registreerimist, ei analüütikat, ei reklaame, ei krahhiaruandeid, midagi ei saadeta koju. Me ei tea, kes rakendust kasutab, ega saa meid sundida seda ütlema.</li>
+  <li><strong>Sisseehitatud hääled.</strong> Rakendus loeb ette oma häältega, mitte kunagi telefoni või arvuti kõneteenusega, nii et keegi teine ei kuule, mida te loete.</li>
+  <li><strong>Ainult Tor, kui see kunagi võrku ühendub.</strong> Rakendusse on sisse ehitatud Tori võrk. Kui kunagi lisatakse veebifunktsioon, ühendub see ainult Tori kaudu ja pigem peatub kui ühendub otse.</li>
+  <li><strong>Pilvevarundust pole (Android).</strong> Teie lugemist, märkmeid ja järjehoidjaid ei kopeerita kunagi Google'i varukoopiatesse ega teise telefoni.</li>
+</ul>
+
+<h2>Kaitse, kui teie seade võetakse ära</h2>
+<ul class="checks">
+  <li><strong>Lukustage oma märkmed.</strong> Märkmeid ja järjehoidjaid saab lukustada paroolfraasiga (AES-256 krüpteerimine). Ilma paroolfraasita ei saa neid lugeda.</li>
+  <li><strong>Privaatsusekraan (Android).</strong> Lülitage see sisse, et blokeerida ekraanipildid ja näidata hiljutiste rakenduste loendis tühja ekraani.</li>
+  <li><strong>Krüpteeritud Piiblifailid.</strong> Piiblit saab jagada krüpteeritud failina, mis avaneb ainult paroolfraasiga, nii et mälukaardil või telefonis olevat koopiat ei saa keegi teine lugeda.</li>
+</ul>
+
+<h2>Ehtsad allalaadimised</h2>
+<ul class="checks">
+  <li><strong>Allkirjastatud Androidi rakendus.</strong> Android võtab vastu ainult meie väljalaske võtmega allkirjastatud uuendusi (sertifikaadi sõrmejälg on <a href="download.html#verify">allalaadimise leheküljel</a>).</li>
+  <li><strong>Kontrollsummad iga faili jaoks.</strong> Saate kinnitada, et teie allalaadimine on täpselt see fail, mille avaldasime.</li>
+  <li><strong>Varjatud jälgi pole.</strong> Meie failid ja pildid ei sisalda nimesid, asukohti ega muid varjatud andmeid nende tegijate kohta.</li>
+</ul>
+
+<h2>See sait</h2>
+<ul class="checks">
+<!--onion-->  <li>See on saadaval ainult onion-teenusena, nii et ei meie ega keegi, kes võrku jälgib, ei näe, kes seda külastab.</li>
+  <li>See ei kasuta JavaScripti, küpsiseid, väliseid fonte ega pilte ega jälgijaid. See töötab Tor Browseriga, mis on seatud tasemele <em>Safest</em>.</li>
+  <li>Veebilugeja aadressil <a href="read/">read/</a> on ainus osa, mis vajab JavaScripti. Kui teie Tor Browser selle blokeerib, kasutage selle asemel rakendust: see on regulaarseks lugemiseks niikuinii ohutum valik.</li>
+  <li>Veebilugeja oskab ette lugeda ainult siis, kui te seda valite. Hääl laaditakse igal külastusel alla Tori kaudu ja hoitakse ainult mälus. Kõne tekib teie brauseris, nii et midagi, mida loete, ei saadeta kuhugi. Vaja on WebAssemblyt, mida Tor Browser lubab ainult tasemel <em>Standard</em>. Rakendus loeb ette ilma internetita, ilma millegi sellist.</li><!--/onion-->
+<!--i2p-->  <li>See on saadaval ainult I2P-võrgus, nii et ei meie ega keegi, kes võrku jälgib, ei näe, kes seda külastab.</li>
+  <li>See ei kasuta JavaScripti, küpsiseid, väliseid fonte ega pilte ega jälgijaid. See töötab väljalülitatud JavaScriptiga.</li>
+  <li>Veebilugeja aadressil <a href="read/">read/</a> on ainus osa, mis vajab JavaScripti. Kui teie brauser selle blokeerib, kasutage selle asemel rakendust: see on regulaarseks lugemiseks niikuinii ohutum valik.</li>
+  <li>Veebilugeja oskab ette lugeda ainult siis, kui te seda valite. Hääl laaditakse igal külastusel alla I2P kaudu ja hoitakse ainult mälus. Kõne tekib teie brauseris, nii et midagi, mida loete, ei saadeta kuhugi. Vaja on JavaScripti ja WebAssemblyt. Rakendus loeb ette ilma internetita, ilma millegi sellist.</li>
+  <li>Kasutage ainult I2P jaoks seadistatud brauserit, mitte oma igapäevast brauserit, et I2P-saidid ja tavalised saidid kunagi segi ei läheks.</li><!--/i2p-->
+<!--web-->  <li>See on tavaline sait. Teie internetiteenuse pakkuja ja igaüks, kes võrku jälgib, näeb, et te seda külastate, kuid mitte seda, mida te loete. <strong>Kui seal, kus elate, on Piibli lugemine ohtlik, kasutage selle asemel meie onion-saiti koos Tor Browseriga või meie I2P-saiti</strong> (vt <a href="access.html">Juurdepääs</a>).</li>
+  <li>Selle leheküljed ei kasuta JavaScripti, küpsiseid, väliseid fonte ega pilte ega jälgijaid.</li>
+  <li>Veebilugeja aadressil <a href="read/">read/</a> vajab JavaScripti. See loeb ette rakenduse enda häältega, mis töötavad teie brauseris: hääl laaditakse sellelt saidilt üks kord alla, kontrollitakse ja brauser hoiab selle alles. Seda, mida loete, ei saadeta kunagi kuhugi.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Püsige turvaliselt seal, kus usk on piiratud</h2>
+<p>Ükski rakendus ei saa teid nähtamatuks teha. Kui seal, kus elate, on Piibli omamine ohtlik, mõelge ka sellele:</p>
+<ul>
+  <li><strong>Igaüks, kes saab teie telefoni avada, näeb, et rakendus on paigaldatud.</strong> Kasutage tugevat pääsukoodi ja mõelge, kes võib teie seadet kontrollida, näiteks piiril, kontrollpunktis või kodus.</li>
+  <li><strong>Ärge kirjutage märkmetesse nimesid.</strong> Ärge kunagi kirjutage üles teiste usklike nimesid, asukohti ega telefoninumbreid. Andmeid, mida pole olemas, ei saa leida.</li>
+  <li><strong>Kasutage märkmete lukku ja Androidis privaatsusekraani.</strong></li>
+  <li><strong>Hoidke oma seade krüpteeritud ja uuendatud.</strong> Enamik tänapäevaseid telefone krüpteerib end ise, kui pääsukood on seatud.</li>
+<!--onion-->  <li><strong>Külastage seda saiti ainult Tor Browseriga</strong> või meie I2P-saiti I2P jaoks seadistatud brauseriga ning hankige rakendus ainult meie saitidelt või kelleltki, keda usaldate, ja kontrollige kontrollsummat.</li><!--/onion--><!--i2p-->  <li><strong>Külastage seda saiti ainult I2P jaoks seadistatud brauseriga</strong> või meie onion-saiti Tor Browseriga ning hankige rakendus ainult meie saitidelt või kelleltki, keda usaldate, ja kontrollige kontrollsummat.</li><!--/i2p--><!--web-->  <li><strong>Külastage meie onion-saiti Tor Browseriga või meie I2P-saiti,</strong> mitte seda saiti, ning hankige rakendus ainult meie saitidelt või kelleltki, keda usaldate, ja kontrollige kontrollsummat (vt <a href="access.html">Juurdepääs</a>).</li><!--/web-->
+  <li><strong>Jagage käest kätte.</strong> Rakendust saab edasi anda mälukaardi või failiedastusega, ilma rakenduste poe ja internetita. Rakenduste poed võivad rakendusi eemaldada ja registreerida, kes need paigaldas.</li>
+  <li><strong>Teadke seadusi seal, kus olete,</strong> ja küsige usaldusväärsetelt kohalikelt usklikelt, kuidas nad turvaliselt püsivad.</li>
+</ul>
+
+<blockquote class="verse">
+  Pidage meeles vange, otsekui oleksite ahelates koos nendega, ja neid, keda väärkoheldakse, otsekui tunneksite seda oma nahal.
+  <cite>Heebrealastele 13:3 (Biblica® Vaba kasutusega Uus Testament)</cite>
+</blockquote>

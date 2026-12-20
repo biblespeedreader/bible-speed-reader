@@ -1,0 +1,36 @@
+<!-- title: ଅନୁବାଦ ଅନୁରୋଧ କରନ୍ତୁ | nav: request | description: ବାଇବଲ୍ ଅନୁବାଦ କିମ୍ବା ଭାଷା ମାଗନ୍ତୁ, କିମ୍ବା ଆପ୍ ବିଷୟରେ ମତାମତ ପଠାନ୍ତୁ। -->
+<h1>ଅନୁବାଦ ଅନୁରୋଧ କରନ୍ତୁ କିମ୍ବା ମତାମତ ପଠାନ୍ତୁ</h1>
+<p class="lead">ଆପଣଙ୍କୁ କେଉଁ ଭାଷା କିମ୍ବା ବାଇବଲ୍ ଦରକାର କୁହନ୍ତୁ, ତ୍ରୁଟି ଜଣାନ୍ତୁ, କିମ୍ବା ଆପକୁ କ'ଣ ଭଲ କରିବ କୁହନ୍ତୁ। ଅନୁରୋଧ ଆମକୁ ପରବର୍ତ୍ତୀ କେଉଁ ବାଇବଲ୍ ଯୋଡ଼ିବା ସ୍ଥିର କରିବାରେ ସାହାଯ୍ୟ କରେ। ଆପଣ ବିକ୍ରି ହେଉଥିବା କିମ୍ବା ଆମର ବୋଲି ଦେଖାଯାଉଥିବା ଆପ୍ କପି ବିଷୟରେ ମଧ୍ୟ ଜଣାଇପାରିବେ: ଏହାକୁ କେଉଁଠି ଦେଖିଲେ ସନ୍ଦେଶରେ କୁହନ୍ତୁ।</p>
+
+<div class="note warn">
+  <p><strong>ଆପଣଙ୍କୁ କିମ୍ବା ଅନ୍ୟ କାହାକୁ ଚିହ୍ନାଉଥିବା କିଛି ଲେଖନ୍ତୁ ନାହିଁ:</strong> ନାମ, ଇମେଲ୍ ଠିକଣା, ଫୋନ୍ ନମ୍ବର, ମଣ୍ଡଳୀ କିମ୍ବା ସ୍ଥାନ ନାହିଁ। ଆମେ ଏଠାରେ ସନ୍ଦେଶର ଉତ୍ତର ଦେଇପାରୁନାହିଁ, ଓ ଆମେ କେବଳ ଆପଣ ଟାଇପ୍ କରିଥିବା ଓ ତାରିଖ ରଖୁ।</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ଏହା କେଉଁ ବିଷୟରେ?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ବାଇବଲ୍ ଅନୁବାଦ କିମ୍ବା ଭାଷା</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ଆପରେ ତ୍ରୁଟି କିମ୍ବା ସମସ୍ୟା</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ଆପ୍ କିମ୍ବା ଏହି ସାଇଟ୍ ବିଷୟରେ ମତାମତ</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> ବିକ୍ରି ହେଉଥିବା କପି, କିମ୍ବା ଆମ ନାମ ବ୍ୟବହାର କରୁଥିବା ବଦଳା କପି</label>
+  </fieldset>
+
+  <label for="language">ଭାଷା <span class="muted">(ଅନୁବାଦ ଅନୁରୋଧ ପାଇଁ)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ଯେପରି ପାର୍ସୀ, ତିଗ୍ରିନ୍ୟା, ଆରବୀ">
+
+  <label for="translation">ଅନୁବାଦ, ଜାଣିଥିଲେ <span class="muted">(ଇଚ୍ଛାଧୀନ)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ଯେପରି Old Persian Bible 1895">
+
+  <label for="message">ସନ୍ଦେଶ <span class="muted">(ଅନୁବାଦ ଅନୁରୋଧ ପାଇଁ ଇଚ୍ଛାଧୀନ)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">1,000 ଅକ୍ଷର ପର୍ଯ୍ୟନ୍ତ। ଆପଣ ଯେକୌଣସି ଭାଷାରେ ଲେଖିପାରିବେ। ତ୍ରୁଟି ପାଇଁ, ଆପଣ କ'ଣ କଲେ, କ'ଣ ହେଲା, ଓ ଆପ୍ ସଂସ୍କରଣ (Settings → About) କୁହନ୍ତୁ।</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ଏହାକୁ ଖାଲି ଛାଡ଼ନ୍ତୁ</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ପଠାନ୍ତୁ</button>
+</form>
+
+<p class="muted small">ଆମେ ଅନୁବାଦ କେବଳ ସେତେବେଳେ ଯୋଡ଼ୁ ଯେତେବେଳେ ତାହା କପିରାଇଟ୍-ମୁକ୍ତ କିମ୍ବା ମୁକ୍ତ ଲାଇସେନ୍ସ ଥିବା, ବିଶ୍ୱସ୍ତ, ଓ ଭରସାଯୋଗ୍ୟ ଉତ୍ସରୁ (<a href="bibles.html">ଆମେ ବ୍ୟବହାର କରୁଥିବା ବାଇବଲ୍</a> ଦେଖନ୍ତୁ)। କପିରାଇଟ୍ ଥିବା ବାଇବଲ୍ ପାଇଁ ଅନୁରୋଧ ଆମକୁ ଜାଣିବାରେ ସାହାଯ୍ୟ କରେ ଯେ କେଉଁଠି ପ୍ରକାଶକଙ୍କଠାରୁ ଅନୁମତି ମାଗିବା।</p>

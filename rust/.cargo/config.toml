@@ -1,0 +1,9 @@
+[build]
+# Hide this machine's paths (user name, folders) from everything built: see rustc-remap.sh.
+rustc-wrapper = ".cargo/rustc-remap.sh"
+
+[env]
+# Build xz (used by Tor's directory compression) into the app instead of linking whatever liblzma
+# the build machine has: on a Mac with MacPorts it compiled against MacPorts' newer xz but loaded
+# macOS's older one at run time, and the app crashed at launch (missing _lzma_filters_free).
+LZMA_API_STATIC = "1"

@@ -1,0 +1,36 @@
+<!-- title: Toivo käännöstä | nav: request | description: Toivo raamatunkäännöstä tai kieltä tai lähetä palautetta sovelluksesta. -->
+<h1>Toivo käännöstä tai lähetä palautetta</h1>
+<p class="lead">Kerro meille, mitä kieltä tai raamattua tarvitset, ilmoita virheestä tai kerro, mikä tekisi sovelluksesta paremman. Toiveet auttavat meitä päättämään, mitä raamattuja lisäämme seuraavaksi. Voit myös kertoa meille kopiosta, jota myydään tai joka esitetään meidän omanamme: kirjoita viestiin, missä näit sen.</p>
+
+<div class="note warn">
+  <p><strong>Älä kirjoita mitään, mikä tunnistaa sinut tai muita:</strong> ei nimiä, sähköpostiosoitteita, puhelinnumeroita, seurakuntia eikä paikkoja. Emme voi vastata täällä oleviin viesteihin, ja tallennamme vain sen, mitä kirjoitat, ja päivämäärän.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Mitä asia koskee?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Raamatunkäännös tai kieli</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Virhe tai ongelma sovelluksessa</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Palaute sovelluksesta tai tästä sivustosta</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Myytävä kopio tai muutettu kopio meidän nimellämme</label>
+  </fieldset>
+
+  <label for="language">Kieli <span class="muted">(käännöstoivetta varten)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="esim. persia, tigrinja, arabia">
+
+  <label for="translation">Käännös, jos tiedät sen <span class="muted">(valinnainen)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="esim. Old Persian Bible 1895">
+
+  <label for="message">Viesti <span class="muted">(käännöstoiveessa valinnainen)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Enintään 1 000 merkkiä. Voit kirjoittaa millä kielellä tahansa. Virheestä kirjoita, mitä teit, mitä tapahtui ja sovelluksen versio (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Jätä tämä kenttä tyhjäksi</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Lähetä</button>
+</form>
+
+<p class="muted small">Lisäämme käännöksen vain, kun se on tekijänoikeudesta vapaa tai vapaasti lisensoitu, uskollinen ja luotettavasta lähteestä (katso <a href="bibles.html">Käyttämämme raamatut</a>). Toive tekijänoikeuden alaisesta raamatusta auttaa meitä tietämään, keneltä kustantajalta pyytää lupaa.</p>

@@ -1,0 +1,44 @@
+<!-- title: Allalaadimine | nav: download | description: Laadige alla Bible Speed Reader Androidile, Windowsile, Macile, Linuxile ja Tailsile või Live USB-na. iPhone ja iPad varsti. -->
+<h1>Laadi alla Bible Speed Reader</h1>
+<p class="lead">Versioon {{version}}. Kõigile tasuta. Iga allalaadimine sisaldab oma Piibleid ja hääli, nii et pärast paigaldamist pole teil enam kunagi internetti vaja. Full Internationalis ja Live USB-l on kõik {{bible_count}} Piiblit {{language_count}} keeles, kõigi meie häältega. Ingliskeelses rakenduses ja arvutirakendustes on inglise, heebrea ja kreeka Piiblid koos nende häältega; arvutis lisate teisi keeli keelepaketiga. Speed Reader Lite'is on heebrea, kreeka ja inglise Piiblid ning oma piirkonna Piiblid, ilma häälteta. Androidis on ingliskeelne rakendus, Full International ja Lite eraldi rakendused: võite neid paigaldada kõrvuti ja ükski ei asenda teist.</p>
+
+<div class="note warn">
+  <p><strong>Laadige see rakendus alla ainult ühelt meie kolmest saidist:</strong> tavaliselt saidilt, onion-saidilt või I2P-saidilt (vt <a href="access.html">Juurdepääs</a>). Mujalt pärit koopiat võidi muuta, et teid nuhkida. Enne paigaldamist võrrelge faili SHA-256 kontrollsummat siin näidatuga (vt <a href="#verify">Kontrollige oma allalaadimist</a>).</p>
+</div>
+
+<p class="muted small">Enamik faile on suured, sest hääled on nende sees. Speed Reader Lite on väike (umbes 40 MB): lisage ainult vajalikud hääled. Arvutis lisate teisi keeli keelepaketiga. <!--onion-->Tori kaudu võib allalaadimine aega võtta; kui see peatub, alustage uuesti.<!--/onion--><!--i2p-->I2P kaudu võib allalaadimine võtta kaua aega, sageli kauem kui Tori kaudu; kui see peatub, alustage uuesti.<!--/i2p--> Võite koopia saada ka kelleltki, keda usaldate, ja kontrollida selle kontrollsummat siin.</p>
+
+{{downloads}}
+
+<h2 id="verify">Kontrollige oma allalaadimist</h2>
+<p>Kontrollsumma on nagu faili sõrmejälg. Kui muutub kas või üks bait, on kontrollsumma täiesti erinev. Võrrelge tulemust selle faili jaoks ülal näidatud kontrollsummaga. Kui need ei klapi, ärge paigaldage.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tailsi, Live USB ja häälefaile kontrollitakse samamoodi, Linuxis: <code>sha256sum {{file:live}}</code></p>
+<p>Kõik kontrollsummad ühes failis: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linuxis või Macis saate kõiki alla laaditud faile korraga kontrollida: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Kui kontrollsumma ei klapi</h3>
+<p>Erinev kontrollsumma ei tähenda alati, et keegi on faili muutnud. Kõige sagedamini lõppes allalaadimine liiga vara või katkes, olgu see tulnud meie saidilt, onion- või I2P-saidilt, torrentist või kelleltki saadud koopiast. Kustutage fail, laadige see uuesti alla ja kontrollige uuesti.</p>
+<p>Kui see ikka ei klapi, ärge paigaldage. Hankige see meie teiselt saidilt või kelleltki, keda usaldate, ja kontrollige seda koopiat. Kui teil on endiselt probleeme, kirjutage meile: biblespeedreader@proton.me.</p>
+
+<h3>Kontrollige, et kontrollsummad on meie omad</h3>
+<p>Keegi, kes kopeerib selle saidi võltsaadressile, võiks muuta faile ja kontrollsummasid koos. Selle vältimiseks allkirjastame kontrollsummade loendi oma väljaandja võtmega, mis on ainult meil. Laadige alla <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> ja meie avalik võti <a href="files/publisher.pem">publisher.pem</a>, seejärel käivitage (OpenSSL 3 või uuem; Linux ja Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>See peaks ütlema <em>Signature Verified Successfully</em>. Võtme sõrmejälg on <span class="hash">{{publisher_fp}}</span>, sama, mida rakendus näitab iga ehtsa Piibli juures. Hoidke faili <code>publisher.pem</code> koopiat alles: kui hilisem külastus pakub teistsugust võtit, ärge seda usaldage.</p>
+
+<h3>Android: allkirjastamise sertifikaat</h3>
+<p>Androidi rakendus on allkirjastatud meie väljalaske võtmega. Android keeldub rakendust uuendamast koopiaga, mille on allkirjastanud keegi teine. Kui teil on Android SDK-ga arvuti, saate sertifikaati ise kontrollida:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Kõik kolm Androidi väljaannet on allkirjastatud sama võtmega.</p>
+<p>Sertifikaadi SHA-256 räsi peab olema:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Piiblitekstid rakenduses</h2>
+<p>Iga rakenduses olev Piibel on allkirjastatud. Rakendus kontrollib allkirja iga kord, kui see Piibli avab, ja lükkab muudetu tagasi. Puudutage tõlke nime kõrval olevat ✓: ehtne Piibel näitab <em>Verified</em> ja meie väljaandja sõrmejälge (<a href="authentic.html">kuidas see töötab</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Kui Piibel kunagi näitab teistsugust sõrmejälge või <em>Unverified publisher</em>, ei tulnud see meilt. Menüüs ⚙ Settings → 📚 Library lisatud Piibleid ja hääli kontrollitakse samamoodi: rakendus lükkab tagasi kõik, mida on muudetud.</p>
+<p>Rakenduse lähtekood on jaotises <a href="source.html">Lähtekood</a>.</p>

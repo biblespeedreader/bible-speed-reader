@@ -1,0 +1,67 @@
+<!-- title: Turvallisuus | nav: security | description: Miten Bible Speed Reader suojaa raamatuntekstiä ja sen lukijoita. -->
+<h1>Miten sovellus pitää sinut turvassa</h1>
+<p class="lead">Rakennamme tätä sovellusta ihmisille, joita voidaan valvoa, tutkia tai rangaista Raamatun lukemisesta. Sen jokainen osa on tehty suojaamaan kahta asiaa: Jumalan sanaa, säilytettynä täsmälleen niin kuin kukin käännös sen esittää, ja sinua, jotta et paljastu.</p>
+
+<h2>Mitään käännöstä ei voi muuttaa salaa</h2>
+<ul class="checks">
+  <li><strong>Jokainen raamattu on allekirjoitettu.</strong> Jokaisella tekstillä on digitaalinen allekirjoitus (Ed25519). Sovellus tarkistaa sen aina avatessaan raamatun ja hylkää jokaisen kopion, jossa yksikin kirjain on muutettu.</li>
+  <li><strong>Näet, kuka sen julkaisi.</strong> Raamattumme näyttävät <em>✓ Verified</em> ja julkaisijan sormenjälkemme, <span class="hash">{{publisher_fp}}</span>. Jonkun muun allekirjoittama raamattu on selvästi merkitty <em>Unverified publisher</em>.</li>
+  <li><strong>Käännöksen sanamuotoa ei koskaan muokata.</strong> Poistamme vain muotoilumerkit, jotta teksti voidaan näyttää sana sanalta. Jokainen raamattu kertoo, mistä se tuli ja mitä sille tehtiin (<a href="authentic.html">lisää</a>).</li>
+</ul>
+
+<h2>Mitään sinusta ei lähde laitteeltasi</h2>
+<ul class="checks">
+  <li><strong>Toimii täysin ilman internetiä.</strong> Raamatut ja äänet ovat sovelluksessa (Speed Reader Lite ja tietokonesovellukset säilyttävät lisäämäsi). Kun se on asennettu, se ei koskaan tarvitse internetiä.</li>
+  <li><strong>Ei käyttöoikeuksia Androidilla.</strong> Versiosta 0.3.6 alkaen Android-sovellus ei pyydä lainkaan käyttöoikeuksia, ei edes internet-yhteyttä, joten se ei voi lähettää mitään puhelimestasi. Voit tarkistaa tämän puhelimen asetuksista, sovelluksen käyttöoikeuksista.</li>
+  <li><strong>Ei tiliä, ei seurantaa.</strong> Ei rekisteröitymistä, ei analytiikkaa, ei mainoksia, ei kaatumisraportteja, ei mitään kotiin lähetettyä. Emme tiedä, kuka sovellusta käyttää, eikä meitä voida pakottaa kertomaan.</li>
+  <li><strong>Sisäänrakennetut äänet.</strong> Sovellus lukee ääneen omilla äänillään, ei koskaan puhelimen tai tietokoneen puhepalvelulla, joten kukaan muu ei kuule, mitä luet.</li>
+  <li><strong>Vain Tor, jos se koskaan menee verkkoon.</strong> Sovelluksessa on Tor-verkko sisäänrakennettuna. Jos verkkotoiminto joskus lisätään, se yhdistää vain Torin kautta ja mieluummin pysähtyy kuin yhdistää suoraan.</li>
+  <li><strong>Ei pilvivarmuuskopioita (Android).</strong> Lukemistasi, muistiinpanojasi ja kirjanmerkkejäsi ei koskaan kopioida Googlen varmuuskopioihin tai toiseen puhelimeen.</li>
+</ul>
+
+<h2>Suoja, jos laitteesi otetaan</h2>
+<ul class="checks">
+  <li><strong>Lukitse muistiinpanosi.</strong> Muistiinpanot ja kirjanmerkit voidaan lukita tunnuslauseella (AES-256-salaus). Ilman tunnuslausetta niitä ei voi lukea.</li>
+  <li><strong>Yksityisyysnäyttö (Android).</strong> Ota se käyttöön estääksesi kuvakaappaukset ja näyttääksesi tyhjän näytön viimeaikaisten sovellusten luettelossa.</li>
+  <li><strong>Salatut raamattutiedostot.</strong> Raamatun voi jakaa salattuna tiedostona, joka aukeaa vain tunnuslauseella, joten muistikortilla tai puhelimessa olevaa kopiota ei voi lukea kukaan muu.</li>
+</ul>
+
+<h2>Aidot lataukset</h2>
+<ul class="checks">
+  <li><strong>Allekirjoitettu Android-sovellus.</strong> Android hyväksyy vain päivitykset, jotka on allekirjoitettu julkaisuavaimellamme (varmenteen sormenjälki on <a href="download.html#verify">lataussivulla</a>).</li>
+  <li><strong>Tarkistussummat jokaiselle tiedostolle.</strong> Voit varmistaa, että latauksesi on täsmälleen julkaisemamme tiedosto.</li>
+  <li><strong>Ei piilotettuja jälkiä.</strong> Tiedostomme ja kuvamme eivät sisällä nimiä, paikkoja tai muita piilotettuja tietoja niiden tekijöistä.</li>
+</ul>
+
+<h2>Tämä sivusto</h2>
+<ul class="checks">
+<!--onion-->  <li>Sinne pääsee vain onion-palveluna, joten emme me eikä kukaan verkkoa valvova näe, kuka vierailee.</li>
+  <li>Se ei käytä JavaScriptiä, evästeitä, ulkoisia fontteja tai kuvia eikä seurantaa. Se toimii Tor Browserilla, jonka taso on <em>Safest</em>.</li>
+  <li>Verkkolukija osoitteessa <a href="read/">read/</a> on ainoa osa, joka tarvitsee JavaScriptiä. Jos Tor Browser estää sen, käytä sen sijaan sovellusta: se on joka tapauksessa turvallisempi valinta säännölliseen lukemiseen.</li>
+  <li>Verkkolukija voi lukea ääneen, vain jos niin valitset. Ääni ladataan Torin kautta joka käynnillä ja pidetään vain muistissa. Puhe tuotetaan selaimessasi, joten mitään lukemaasi ei lähetetä minnekään. Se tarvitsee WebAssemblyn, jonka Tor Browser sallii vain tasolla <em>Standard</em>. Sovellus lukee ääneen ilman internetiä ilman mitään tästä.</li><!--/onion-->
+<!--i2p-->  <li>Sinne pääsee vain I2P-verkon sisältä, joten emme me eikä kukaan verkkoa valvova näe, kuka vierailee.</li>
+  <li>Se ei käytä JavaScriptiä, evästeitä, ulkoisia fontteja tai kuvia eikä seurantaa. Se toimii JavaScript pois päältä.</li>
+  <li>Verkkolukija osoitteessa <a href="read/">read/</a> on ainoa osa, joka tarvitsee JavaScriptiä. Jos selaimesi estää sen, käytä sen sijaan sovellusta: se on joka tapauksessa turvallisempi valinta säännölliseen lukemiseen.</li>
+  <li>Verkkolukija voi lukea ääneen, vain jos niin valitset. Ääni ladataan I2P:n kautta joka käynnillä ja pidetään vain muistissa. Puhe tuotetaan selaimessasi, joten mitään lukemaasi ei lähetetä minnekään. Se tarvitsee JavaScriptin ja WebAssemblyn. Sovellus lukee ääneen ilman internetiä ilman mitään tästä.</li>
+  <li>Käytä selainta, joka on asetettu vain I2P:lle, ei arkiselaintasi, jotta I2P-sivustot ja tavalliset sivustot eivät koskaan sekoitu.</li><!--/i2p-->
+<!--web-->  <li>Tämä on tavallinen sivusto. Internet-palveluntarjoajasi ja kaikki verkkoa valvovat näkevät, että vierailet siellä, mutta eivät sitä, mitä luet. <strong>Jos Raamatun lukeminen on vaarallista siellä, missä asut, käytä sen sijaan onion-sivustoamme Tor Browserilla tai I2P-sivustoamme</strong> (katso <a href="access.html">Pääsy</a>).</li>
+  <li>Sen sivut eivät käytä JavaScriptiä, evästeitä, ulkoisia fontteja tai kuvia eikä seurantaa.</li>
+  <li>Verkkolukija osoitteessa <a href="read/">read/</a> tarvitsee JavaScriptiä. Se lukee ääneen sovelluksen omilla äänillä, jotka toimivat selaimessasi: ääni ladataan tältä sivustolta kerran, tarkistetaan ja selain säilyttää sen. Lukemaasi ei lähetetä koskaan minnekään.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Turvassa pysyminen siellä, missä uskoa rajoitetaan</h2>
+<p>Mikään sovellus ei voi tehdä sinusta näkymätöntä. Jos raamatun omistaminen on vaarallista siellä, missä asut, mieti myös näitä:</p>
+<ul>
+  <li><strong>Kuka tahansa, joka voi avata puhelimesi, näkee, että sovellus on asennettu.</strong> Käytä vahvaa pääsykoodia ja mieti, kuka voi tarkistaa laitteesi, esimerkiksi rajalla, tarkastuspisteessä tai kotona.</li>
+  <li><strong>Älä kirjoita nimiä muistiinpanoihisi.</strong> Älä koskaan kirjoita muistiin muiden uskovien nimiä, paikkoja tai puhelinnumeroita. Tietoa, jota ei ole, ei voi löytää.</li>
+  <li><strong>Käytä muistiinpanojen lukitusta ja Androidilla yksityisyysnäyttöä.</strong></li>
+  <li><strong>Pidä laitteesi salattuna ja päivitettynä.</strong> Useimmat nykyaikaiset puhelimet salaavat itsensä, kun pääsykoodi on asetettu.</li>
+<!--onion-->  <li><strong>Vieraile tällä sivustolla vain Tor Browserilla,</strong> tai I2P-sivustollamme I2P:lle asetetulla selaimella, ja hae sovellus vain sivustoiltamme tai joltakulta, johon luotat, ja tarkista tarkistussumma.</li><!--/onion--><!--i2p-->  <li><strong>Vieraile tällä sivustolla vain I2P:lle asetetulla selaimella,</strong> tai onion-sivustollamme Tor Browserilla, ja hae sovellus vain sivustoiltamme tai joltakulta, johon luotat, ja tarkista tarkistussumma.</li><!--/i2p--><!--web-->  <li><strong>Vieraile onion-sivustollamme Tor Browserilla tai I2P-sivustollamme,</strong> älä tällä sivustolla, ja hae sovellus vain sivustoiltamme tai joltakulta, johon luotat, ja tarkista tarkistussumma (katso <a href="access.html">Pääsy</a>).</li><!--/web-->
+  <li><strong>Jaa ihmiseltä ihmiselle.</strong> Sovellusta voi antaa eteenpäin muistikortilla tai tiedostonsiirrolla, ilman sovelluskauppaa ja ilman internetiä. Sovelluskaupat voivat poistaa sovelluksia ja kirjata, kuka ne asensi.</li>
+  <li><strong>Tunne lait siellä, missä olet,</strong> ja kysy luotettavilta paikallisilta uskovilta, miten he pysyvät turvassa.</li>
+</ul>
+
+<blockquote class="verse">
+  Muistakaa vankeja, niinkuin olisitte itsekin heidän kanssaan vangittuina; muistakaa pahoinpideltyjä, sillä onhan teillä itsellännekin ruumis.
+  <cite>Heprealaiskirje 13:3 (Pyhä Raamattu 1933/1938)</cite>
+</blockquote>

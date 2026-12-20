@@ -1,0 +1,70 @@
+<!-- title: Comment y accéder | nav: access | description: Nos trois sites : le site web habituel, le site onion pour Tor et le site I2P, et comment atteindre chacun en sécurité. -->
+<h1>Comment accéder à ce site</h1>
+<p class="lead">Bible Speed Reader a trois sites, avec la même application, les mêmes Bibles et les mêmes sommes de contrôle signées. Choisissez celui qui est le plus sûr là où vous vivez.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Vous êtes sur le site web habituel.</strong> Si lire la Bible est dangereux là où vous vivez, utilisez plutôt le site onion ou le site I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Vous êtes sur le site onion,</strong> par Tor. C’est celui que nous recommandons si lire la Bible est dangereux là où vous vivez.</p><!--/onion-->
+<!--i2p-->  <p><strong>Vous êtes sur le site I2P,</strong> par le réseau I2P. Il est aussi privé que le site onion, pour quand Tor est bloqué ou si vous utilisez déjà I2P.</p><!--/i2p-->
+</div>
+
+<h2>Lequel utiliser ?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Site web habituel</h3>
+    <p><strong>Pour :</strong> tous ceux qui vivent là où la Bible n’est pas restreinte.</p>
+    <p><strong>Il faut :</strong> n’importe quel navigateur.</p>
+    <p><strong>Lecteur en ligne :</strong> lit à voix haute avec les voix de l’application.</p>
+    <p><strong>Vie privée :</strong> votre fournisseur d’accès peut voir que vous le visitez, mais pas ce que vous lisez.</p>
+  </div>
+  <div class="card">
+    <h3>Site onion (Tor)</h3>
+    <p><strong>Pour :</strong> toute personne en danger. <strong>Recommandé.</strong></p>
+    <p><strong>Il faut :</strong> Tor Browser, ou Onion Browser sur iPhone.</p>
+    <p><strong>Lecteur en ligne :</strong> rien n’est enregistré. Lecture à voix haute si vous le choisissez, la voix étant téléchargée à chaque visite.</p>
+    <p><strong>Vie privée :</strong> personne qui observe ne peut voir qui le visite, et nous non plus.</p>
+  </div>
+  <div class="card">
+    <h3>Site I2P</h3>
+    <p><strong>Pour :</strong> toute personne en danger là où Tor est bloqué, ou qui utilise déjà I2P.</p>
+    <p><strong>Il faut :</strong> le programme I2P et un navigateur configuré pour lui.</p>
+    <p><strong>Lecteur en ligne :</strong> rien n’est enregistré. Lecture à voix haute si vous le choisissez, la voix étant téléchargée à chaque visite.</p>
+    <p><strong>Vie privée :</strong> personne qui observe ne peut voir qui le visite, et nous non plus.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Nos adresses</h2>
+<ul>
+  <li><strong>Site web habituel :</strong> {{addr:web}}</li>
+  <li><strong>Site onion :</strong> {{addr:onion}}</li>
+  <li><strong>Site I2P :</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Les fausses copies d’un site peuvent ressembler exactement au nôtre.</strong> Vérifiez l’adresse entière, lettre par lettre, avec une adresse reçue de quelqu’un en qui vous avez confiance, et ajoutez-la à vos favoris. Quel que soit le site, vérifiez la somme de contrôle de chaque téléchargement : la liste des téléchargements est signée par notre clé d’éditeur, d’empreinte <code>{{publisher_fp}}</code>, et elle est la même sur les trois sites (voir <a href="download.html#verify">Vérifier votre téléchargement</a>). Si une somme de contrôle ne correspond pas, supprimez d’abord le fichier et téléchargez-le de nouveau : un téléchargement interrompu en est la cause la plus fréquente. S’il ne correspond toujours pas, ne l’installez pas (voir <a href="download.html#mismatch">Si la somme de contrôle ne correspond pas</a>).</p>
+</div>
+
+<h2 id="web">Le site web habituel</h2>
+<p>Ouvrez l’adresse dans n’importe quel navigateur. Rien d’autre n’est nécessaire.</p>
+<p>Le lecteur en ligne télécharge ses voix la première fois que vous écoutez (anglais environ 100 Mo, autres langues environ 65 Mo) : commencez donc en Wi-Fi. Il garde vos réglages, notes et signets dans ce navigateur seulement.</p>
+
+<h2 id="onion">Le site onion, avec Tor</h2>
+<ol>
+  <li><strong>Procurez-vous Tor Browser</strong> sur <code>torproject.org</code> (Windows, Mac, Linux et Android). Sur iPhone et iPad, utilisez <em>Onion Browser</em>, le navigateur recommandé par le Tor Project pour iOS.</li>
+  <li><strong>Si le site du Tor Project est bloqué,</strong> demandez une copie à son service GetTor (voir <code>gettor.torproject.org</code>), ou obtenez-la de quelqu’un en qui vous avez confiance.</li>
+  <li><strong>Ouvrez Tor Browser et connectez-vous.</strong> Si Tor lui-même est bloqué là où vous vivez, utilisez un pont : dans les paramètres de connexion de Tor Browser, choisissez un pont intégré comme <em>Snowflake</em> ou <em>obfs4</em>.</li>
+  <li><strong>Tapez l’adresse onion</strong> exactement, et ajoutez-la à vos favoris.</li>
+  <li><strong>Pour le plus de sécurité,</strong> réglez le niveau de sécurité de Tor Browser sur <em>Le plus sûr</em> (<em>Safest</em>). Nos pages fonctionnent à ce niveau. Le lecteur en ligne a besoin de JavaScript et ne fonctionne donc pas à ce niveau : utilisez plutôt l’application.</li>
+</ol>
+
+<h2 id="i2p">Le site I2P</h2>
+<ol>
+  <li><strong>Installez I2P</strong> depuis <code>geti2p.net</code>, ou le plus petit <em>i2pd</em> depuis <code>i2pd.website</code>, sur Windows, Mac ou Linux. Sur Android, utilisez l’application I2P du même site ou de F-Droid. Il n’y a pas d’application I2P pour iPhone : utilisez plutôt le site onion avec Onion Browser.</li>
+  <li><strong>Lancez-le et patientez.</strong> La première fois, il lui faut plusieurs minutes pour rejoindre le réseau. Laissez-le tourner.</li>
+  <li><strong>Utilisez un navigateur configuré uniquement pour I2P,</strong> pas votre navigateur de tous les jours. L’installateur I2P pour Windows peut en configurer un pour vous. Sinon, créez un profil de navigateur séparé qui utilise le proxy HTTP <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Tapez l’adresse I2P</strong> exactement, et ajoutez-la à vos favoris.</li>
+  <li><strong>Désactivez JavaScript</strong> pour le plus de sécurité. Nos pages fonctionnent sans lui. Le lecteur en ligne a besoin de JavaScript ; si vous le laissez désactivé, utilisez plutôt l’application.</li>
+</ol>
+<p class="muted small">I2P est plus lent que Tor : les gros téléchargements prennent beaucoup de temps. Si l’un d’eux s’arrête, relancez-le.</p>
+
+<h2 id="app">Le moyen le plus sûr : l’application</h2>
+<p>Une fois installée, l’application n’a besoin ni d’internet, ni d’un site, ni d’un réseau. Elle peut passer de personne à personne par carte mémoire ou transfert de fichiers, et chaque copie peut être vérifiée avec les sommes de contrôle signées. Voir <a href="download.html">Télécharger</a> et <a href="security.html#stay-safe">Rester en sécurité</a>.</p>

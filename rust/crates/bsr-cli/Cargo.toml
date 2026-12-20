@@ -1,0 +1,14 @@
+[package]
+name = "bsr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Bible Speed Reader package tools: keygen, import, pack, verify"
+
+[dependencies]
+base64 = "0.23.1"
+bsr-core = { path = "../bsr-core" }
+bsr-kokoro = { path = "../bsr-kokoro" }
+rpassword = "7.5.5"
+serde_json = "1.0.157"

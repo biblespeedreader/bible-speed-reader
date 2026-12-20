@@ -1,0 +1,44 @@
+<!-- title: ダウンロード | nav: download | description: Android、Windows、Mac、Linux、Tails 用の Bible Speed Reader、または Live USB をダウンロード。iPhone と iPad は近日公開。 -->
+<h1>Bible Speed Reader をダウンロード</h1>
+<p class="lead">バージョン {{version}}。すべての人に無料。どのダウンロードにも聖書と音声が入っているので、インストール後はインターネットがまったく要りません。フル・インターナショナルと Live USB には、{{language_count}}言語の{{bible_count}}の聖書すべてと、すべての音声が入っています。英語版アプリとパソコン用アプリには、英語・ヘブライ語・ギリシャ語の聖書とその音声が入っています。パソコンでは、他の言語を言語パックで追加します。Speed Reader Lite には、ヘブライ語・ギリシャ語・英語の聖書とあなたの地域の聖書が入っており、音声はありません。Android では、英語版、フル・インターナショナル、Lite は別々のアプリです。並べてインストールでき、どれも他を置き換えません。</p>
+
+<div class="note warn">
+  <p><strong>このアプリは私たちの3つのサイトのどれかからだけダウンロードしてください：</strong>通常のウェブサイト、onionサイト、I2Pサイト（<a href="access.html">アクセス</a>を参照）。他の場所のコピーは、あなたを監視するために改変されているかもしれません。インストールする前に、ファイルの SHA-256 チェックサムをここに表示されたものと比べてください（<a href="#verify">ダウンロードの確認</a>を参照）。</p>
+</div>
+
+<p class="muted small">ほとんどのファイルは音声が入っているため大きくなっています。Speed Reader Lite は小さく（約 40 MB）、必要な音声だけを追加します。パソコンでは、他の言語を言語パックで追加します。<!--onion-->Tor 経由のダウンロードは時間がかかることがあります。止まったらやり直してください。<!--/onion--><!--i2p-->I2P 経由のダウンロードは非常に長くかかることがあり、たいてい Tor より遅いです。止まったらやり直してください。<!--/i2p--> 信頼できる人からコピーをもらい、ここでチェックサムを確認することもできます。</p>
+
+{{downloads}}
+
+<h2 id="verify">ダウンロードの確認</h2>
+<p>チェックサムはファイルの指紋のようなものです。1バイトでも変わると、チェックサムはまったく違うものになります。結果を、上にそのファイル用に表示されたチェックサムと比べてください。一致しなければ、インストールしないでください。</p>
+<h3>Windows（PowerShell）</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac（ターミナル）</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux（端末）</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails、Live USB、音声ファイルも Linux で同じように確認します：<code>sha256sum {{file:live}}</code></p>
+<p>すべてのチェックサムを1つのファイルに：<a href="files/SHA256SUMS">SHA256SUMS</a>。Linux や Mac では、ダウンロードしたすべてのファイルを一度に確認できます：<code>sha256sum -c --ignore-missing SHA256SUMS</code>。</p>
+
+<h3>チェックサムが私たちのものか確認する</h3>
+<p>このページを偽のアドレスにコピーした人は、ファイルもチェックサムも変えられます。それを防ぐため、私たちだけが持つ発行者鍵でチェックサムの一覧に署名しています。<a href="files/SHA256SUMS">SHA256SUMS</a>、<a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a>、公開鍵 <a href="files/publisher.pem">publisher.pem</a> をダウンロードし、次を実行します（OpenSSL 3 以降、Linux と Mac）：</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p><em>Signature Verified Successfully</em> と表示されるはずです。鍵のフィンガープリントは <span class="hash">{{publisher_fp}}</span> で、アプリが本物の聖書ごとに表示するものと同じです。<code>publisher.pem</code> のコピーを保管してください。次に別の鍵を渡されたら、信用しないでください。</p>
+
+<h3 id="mismatch">チェックサムが一致しないとき</h3>
+<p>チェックサムが違っても、誰かがファイルを変えたとは限りません。いちばん多いのは、ダウンロードが途中で止まったり中断されたりした場合です。私たちのウェブサイト、onion や I2P のサイト、トレント、誰かからもらった写しのどれから来た場合でも同じです。ファイルを削除し、もう一度ダウンロードして、もう一度確認してください。</p>
+<p>それでも一致しなければ、インストールしないでください。私たちの別のサイトから、または信頼できる人から入手し、その写しを確認してください。それでも問題が続くときは、ご連絡ください：biblespeedreader@proton.me。</p>
+
+<h3>Android：署名証明書</h3>
+<p>Android アプリは私たちのリリース鍵で署名されています。Android は、他の人が署名した版でアプリを更新させません。Android SDK のあるパソコンがあれば、証明書を自分で確認できます：</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>3つの Android 版はすべて同じ鍵で署名されています。</p>
+<p>証明書の SHA-256 ダイジェストは次のとおりでなければなりません：</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>アプリ内の聖書本文</h2>
+<p>アプリ内のすべての聖書は署名されています。アプリは聖書を開くたびに署名を確認し、改ざんされたものを拒否します。翻訳名の横の ✓ をタップしてください。本物の聖書には <em>Verified</em> と私たちの発行者フィンガープリントが表示されます（<a href="authentic.html">しくみ</a>）：</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>聖書に別のフィンガープリントや <em>Unverified publisher</em> が表示されたら、それは私たちからのものではありません。⚙ Settings → 📚 Library で追加した聖書や音声も同じように確認され、改ざんされたものはすべて拒否されます。</p>
+<p>アプリのソースコードは<a href="source.html">ソースコード</a>にあります。</p>

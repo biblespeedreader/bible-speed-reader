@@ -1,0 +1,36 @@
+<!-- title: Minta terjemahan | nav: request | description: Minta terjemahan Alkitab atau bahasa, atau kirim masukan tentang aplikasi. -->
+<h1>Minta terjemahan atau kirim masukan</h1>
+<p class="lead">Beri tahu kami bahasa atau Alkitab apa yang Anda perlukan, laporkan galat, atau ceritakan apa yang akan membuat aplikasi lebih baik. Permintaan membantu kami memutuskan Alkitab mana yang ditambahkan berikutnya. Anda juga bisa melaporkan salinan aplikasi yang dijual atau diakui sebagai milik kami: tulis di pesan di mana Anda melihatnya.</p>
+
+<div class="note warn">
+  <p><strong>Jangan menulis apa pun yang bisa mengenali Anda atau orang lain:</strong> nama, email, nomor telepon, gereja, atau tempat. Kami tidak bisa membalas pesan dari sini, dan kami hanya menyimpan apa yang Anda ketik beserta tanggalnya.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Tentang apa?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Terjemahan Alkitab atau bahasa</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Galat atau masalah di aplikasi</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Masukan tentang aplikasi atau situs ini</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Salinan yang dijual, atau salinan yang diubah memakai nama kami</label>
+  </fieldset>
+
+  <label for="language">Bahasa <span class="muted">(untuk permintaan terjemahan)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="mis. Persia, Tigrinya, Arab">
+
+  <label for="translation">Terjemahan, jika tahu <span class="muted">(tidak wajib)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="mis. Alkitab Persia lama 1895">
+
+  <label for="message">Pesan <span class="muted">(tidak wajib untuk permintaan terjemahan)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Sampai 1.000 karakter. Anda boleh menulis dalam bahasa apa pun. Untuk galat, sebutkan apa yang Anda lakukan, apa yang terjadi, dan versi aplikasi (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Biarkan kosong</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Kirim</button>
+</form>
+
+<p class="muted small">Kami hanya menambahkan terjemahan yang berada di domain publik atau berlisensi bebas, setia, dan dari sumber tepercaya (lihat <a href="bibles.html">Alkitab yang kami pakai</a>). Permintaan untuk Alkitab berhak cipta membantu kami tahu penerbit mana yang perlu dimintai izin.</p>

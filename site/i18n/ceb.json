@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Cebuano: see en.json. Please have a native-speaking believer check this.",
+  "name": "Cebuano",
+  "dir": "ltr",
+  "skip": "Lukso sa sulod",
+  "languages": "Pinulongan",
+  "site_nav": "Site",
+  "nav": {
+    "index": "Home",
+    "reading": "Pagbasa",
+    "download": "I-download",
+    "access": "Pag-access",
+    "tools": "Mga himan",
+    "read": "Basaha online",
+    "security": "Seguridad",
+    "bibles": "Mga Biblia",
+    "mission": "Misyon",
+    "editions": "Umaabot",
+    "source": "Source code",
+    "request": "Mga hangyo"
+  },
+  "here": {
+    "onion": "sa onion site",
+    "i2p": "sa I2P site",
+    "web": "sa naandang site"
+  },
+  "foot": [
+    "<strong>Ang Bible Speed Reader libre alang sa tanan, hangtod sa kahangturan.</strong> Walay bayad, walay ad, walay account, walay pagsubay.",
+    "Anaa ka {here}. Duna mi tulo ka site: ang naandang site, usa ka onion site alang sa Tor, ug usa ka I2P site, tanan adunay parehas nga app ug parehas nga mga checksum (tan-awa ang <a href=\"access.html\">Pag-access</a>). I-download lang ang app gikan sa usa niini, ug susiha ang checksum.",
+    "Kini nga site wala mogamit ug JavaScript, cookies, o gawas nga mga resource.",
+    "<a href=\"mission.html#pray\">Iampo mi</a>."
+  ],
+  "addr_tba": "ipahibalo ang address sa ulahi",
+  "how_to_install": "Unsaon pag-install",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 o mas bag-o, sa 64-bit nga telepono (hapit tanang telepono sukad 2017). Pilia ang usa niining duha, o sa ubos ang Speed Reader Lite alang sa mas karaan ug barato nga telepono.",
+      "files": {
+        "android": "English edition: KJV, BSB, ang mga tekstong Hebreohanon ug Griyego, uban sa mga tingog nga Iningles, Hebreohanon, ug Griyego",
+        "android-intl": "Full International: tanang Biblia ({language_count} ka pinulongan) ug tanang tingog anaa na sa sulod. Dako nga download"
+      },
+      "steps": "<ol>\n  <li>I-download ang file sa imong telepono, o kopyaha kini didto gikan sa computer o memory card.</li>\n  <li>Ablihi ang file. Kon mangutana ang Android, tugoti ang imong browser o file manager nga <em>mo-install ug wala mailhing mga app</em>. Gidahom kini: ang app dili gikan sa app store.</li>\n  <li>I-tap ang <em>I-install</em>, dayon ablihi ang Bible Speed Reader.</li>\n</ol>\n<p>Ang English edition ug Full International managlahing app nga gipirmahan sa parehas nga key: mahimo nimong i-install ang duha, magkatapad. Aron mag-update, i-install ang mas bag-ong file sa parehas nga edition ibabaw sa karaan. Magpabilin ang imong mga nota ug bookmark.</p>\n<p><strong>Anaa sa Full International ang tanan.</strong> Kon gusto nimo nga ang imong gikinahanglan lang ang ipabilin: sa app, ang <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> magtago sa mga pinulongan nga dili nimo basahon (walay mapapas). Aron makahatag ug luna, <em>🪶 Slim down</em>: dili makaya sa Android nga gamyon ang na-install nga app, mao nga i-save sa app ang mga Biblia ug tingog sa imong mga pinulongan isip mga file ug ipakita ang mga lakang: i-install ang Speed Reader Lite, idugang niini ang mga file, dayon i-uninstall ang Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Gamay nga app alang sa mas karaan ug barato nga telepono, Android 8.0 o mas bag-o. Anaa niini ang unom ka Biblia nga anaa sa tanang edition (KJV, BSB, WLC, LXX, SBLGNT, BYZ) ug ang mga Biblia sa usa ka rehiyon, apan walay tingog: idugang sa ulahi ang mga tingog nga gusto nimo. Sa telepono, ang ngalan niini <em>Speed Reader</em> ug ma-install kini tupad sa ubang mga edition. Pilia ang imong rehiyon: 64-bit alang sa kadaghanang telepono sukad 2017, 32-bit alang sa mas karaan.",
+      "regions": {
+        "lite-africa": "Aprika",
+        "lite-south-asia": "Habagatang Asya",
+        "lite-east-asia": "Sidlakan ug Habagatang-sidlakang Asya",
+        "lite-middle-east": "Tunga-tungang Sidlakan ug Sentral nga Asya",
+        "lite-europe-americas": "Europe ug Amerika"
+      },
+      "abi": {
+        "arm64": "Mga 64-bit nga telepono",
+        "armv7": "Mga 32-bit nga telepono (mas karaan)"
+      },
+      "steps": "<ol>\n  <li>Dili sigurado? Sulayi una ang 64-bit. Kon moingon ang Android nga dili compatible ang app, gamita ang 32-bit.</li>\n  <li>I-install kini sama sa ubang mga edition (tan-awa ang Android sa ibabaw).</li>\n  <li>Aron maminaw, pag-download ug tingog gikan sa <a href=\"#voices\">Mga tingog</a> o usa ka <a href=\"#langpacks\">language pack</a>, dayon pilia ang <em>⚙ Settings → 📚 Library → Add from a file</em>. Makapili ka ug pipila ka file dungan.</li>\n  <li>Biblia gikan sa laing rehiyon: idugang kini sa language pack niini sa parehas nga paagi.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 o 11, 64-bit. Ang English edition: KJV, BSB, ang mga tekstong Hebreohanon ug Griyego, uban sa mga tingog nga Iningles, Hebreohanon, ug Griyego. Ubang pinulongan: pagdugang ug mga <a href=\"#langpacks\">language pack</a>.",
+      "files": {
+        "windows-setup": "Installer: i-install kini alang kanimo, walay password sa administrator",
+        "windows": "O: ang app sa usa ka zip file, modagan gikan sa kaugalingong folder niini"
+      },
+      "steps": "<ol>\n  <li>Ibutang ang installer file sa usa ka folder. Alang sa ubang pinulongan, i-unzip ang usa ka language pack sa parehas nga folder, aron ang folder nga <em>Language packs</em> anaa tupad sa installer.</li>\n  <li>Padagana ang installer. Kon pasidan-an ka sa Windows SmartScreen, pilia ang <em>Dugang impormasyon</em> → <em>Padagana gihapon</em>.</li>\n  <li>Ipakita sa installer ang mga pinulongan sa folder nga <em>Language packs</em>: tsekan ang gusto nimo ug pilia ang <em>Install</em>. Pag-abli sa app, naka-tsek na kini sa listahan sa pinulongan niini: kumpirmaha ug idugang kini niini. Sa ulahi: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Aron tangtangon kini: sa Windows, <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Ang zip file: i-right-click kini, pilia ang <em>Extract All</em>, ablihi ang folder, ug padagana ang <em>Bible Speed Reader.exe</em>; ibutang ang mga language pack tupad niini. Kon adunay error nga naghisgot sa <code>VCRUNTIME140.dll</code> o <code>MSVCP140.dll</code>, i-install ang <em>Visual C++ Redistributable (x64)</em> sa Microsoft ug sulayi pag-usab.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mga Mac nga adunay Intel processor, macOS 13 (Ventura) o mas bag-o. Umaabot ang bersyon alang sa mga Mac nga adunay Apple Silicon (M1 ug mas bag-o).",
+      "files": {
+        "mac-dmg": "Disk image (.dmg)",
+        "mac-zip": "O: ang app sa usa ka zip file"
+      },
+      "steps": "<ol>\n  <li>Ablihi ang .dmg file ug i-drag ang <em>Bible Speed Reader</em> ngadto sa <em>Applications</em>. (Gikan sa zip file: ablihi kini ug ibalhin ang app ngadto sa <em>Applications</em>.)</li>\n  <li>Sa unang higayon, i-Ctrl-click ang app sa <em>Applications</em>, pilia ang <em>Open</em>, dayon <em>Open</em> pag-usab.</li>\n  <li>Kon walay button nga <em>Open</em>, sulayi nga ablihan ang app kausa, dayon adto sa <em>System Settings</em> → <em>Privacy &amp; Security</em> ug pilia ang <em>Open Anyway</em>.</li>\n</ol>\n<p>Nagpasidaan ang macOS tungod kay ang app wala marehistro sa Apple. Susiha una ang checksum sa ubos.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Mga 64-bit nga PC (x86_64). Pilia ang file alang sa imong system.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Tanang distribution (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Gamita ang linya alang sa imong file: ang una alang sa .deb, dayon .rpm, dayon Arch, dayon AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Alang sa mga computer nga nagpadagan ug Tails 7 o mas bag-o, nga adunay Persistent Storage. Dili kinahanglan ang password sa administrator o internet. Anaa niini ang mga pinulongan sa mga nasud diin gilutos ang mga magtutuo, ug ang dagkong pinulongan sa kalibutan; ikaw ang mopili kon hain ang ipabilin.",
+      "files": {
+        "tails": "Tails package: ang app ug ang install script niini"
+      },
+      "steps": "<ol>\n  <li>Sa Tails, ablihi ang <em>Applications → Tails → Persistent Storage</em> ug i-on ang <em>Persistent Folder</em> ug <em>Dotfiles</em>. I-restart ang Tails ug i-unlock ang Persistent Storage.</li>\n  <li>I-download ang package (o kopyaha kini gikan sa USB stick), <a href=\"#verify\">susiha ang checksum niini</a>, ug ablihi kini: mo-extract kini ngadto sa usa ka folder.</li>\n  <li>Ibalhin ang folder ngadto sa <code>Persistent</code>, i-right-click sa sulod niini, pilia ang <em>Open in Terminal</em>, dayon padagana: <code>sh install.sh</code></li>\n  <li>Ablihi ang Bible Speed Reader gikan sa <em>Applications → Education</em>. Ma-save ang imong mga nota ug bookmark sa naka-encrypt nga Persistent Storage.</li>\n</ol>\n<p>Aron mag-update, buhata usab kini gamit ang mas bag-ong package. Tanang lakang: <a href=\"tools.html#tails\">Mga computer nga adunay Tails</a>.</p>\n<p>Ubang pinulongan: i-unzip ang usa ka <a href=\"#langpacks\">language pack</a> ngadto sa folder sa dili pa padaganon ang <code>sh install.sh</code>. Pangutan-on sa script kon unsang mga pinulongan ang i-save sa Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: usa ka gamay nga Linux system sa USB stick (4 GB o labaw pa) alang sa hapit bisan unsang 64-bit nga PC. Diretso kini nga mo-boot ngadto sa Bible app, walay network bisan kanus-a, ug kalimtan ang tanan kon patyon ang computer.",
+      "files": {
+        "live": "Live Linux USB image (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Susiha ang checksum sa image</a>.</li>\n  <li>Isulat kini sa USB stick (mapapas ang stick) gamit ang balenaEtcher (Windows, Mac, Linux), Rufus sa mode nga \"DD image\" (Windows), o GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Ibutang ang stick sa computer, i-on kini, ug pilia ang USB stick sa boot menu (kasagaran F12, F11, F9, o Esc).</li>\n</ol>\n<p>Sirad-i ang app alang sa usa ka menu nga makakopya sa stick ngadto sa lain. Tanang lakang: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Anaa niini ang tanang Biblia ug tanang tingog: pangutan-on sa unang screen kon unsang mga pinulongan ang ipakita.</p>"
+    },
+    "langpacks": {
+      "title": "Mga language pack",
+      "req": "Ang mga Biblia ug tingog sa usa ka pinulongan, alang sa tanang edition. Ang matag Biblia gipirmahan namo, ug ang matag tingog gisusi batok sa kaugalingong listahan sa app: ang bisan unsang giusab isalikway.",
+      "all": "Tanang pinulongan sa usa",
+      "deb": "package alang sa Debian ug Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: i-unzip ang pack aron ang folder niini nga <em>Language packs</em> anaa tupad sa app (tupad sa installer o <em>Bible Speed Reader.exe</em>, sa AppImage file, o sa <em>install.sh</em> sa Tails), dayon ablihi ang app ug tsekan ang imong pinulongan.</li>\n  <li>Telepono o Mac: i-unzip kini, dayon pilia ang <em>⚙ Settings → 📚 Library → Add from a file</em> ug ang mga .bsr ug .bsv nga file.</li>\n  <li>Debian o Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, dayon tsekan ang pinulongan sa app.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Mga torrent",
+      "warning": "<p><strong>Sa dili pa mogamit ug torrent, hibaloa kon kinsa ang makakita kanimo.</strong> Kuhaon sa torrent ang file gikan sa uban nga adunay niini, ug ipaambit kini samtang nag-download ka. Kini nagpasabot:</p>\n<ul>\n  <li><strong>Makita sa bisan kinsa nga nag-download sa parehas nga file ang imong internet address.</strong> Ang ubang gobyerno ug kompanya nagbantay sa mga torrent aron makita kon kinsa ang nag-download ug unsa. Makita usab sa tracker (ang server nga nagpaila sa mga nag-download sa usag usa) ang imong address.</li>\n  <li><strong>Ang VPN nagbalhin lang sa pagsalig.</strong> Itago niini ang imong address gikan sa uban sa torrent, apan makita sa kompanya nga naghatag sa VPN kon unsa ang imong gibuhat.</li>\n  <li><strong>Diin peligroso ang pagbasa sa Biblia, ayaw gamita ang naandang torrent.</strong> Gamita ang among onion site uban sa Tor Browser, o ang I2P torrent sulod sa I2P, diin dili makita ang imong tinuod nga address. (Ayaw padagana ang torrent pinaagi sa Tor: mahimo kining magbutyag sa imong address ug magpahinay sa Tor alang sa tanan.)</li>\n  <li><strong>Ayaw ipadayon ang pagpaambit (seeding) gikan sa balay sa nasud nga adunay mga pagdili.</strong> Hunonga ang torrent kon nahuman na ang download.</li>\n  <li><strong>Kanunay susiha ang checksum</strong> sa imong na-download (tan-awa ang <a href=\"#verify\">Susiha ang imong download</a>). Susihon sa torrent ang matag piraso samtang moabot, apan ang gipirmahang listahan sa checksum lang ang makapamatuod nga amoa ang file.</li>\n</ul>\n<p>Diin luwas alang kanimo ang mga torrent, maayo kini nga paagi sa pagtabang: ang matag usa nga nagpadayon sa pagpaambit naghimo sa app nga mas paspas makuha ug mas lisod i-block.</p>",
+      "req_web": "Ablihi ang usa ka magnet link, o i-download ang .torrent file, sa usa ka torrent program. Mogamit kini ug mga publikong tracker ug sa torrent network mismo, busa magpadayon kini sa pagtrabaho bisan kon ma-block ang mga tracker.",
+      "req_i2p": "Alang sa kaugalingong torrent program sa I2P (I2PSnark, sa console sa I2P router): i-download ang .torrent file ug idugang kini didto. Ang tanan magpabilin sulod sa I2P.",
+      "req_onion": "Walay torrent nga gitanyag sa onion site: ang pagpadagan ug torrent pinaagi sa Tor mahimong magbutyag sa imong address. Pag-download direkta dinhi, o gamita ang mga torrent sa I2P site sulod sa I2P.",
+      "magnet": "magnet link",
+      "all": "Tanang download sa usa ka torrent",
+      "not_yet": "Wala pa andam ang mga torrent alang niini nga bersyon."
+    },
+    "bibles": {
+      "title": "Matag Biblia nga gilain: tukora ang imo",
+      "req": "Ang matag Biblia sa app makuha usab isip lahing file, gipirmahan sama sa app. Pilia lang ang imong gikinahanglan: ang app alang sa imong device, dayon ang mga Biblia ug tingog alang sa imong mga pinulongan. Mas gagmay nga download, ug walay dili nimo gusto.",
+      "steps": "<ol>\n  <li>I-install ang app alang sa imong device (sa Android, ang Speed Reader Lite ang labing gamay) ug <a href=\"#verify\">susiha ang checksum niini</a>.</li>\n  <li>Ablihi ang imong pinulongan sa ubos ug i-download ang mga Biblia nga gusto nimo, ug ang tingog niini kon aduna.</li>\n  <li>Sa app: ⚙ Settings → 📚 Library → <em>Add from a file</em>, ug pilia ang tanang file dungan. Susihon sa app ang matag file ug isalikway ang giusab.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Mga tingog",
+      "req": "Alang sa Speed Reader Lite, o aron magdugang ug usa ka tingog sa bisan unsang edition (aduna usab mga tingog ang language pack). I-download ang tingog alang sa imong pinulongan ug idugang kini sa app: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Susihon sa app ang matag voice file ug isalikway ang giusab.",
+      "files": {
+        "voice-en": "Iningles (tanang tingog nga Iningles)",
+        "voice-ar-female-arabic-1": "Arabiko: tingog sa babaye",
+        "voice-fa-male-persian-1": "Persiano: tingog sa lalaki 1",
+        "voice-fa-male-persian-2": "Persiano: tingog sa lalaki 2",
+        "voice-fr-female-french-1": "Pranses: tingog sa babaye",
+        "voice-grc-female-greek-1": "Griyego: tingog sa babaye",
+        "voice-he-male-hebrew-1": "Hebreohanon: tingog sa lalaki",
+        "voice-ko-female-korean-1": "Koreano: tingog sa babaye"
+      },
+      "steps": "<ol>\n  <li>I-download ang voice file (.bsv) sa imong telepono, o kopyaha kini didto.</li>\n  <li>Sa app, ablihi ang ⚙ Settings → 📚 Library → <em>Add from a file</em> ug pilia ang file.</li>\n  <li>Kon moingon na kini og <em>Added</em>, pilia ang tingog sa ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Mapadala usab ang mga tingog gikan sa telepono ngadto sa telepono gamit ang share button sa app.</p>",
+      "voice": "tingog"
+    },
+    "source": {
+      "title": "Ang tibuok source code",
+      "req": "Ang tanan nga gikinahanglan aron tukoron ang matag edition sa app, ang Tails package, ang Live USB, ug kini nga mga site. Lisensya nga GPL-3.0.",
+      "files": {
+        "source": "Source code (.tar.gz)"
+      },
+      "summary": "Unsaon kini pagtukod",
+      "steps": "<ol>\n  <li>I-extract kini: <code>tar -xzf {source}</code></li>\n  <li>Basaha ang <code>README.md</code> sa sulod: gilista niini kon unsa ang kinahanglan sa matag build (Rust, Node.js, ug alang sa Android, ang Android SDK ug NDK).</li>\n  <li>Tukora gamit ang <code>tools/build-release.sh</code>, pananglitan <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ang mga voice model ug ang speech engine dili among code, mao nga wala kini iapil: ang <code>tools/fetch-voices.sh</code> ug <code>tools/fetch-onnxruntime.sh</code> mag-download niini ug mosusi sa matag file batok sa mga checksum nga gilista sa source.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ug iPad (iOS) <span class=\"soon-tag\">Hapit na</span></h2>\n<p class=\"req\">Umaabot ang bersyon alang sa iPhone ug iPad, ug libre kini sama sa uban.</p>\n<p>Samtang, makabasa ka sa imong browser gamit ang <a href=\"read/\">Basaha online</a>.<!--onion--> Sa iPhone, ablihi kini nga site sa <em>Onion Browser</em>, ang browser nga girekomendar sa Tor Project alang sa iOS. Makabasa usab kini og kusog, kon mopili ka nga i-download ang tingog nianang pagbisita.<!--/onion--><!--i2p--> Walay I2P browser alang sa iPhone: hinuon, ablihi ang among onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Mobasa usab kini og kusog gamit ang kaugalingong mga tingog sa app, nga nagdagan sa imong browser.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblia",
+    "language": "Pinulongan",
+    "voice": "Tingog"
+  },
+  "bibles_menu": {
+    "label": "Mga Biblia",
+    "bibles": "Mga Biblia nga anaa",
+    "authentic": "Giunsa namo pagpabilin nga wala mausab kini",
+    "corrections": "Mga pagtul-id",
+    "bsb": "BSB"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "Soomaali",
+  "dir": "ltr",
+  "skip": "U gudub waxa ku jira",
+  "languages": "Luuqad",
+  "site_nav": "Bogga",
+  "nav": {
+    "index": "Bogga hore",
+    "reading": "Sida loo akhriyo",
+    "download": "Soo dejiso",
+    "access": "Sida loo galo",
+    "tools": "Qalabka",
+    "read": "Ku akhri online",
+    "security": "Ammaanka",
+    "bibles": "Kitaabbada",
+    "mission": "Hadafka",
+    "editions": "Diyaarin ku jira",
+    "source": "Koodhka asalka",
+    "request": "Codsiyada"
+  },
+  "here": {
+    "onion": "bogga onion",
+    "i2p": "bogga I2P",
+    "web": "bogga internetka caadiga ah"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader waa bilaash qof walba, weligeed.</strong> Lacag la’aan, xayeysiis la’aan, akoon la’aan, raadraac la’aan.",
+    "Waxaad joogtaa {here}. Saddex bog ayaannu leennahay: bog internet caadi ah, bog onion oo loogu talagalay Tor, iyo bog I2P, dhammaantood isla app-ka iyo isla checksum-yada (eeg <a href=\"access.html\">Sida loo galo</a>). App-ka ka soo deji mid ka mid ah saddexdan oo keliya, oo hubi checksum-kiisa.",
+    "Boggani ma isticmaalo JavaScript, cookies, ama wax dibadda ka yimid.",
+    "Fadlan <a href=\"mission.html#pray\">noo duceey</a>."
+  ],
+  "addr_tba": "cinwaanka dib ayaa loo sheegi doonaa",
+  "how_to_install": "Sida loo rakibo",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 ama ka cusub, taleefan 64-bit ah (ku dhowaad taleefan kasta oo la sameeyay tan iyo 2017). Dooro mid ka mid ah labadan, ama Speed Reader Lite oo hoose oo loogu talagalay taleefannada duugga ah iyo kuwa jaban.",
+      "files": {
+        "android": "Daabacaadda Ingiriisiga: KJV, BSB, qoraallada Cibraaniga iyo Giriigga, oo leh codad Ingiriis, Cibraani iyo Giriig",
+        "android-intl": "Caalamiga Buuxa: dhammaan Kitaabbada ({language_count} luuqadood) iyo dhammaan codadka gudaha. Fayl weyn"
+      },
+      "steps": "<ol>\n  <li>Faylka ku soo deji taleefankaaga, ama ugu koobbiyee kombiyuutar ama kaadh xusuuseed.</li>\n  <li>Fur faylka. Haddii Android ku weydiiyo, u oggolow browser-kaaga ama maamulaha faylashaada inuu <em>rakibo apps aan la aqoon</em>. Taasi waa caadi: app-ku kama yimaado dukaanka apps-ka.</li>\n  <li>Taabo <em>Rakib</em>, kadibna fur Bible Speed Reader.</li>\n</ol>\n<p>Daabacaadda Ingiriisiga iyo Caalamiga Buuxa waa laba app oo kala duwan, oo isku fure lagu saxiixay: labadaba waad isku dhinac rakibi kartaa. Si aad u cusboonaysiiso, ku rakib fayl ka cusub oo isla daabacaad ah kii hore dushiisa. Qoraalladaada iyo calaamadahaagu way sii jiraan.</p>\n<p><strong>Caalamiga Buuxa wax walba wuu leeyahay.</strong> Si aad u haysato waxa aad u baahan tahay oo keliya: app-ka gudihiisa, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> wuxuu qariyaa luuqadaha aadan akhrin (waxba lama tirtiro). Si aad meel u bannaysato, <em>🪶 Slim down</em>: Android ma yarayn karo app la rakibay, sidaa darteed app-ku wuxuu Kitaabbada iyo codadka luuqadahaaga u kaydiyaa faylal, wuxuuna ku tusaa tallaabooyinka: rakib Speed Reader Lite, ku dar faylashaas, kadib ka saar Caalamiga Buuxa.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "App yar oo loogu talagalay taleefannada duugga ah iyo kuwa jaban, Android 8.0 ama ka cusub. Wuxuu leeyahay lixda Kitaab ee daabacaad kasta ku jira (KJV, BSB, WLC, LXX, SBLGNT, BYZ) iyo Kitaabbada hal gobol, cod la’aan gudaha: codadka aad u baahan tahay hadhow ayaad ku daraysaa. Taleefanka wuxuu ku yahay <em>Speed Reader</em> wuxuuna ku rakibmaa daabacaadaha kale dhinacooda. Dooro gobolkaaga: 64-bit badi taleefannada tan iyo 2017, 32-bit kuwa ka duugsan.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Koonfurta Aasiya",
+        "lite-east-asia": "Bariga iyo Koonfur-bari Aasiya",
+        "lite-middle-east": "Bariga Dhexe iyo Bartamaha Aasiya",
+        "lite-europe-americas": "Yurub iyo Ameerikada"
+      },
+      "abi": {
+        "arm64": "Taleefannada 64-bit",
+        "armv7": "Taleefannada 32-bit (duug)"
+      },
+      "steps": "<ol>\n  <li>Ma garanaysid kee? Marka hore isku day 64-bit. Haddii Android yidhaahdo app-ku ma waafaqsana, isticmaal 32-bit.</li>\n  <li>U rakib sida daabacaadaha kale (eeg Android kor).</li>\n  <li>Si aad u dhegaysato, cod ka soo deji <a href=\"#voices\">Codadka</a> ama <a href=\"#langpacks\">xidhmo luuqadeed</a>, kadibna <em>⚙ Settings → 📚 Library → Add from a file</em>. Dhawr fayl ayaad hal mar dooran kartaa.</li>\n  <li>Kitaab gobol kale ah: xidhmada luuqaddiisa ayaa sidaas oo kale ku dara.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 ama 11, 64-bit. Daabacaadda Ingiriisiga: KJV, BSB, qoraallada Cibraaniga iyo Giriigga, oo leh codad Ingiriis, Cibraani iyo Giriig. Luuqadaha kale: ku dar <a href=\"#langpacks\">xidhmooyin luuqadeed</a>.",
+      "files": {
+        "windows-setup": "Rakibaha: wuu kuu rakibaa, uma baahna furaha maamulaha",
+        "windows": "Ama: app-ka oo fayl zip ah ku jira, oo ka shaqeeya galkiisa"
+      },
+      "steps": "<ol>\n  <li>Faylka rakibaha gal ku rid. Luuqadaha kale, xidhmo luuqadeed ku fur isla galkaas, si galka <em>Language packs</em> uu rakibaha dhinaciisa u ahaado.</li>\n  <li>Kici rakibaha. Haddii Windows SmartScreen digo, dooro <em>Macluumaad dheeraad ah</em> → <em>Kici si kastaba</em>.</li>\n  <li>Rakibuhu wuxuu tusaa luuqadaha galka <em>Language packs</em>: calaamadee kuwa aad rabto, kadib <em>Install</em>. Marka app-ku furmo, liiska luuqadihiisa horay ayay ugu calaamadaysan yihiin: xaqiiji, wuuna ku darayaa. Hadhow: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Si aad u saarto: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Faylka zip-ka: midig-guji, dooro <em>Extract All</em>, fur galka oo kici <em>Bible Speed Reader.exe</em>; xidhmooyinka luuqadda dhinaciisa ayaa la dhigaa. Haddii qalad ka hadlo <code>VCRUNTIME140.dll</code> ama <code>MSVCP140.dll</code>, rakib <em>Visual C++ Redistributable (x64)</em> ee Microsoft oo mar kale isku day.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac-yada leh processor-ka Intel iyo macOS 13 (Ventura) ama ka cusub. Nooc loogu talagalay Mac-yada Apple Silicon (M1 iyo kuwa ka cusub) waa soo socdaa.",
+      "files": {
+        "mac-dmg": "Sawirka diskka (.dmg)",
+        "mac-zip": "Ama: app-ka oo fayl zip ah ku jira"
+      },
+      "steps": "<ol>\n  <li>Fur faylka .dmg oo <em>Bible Speed Reader</em> u jiid <em>Applications</em>. (Faylka zip-ka: fur, kadib app-ka u guuri <em>Applications</em>.)</li>\n  <li>Markii ugu horreysay, <em>Applications</em> gudihiisa Control-guji app-ka, dooro <em>Open</em>, kadibna mar kale <em>Open</em>.</li>\n  <li>Haddii aanu jirin badhanka <em>Open</em>, mar isku day inaad furto app-ka, kadib tag <em>System Settings</em> → <em>Privacy &amp; Security</em> oo dooro <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS wuu digaa sababtoo ah app-ka laguma diiwaangelin Apple. Marka hore hubi checksum-ka hoose.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Kombiyuutarrada 64-bit (x86_64). Dooro faylka nidaamkaaga.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Qaybinta kasta (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Isticmaal sadarka faylkaaga: kan koowaad .deb, kadib .rpm, kadib Arch, kadib AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Kombiyuutarrada wata Tails 7 ama ka cusub, oo leh Kaydka Joogtada ah (Persistent Storage). Uma baahna furaha maamulaha ama internet. Wuxuu leeyahay luuqadaha quruumaha rumaystayaasha lagu silciyo iyo luuqadaha waaweyn ee adduunka; adigaa doorta kuwa hadhaya.",
+      "files": {
+        "tails": "Xidhmada Tails: app-ka iyo qoraalka rakibiddiisa"
+      },
+      "steps": "<ol>\n  <li>Tails gudihiisa, fur <em>Applications → Tails → Persistent Storage</em> oo shid <em>Persistent Folder</em> iyo <em>Dotfiles</em>. Dib u kici Tails oo fur Kaydka Joogtada ah.</li>\n  <li>Soo deji xidhmada (ama ka koobbiyee flash USB), <a href=\"#verify\">hubi checksum-keeda</a> oo fur: waxay u kala baxaysaa gal.</li>\n  <li>Galka u guuri <code>Persistent</code>, gudihiisa midig-guji oo dooro <em>Open in Terminal</em>, kadibna kici: <code>sh install.sh</code></li>\n  <li>Bible Speed Reader ka fur <em>Applications → Education</em>. Qoraalladaada iyo calaamadahaaga waxaa lagu kaydiyaa Kaydka Joogtada ah ee sirta ah.</li>\n</ol>\n<p>Si aad u cusboonaysiiso, sidaas oo kale ku samee xidhmo ka cusub. Dhammaan tallaabooyinka: <a href=\"tools.html#tails\">Kombiyuutarrada Tails</a>.</p>\n<p>Luuqadaha kale: ka hor intaadan kicin <code>sh install.sh</code>, gal ku fur <a href=\"#langpacks\">xidhmo luuqadeed</a>. Qoraalku wuxuu weydiinayaa luuqadaha laga dhigayo Kaydka Joogtada ah.</p>"
+    },
+    "live": {
+      "title": "Flash-ka Live ee Bible Speed Reader (Linux)",
+      "req": "Flash Live oo Linux ah: nidaam Linux yar oo flash USB ah (4 GB ama ka weyn) ku jira, oo ku shaqeeya ku dhowaad kombiyuutar kasta oo 64-bit ah. Wuxuu si toos ah ugu kicaa app-ka Kitaabka, ma laha shabakad gabi ahaanba, wax walbana wuu iloobaa marka kombiyuutarka la damiyo.",
+      "files": {
+        "live": "Sawirka flash-ka Live ee Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Hubi checksum-ka sawirka</a>.</li>\n  <li>Ku qor flash USB (flash-ka waa la tirtirayaa) adigoo isticmaalaya balenaEtcher (Windows, Mac, Linux), Rufus qaabka “DD image” (Windows), ama GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Flash-ka geli kombiyuutar, shid, oo flash-ka ka dooro liiska kicinta (inta badan F12, F11, F9 ama Esc).</li>\n</ol>\n<p>Xidh app-ka si aad u hesho liis flash-ka u koobbiyeyn kara mid kale. Dhammaan tallaabooyinka: <a href=\"tools.html#live\">Flash-ka Live</a>.</p>\n<p>Wuxuu leeyahay dhammaan Kitaabbada iyo dhammaan codadka: shaashadda koowaad ayaa weydiinaysa luuqadaha la tusayo.</p>"
+    },
+    "langpacks": {
+      "title": "Xidhmooyinka luuqadda",
+      "req": "Kitaabbada iyo codadka hal luuqad, daabacaad kasta. Kitaab kasta annagaa saxiixnay, cod kastana waxaa lagu hubiyaa liiska app-ka laftiisa: wax kasta oo la beddelay waa la diidaa.",
+      "all": "Dhammaan luuqadaha hal mid",
+      "deb": "xidhmo Debian iyo Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: fur xidhmada si galkeeda <em>Language packs</em> uu app-ka dhinaciisa u ahaado (rakibaha ama <em>Bible Speed Reader.exe</em> dhinaciisa, AppImage dhinaciisa, ama <em>install.sh</em> dhinaciisa Tails), kadib fur app-ka oo calaamadee luuqaddaada.</li>\n  <li>Taleefan ama Mac: fur, kadib <em>⚙ Settings → 📚 Library → Add from a file</em> oo dooro faylasha .bsr iyo .bsv.</li>\n  <li>Debian ama Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, kadib app-ka ku calaamadee luuqadda.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent-yada",
+      "warning": "<p><strong>Ka hor intaadan torrent isticmaalin, ogow cidda ku arki karta.</strong> Torrent wuxuu fayl ka soo dejiyaa dad kale oo haysta, inta uu soo dejinayona wuu u sii qaybiyaa dadka kale. Taasi waxay ka dhigan tahay:</p>\n<ul>\n  <li><strong>Qof kasta oo isla faylka soo dejinaya wuxuu arkaa cinwaankaaga internetka.</strong> Dowladaha iyo shirkadaha qaarkood waxay ilaaliyaan torrent-yada si ay u ogaadaan cidda waxa soo dejinaysa. Tracker-ka (server-ka isku xidha soo dejiyayaasha) isna cinwaankaaga ayuu arkaa.</li>\n  <li><strong>VPN wuxuu kaliya wareejiyaa kalsoonida.</strong> Wuxuu cinwaankaaga ka qariyaa dadka kale ee torrent-ka, laakiin shirkadda VPN-ka ayaa aragta waxa aad samaynayso.</li>\n  <li><strong>Meesha akhrinta Kitaabku khatar tahay, ha isticmaalin torrent caadi ah.</strong> Isticmaal bogga onion-kayaga ee Tor Browser, ama torrent-ka I2P gudaha I2P, halkaas oo cinwaankaaga dhabta ahi aanu muuqan. (Torrent ha ku kicin Tor: wuxuu muujin karaa cinwaankaaga wuxuuna Tor u gaabiyaa qof walba.)</li>\n  <li><strong>Ha sii qaybin (seed) gurigaaga dal xaddidan.</strong> Marka soo dejintu dhammaato, jooji torrent-ka.</li>\n  <li><strong>Had iyo jeer hubi checksum-ka</strong> waxa aad soo dejisay (eeg <a href=\"#verify\">Hubi waxa aad soo dejisay</a>). Torrent wuxuu hubiyaa qayb kasta marka ay timaado, laakiin liiska checksum-yada ee la saxiixay oo keliya ayaa muujiya in faylku annaga ka yimid.</li>\n</ul>\n<p>Meesha torrent-yadu kuu ammaan yihiin, waa hab wanaagsan oo lagu caawiyo: qof kasta oo sii qaybiya wuxuu app-ka ka dhigaa mid fudud in la helo oo adag in la xannibo.</p>",
+      "req_web": "Fur xidhiidhka magnet-ka ama ku soo deji faylka .torrent barnaamij torrent. Waxay isticmaalaan tracker-yo dadweyne iyo shabakadda torrent-ka laftigeeda, sidaa darteed way sii shaqeeyaan xataa haddii tracker-yada la xannibo.",
+      "req_i2p": "Barnaamijka torrent-ka ee I2P laftiisa (I2PSnark, console-ka router-ka I2P): soo deji faylka .torrent oo halkaas ku dar. Wax walba gudaha I2P ayay ku hadhayaan.",
+      "req_onion": "Bogga onion ma bixiyo torrent-yo: torrent Tor lagu maro wuxuu muujin karaa cinwaankaaga. Halkan si toos ah uga soo deji, ama isticmaal torrent-yada bogga I2P gudaha I2P.",
+      "magnet": "xidhiidhka magnet",
+      "all": "Dhammaan faylasha hal torrent",
+      "not_yet": "Torrent-yada noocan weli diyaar ma aha."
+    },
+    "bibles": {
+      "title": "Kitaab kasta si gaar ah: samee urursigaaga",
+      "req": "Kitaab kasta oo app-ka ku jira sidoo kale waa fayl gaar ah, oo loo saxiixay sida app-ka. Qaado waxa aad u baahan tahay oo keliya: app-ka qalabkaaga, kadibna Kitaabbada iyo codadka luuqadahaaga. Soo dejin yar, iyo wax aanad rabin oo aan jirin.",
+      "steps": "<ol>\n  <li>Rakib app-ka qalabkaaga (Android, Speed Reader Lite ayaa ugu yar) oo <a href=\"#verify\">hubi checksum-kiisa</a>.</li>\n  <li>Hoos ka fur luuqaddaada oo soo deji Kitaabbada aad rabto, iyo codkeeda haddii uu jiro.</li>\n  <li>App-ka gudihiisa: ⚙ Settings → 📚 Library → <em>Add from a file</em> oo dhammaan faylasha hal mar dooro. App-ku fayl kasta wuu hubiyaa, kii la beddelayna wuu diidaa.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Codadka",
+      "req": "Speed Reader Lite, ama si aad hal cod ugu darto daabacaad kasta (xidhmada luuqadduna codad bay leedahay). Soo deji codka luuqaddaada, kadib app-ka ku dar: ⚙ Settings → 📚 Library → <em>Add from a file</em>. App-ku fayl cod kasta wuu hubiyaa, kii la beddelayna wuu diidaa.",
+      "files": {
+        "voice-en": "Ingiriis (dhammaan codadka Ingiriisiga)",
+        "voice-ar-female-arabic-1": "Carabi: cod dumar",
+        "voice-fa-male-persian-1": "Faarsi: cod rag 1",
+        "voice-fa-male-persian-2": "Faarsi: cod rag 2",
+        "voice-fr-female-french-1": "Faransiis: cod dumar",
+        "voice-grc-female-greek-1": "Giriig: cod dumar",
+        "voice-he-male-hebrew-1": "Cibraani: cod rag",
+        "voice-ko-female-korean-1": "Kuuriyaan: cod dumar"
+      },
+      "steps": "<ol>\n  <li>Faylka codka (.bsv) ku soo deji taleefankaaga, ama u koobbiyee.</li>\n  <li>App-ka gudihiisa, fur ⚙ Settings → 📚 Library → <em>Add from a file</em> oo dooro faylka.</li>\n  <li>Marka <em>Added</em> soo baxdo, codka ka dooro ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Codadka sidoo kale waxaa taleefan ilaa taleefan loogu gudbin karaa badhanka Share ee app-ka.</p>",
+      "voice": "cod"
+    },
+    "source": {
+      "title": "Koodhka asalka oo dhammaystiran",
+      "req": "Wax kasta oo loo baahan yahay si loo dhiso daabacaad kasta oo app-ka, xidhmada Tails, flash-ka Live, iyo boggaggan. Shatiga GPL-3.0.",
+      "files": {
+        "source": "Koodhka asalka (.tar.gz)"
+      },
+      "summary": "Sida loo dhiso",
+      "steps": "<ol>\n  <li>Fur: <code>tar -xzf {source}</code></li>\n  <li>Akhri <code>README.md</code> ee gudaha: wuxuu sheegayaa waxa dhis kastaa u baahan yahay (Rust, Node.js, Android-na Android SDK iyo NDK).</li>\n  <li>Ku dhis <code>tools/build-release.sh</code>, tusaale ahaan <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Moodellada codka iyo mashiinka hadalka koodhkayaga ma aha, sidaa darteed kuma jiraan: <code>tools/fetch-voices.sh</code> iyo <code>tools/fetch-onnxruntime.sh</code> ayaa soo dejiya oo fayl kasta ku hubiya checksum-yada ku qoran koodhka asalka.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone iyo iPad (iOS) <span class=\"soon-tag\">Dhowaan</span></h2>\n<p class=\"req\">Waxaannu diyaarinaynaa nooc iPhone iyo iPad ah, wuxuuna noqon doonaa bilaash sida kuwa kale.</p>\n<p>Inta ka horraysa, waxaad browser-kaaga ku akhrin kartaa <a href=\"read/\">Ku akhri online</a>.<!--onion--> iPhone-ka, boggan ku fur <em>Onion Browser</em>, browser-ka Tor Project ku taliyo iOS. Wuxuu sidoo kale cod dheer ku akhriyi karaa, haddii aad doorato inaad booqashadan cod soo dejiso.<!--/onion--><!--i2p--> Ma jiro browser I2P oo iPhone ah: beddelkeeda bogga onion-kayaga ku fur <em>Onion Browser</em>.<!--/i2p--><!--web--> Sidoo kale cod dheer ayuu ku akhriyaa, codadka app-ka laftiisa oo browser-kaaga ku shaqeeya.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Kitaabka",
+    "language": "Luuqadda",
+    "voice": "Codka"
+  },
+  "bibles_menu": {
+    "label": "Kitaabbada",
+    "bibles": "Kitaabbada la heli karo",
+    "authentic": "Sida aannu daacad ugu hayno",
+    "corrections": "Saxitaannada",
+    "bsb": "BSB"
+  }
+}

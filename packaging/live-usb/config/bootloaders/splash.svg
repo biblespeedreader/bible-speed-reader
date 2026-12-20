@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#14202e"/>
+  <g fill="#e8dcc0" stroke="none">
+    <rect x="308" y="70" width="24" height="120" rx="3"/>
+    <rect x="270" y="104" width="100" height="22" rx="3"/>
+  </g>
+  <text x="320" y="240" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="bold" fill="#f4efe3" text-anchor="middle">Bible Speed Reader Live</text>
+  <text x="320" y="272" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#c9bfa8" text-anchor="middle">Offline. Nothing is kept after you turn the computer off.</text>
+</svg>

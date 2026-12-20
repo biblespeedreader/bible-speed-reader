@@ -1,0 +1,36 @@
+<!-- title: Richiedi una traduzione | nav: request | description: Chiedi una traduzione della Bibbia o una lingua, oppure invia un commento sull’app. -->
+<h1>Richiedi una traduzione o invia un commento</h1>
+<p class="lead">Dicci di quale lingua o Bibbia hai bisogno, segnala un errore, o dicci cosa renderebbe l’app migliore. Le richieste ci aiutano a decidere quali Bibbie aggiungere dopo. Puoi anche segnalarci una copia dell’app venduta o spacciata per nostra: nel messaggio di’ dove l’hai vista.</p>
+
+<div class="note warn">
+  <p><strong>Non scrivere nulla che identifichi te o altri:</strong> niente nomi, indirizzi email, numeri di telefono, chiese o luoghi. Non possiamo rispondere ai messaggi da qui, e conserviamo solo ciò che scrivi e la data.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Di cosa si tratta?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Una traduzione della Bibbia o una lingua</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Un errore o un problema nell’app</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Un commento sull’app o su questo sito</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Una copia venduta, o una copia modificata che usa il nostro nome</label>
+  </fieldset>
+
+  <label for="language">Lingua <span class="muted">(per una richiesta di traduzione)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="es. persiano, tigrino, arabo">
+
+  <label for="translation">Traduzione, se la conosci <span class="muted">(facoltativo)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="es. Antica Bibbia persiana 1895">
+
+  <label for="message">Messaggio <span class="muted">(facoltativo per una richiesta di traduzione)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Fino a 1.000 caratteri. Puoi scrivere in qualsiasi lingua. Per un errore, di’ cosa hai fatto, cosa è successo e la versione dell’app (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Lascia vuoto questo campo</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Invia</button>
+</form>
+
+<p class="muted small">Aggiungiamo una traduzione solo quando è di pubblico dominio o con licenza libera, fedele, e da una fonte affidabile (vedi <a href="bibles.html">Le Bibbie che usiamo</a>). Una richiesta per una Bibbia protetta da diritto d’autore ci aiuta a sapere a quali editori chiedere il permesso.</p>

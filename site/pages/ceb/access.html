@@ -1,0 +1,70 @@
+<!-- title: Pag-access | nav: access | description: Ang among tulo ka site: ang naandang site, ang onion site alang sa Tor, ug ang I2P site, ug unsaon pag-abot sa matag usa nga luwas. -->
+<h1>Unsaon pag-abot niini nga site</h1>
+<p class="lead">Ang Bible Speed Reader adunay tulo ka site nga adunay parehas nga app, parehas nga mga Biblia, ug parehas nga gipirmahang checksum. Pilia ang labing luwas diin ka nagpuyo.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Anaa ka sa naandang site.</strong> Kon peligroso ang pagbasa sa Biblia diin ka nagpuyo, gamita hinuon ang onion site o ang I2P site.</p><!--/web-->
+<!--onion-->  <p><strong>Anaa ka sa onion site,</strong> pinaagi sa Tor. Kini ang among girekomendar kon peligroso ang pagbasa sa Biblia diin ka nagpuyo.</p><!--/onion-->
+<!--i2p-->  <p><strong>Anaa ka sa I2P site,</strong> pinaagi sa I2P network. Sama ka pribado sa onion site, alang sa panahon nga gi-block ang Tor o kon naggamit ka na ug I2P.</p><!--/i2p-->
+</div>
+
+<h2>Hain ang angay nakong gamiton?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Naandang site</h3>
+    <p><strong>Alang sa:</strong> tanan, diin ang Biblia wala gipugngan.</p>
+    <p><strong>Gikinahanglan:</strong> bisan unsang browser.</p>
+    <p><strong>Ang online reader:</strong> mobasa og kusog gamit ang mga tingog sa app.</p>
+    <p><strong>Privacy:</strong> makita sa imong internet provider nga gibisita nimo kini, apan dili ang imong gibasa.</p>
+  </div>
+  <div class="card">
+    <h3>Onion site (Tor)</h3>
+    <p><strong>Alang sa:</strong> bisan kinsa nga anaa sa peligro. <strong>Girekomendar.</strong></p>
+    <p><strong>Gikinahanglan:</strong> Tor Browser, o Onion Browser sa iPhone.</p>
+    <p><strong>Ang online reader:</strong> walay ma-save. Pagbasa og kusog kon gusto nimo, uban sa tingog nga gi-download matag pagbisita.</p>
+    <p><strong>Privacy:</strong> walay nagbantay nga makakita kon kinsa ang mobisita, bisan kami.</p>
+  </div>
+  <div class="card">
+    <h3>I2P site</h3>
+    <p><strong>Alang sa:</strong> bisan kinsa nga anaa sa peligro diin gi-block ang Tor, o naggamit na ug I2P.</p>
+    <p><strong>Gikinahanglan:</strong> ang programa nga I2P ug usa ka browser nga gi-set up alang niini.</p>
+    <p><strong>Ang online reader:</strong> walay ma-save. Pagbasa og kusog kon gusto nimo, uban sa tingog nga gi-download matag pagbisita.</p>
+    <p><strong>Privacy:</strong> walay nagbantay nga makakita kon kinsa ang mobisita, bisan kami.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Ang among mga address</h2>
+<ul>
+  <li><strong>Naandang site:</strong> {{addr:web}}</li>
+  <li><strong>Onion site:</strong> {{addr:onion}}</li>
+  <li><strong>I2P site:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Ang peke nga mga kopya sa usa ka site mahimong morag eksakto sama sa amoa.</strong> Susiha ang tibuok address, letra por letra, batok sa imong nadawat gikan sa tawo nga imong gisaligan, ug i-bookmark kini. Bisan unsang site ang imong gamiton, susiha ang checksum sa matag download: ang listahan sa download gipirmahan sa among publisher key, fingerprint <code>{{publisher_fp}}</code>, ug parehas kini sa tanang tulo ka site (tan-awa ang <a href="download.html#verify">Susiha ang imong download</a>). Kon dili magtugma ang checksum, papasa una ang file ug i-download kini pag-usab: ang naputol nga download ang labing kasagarang hinungdan. Kon dili gihapon magtugma, ayaw kini i-install (tan-awa ang <a href="download.html#mismatch">Kon dili magtugma ang checksum</a>).</p>
+</div>
+
+<h2 id="web">Ang naandang site</h2>
+<p>Ablihi ang address sa bisan unsang browser. Wala nay laing gikinahanglan.</p>
+<p>I-download sa online reader ang mga tingog niini sa unang higayon nga maminaw ka (Iningles mga 100 MB, Hebreohanon o Griyego mga 65 MB), mao nga sugdi sa Wi-Fi. Gitipigan lang niini ang imong mga setting, nota, ug bookmark niini nga browser.</p>
+
+<h2 id="onion">Ang onion site, gamit ang Tor</h2>
+<ol>
+  <li><strong>Kuhaa ang Tor Browser</strong> gikan sa <code>torproject.org</code> (Windows, Mac, Linux, ug Android). Sa iPhone ug iPad, gamita ang <em>Onion Browser</em>, ang browser nga girekomendar sa Tor Project alang sa iOS.</li>
+  <li><strong>Kon gi-block ang site sa Tor Project,</strong> pangayo ug kopya gikan sa serbisyo nga GetTor (tan-awa ang <code>gettor.torproject.org</code>), o kuhaa kini gikan sa tawo nga imong gisaligan.</li>
+  <li><strong>Ablihi ang Tor Browser ug pagkonektar.</strong> Kon gi-block mismo ang Tor diin ka nagpuyo, gamit ug bridge: sa mga setting sa koneksyon sa Tor Browser, pilia ang usa ka built-in nga bridge sama sa <em>Snowflake</em> o <em>obfs4</em>.</li>
+  <li><strong>I-type ang onion address</strong> nga eksakto, ug i-bookmark kini.</li>
+  <li><strong>Alang sa labing taas nga seguridad,</strong> ibutang ang security level sa Tor Browser sa <em>Safest</em>. Molihok ang among mga panid nianang lebel. Kinahanglan sa online reader ang JavaScript, mao nga dili kini modagan sa <em>Safest</em>: gamita hinuon ang app.</li>
+</ol>
+
+<h2 id="i2p">Ang I2P site</h2>
+<ol>
+  <li><strong>I-install ang I2P</strong> gikan sa <code>geti2p.net</code>, o ang mas gamay nga <em>i2pd</em> gikan sa <code>i2pd.website</code>, sa Windows, Mac, o Linux. Sa Android, gamita ang I2P app gikan sa parehas nga site o gikan sa F-Droid. Walay I2P app alang sa iPhone; gamita hinuon ang onion site uban sa Onion Browser.</li>
+  <li><strong>Sugdi kini ug paghulat.</strong> Sa unang higayon, pipila ka minuto ang pag-apil sa network. Pasagdi kini nga modagan.</li>
+  <li><strong>Gamit ug browser nga gi-set up alang lang sa I2P,</strong> dili ang imong adlaw-adlaw nga browser. Ang I2P installer alang sa Windows makahimo ug usa alang kanimo. Kon dili, paghimo ug lahing browser profile nga mogamit sa HTTP proxy nga <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>I-type ang I2P address</strong> nga eksakto, ug i-bookmark kini.</li>
+  <li><strong>I-off ang JavaScript</strong> alang sa labing taas nga seguridad. Molihok ang among mga panid bisan wala kini. Kinahanglan sa online reader ang JavaScript; kon ipabilin nimo kini nga naka-off, gamita hinuon ang app.</li>
+</ol>
+<p class="muted small">Mas hinay ang I2P kaysa Tor, mao nga dugay ang dagkong download. Kon mohunong ang usa, sugdi kini pag-usab.</p>
+
+<h2 id="app">Ang labing luwas nga paagi: ang app</h2>
+<p>Human ma-install, dili na gayud kinahanglan sa app ang internet, site, o network. Mapasa kini gikan sa tawo ngadto sa tawo gamit ang memory card o file transfer, ug ang matag kopya masusi batok sa mga gipirmahang checksum. Tan-awa ang <a href="download.html">I-download</a> ug <a href="security.html#stay-safe">Pabiling luwas</a>.</p>

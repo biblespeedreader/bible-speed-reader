@@ -1,0 +1,36 @@
+<!-- title: Omba tafsiri | nav: request | description: Omba tafsiri ya Biblia au lugha, au tuma maoni kuhusu programu. -->
+<h1>Omba tafsiri au tuma maoni</h1>
+<p class="lead">Tuambie unahitaji lugha au Biblia gani, ripoti tatizo, au tuambie nini kingeboresha programu. Maombi hutusaidia kuamua Biblia zipi tuongeze baadaye. Unaweza pia kutujulisha kuhusu nakala ya programu inayouzwa au inayojifanya kuwa yetu: andika kwenye ujumbe wako mahali ulipoiona.</p>
+
+<div class="note warn">
+  <p><strong>Usiandike chochote kinachoweza kukutambulisha wewe au mtu mwingine:</strong> hakuna majina, barua pepe, namba za simu, makanisa wala mahali. Hatuwezi kujibu ujumbe kutoka hapa, na tunahifadhi tu ulichoandika na tarehe.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Ni kuhusu nini?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Tafsiri ya Biblia au lugha</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Kosa au tatizo kwenye programu</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Maoni kuhusu programu au tovuti hii</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Nakala inayouzwa, au nakala iliyobadilishwa inayotumia jina letu</label>
+  </fieldset>
+
+  <label for="language">Lugha <span class="muted">(kwa ombi la tafsiri)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="k.m. Kiajemi, Kitigrinya, Kiarabu">
+
+  <label for="translation">Tafsiri, kama unaijua <span class="muted">(si lazima)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="k.m. Biblia ya zamani ya Kiajemi ya 1895">
+
+  <label for="message">Ujumbe <span class="muted">(si lazima kwa ombi la tafsiri)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Herufi 1,000 kwa juu kabisa. Unaweza kuandika kwa lugha yoyote. Kwa kosa, sema ulichofanya, kilichotokea, na toleo la programu (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Acha sehemu hii tupu</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Tuma</button>
+</form>
+
+<p class="muted small">Tunaongeza tafsiri tu ikiwa iko katika umiliki wa umma au ina leseni huru, ni aminifu, na inatoka chanzo cha kuaminika (ona <a href="bibles.html">Biblia tunazotumia</a>). Maombi ya Biblia yenye hakimiliki hutusaidia kujua ni wachapishaji gani tuwaombe ruhusa.</p>

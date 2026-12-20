@@ -1,0 +1,70 @@
+<!-- title: How to access | nav: access | description: Our three sites: the regular website, the onion site for Tor and the I2P site, and how to reach each one safely. -->
+<h1>How to access this site</h1>
+<p class="lead">Bible Speed Reader has three sites with the same app, the same Bibles and the same signed checksums. Choose the one that is safest where you live.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>You are on the regular website.</strong> If reading the Bible is dangerous where you live, use the onion site or the I2P site instead.</p><!--/web-->
+<!--onion-->  <p><strong>You are on the onion site,</strong> through Tor. This is the one we recommend if reading the Bible is dangerous where you live.</p><!--/onion-->
+<!--i2p-->  <p><strong>You are on the I2P site,</strong> through the I2P network. It is as private as the onion site, for when Tor is blocked or you already use I2P.</p><!--/i2p-->
+</div>
+
+<h2>Which one should I use?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Regular website</h3>
+    <p><strong>For:</strong> anyone where the Bible is not restricted.</p>
+    <p><strong>Needs:</strong> any web browser.</p>
+    <p><strong>Online reader:</strong> reads aloud with the app's voices.</p>
+    <p><strong>Privacy:</strong> your internet provider can see that you visit it, though not what you read.</p>
+  </div>
+  <div class="card">
+    <h3>Onion site (Tor)</h3>
+    <p><strong>For:</strong> anyone at risk. <strong>Recommended.</strong></p>
+    <p><strong>Needs:</strong> Tor Browser, or Onion Browser on iPhone.</p>
+    <p><strong>Online reader:</strong> nothing is saved. Reading aloud if you choose, downloading the voice each visit.</p>
+    <p><strong>Privacy:</strong> no one watching can see who visits, and we can't either.</p>
+  </div>
+  <div class="card">
+    <h3>I2P site</h3>
+    <p><strong>For:</strong> anyone at risk where Tor is blocked, or who already uses I2P.</p>
+    <p><strong>Needs:</strong> the I2P program and a browser set up for it.</p>
+    <p><strong>Online reader:</strong> nothing is saved. Reading aloud if you choose, downloading the voice each visit.</p>
+    <p><strong>Privacy:</strong> no one watching can see who visits, and we can't either.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Our addresses</h2>
+<ul>
+  <li><strong>Regular website:</strong> {{addr:web}}</li>
+  <li><strong>Onion site:</strong> {{addr:onion}}</li>
+  <li><strong>I2P site:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Fake copies of a site can look exactly like ours.</strong> Check the whole address, letter by letter, against one you got from someone you trust, and bookmark it. Whichever site you use, check each download's checksum: the download list is signed by our publisher key, fingerprint <code>{{publisher_fp}}</code>, and it is the same on all three sites (see <a href="download.html#verify">Check your download</a>). If a checksum doesn't match, first delete the file and download it again: an interrupted download is the most common cause. If it still doesn't match, don't install it (see <a href="download.html#mismatch">If the checksum doesn't match</a>).</p>
+</div>
+
+<h2 id="web">The regular website</h2>
+<p>Open the address in any browser. Nothing else is needed.</p>
+<p>The online reader downloads its voices the first time you listen (English about 100 MB, Hebrew or Greek about 65 MB), so start on Wi-Fi. It keeps your settings, notes and bookmarks in this browser only.</p>
+
+<h2 id="onion">The onion site, with Tor</h2>
+<ol>
+  <li><strong>Get Tor Browser</strong> from <code>torproject.org</code> (Windows, Mac, Linux and Android). On iPhone and iPad, use <em>Onion Browser</em>, the browser the Tor Project recommends for iOS.</li>
+  <li><strong>If the Tor Project's website is blocked,</strong> ask its GetTor service for a copy (see <code>gettor.torproject.org</code>), or get it from someone you trust.</li>
+  <li><strong>Open Tor Browser and connect.</strong> If Tor itself is blocked where you live, use a bridge: in Tor Browser's connection settings, choose a built-in bridge such as <em>Snowflake</em> or <em>obfs4</em>.</li>
+  <li><strong>Type the onion address</strong> exactly, and bookmark it.</li>
+  <li><strong>For the most safety,</strong> set Tor Browser's security level to <em>Safest</em>. Our pages work at that level. The online reader needs JavaScript, so it won't run at <em>Safest</em>: use the app instead.</li>
+</ol>
+
+<h2 id="i2p">The I2P site</h2>
+<ol>
+  <li><strong>Install I2P</strong> from <code>geti2p.net</code>, or the smaller <em>i2pd</em> from <code>i2pd.website</code>, on Windows, Mac or Linux. On Android, use the I2P app from the same site or F-Droid. There is no I2P app for iPhone; use the onion site with Onion Browser instead.</li>
+  <li><strong>Start it and wait.</strong> The first time, it takes several minutes to join the network. Leave it running.</li>
+  <li><strong>Use a browser set up only for I2P,</strong> not your everyday browser. The I2P installer for Windows can set one up for you. Otherwise, make a separate browser profile that uses the HTTP proxy <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Type the I2P address</strong> exactly, and bookmark it.</li>
+  <li><strong>Turn JavaScript off</strong> for the most safety. Our pages work without it. The online reader needs JavaScript; if you keep it off, use the app instead.</li>
+</ol>
+<p class="muted small">I2P is slower than Tor, so large downloads take a long time. If one stops, start it again.</p>
+
+<h2 id="app">The safest way: the app</h2>
+<p>Once installed, the app needs no internet at all, no site, and no network. It can be passed from person to person by memory card or file transfer, and each copy can be checked against the signed checksums. See <a href="download.html">Download</a> and <a href="security.html#stay-safe">Staying safe</a>.</p>

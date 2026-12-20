@@ -1,0 +1,36 @@
+<!-- title: 翻訳のリクエスト | nav: request | description: 聖書の翻訳や言語をリクエストするか、アプリについてのご意見をお送りください。 -->
+<h1>翻訳のリクエスト、またはご意見</h1>
+<p class="lead">必要な言語や聖書を教えてください。不具合の報告や、アプリをもっと良くするご意見も歓迎します。リクエストは、次にどの聖書を追加するかを決める助けになります。販売されているアプリのコピーや、私たちのものと偽るコピーも報告できます。メッセージに、どこで見たかを書いてください。</p>
+
+<div class="note warn">
+  <p><strong>あなたやほかの人を特定できることは書かないでください：</strong>名前、メールアドレス、電話番号、教会、場所などです。ここからのメッセージには返信できず、保存するのは入力された内容と日付だけです。</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>内容</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> 聖書の翻訳または言語</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> アプリの不具合や問題</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> アプリやこのサイトについてのご意見</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> 販売されているコピー、または私たちの名前を使った改変コピー</label>
+  </fieldset>
+
+  <label for="language">言語 <span class="muted">（翻訳のリクエストの場合）</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="例：ペルシャ語、ティグリニャ語、アラビア語">
+
+  <label for="translation">翻訳（分かれば） <span class="muted">（任意）</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="例：1895年の古いペルシャ語聖書">
+
+  <label for="message">メッセージ <span class="muted">（翻訳のリクエストでは任意）</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">最大 1,000 文字。どの言語で書いてもかまいません。不具合の場合は、何をしたか、何が起きたか、アプリのバージョン（Settings → About）を書いてください。</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">この欄は空のままにしてください</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">送信</button>
+</form>
+
+<p class="muted small">翻訳を追加するのは、パブリックドメインか自由なライセンスで、忠実で、信頼できる出典のものだけです（<a href="bibles.html">私たちが使う聖書</a>を参照）。著作権のある聖書へのリクエストは、どの出版社に許可を求めるべきかを知る助けになります。</p>

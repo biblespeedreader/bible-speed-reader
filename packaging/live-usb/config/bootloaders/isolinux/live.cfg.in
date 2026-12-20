@@ -1,0 +1,12 @@
+label live-@FLAVOUR@
+	menu label ^Bible Speed Reader Live
+	menu default
+	linux @LINUX@
+	initrd @INITRD@
+	append @APPEND_LIVE@
+
+label live-@FLAVOUR@-nomodeset
+	menu label Bible Speed Reader Live (if the ^screen stays black)
+	linux @LINUX@
+	initrd @INITRD@
+	append @APPEND_LIVE@ nomodeset

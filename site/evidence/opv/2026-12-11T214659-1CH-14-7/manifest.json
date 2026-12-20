@@ -1,0 +1,23 @@
+{
+ "correction": [
+  {
+   "ref": "1CH 14:7",
+   "before": "و اَلِيشامَع و بَعلياداع و اَلِيفَلَط. پيروزي داود بر فلسطينيان",
+   "source": "https://ebible.org/details.php?id=pesOPV",
+   "after": "و اَلِيشامَع و بَعلياداع و اَلِيفَلَط.",
+   "reason": "The printed Bible ends 1 Chronicles 14:7 at \"و الیفلط.\" and has no heading here; the words \"پيروزي داود بر فلسطينيان\" (David's victory over the Philistines) are a heading the source ran into the verse, and are not part of this edition.",
+   "verified_from": "https://archive.org/details/farsi-1895-bible-old-persian-version-print/page/n627/mode/1up (printed page 628, a reprint of the 1895 Persian Old Version text)",
+   "date": "2026-12-11",
+   "proposal": "opv-1CH-14-7-heading-in-verse"
+  }
+ ],
+ "kept": "2026-12-11T21:47:00",
+ "files": [
+  {
+   "file": "01-n627_w2000.jpg",
+   "from": "https://archive.org/download/farsi-1895-bible-old-persian-version-print/page/n627_w2000.jpg",
+   "sha256": "bd1eaa1c81a811a1ec101abcd55508016953cf67a7e17275a4759286ef5cfe98",
+   "bytes": 516954
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<!-- title: Mangayo ug hubad | nav: request | description: Mangayo ug hubad sa Biblia o pinulongan, o magpadala ug feedback bahin sa app. -->
+<h1>Mangayo ug hubad o magpadala ug feedback</h1>
+<p class="lead">Sultihi mi kon unsang pinulongan o Biblia ang imong gikinahanglan, i-report ang bug, o sultihi mi kon unsa ang makapaayo sa app. Ang mga hangyo makatabang kanamo sa pagdesisyon kon unsang mga Biblia ang sunod idugang. Mahimo usab nimong i-report kanamo ang kopya sa app nga gibaligya o gipaila nga amoa: isulat sa mensahe kon asa nimo kini nakita.</p>
+
+<div class="note warn">
+  <p><strong>Ayaw pagsulat ug bisan unsa nga makaila kanimo o sa uban:</strong> walay ngalan, email address, numero sa telepono, simbahan, o lugar. Dili mi makatubag sa mga mensahe dinhi, ug ang imong gisulat ug ang petsa lang ang among gitipigan.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Bahin sa unsa kini?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Hubad sa Biblia o pinulongan</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Bug o problema sa app</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Feedback bahin sa app o niini nga site</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopya nga gibaligya, o giusab nga kopya nga naggamit sa among ngalan</label>
+  </fieldset>
+
+  <label for="language">Pinulongan <span class="muted">(alang sa hangyo sa hubad)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="pananglitan Persiano, Tigrinya, Arabiko">
+
+  <label for="translation">Hubad, kon nahibal-an nimo <span class="muted">(dili kinahanglan)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="pananglitan Old Persian Bible 1895">
+
+  <label for="message">Mensahe <span class="muted">(dili kinahanglan alang sa hangyo sa hubad)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Hangtod 1,000 ka character. Makasulat ka sa bisan unsang pinulongan. Alang sa bug, isulat kon unsa ang imong gibuhat, unsa ang nahitabo, ug ang bersyon sa app (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Biyai nga walay sulod kini nga field</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Ipadala</button>
+</form>
+
+<p class="muted small">Magdugang lang mi ug hubad kon kini walay copyright o gawasnon nga lisensyado, matinud-anon, ug gikan sa kasaligang tinubdan (tan-awa ang <a href="bibles.html">Ang mga Biblia nga among gigamit</a>). Ang hangyo alang sa Biblia nga adunay copyright makatabang kanamo nga mahibal-an kon unsang mga publisher ang pangayoan ug pagtugot.</p>

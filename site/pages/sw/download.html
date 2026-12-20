@@ -1,0 +1,44 @@
+<!-- title: Pakua | nav: download | description: Pakua Bible Speed Reader kwa Android, Windows, Mac, Linux na Tails, au kama Live USB. iPhone na iPad hivi karibuni. -->
+<h1>Pakua Bible Speed Reader</h1>
+<p class="lead">Toleo {{version}}. Bure kwa kila mtu. Kila upakuaji una Biblia na sauti, kwa hiyo baada ya kusakinisha hutahitaji intaneti kamwe. Kimataifa Kamili na Live USB zina Biblia zote {{bible_count}}, katika lugha {{language_count}}, pamoja na sauti zetu zote. Programu ya Kiingereza na programu za kompyuta zina Biblia za Kiingereza, Kiebrania na Kigiriki pamoja na sauti zake; kwenye kompyuta, ongeza lugha nyingine kwa kifurushi cha lugha. Speed Reader Lite ina Biblia za Kiebrania, Kigiriki na Kiingereza pamoja na za eneo lako, bila sauti. Kwenye Android, programu ya Kiingereza, Kimataifa Kamili na Lite ni programu tofauti: unaweza kuzisakinisha kando kwa kando, na hakuna inayochukua nafasi ya nyingine.</p>
+
+<div class="note warn">
+  <p><strong>Pakua programu hii kutoka kwa mojawapo ya tovuti zetu tatu tu:</strong> tovuti ya kawaida, tovuti ya onion au tovuti ya I2P (ona <a href="access.html">Ufikiaji</a>). Nakala kutoka mahali pengine inaweza kuwa imebadilishwa ili kukupeleleza. Kabla ya kusakinisha, linganisha checksum ya SHA-256 ya faili na ile iliyoonyeshwa hapa (ona <a href="#verify">Hakiki upakuaji wako</a>).</p>
+</div>
+
+<p class="muted small">Faili nyingi ni kubwa kwa sababu zina sauti ndani. Speed Reader Lite ni ndogo (karibu MB 40): ongeza sauti unayohitaji tu. Kwenye kompyuta, ongeza lugha nyingine kwa kifurushi cha lugha. <!--onion-->Upakuaji kupitia Tor unaweza kuchukua muda; ukisimama, anza upya.<!--/onion--><!--i2p-->Upakuaji kupitia I2P unaweza kuchukua muda mrefu sana, mara nyingi zaidi ya Tor; ukisimama, anza upya.<!--/i2p--> Unaweza pia kupata nakala kutoka kwa mtu unayemwamini na kuhakiki checksum yake hapa.</p>
+
+{{downloads}}
+
+<h2 id="verify">Hakiki upakuaji wako</h2>
+<p>Checksum ni kama alama ya kidole ya faili. Baiti moja tu ikibadilika, checksum inakuwa tofauti kabisa. Linganisha matokeo na checksum iliyoonyeshwa hapo juu kwa faili hilo. Zisipolingana, usisakinishe.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB na faili za sauti huhakikiwa kwa njia ileile, kwenye Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Checksum zote katika faili moja: <a href="files/SHA256SUMS">SHA256SUMS</a>. Kwenye Linux au Mac unaweza kuhakiki kila faili ulilopakua kwa pamoja: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3>Hakiki kwamba checksum ni zetu</h3>
+<p>Mtu anayenakili ukurasa huu kwenye anwani bandia anaweza kubadilisha faili na checksum pia. Ili kuzuia hilo, tunasaini orodha ya checksum kwa ufunguo wetu wa mchapishaji, ambao ni sisi tu tulio nao. Pakua <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> na ufunguo wetu wa umma <a href="files/publisher.pem">publisher.pem</a>, kisha endesha (OpenSSL 3 au mpya zaidi; Linux na Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Inapaswa kusema <em>Signature Verified Successfully</em>. Alama ya kidole ya ufunguo ni <span class="hash">{{publisher_fp}}</span>, ileile ambayo programu huonyesha kwa kila Biblia halisi. Hifadhi nakala ya <code>publisher.pem</code>: ukipewa ufunguo tofauti wakati ujao, usiuamini.</p>
+
+<h3 id="mismatch">Ikiwa checksum hailingani</h3>
+<p>Checksum tofauti haimaanishi kila mara kwamba mtu amebadilisha faili. Mara nyingi upakuaji ulisimama mapema au ulikatizwa, iwe ulitoka kwenye tovuti yetu, tovuti ya onion au I2P, torrent, au nakala uliyopewa na mtu. Futa faili, ipakue tena, kisha ihakiki tena.</p>
+<p>Ikiwa bado hailingani, usiisakinishe. Ipate kutoka tovuti yetu nyingine, au kwa mtu unayemwamini, kisha hakiki nakala hiyo. Ukiendelea kupata shida, wasiliana nasi: biblespeedreader@proton.me.</p>
+
+<h3>Android: cheti cha kusaini</h3>
+<p>Programu ya Android imesainiwa kwa ufunguo wetu wa kutoa. Android haitaruhusu programu kusasishwa kwa toleo lililosainiwa na mtu mwingine. Kama una kompyuta yenye Android SDK, unaweza kuhakiki cheti mwenyewe:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Matoleo yote matatu ya Android yamesainiwa kwa ufunguo mmoja.</p>
+<p>Muhtasari wa SHA-256 wa cheti lazima uwe:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Maandiko ya Biblia ndani ya programu</h2>
+<p>Kila Biblia ndani ya programu imesainiwa. Programu hukagua sahihi kila inapofungua Biblia na kukataa iliyobadilishwa. Gusa ✓ kando ya jina la tafsiri: Biblia halisi huonyesha <em>Verified</em> na alama ya kidole ya mchapishaji wetu (<a href="authentic.html">jinsi inavyofanya kazi</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Biblia ikionyesha alama ya kidole tofauti, au <em>Unverified publisher</em>, haikutoka kwetu. Biblia na sauti zinazoongezwa kupitia ⚙ Settings → 📚 Library hukaguliwa vivyo hivyo: programu hukataa chochote kilichobadilishwa.</p>
+<p>Msimbo chanzo wa programu uko kwenye <a href="source.html">Msimbo chanzo</a>.</p>

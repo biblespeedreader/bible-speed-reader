@@ -1,0 +1,41 @@
+#!/bin/bash
+# Copy this Bible Speed Reader Live USB, byte for byte, onto another USB stick, then check the copy.
+# The copy is identical to the original image, so its checksum still matches the signed list.
+set -euo pipefail
+clear
+src_part=$(findmnt -no SOURCE /run/live/medium 2>/dev/null || true)
+[[ -n $src_part ]] || { echo "Can't find the USB this system started from."; exit 1; }
+src=/dev/$(lsblk -no PKNAME "$src_part" 2>/dev/null | head -n1)
+[[ $src != /dev/ ]] || src=$src_part
+# How much to copy: the image's file system, or the end of its last partition if that's further.
+size=$(isosize "$src")
+end=$(sfdisk -d "$src" 2>/dev/null | awk -F'[=,]' '/start=/{s=$2+0; z=$4+0; if ((s+z)*512 > m) m=(s+z)*512} END{print m+0}')
+(( end > size )) && size=$end
+echo "This USB holds $((size / 1000000)) MB of Bible Speed Reader Live."
+echo
+# Whole disks only (not CD/DVD drives), removable or on USB, and never the one we started from.
+mapfile -t disks < <(lsblk -dpno NAME,SIZE,RM,TRAN,TYPE,MODEL | awk -v s="$src" '$1 != s && $5 == "disk" && ($3 == 1 || $4 == "usb")')
+if (( ${#disks[@]} == 0 )); then
+  echo "Plug in another USB stick (it will be completely erased), then choose this again."
+  exit 0
+fi
+echo "USB sticks found (everything on the one you choose will be ERASED):"
+for i in "${!disks[@]}"; do echo "  $((i + 1))) ${disks[$i]}"; done
+read -rp "Number of the stick to copy onto (or Enter to cancel): " n
+[[ $n =~ ^[0-9]+$ ]] && (( n >= 1 && n <= ${#disks[@]} )) || { echo "Cancelled."; exit 0; }
+dst=$(awk '{print $1}' <<<"${disks[$((n - 1))]}")
+dst_size=$(blockdev --getsize64 "$dst")
+(( dst_size >= size )) || { echo "That stick is too small: it needs at least $((size / 1000000)) MB."; exit 1; }
+read -rp "Type ERASE to erase $dst and copy onto it: " ok
+[[ $ok == ERASE ]] || { echo "Cancelled."; exit 0; }
+umount "${dst}"?* 2>/dev/null || true
+echo "Copying… (this takes a few minutes)"
+dd if="$src" of="$dst" bs=4M count="$size" iflag=count_bytes oflag=direct status=progress conv=fsync
+sync
+echo "Checking the copy…"
+if cmp -n "$size" "$src" "$dst"; then
+  echo "Done: the copy is identical. You can unplug it and pass it on."
+else
+  echo "The copy is NOT identical. Try again, or use another stick."
+  exit 1
+fi

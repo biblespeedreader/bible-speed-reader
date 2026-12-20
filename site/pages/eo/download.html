@@ -1,0 +1,44 @@
+<!-- title: Elŝuti | nav: download | description: Elŝutu Bible Speed Reader por Android, Windows, Mac, Linux kaj Tails, aŭ kiel Live USB. iPhone kaj iPad baldaŭ. -->
+<h1>Elŝuti Bible Speed Reader</h1>
+<p class="lead">Versio {{version}}. Senpaga por ĉiuj. Ĉiu elŝuto enhavas siajn Bibliojn kaj voĉojn, do post la instalo vi neniam plu bezonas interreton. Full International kaj la Live USB havas ĉiujn {{bible_count}} Bibliojn en {{language_count}} lingvoj, kun ĉiuj niaj voĉoj. La angla aplikaĵo kaj la komputilaj aplikaĵoj havas la anglajn, hebreajn kaj grekajn Bibliojn kun iliaj voĉoj; sur komputilo vi aldonas aliajn lingvojn per lingvopakaĵo. Speed Reader Lite havas la hebreajn, grekajn kaj anglajn Bibliojn kaj la Bibliojn de sia regiono, sen voĉoj. Sur Android, la angla aplikaĵo, Full International kaj Lite estas apartaj aplikaĵoj: vi povas instali ilin unu apud la alia, kaj neniu anstataŭas alian.</p>
+
+<div class="note warn">
+  <p><strong>Elŝutu ĉi tiun aplikaĵon nur el unu el niaj tri retejoj:</strong> la ordinara retejo, la onion-retejo aŭ la I2P-retejo (vidu <a href="access.html">Aliro</a>). Kopio el aliloko povus esti ŝanĝita por spioni vin. Antaŭ la instalo, komparu la SHA-256-kontrolsumon de la dosiero kun tiu montrita ĉi tie (vidu <a href="#verify">Kontrolu vian elŝuton</a>).</p>
+</div>
+
+<p class="muted small">La plej multaj dosieroj estas grandaj, ĉar la voĉoj estas interne. Speed Reader Lite estas malgranda (ĉirkaŭ 40 MB): aldonu nur la voĉojn, kiujn vi bezonas. Sur komputilo vi aldonas aliajn lingvojn per lingvopakaĵo. <!--onion-->Tra Tor, elŝuto povas daŭri iom; se ĝi haltas, rekomencu ĝin.<!--/onion--><!--i2p-->Tra I2P, elŝuto povas daŭri longe, ofte pli longe ol tra Tor; se ĝi haltas, rekomencu ĝin.<!--/i2p--> Vi ankaŭ povas akiri kopion de iu, al kiu vi fidas, kaj kontroli ĝian kontrolsumon ĉi tie.</p>
+
+{{downloads}}
+
+<h2 id="verify">Kontrolu vian elŝuton</h2>
+<p>Kontrolsumo estas kiel fingrospuro de dosiero. Se eĉ unu bajto ŝanĝiĝas, la kontrolsumo estas tute alia. Komparu la rezulton kun la kontrolsumo montrita supre por tiu dosiero. Se ili ne kongruas, ne instalu.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminalo)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminalo)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, la Live USB kaj voĉdosieroj estas kontrolataj same, sur Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Ĉiuj kontrolsumoj en unu dosiero: <a href="files/SHA256SUMS">SHA256SUMS</a>. Sur Linux aŭ Mac vi povas kontroli ĉiujn dosierojn, kiujn vi elŝutis, samtempe: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Se la kontrolsumo ne kongruas</h3>
+<p>Alia kontrolsumo ne ĉiam signifas, ke iu ŝanĝis la dosieron. Plej ofte la elŝuto finiĝis tro frue aŭ estis interrompita, ĉu ĝi venis el nia retejo, el la onion- aŭ I2P-retejo, el torento aŭ el kopio donita al vi de iu. Forigu la dosieron, elŝutu ĝin denove kaj kontrolu denove.</p>
+<p>Se ĝi ankoraŭ ne kongruas, ne instalu ĝin. Akiru ĝin el alia el niaj retejoj aŭ de iu, al kiu vi fidas, kaj kontrolu tiun kopion. Se vi ankoraŭ havas problemojn, kontaktu nin: biblespeedreader@proton.me.</p>
+
+<h3>Kontrolu, ke la kontrolsumoj estas niaj</h3>
+<p>Iu, kiu kopias ĉi tiun retejon al falsa adreso, povus ŝanĝi la dosierojn kaj la kontrolsumojn kune. Por malhelpi tion, ni subskribas la liston de kontrolsumoj per nia eldonista ŝlosilo, kiun nur ni havas. Elŝutu <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> kaj nian publikan ŝlosilon <a href="files/publisher.pem">publisher.pem</a>, poste lanĉu (OpenSSL 3 aŭ pli nova; Linux kaj Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Ĝi devus diri <em>Signature Verified Successfully</em>. La fingrospuro de la ŝlosilo estas <span class="hash">{{publisher_fp}}</span>, la sama, kiun la aplikaĵo montras por ĉiu aŭtentika Biblio. Konservu kopion de <code>publisher.pem</code>: se posta vizito proponas alian ŝlosilon, ne fidu ĝin.</p>
+
+<h3>Android: la subskriba atestilo</h3>
+<p>La Android-aplikaĵo estas subskribita per nia eldona ŝlosilo. Android rifuzas ĝisdatigi la aplikaĵon per kopio subskribita de iu alia. Se vi havas komputilon kun la Android SDK, vi povas mem kontroli la atestilon:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ĉiuj tri Android-eldonoj estas subskribitaj per la sama ŝlosilo.</p>
+<p>La SHA-256-haketaĵo de la atestilo devas esti:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>La Bibliaj tekstoj en la aplikaĵo</h2>
+<p>Ĉiu Biblio en la aplikaĵo estas subskribita. La aplikaĵo kontrolas la subskribon ĉiufoje kiam ĝi malfermas Biblion kaj rifuzas ŝanĝitan. Tuŝu la ✓ apud la nomo de la traduko: aŭtentika Biblio montras <em>Verified</em> kaj nian eldonistan fingrospuron (<a href="authentic.html">kiel tio funkcias</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Se Biblio iam montras alian fingrospuron, aŭ <em>Unverified publisher</em>, ĝi ne venis de ni. Biblioj kaj voĉoj aldonitaj en ⚙ Settings → 📚 Library estas kontrolataj same: la aplikaĵo rifuzas ĉion ŝanĝitan.</p>
+<p>La fontkodo de la aplikaĵo estas sub <a href="source.html">Fontkodo</a>.</p>

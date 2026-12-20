@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "Igbo",
+  "dir": "ltr",
+  "skip": "Gaa n'ihe dị n'ime",
+  "languages": "Asụsụ",
+  "site_nav": "Saịtị",
+  "nav": {
+    "index": "Mmalite",
+    "reading": "Otu esi agụ",
+    "download": "Budata",
+    "access": "Otu esi abata",
+    "tools": "Ngwá ọrụ",
+    "read": "Gụọ n'ịntanetị",
+    "security": "Nchekwa",
+    "bibles": "Baịbụl",
+    "mission": "Ọrụ anyị",
+    "editions": "Na nkwadebe",
+    "source": "Koodu isi mmalite",
+    "request": "Arịrịọ"
+  },
+  "here": {
+    "onion": "saịtị onion",
+    "i2p": "saịtị I2P",
+    "web": "saịtị weebụ nkịtị"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader bụ n'efu maka onye ọ bụla, ruo mgbe ebighị ebi.</strong> Enweghị ụgwọ, enweghị mgbasa ozi, enweghị akaụntụ, enweghị nsochi.",
+    "Unu nọ na {here}. Anyị nwere atọ: saịtị weebụ nkịtị, saịtị onion maka Tor, na saịtị I2P, ha niile nwere otu ngwa na otu checksum (lee <a href=\"access.html\">Otu esi abata</a>). Budatanụ ngwa a naanị site n'otu n'ime atọ ndị a, ma lelee checksum ya.",
+    "Saịtị a anaghị eji JavaScript, cookies, ma ọ bụ ihe ọ bụla si n'èzí.",
+    "Biko <a href=\"mission.html#pray\">kpeere anyị ekpere</a>."
+  ],
+  "addr_tba": "a ga-ama ọkwa adreesị ahụ",
+  "how_to_install": "Otu esi etinye ya",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 ma ọ bụ nke ọhụrụ karịa, na ekwentị 64-bit (ihe fọrọ nke nta ka ọ bụrụ ekwentị niile emere kemgbe 2017). Họrọnụ otu n'ime abụọ ndị a, ma ọ bụ Speed Reader Lite n'okpuru maka ekwentị ochie na ndị dị ọnụ ala.",
+      "files": {
+        "android": "Mbipụta Bekee: KJV, BSB, ederede Hibru na Grik, ya na olu Bekee, Hibru na Grik",
+        "android-intl": "Mba Ụwa Zuru Ezu: Baịbụl niile (asụsụ {language_count}) na olu niile n'ime ya. Faịlụ buru ibu"
+      },
+      "steps": "<ol>\n  <li>Budatanụ faịlụ ahụ n'ekwentị unu, ma ọ bụ detuo ya ebe ahụ site na kọmputa ma ọ bụ kaadị ebe nchekwa.</li>\n  <li>Meghee faịlụ ahụ. Ọ bụrụ na Android ajụọ, kwenyenụ ka ihe nchọgharị unu ma ọ bụ onye njikwa faịlụ unu <em>tinye ngwa a na-amaghị</em>. Nke a bụ ihe a tụrụ anya ya: ngwa ahụ esighị n'ụlọ ahịa ngwa.</li>\n  <li>Pịa <em>Tinye</em>, wee meghee Bible Speed Reader.</li>\n</ol>\n<p>Mbipụta Bekee na Mba Ụwa Zuru Ezu bụ ngwa abụọ dị iche iche, ejiri otu igodo bịanye aka na ha: unu nwere ike itinye ha abụọ n'akụkụ ibe ha. Iji melite, tinyenụ faịlụ ọhụrụ nke otu mbipụta ahụ n'elu nke ochie. Ndetu na akara unu ga-anọgide.</p>\n<p><strong>Mba Ụwa Zuru Ezu nwere ihe niile.</strong> Iji debe naanị ihe unu chọrọ: n'ime ngwa, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> na-ezo asụsụ unu anaghị agụ (ọ dịghị ihe ehichapụrụ). Iji nweta ohere, <em>🪶 Slim down</em>: Android enweghị ike ibelata ngwa etinyelarịrị, ya mere ngwa ahụ na-echekwa Baịbụl na olu nke asụsụ unu dị ka faịlụ ma gosi nzọụkwụ: tinye Speed Reader Lite, tinye faịlụ ndị ahụ na ya, wee wepụ Mba Ụwa Zuru Ezu.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Ngwa nta maka ekwentị ochie na ndị dị ọnụ ala, Android 8.0 ma ọ bụ nke ọhụrụ karịa. O nwere Baịbụl isii dị na mbipụta ọ bụla (KJV, BSB, WLC, LXX, SBLGNT, BYZ) na Baịbụl nke otu mpaghara, na-enweghị olu n'ime ya: unu ga-etinye olu unu chọrọ mgbe e mesịrị. N'ekwentị aha ya bụ <em>Speed Reader</em>, a na-etinyekwa ya n'akụkụ mbipụta ndị ọzọ. Họrọnụ mpaghara unu: 64-bit maka ọtụtụ ekwentị kemgbe 2017, 32-bit maka ndị ochie.",
+      "regions": {
+        "lite-africa": "Afrịka",
+        "lite-south-asia": "Ndịda Eshia",
+        "lite-east-asia": "Ọwụwa Anyanwụ na Ndịda-ọwụwa Anyanwụ Eshia",
+        "lite-middle-east": "Etiti Ọwụwa Anyanwụ na Etiti Eshia",
+        "lite-europe-americas": "Yurop na Amerịka"
+      },
+      "abi": {
+        "arm64": "Ekwentị 64-bit",
+        "armv7": "Ekwentị 32-bit (ochie)"
+      },
+      "steps": "<ol>\n  <li>Unu amaghị nke ọ bụ? Buru ụzọ nwalee 64-bit. Ọ bụrụ na Android asị na ngwa ahụ adabaghị, jiri 32-bit.</li>\n  <li>Tinye ya dị ka mbipụta ndị ọzọ (lee Android n'elu).</li>\n  <li>Iji gee ntị, budata olu site na <a href=\"#voices\">Olu</a> ma ọ bụ <a href=\"#langpacks\">ngwugwu asụsụ</a>, wee <em>⚙ Settings → 📚 Library → Add from a file</em>. Unu nwere ike ịhọrọ ọtụtụ faịlụ n'otu oge.</li>\n  <li>Baịbụl si na mpaghara ọzọ: ngwugwu asụsụ ya na-etinye ya n'otu ụzọ ahụ.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 ma ọ bụ 11, 64-bit. Mbipụta Bekee: KJV, BSB, ederede Hibru na Grik, ya na olu Bekee, Hibru na Grik. Asụsụ ndị ọzọ: tinye <a href=\"#langpacks\">ngwugwu asụsụ</a>.",
+      "files": {
+        "windows-setup": "Ihe ntinye: ọ na-etinyere unu ya, ọ chọghị okwuntughe onye nchịkwa",
+        "windows": "Ma ọ bụ: ngwa ahụ na faịlụ zip, nke na-arụ ọrụ site na folda ya"
+      },
+      "steps": "<ol>\n  <li>Tinye faịlụ ihe ntinye n'otu folda. Maka asụsụ ndị ọzọ, wepụta ngwugwu asụsụ n'otu folda ahụ, ka folda <em>Language packs</em> ya nọrọ n'akụkụ ihe ntinye.</li>\n  <li>Meghee ihe ntinye. Ọ bụrụ na Windows SmartScreen adọọ aka ná ntị, họrọ <em>More info</em> → <em>Run anyway</em>.</li>\n  <li>Ihe ntinye na-egosi asụsụ dị na folda <em>Language packs</em>: kaa akara n'ndị unu chọrọ, wee <em>Install</em>. Mgbe ngwa ahụ meghere, a kaala akara na ha n'ndepụta asụsụ ya: kwado ya, ọ ga-etinyekwa ha. Mgbe e mesịrị: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Iji wepụ ya: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Faịlụ zip: pịa ya aka nri, họrọ <em>Extract All</em>, meghee folda ahụ wee malite <em>Bible Speed Reader.exe</em>; a na-etinye ngwugwu asụsụ n'akụkụ ya. Ọ bụrụ na njehie kpọrọ aha <code>VCRUNTIME140.dll</code> ma ọ bụ <code>MSVCP140.dll</code>, tinye <em>Visual C++ Redistributable (x64)</em> nke Microsoft ma nwaa ọzọ.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac nwere ihe nhazi Intel na macOS 13 (Ventura) ma ọ bụ nke ọhụrụ karịa. Mbipụta maka Mac Apple Silicon (M1 na nke ọhụrụ karịa) na-abịa.",
+      "files": {
+        "mac-dmg": "Onyonyo diskị (.dmg)",
+        "mac-zip": "Ma ọ bụ: ngwa ahụ na faịlụ zip"
+      },
+      "steps": "<ol>\n  <li>Meghee faịlụ .dmg ma dọkpụrụ <em>Bible Speed Reader</em> gaa na <em>Applications</em>. (Site na zip: wepụta ya, wee bufee ngwa ahụ na <em>Applications</em>.)</li>\n  <li>Na nke mbụ, jiri Control pịa ngwa ahụ na <em>Applications</em>, họrọ <em>Open</em>, wee <em>Open</em> ọzọ.</li>\n  <li>Ọ bụrụ na enweghị bọtịnụ <em>Open</em>, nwaa imeghe ngwa ahụ otu ugboro, wee gaa <em>System Settings</em> → <em>Privacy &amp; Security</em> ma họrọ <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS na-adọ aka ná ntị n'ihi na edebanyeghị ngwa ahụ na Apple. Buru ụzọ lelee checksum n'okpuru.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Kọmputa 64-bit (x86_64). Họrọ faịlụ maka sistemụ unu.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Nke ọ bụla (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Jiri ahịrị maka faịlụ unu: nke mbụ maka .deb, wee .rpm, wee Arch, wee AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Maka kọmputa na-eji Tails 7 ma ọ bụ nke ọhụrụ karịa, ya na Ebe Nchekwa Na-adịgide (Persistent Storage). Ọ chọghị okwuntughe onye nchịkwa ma ọ bụ ịntanetị. O nwere asụsụ nke mba ebe a na-akpagbu ndị kwere ekwe na asụsụ ukwu nke ụwa; unu na-ahọrọ ndị ga-anọ.",
+      "files": {
+        "tails": "Ngwugwu Tails: ngwa ahụ na edemede ntinye ya"
+      },
+      "steps": "<ol>\n  <li>Na Tails, meghee <em>Applications → Tails → Persistent Storage</em> ma gbanye <em>Persistent Folder</em> na <em>Dotfiles</em>. Malitegharịa Tails ma meghee Ebe Nchekwa Na-adịgide.</li>\n  <li>Budata ngwugwu ahụ (ma ọ bụ detuo ya site na USB), <a href=\"#verify\">lelee checksum ya</a> ma wepụta ya: ọ ga-aghọ folda.</li>\n  <li>Bufee folda ahụ na <code>Persistent</code>, pịa aka nri n'ime ya ma họrọ <em>Open in Terminal</em>, wee gbaa: <code>sh install.sh</code></li>\n  <li>Meghee Bible Speed Reader site na <em>Applications → Education</em>. A na-echekwa ndetu na akara unu n'Ebe Nchekwa Na-adịgide ezoro ezo.</li>\n</ol>\n<p>Iji melite, mee otu ihe ahụ na ngwugwu ọhụrụ. Nzọụkwụ niile: <a href=\"tools.html#tails\">Kọmputa Tails</a>.</p>\n<p>Asụsụ ndị ọzọ: tupu <code>sh install.sh</code>, wepụta <a href=\"#langpacks\">ngwugwu asụsụ</a> n'ime folda ahụ. Edemede ahụ na-ajụ asụsụ ndị ga-anọ n'Ebe Nchekwa Na-adịgide.</p>"
+    },
+    "live": {
+      "title": "USB Live nke Bible Speed Reader (Linux)",
+      "req": "USB Live nke Linux: obere sistemụ Linux na USB (4 GB ma ọ bụ karịa) maka ihe fọrọ nke nta ka ọ bụrụ kọmputa 64-bit niile. Ọ na-amalite ozugbo n'ime ngwa Baịbụl, enweghị netwọk ma ọlị, ma na-echefu ihe niile mgbe a gbanyụrụ kọmputa.",
+      "files": {
+        "live": "Onyonyo USB Live nke Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Lelee checksum onyonyo ahụ</a>.</li>\n  <li>Dee ya na USB (a ga-ehichapụ USB ahụ) site na balenaEtcher (Windows, Mac, Linux), Rufus n'ụdị “DD image” (Windows), ma ọ bụ GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Tinye USB ahụ na kọmputa, gbanye ya, ma họrọ USB ahụ na menu mmalite (ọtụtụ oge F12, F11, F9 ma ọ bụ Esc).</li>\n</ol>\n<p>Mechie ngwa ahụ maka menu nwere ike idetuo USB ahụ n'ọzọ. Nzọụkwụ niile: <a href=\"tools.html#live\">USB Live</a>.</p>\n<p>O nwere Baịbụl niile na olu niile: ihuenyo mbụ na-ajụ asụsụ ndị ọ ga-egosi.</p>"
+    },
+    "langpacks": {
+      "title": "Ngwugwu asụsụ",
+      "req": "Baịbụl na olu nke otu asụsụ, maka mbipụta ọ bụla. Anyị bịanyere aka na Baịbụl ọ bụla, a na-elelekwa olu ọ bụla megide ndepụta nke ngwa ahụ n'onwe ya: a na-ajụ ihe ọ bụla a gbanwere.",
+      "all": "Asụsụ niile n'otu",
+      "deb": "ngwugwu maka Debian na Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: wepụta ngwugwu ahụ ka folda <em>Language packs</em> ya nọrọ n'akụkụ ngwa ahụ (n'akụkụ ihe ntinye ma ọ bụ <em>Bible Speed Reader.exe</em>, n'akụkụ AppImage, ma ọ bụ n'akụkụ <em>install.sh</em> maka Tails), wee malite ngwa ahụ ma kaa akara n'asụsụ unu.</li>\n  <li>Ekwentị ma ọ bụ Mac: wepụta ya, wee <em>⚙ Settings → 📚 Library → Add from a file</em> ma họrọ faịlụ .bsr na .bsv.</li>\n  <li>Debian ma ọ bụ Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, wee kaa akara n'asụsụ ahụ n'ime ngwa.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Tupu unu ejiri torrent, maranụ onye nwere ike ịhụ unu.</strong> Torrent na-ebudata faịlụ site n'aka ndị ọzọ nwere ya, ma mgbe ọ na-ebudata, ọ na-ekesakwa ya nye ndị ọzọ. Nke a pụtara:</p>\n<ul>\n  <li><strong>Onye ọ bụla na-ebudata otu faịlụ ahụ na-ahụ adreesị ịntanetị unu.</strong> Gọọmentị na ụlọ ọrụ ụfọdụ na-ele torrent anya iji hụ onye na-ebudata gịnị. Tracker (sava na-ejikọ ndị na-ebudata) na-ahụkwa adreesị unu.</li>\n  <li><strong>VPN na-ebufe ntụkwasị obi naanị.</strong> Ọ na-ezochi adreesị unu n'aka ndị ọzọ nọ na torrent, mana ụlọ ọrụ VPN na-ahụ ihe unu na-eme.</li>\n  <li><strong>Ebe ịgụ Baịbụl dị ize ndụ, ejila torrent nkịtị.</strong> Jiri saịtị onion anyị na Tor Browser, ma ọ bụ torrent I2P n'ime I2P, ebe a na-ahụghị ezi adreesị unu. (Emela torrent site na Tor: ọ nwere ike ikpughe adreesị unu ma mee ka Tor dị nwayọọ maka onye ọ bụla.)</li>\n  <li><strong>Unu anọgidela na-ekesa (seed) site n'ụlọ na mba nwere mmachi.</strong> Mgbe nbudata gwụchara, kwụsị torrent ahụ.</li>\n  <li><strong>Na-elele checksum mgbe niile</strong> nke ihe unu budatara (lee <a href=\"#verify\">Lelee ihe unu budatara</a>). Torrent na-elele akụkụ ọ bụla ka ọ na-abata, mana naanị ndepụta checksum anyị bịanyere aka na ya na-egosi na faịlụ ahụ si n'aka anyị.</li>\n</ul>\n<p>Ebe torrent adịghị ize ndụ nye unu, ọ bụ ụzọ ọma isi nyere aka: onye ọ bụla na-ekesa ya na-eme ka ngwa ahụ dị mfe ịchọta ma sie ike igbochi.</p>",
+      "req_web": "Meghee njikọ magnet ma ọ bụ budata faịlụ .torrent na mmemme torrent. Ha na-eji tracker ọha na netwọk torrent n'onwe ya, ya mere ha na-arụ ọrụ ọbụlagodi ma a gbochie tracker ndị ahụ.",
+      "req_i2p": "Maka mmemme torrent nke I2P n'onwe ya (I2PSnark, na console router I2P): budata faịlụ .torrent ma tinye ya ebe ahụ. Ihe niile na-anọ n'ime I2P.",
+      "req_onion": "Saịtị onion anaghị enye torrent: torrent site na Tor nwere ike ikpughe adreesị unu. Budata ozugbo ebe a, ma ọ bụ jiri torrent nke saịtị I2P n'ime I2P.",
+      "magnet": "njikọ magnet",
+      "all": "Faịlụ niile n'otu torrent",
+      "not_yet": "Torrent maka ụdị a adịbeghị njikere."
+    },
+    "bibles": {
+      "title": "Baịbụl n'otu n'otu: kpokọta nke unu",
+      "req": "Baịbụl ọ bụla dị na ngwa ahụ bụkwa faịlụ nke ya, ejiri aka bịanye aka na ya dị ka ngwa ahụ. Weregharịa naanị ihe unu chọrọ: ngwa maka ngwaọrụ unu, wee Baịbụl na olu n'asụsụ unu. Nbudata dị nta, na-enweghị ihe unu na-achọghị.",
+      "steps": "<ol>\n  <li>Tinye ngwa ahụ na ngwaọrụ unu (na Android, Speed Reader Lite kacha nta) ma <a href=\"#verify\">lelee checksum ya</a>.</li>\n  <li>Meghee asụsụ unu n'okpuru ma budata Baịbụl unu chọrọ, na olu ya ma ọ dị.</li>\n  <li>N'ime ngwa: ⚙ Settings → 📚 Library → <em>Add from a file</em> ma họrọ faịlụ niile n'otu oge. Ngwa ahụ na-elele faịlụ ọ bụla ma jụ nke a gbanwere.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Olu",
+      "req": "Maka Speed Reader Lite, ma ọ bụ iji tinye olu na mbipụta ọ bụla (ngwugwu asụsụ nwere olu). Budata olu maka asụsụ unu, wee tinye ya n'ime ngwa: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Ngwa ahụ na-elele faịlụ olu ọ bụla ma jụ nke a gbanwere.",
+      "files": {
+        "voice-en": "Bekee (olu Bekee niile)",
+        "voice-ar-female-arabic-1": "Arabik: olu nwaanyị",
+        "voice-fa-male-persian-1": "Peshian: olu nwoke 1",
+        "voice-fa-male-persian-2": "Peshian: olu nwoke 2",
+        "voice-fr-female-french-1": "Fransị: olu nwaanyị",
+        "voice-grc-female-greek-1": "Grik: olu nwaanyị",
+        "voice-he-male-hebrew-1": "Hibru: olu nwoke",
+        "voice-ko-female-korean-1": "Korịa: olu nwaanyị"
+      },
+      "steps": "<ol>\n  <li>Budata faịlụ olu (.bsv) n'ekwentị unu, ma ọ bụ detuo ya ebe ahụ.</li>\n  <li>N'ime ngwa, meghee ⚙ Settings → 📚 Library → <em>Add from a file</em> ma họrọ faịlụ ahụ.</li>\n  <li>Mgbe <em>Added</em> pụtara, họrọ olu ahụ na ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Enwekwara ike iziga olu site n'ekwentị gaa n'ekwentị site na bọtịnụ Share dị na ngwa ahụ.</p>",
+      "voice": "olu"
+    },
+    "source": {
+      "title": "Koodu isi mmalite zuru ezu",
+      "req": "Ihe niile achọrọ iji wuo mbipụta ọ bụla nke ngwa ahụ, ngwugwu Tails, USB Live, na saịtị ndị a. Ikike GPL-3.0.",
+      "files": {
+        "source": "Koodu isi mmalite (.tar.gz)"
+      },
+      "summary": "Otu esi ewu ya",
+      "steps": "<ol>\n  <li>Wepụta ya: <code>tar -xzf {source}</code></li>\n  <li>Gụọ <code>README.md</code> dị n'ime: ọ na-edepụta ihe owuwu ọ bụla chọrọ (Rust, Node.js, na maka Android, Android SDK na NDK).</li>\n  <li>Wuo ya site na <code>tools/build-release.sh</code>, dịka ọmụmaatụ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ụdị olu na engine okwu abụghị koodu anyị, ya mere ha anọghị n'ime ya: <code>tools/fetch-voices.sh</code> na <code>tools/fetch-onnxruntime.sh</code> na-ebudata ha ma lelee faịlụ ọ bụla megide checksum edepụtara na koodu isi mmalite.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">N'oge na-adịghị anya</span></h2>\n<p class=\"req\">Anyị na-akwado mbipụta maka iPhone na iPad, ọ ga-abụkwa n'efu dị ka ndị ọzọ.</p>\n<p>Ruo mgbe ahụ, unu nwere ike ịgụ na ihe nchọgharị unu site na <a href=\"read/\">Gụọ n'ịntanetị</a>.<!--onion--> Na iPhone, meghee saịtị a na <em>Onion Browser</em>, ihe nchọgharị Tor Project tụrụ aro maka iOS. O nwekwara ike ịgụ n'olu dara ụda, ma unu họrọ ibudata olu na nleta ahụ.<!--/onion--><!--i2p--> Enweghị ihe nchọgharị I2P maka iPhone: kama nke ahụ meghee saịtị onion anyị na <em>Onion Browser</em>.<!--/i2p--><!--web--> Ọ na-agụkwa n'olu dara ụda, site n'olu nke ngwa ahụ n'onwe ya na-arụ ọrụ na ihe nchọgharị unu.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Baịbụl",
+    "language": "Asụsụ",
+    "voice": "Olu"
+  },
+  "bibles_menu": {
+    "label": "Baịbụl",
+    "bibles": "Baịbụl dị",
+    "authentic": "Otu anyị si edobe ha n'eziokwu",
+    "corrections": "Mmezi",
+    "bsb": "BSB"
+  }
+}

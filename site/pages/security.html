@@ -1,0 +1,67 @@
+<!-- title: Security | nav: security | description: How Bible Speed Reader protects the Bible text and the people who read it. -->
+<h1>How the app keeps you safe</h1>
+<p class="lead">We build this app for people who may be watched, searched or punished for reading the Bible. Every part of it is designed to protect two things: God's Word, kept exactly as each translation gives it, and you from being exposed.</p>
+
+<h2>No translation can be secretly changed</h2>
+<ul class="checks">
+  <li><strong>Every Bible is signed.</strong> Each text carries a digital signature (Ed25519). The app checks it every time it opens a Bible, and refuses any copy where even one letter has been altered.</li>
+  <li><strong>You can see who published it.</strong> Our Bibles show <em>✓ Verified</em> and our publisher fingerprint, <span class="hash">{{publisher_fp}}</span>. A Bible signed by anyone else is clearly marked <em>Unverified publisher</em>.</li>
+  <li><strong>Each translation's wording is never edited.</strong> We only remove formatting marks so the text can be shown word by word. Each Bible records where it came from and what was done to it (<a href="authentic.html">more</a>).</li>
+</ul>
+
+<h2>Nothing about you leaves your device</h2>
+<ul class="checks">
+  <li><strong>Works fully offline.</strong> The Bibles and voices are inside the app (Speed Reader Lite and the computer apps keep the ones you add). Once it's installed, it never needs the internet.</li>
+  <li><strong>No permissions on Android.</strong> From version 0.3.6 the Android app asks for no permissions at all, not even internet access, so it cannot send anything from your phone. You can check this in your phone's settings, under the app's permissions.</li>
+  <li><strong>No account, no tracking.</strong> No sign-up, no analytics, no advertising, no crash reports, nothing sent home. We don't know who uses the app, and we can't be made to tell.</li>
+  <li><strong>Voices built in.</strong> The app reads aloud with its own voices, never your phone's or computer's speech service, so no one else hears what you're reading.</li>
+  <li><strong>Tor only, if ever online.</strong> The app has the Tor network built in. If an online feature is ever added, it will connect only through Tor and will stop rather than connect directly.</li>
+  <li><strong>No cloud backups (Android).</strong> Your reading, notes and bookmarks are never copied into Google backups or to another phone.</li>
+</ul>
+
+<h2>Protection if your device is taken</h2>
+<ul class="checks">
+  <li><strong>Lock your notes.</strong> Notes and bookmarks can be locked with a passphrase (AES-256 encryption). Without the passphrase they can't be read.</li>
+  <li><strong>Privacy screen (Android).</strong> Turn it on to block screenshots and show a blank screen in the recent-apps list.</li>
+  <li><strong>Encrypted Bible files.</strong> A Bible can be shared as an encrypted file that opens only with a passphrase, so a copy on a memory card or phone isn't readable by anyone else.</li>
+</ul>
+
+<h2>Genuine downloads</h2>
+<ul class="checks">
+  <li><strong>Signed Android app.</strong> Android only accepts updates signed with our release key (certificate fingerprint on the <a href="download.html#verify">download page</a>).</li>
+  <li><strong>Checksums for every file.</strong> You can confirm your download is exactly the file we published.</li>
+  <li><strong>No hidden traces.</strong> Our files and images carry no names, locations or other hidden details about the people who made them.</li>
+</ul>
+
+<h2>This website</h2>
+<ul class="checks">
+<!--onion-->  <li>It is only reachable as an onion service, so neither we nor anyone watching the network can see who visits it.</li>
+  <li>It uses no JavaScript, no cookies, no outside fonts or images, and no trackers. It works with Tor Browser set to <em>Safest</em>.</li>
+  <li>The online reader at <a href="read/">read/</a> is the only part that needs JavaScript. If your Tor Browser blocks it, use the app instead: it is the safer choice for regular reading anyway.</li>
+  <li>The online reader can read aloud, only if you choose. The voice is downloaded over Tor each visit and kept in memory only. The speech is made in your browser, so nothing you read is sent anywhere. It needs WebAssembly, which Tor Browser allows only at <em>Standard</em>. The app reads aloud offline without any of this.</li><!--/onion-->
+<!--i2p-->  <li>It is only reachable inside the I2P network, so neither we nor anyone watching the network can see who visits it.</li>
+  <li>It uses no JavaScript, no cookies, no outside fonts or images, and no trackers. It works with JavaScript turned off.</li>
+  <li>The online reader at <a href="read/">read/</a> is the only part that needs JavaScript. If your browser blocks it, use the app instead: it is the safer choice for regular reading anyway.</li>
+  <li>The online reader can read aloud, only if you choose. The voice is downloaded over I2P each visit and kept in memory only. The speech is made in your browser, so nothing you read is sent anywhere. It needs JavaScript and WebAssembly. The app reads aloud offline without any of this.</li>
+  <li>Use a browser set up only for I2P, not your everyday browser, so I2P sites and normal websites never mix.</li><!--/i2p-->
+<!--web-->  <li>This is the regular website. Your internet provider, and anyone watching the network, can see that you visit it, though not what you read. <strong>If reading the Bible is dangerous where you live, use our onion site with Tor Browser, or our I2P site, instead</strong> (see <a href="access.html">How to access</a>).</li>
+  <li>Its pages use no JavaScript, no cookies, no outside fonts or images, and no trackers.</li>
+  <li>The online reader at <a href="read/">read/</a> needs JavaScript. It reads aloud with the app's own voices, running in your browser: the voice is downloaded from this website once, checked, and kept by the browser. What you read is never sent anywhere.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Staying safe where faith is restricted</h2>
+<p>No app can make you invisible. If owning a Bible is dangerous where you live, please think about these too:</p>
+<ul>
+  <li><strong>Anyone who can open your phone can see the app is installed.</strong> Use a strong passcode, and think about who might check your device, for example at a border, a checkpoint or at home.</li>
+  <li><strong>Don't write names in your notes.</strong> Never record the names, places or phone numbers of other believers. Information that doesn't exist can't be found.</li>
+  <li><strong>Use the notes lock and, on Android, the privacy screen.</strong></li>
+  <li><strong>Keep your device encrypted and up to date.</strong> Most modern phones encrypt themselves when a passcode is set.</li>
+<!--onion-->  <li><strong>Visit this site only with Tor Browser,</strong> or our I2P site with a browser set up for I2P, and get the app only from our sites or from someone you trust, checking the checksum.</li><!--/onion--><!--i2p-->  <li><strong>Visit this site only with a browser set up for I2P,</strong> or our onion site with Tor Browser, and get the app only from our sites or from someone you trust, checking the checksum.</li><!--/i2p--><!--web-->  <li><strong>Visit our onion site with Tor Browser, or our I2P site,</strong> not this website, and get the app only from our sites or from someone you trust, checking the checksum (see <a href="access.html">How to access</a>).</li><!--/web-->
+  <li><strong>Share person to person.</strong> The app can be passed on by memory card or file transfer, with no app store and no internet. App stores can remove apps and record who installed them.</li>
+  <li><strong>Know the law where you are,</strong> and ask trusted local believers how they stay safe.</li>
+</ul>
+
+<blockquote class="verse">
+  Remember those in prison as if you were bound with them, and those who are mistreated as if you were suffering with them.
+  <cite>Hebrews 13:3 (BSB)</cite>
+</blockquote>

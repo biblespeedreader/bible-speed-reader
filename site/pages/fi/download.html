@@ -1,0 +1,44 @@
+<!-- title: Lataa | nav: download | description: Lataa Bible Speed Reader Androidille, Windowsille, Macille, Linuxille ja Tailsille tai Live USB:nä. iPhone ja iPad tulossa. -->
+<h1>Lataa Bible Speed Reader</h1>
+<p class="lead">Versio {{version}}. Ilmainen kaikille. Jokaisen latauksen mukana ovat sen raamatut ja äänet, joten asennuksen jälkeen et enää koskaan tarvitse internetiä. Full Internationalissa ja Live USB:ssä on kaikki {{bible_count}} raamattua {{language_count}} kielellä, kaikkine äänineen. Englanninkielisessä sovelluksessa ja tietokonesovelluksissa on englannin-, heprean- ja kreikankieliset raamatut äänineen; tietokoneella muita kieliä lisätään kielipaketilla. Speed Reader Litessä on heprean-, kreikan- ja englanninkieliset raamatut sekä oman alueensa raamatut, ilman ääniä. Androidilla englanninkielinen sovellus, Full International ja Lite ovat erillisiä sovelluksia: voit asentaa ne rinnakkain, eikä mikään korvaa toista.</p>
+
+<div class="note warn">
+  <p><strong>Lataa tämä sovellus vain jostakin kolmesta sivustostamme:</strong> tavallinen sivusto, onion-sivusto tai I2P-sivusto (katso <a href="access.html">Pääsy</a>). Muualta saatua kopiota on voitu muuttaa vakoilemaan sinua. Vertaa ennen asennusta tiedoston SHA-256-tarkistussummaa tässä näytettyyn (katso <a href="#verify">Tarkista latauksesi</a>).</p>
+</div>
+
+<p class="muted small">Useimmat tiedostot ovat suuria, koska äänet ovat mukana. Speed Reader Lite on pieni (noin 40 Mt): lisää vain tarvitsemasi äänet. Tietokoneella muita kieliä lisätään kielipaketilla. <!--onion-->Torin kautta lataus voi kestää jonkin aikaa; jos se pysähtyy, aloita se uudelleen.<!--/onion--><!--i2p-->I2P:n kautta lataus voi kestää kauan, usein kauemmin kuin Torin kautta; jos se pysähtyy, aloita se uudelleen.<!--/i2p--> Voit myös saada kopion joltakulta, johon luotat, ja tarkistaa sen tarkistussumman täällä.</p>
+
+{{downloads}}
+
+<h2 id="verify">Tarkista latauksesi</h2>
+<p>Tarkistussumma on kuin tiedoston sormenjälki. Jos yksikin tavu muuttuu, tarkistussumma on täysin erilainen. Vertaa tulosta yllä tälle tiedostolle näytettyyn tarkistussummaan. Jos ne eivät täsmää, älä asenna.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Pääte)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (pääte)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB ja äänitiedostot tarkistetaan samalla tavalla, Linuxilla: <code>sha256sum {{file:live}}</code></p>
+<p>Kaikki tarkistussummat yhdessä tiedostossa: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linuxilla tai Macilla voit tarkistaa kaikki lataamasi tiedostot kerralla: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Jos tarkistussumma ei täsmää</h3>
+<p>Eri tarkistussumma ei aina tarkoita, että joku on muuttanut tiedostoa. Useimmiten lataus loppui liian aikaisin tai keskeytyi, tuli se sitten sivustoltamme, onion- tai I2P-sivustolta, torrentista tai joltakulta saadusta kopiosta. Poista tiedosto, lataa se uudelleen ja tarkista uudelleen.</p>
+<p>Jos se ei vieläkään täsmää, älä asenna sitä. Hae se toiselta sivustoltamme tai joltakulta, johon luotat, ja tarkista se kopio. Jos ongelmat jatkuvat, ota yhteyttä: biblespeedreader@proton.me.</p>
+
+<h3>Tarkista, että tarkistussummat ovat meidän</h3>
+<p>Joku, joka kopioi tämän sivuston väärennettyyn osoitteeseen, voisi muuttaa tiedostot ja tarkistussummat yhdessä. Tämän estämiseksi allekirjoitamme tarkistussummaluettelon julkaisija-avaimellamme, joka on vain meillä. Lataa <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> ja julkinen avaimemme <a href="files/publisher.pem">publisher.pem</a> ja suorita sitten (OpenSSL 3 tai uudempi; Linux ja Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Tuloksen pitää olla <em>Signature Verified Successfully</em>. Avaimen sormenjälki on <span class="hash">{{publisher_fp}}</span>, sama jonka sovellus näyttää jokaiselle aidolle raamatulle. Säilytä kopio tiedostosta <code>publisher.pem</code>: jos myöhemmällä käynnillä tarjotaan eri avainta, älä luota siihen.</p>
+
+<h3>Android: allekirjoitusvarmenne</h3>
+<p>Android-sovellus on allekirjoitettu julkaisuavaimellamme. Android kieltäytyy päivittämästä sovellusta kopiolla, jonka joku muu on allekirjoittanut. Jos sinulla on tietokone, jossa on Android SDK, voit tarkistaa varmenteen itse:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Kaikki kolme Android-versiota on allekirjoitettu samalla avaimella.</p>
+<p>Varmenteen SHA-256-tiivisteen pitää olla:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Sovelluksen raamatuntekstit</h2>
+<p>Jokainen sovelluksen raamattu on allekirjoitettu. Sovellus tarkistaa allekirjoituksen aina avatessaan raamatun ja hylkää muutetun. Napauta ✓ käännöksen nimen vieressä: aito raamattu näyttää <em>Verified</em> ja julkaisijan sormenjälkemme (<a href="authentic.html">miten se toimii</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Jos raamattu joskus näyttää eri sormenjäljen tai <em>Unverified publisher</em>, se ei tullut meiltä. Kohdassa ⚙ Settings → 📚 Library lisätyt raamatut ja äänet tarkistetaan samalla tavalla: sovellus hylkää kaikki muutetut.</p>
+<p>Sovelluksen lähdekoodi on kohdassa <a href="source.html">Lähdekoodi</a>.</p>

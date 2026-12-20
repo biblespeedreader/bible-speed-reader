@@ -1,0 +1,16 @@
+{
+  "name": "bible-speed-reader",
+  "version": "0.3.18",
+  "description": "Open-source RSVP (rapid serial visual presentation) Bible reader with signed, optionally encrypted text packages.",
+  "type": "module",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "node --test test/",
+    "keygen": "node tools/keygen.js",
+    "import:vpl": "node tools/import-vpl.js",
+    "pack": "node tools/pack.js"
+  }
+}

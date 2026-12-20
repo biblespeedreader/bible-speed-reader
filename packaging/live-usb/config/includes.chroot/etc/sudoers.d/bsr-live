@@ -1,0 +1,2 @@
+# The live user may copy the USB and restart or turn off the computer.
+reader ALL=(root) NOPASSWD: /usr/local/sbin/bsr-copy-usb, /usr/bin/systemctl reboot, /usr/bin/systemctl poweroff

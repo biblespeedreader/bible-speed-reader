@@ -1,0 +1,29 @@
+{
+ "correction": [
+  {
+   "ref": "2KI 25:1",
+   "before": "Då, i hans nionde regeringsår, i tionde månaden; på tionde dagen i månaden, kom Nebukadnessar, konungen i Babel, med hela sin här till Jerusalem och belägrade det; och de byggde en belägringsmur runt omkring det.",
+   "source": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=swe1917 (CrossWire SWORD module Swe1917, from Projekt Runeberg: http://runeberg.org/download.pl?mode=work&work=bibeln/efs1927)",
+   "after": "Då, i hans nionde regeringsår, i tionde månaden, på tionde dagen i månaden, kom Nebukadnessar, konungen i Babel, med hela sin här till Jerusalem och belägrade det; och de byggde en belägringsmur runt omkring det.",
+   "reason": "The printed 1917 Bible (1927 EFS printing, page 548) has a comma after \"i tionde månaden\", not a semicolon; the source's semicolon is a transcription error.",
+   "verified_from": "https://runeberg.org/bibeln/efs1927/gt/0548.html (scan of printed page 548, Bibeln 1917, Evangeliska Fosterlandsstiftelsen 1927)",
+   "date": "2026-12-11",
+   "proposal": "swe1917-2KI-25-1-comma"
+  }
+ ],
+ "kept": "2026-12-11T21:37:39",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://runeberg.org/bibeln/efs1927/gt/0548.html",
+   "sha256": "f8d903340cd168b9d1b685e7f6d310b3fe54dbc1ee640f553b3b95285c3911f6",
+   "bytes": 9661
+  },
+  {
+   "file": "02-0548.4.png",
+   "from": "https://runeberg.org/img/bibeln/efs1927/gt/0548.4.png",
+   "sha256": "2dcd41b46571b2cbec29e5f63d695e435b247dcb7bafdd0a7b92741231efd8b3",
+   "bytes": 190658
+  }
+ ]
+}

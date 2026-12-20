@@ -1,0 +1,2009 @@
+{
+ "correction": [
+  {
+   "ref": "GEN 24:23",
+   "before": "A řekl: Èí jsi dcera? Pověz mi, prosím, jest-li v domě otce tvého nám místo, kdež bychom přes noc zůstali?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A řekl: Čí jsi dcera? Pověz mi, prosím, jest-li v domě otce tvého nám místo, kdež bychom přes noc zůstali?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GEN 24:47",
+   "before": "I ptal jsem se jí, a řekl jsem: Èí jsi dcera? Ona odpověděla: Dcera Bathuele, syna Náchorova, jehož mu porodila Melcha. Tedy dal jsem náušnici na tvář její, a náramnice na ruce její.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I ptal jsem se jí, a řekl jsem: Čí jsi dcera? Ona odpověděla: Dcera Bathuele, syna Náchorova, jehož mu porodila Melcha. Tedy dal jsem náušnici na tvář její, a náramnice na ruce její.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GEN 32:17",
+   "before": "I poručil přednímu, řka: Když se potká s tebou Ezau bratr můj, a optá se tebe, řka Èí jsi? a kam jdeš? a čí jest to stádo před tebou?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I poručil přednímu, řka: Když se potká s tebou Ezau bratr můj, a optá se tebe, řka Čí jsi? a kam jdeš? a čí jest to stádo před tebou?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GEN 37:15",
+   "before": "Našel ho pak muž nějaký, an bloudí po poli. I zeptal se ho muž ten, řka: Èeho hledáš?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Našel ho pak muž nějaký, an bloudí po poli. I zeptal se ho muž ten, řka: Čeho hledáš?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GEN 37:24",
+   "before": "A pochopivše, uvrhli jej do čisterny. Èisterna pak ta byla prázdná, v níž nebylo vody.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A pochopivše, uvrhli jej do čisterny. Čisterna pak ta byla prázdná, v níž nebylo vody.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GEN 49:12",
+   "before": "Èervenějších očí bude nad víno, a zubů bělejších nad mléko.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Červenějších očí bude nad víno, a zubů bělejších nad mléko.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EXO 12:40",
+   "before": "Èas pak bydlení synů Izraelských, kteříž byli v Egyptě, byl čtyři sta a třidceti let.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas pak bydlení synů Izraelských, kteříž byli v Egyptě, byl čtyři sta a třidceti let.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EXO 22:18",
+   "before": "Èarodějnici nedáš živu býti.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čarodějnici nedáš živu býti.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EXO 28:16",
+   "before": "Ètverhraný bude a dvojnásobní; pídi dlouhost, a pídi širokost jeho bude.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtverhraný bude a dvojnásobní; pídi dlouhost, a pídi širokost jeho bude.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EXO 28:17",
+   "before": "A vysadíš jej všudy kamením drahým. Ètyřmi řady ať jest kamení, pořádkem tímto: Sardius, topazius a smaragdus v prvním řadu;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A vysadíš jej všudy kamením drahým. Čtyřmi řady ať jest kamení, pořádkem tímto: Sardius, topazius a smaragdus v prvním řadu;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EXO 39:9",
+   "before": "Ètverhranatý byl; dvojnásobní udělali náprsník, na píd zdélí, a na píd zšíří, dvojnásobní.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtverhranatý byl; dvojnásobní udělali náprsník, na píd zdélí, a na píd zšíří, dvojnásobní.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 13:2",
+   "before": "Èlověk ješto by na kůži těla jeho byla nějaká oteklina aneb prašivina, aneb poškvrna pobělavá, a bylo by na kůži těla jeho něco podobného k ráně malomocenství: tedy přiveden bude k Aronovi knězi, aneb k některému z synů jeho kněží.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk ješto by na kůži těla jeho byla nějaká oteklina aneb prašivina, aneb poškvrna pobělavá, a bylo by na kůži těla jeho něco podobného k ráně malomocenství: tedy přiveden bude k Aronovi knězi, aneb k některému z synů jeho kněží.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 13:44",
+   "before": "Èlověk malomocný jest a nečistý jest. Bez meškání za nečistého vyhlásí jej kněz, nebo na hlavě jeho jest malomocenství jeho.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk malomocný jest a nečistý jest. Bez meškání za nečistého vyhlásí jej kněz, nebo na hlavě jeho jest malomocenství jeho.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 18:5",
+   "before": "Ostříhejte ustanovení mých a soudů mých. Èlověk ten, kterýž by je činil, živ bude v nich: Já jsem Hospodin.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ostříhejte ustanovení mých a soudů mých. Člověk ten, kterýž by je činil, živ bude v nich: Já jsem Hospodin.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 19:24",
+   "before": "Ètvrtého pak léta bude všeliké ovoce jeho posvěcené k chválení Hospodina,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvrtého pak léta bude všeliké ovoce jeho posvěcené k chválení Hospodina,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 22:6",
+   "before": "Èlověk, kterýž by se čehokoli toho dotekl, nečistý bude až do večera, a nebude jísti z věcí posvěcených, leč by umyl tělo své vodou.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk, kterýž by se čehokoli toho dotekl, nečistý bude až do večera, a nebude jísti z věcí posvěcených, leč by umyl tělo své vodou.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LEV 25:16",
+   "before": "Èím více bude let, tím větší placení bude, a čím méně let, tím, menší placení bude; nebo počet úrod prodá tobě.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím více bude let, tím větší placení bude, a čím méně let, tím, menší placení bude; nebo počet úrod prodá tobě.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 3:23",
+   "before": "Èeledi Gersonovy za příbytkem klásti se budou k straně západní.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeledi Gersonovy za příbytkem klásti se budou k straně západní.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 3:29",
+   "before": "Èeledi synů Kahat klásti se budou k straně příbytku polední,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeledi synů Kahat klásti se budou k straně příbytku polední,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 7:8",
+   "before": "Ètyři pak vozy a osm volů dal synům Merari vedlé přisluhování jejich, kteříž byli pod spravou Itamara, syna Aronova, kněze.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyři pak vozy a osm volů dal synům Merari vedlé přisluhování jejich, kteříž byli pod spravou Itamara, syna Aronova, kněze.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 7:30",
+   "before": "Ètvrtého dne kníže synů Rubenových Elisur, syn Sedeurův.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvrtého dne kníže synů Rubenových Elisur, syn Sedeurův.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 9:3",
+   "before": "Ètrnáctého dne měsíce toho u večer budete ji slaviti jistým časem svým, vedlé všech ustanovení jejích, a podlé všech řádů jejích slaviti ji budete.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtrnáctého dne měsíce toho u večer budete ji slaviti jistým časem svým, vedlé všech ustanovení jejích, a podlé všech řádů jejích slaviti ji budete.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 15:30",
+   "before": "Èlověk pak, kterýž by z pychu svévolně zhřešil, tak doma zrozený jako příchozí, takový potupil velice Hospodina; protož vyhlazen bude z prostředku lidu svého.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk pak, kterýž by z pychu svévolně zhřešil, tak doma zrozený jako příchozí, takový potupil velice Hospodina; protož vyhlazen bude z prostředku lidu svého.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 19:22",
+   "before": "Èehokoli dotkl by se nečistý, nečisté bude; člověk také, kterýž by se dotkl toho, nečistý bude až do večera.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čehokoli dotkl by se nečistý, nečisté bude; člověk také, kterýž by se dotkl toho, nečistý bude až do večera.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 26:58",
+   "before": "Ty jsou čeledi Léví: Èeled Lebnitská, čeled Hebronitská, čeled Moholitská, čeled Musitská, čeled Choritská. Kahat pak zplodil Amrama.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ty jsou čeledi Léví: Čeled Lebnitská, čeled Hebronitská, čeled Moholitská, čeled Musitská, čeled Choritská. Kahat pak zplodil Amrama.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NUM 32:10",
+   "before": "Èímž popuzen jsa k hněvu Hospodin v den ten, přisáhl, řka:",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čímž popuzen jsa k hněvu Hospodin v den ten, přisáhl, řka:",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "DEU 2:14",
+   "before": "Èasu pak, v němž jsme šli z Kádesbarne, až jsme přešli potok Záred, bylo let třidceti osm, dokavadž nebyl vyhlazen všecken věk mužů bojovných z prostřed stanů, jakož jim přisáhl Hospodin.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Času pak, v němž jsme šli z Kádesbarne, až jsme přešli potok Záred, bylo let třidceti osm, dokavadž nebyl vyhlazen všecken věk mužů bojovných z prostřed stanů, jakož jim přisáhl Hospodin.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "DEU 10:18",
+   "before": "Èině soud sirotku a vdově, miluje také příchozího, dávaje mu chléb a oděv.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čině soud sirotku a vdově, miluje také příchozího, dávaje mu chléb a oděv.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "DEU 14:18",
+   "before": "Èápa, volavky vedlé pokolení jejího, dedka a netopýře.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čápa, volavky vedlé pokolení jejího, dedka a netopýře.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "DEU 25:3",
+   "before": "Ètyřidcetikrát káže ho mrštiti, aniž přidá více, aby, jestliže by jej nadto mrskal ranami mnohými, nebyl příliš zlehčen bratr tvůj před očima tvýma.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyřidcetikrát káže ho mrštiti, aniž přidá více, aby, jestliže by jej nadto mrskal ranami mnohými, nebyl příliš zlehčen bratr tvůj před očima tvýma.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "DEU 28:54",
+   "before": "Èlověk mezi vámi rozmazaný a v rozkoši schovaný záviděti bude bratru svému, i vlastní ženě své, i ostatním synům svým, kterýchž ještě zanechal,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk mezi vámi rozmazaný a v rozkoši schovaný záviděti bude bratru svému, i vlastní ženě své, i ostatním synům svým, kterýchž ještě zanechal,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOS 21:20",
+   "before": "Èeledem pak synů Kahat, Levítům, kteříž pozůstali z synů Kahat, (byla pak města losu jejich z pokolení Efraim,)",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeledem pak synů Kahat, Levítům, kteříž pozůstali z synů Kahat, (byla pak města losu jejich z pokolení Efraim,)",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOS 21:34",
+   "before": "Èeledem pak synů Merari, Levítům ostatním, dali z pokolení Zabulonova Jekonam a předměstí jeho, Karta a předměstí jeho;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeledem pak synů Merari, Levítům ostatním, dali z pokolení Zabulonova Jekonam a předměstí jeho, Karta a předměstí jeho;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JDG 3:7",
+   "before": "Èinili tedy synové Izraelští to, což jest zlého před očima Hospodinovýma, a zapomenuvše se na Hospodina Boha svého, sloužili Bálům a Asserotům.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činili tedy synové Izraelští to, což jest zlého před očima Hospodinovýma, a zapomenuvše se na Hospodina Boha svého, sloužili Bálům a Asserotům.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JDG 6:1",
+   "before": "Èinili pak synové Izraelští to, což jest zlého před očima Hospodinovýma, i vydal je Hospodin v ruku Madianským za sedm let.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činili pak synové Izraelští to, což jest zlého před očima Hospodinovýma, i vydal je Hospodin v ruku Madianským za sedm let.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JDG 14:15",
+   "before": "Stalo se pak dne sedmého, (nebo byli řekli ženě Samsonově: Namluv muže svého, ať nám vyloží tu pohádku, ať nespálíme tě i domu otce tvého ohněm. Proto-liž, abyste našeho statku dostali, pozvali jste nás? Èi co?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Stalo se pak dne sedmého, (nebo byli řekli ženě Samsonově: Namluv muže svého, ať nám vyloží tu pohádku, ať nespálíme tě i domu otce tvého ohněm. Proto-liž, abyste našeho statku dostali, pozvali jste nás? Či co?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JDG 15:16",
+   "before": "Protož řekl Samson: Èelistí osličí hromadu jednu, nýbrž dvě hromady, čelistí osličí zbil jsem tisíc mužů.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Protož řekl Samson: Čelistí osličí hromadu jednu, nýbrž dvě hromady, čelistí osličí zbil jsem tisíc mužů.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JDG 19:20",
+   "before": "I řekl muž ten starý: Měj ty pokoj. Èehoť se koli nedostává, nechť já to opatřím, ty toliko na ulici nezůstávej přes noc.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl muž ten starý: Měj ty pokoj. Čehoť se koli nedostává, nechť já to opatřím, ty toliko na ulici nezůstávej přes noc.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "RUT 2:5",
+   "before": "I řekl Bóz služebníku svému, kterýž postaven byl nad ženci: Èí jest tato mladice?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl Bóz služebníku svému, kterýž postaven byl nad ženci: Čí jest tato mladice?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "RUT 2:21",
+   "before": "Řekla jí také Rut Moábská: I to mi ještě řekl: Èeládky mé přídrž se, dokavadž by všeho, což mého jest, nedožali.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Řekla jí také Rut Moábská: I to mi ještě řekl: Čeládky mé přídrž se, dokavadž by všeho, což mého jest, nedožali.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1SA 14:30",
+   "before": "Èím více kdyby se byl směle najedl dnes lid z loupeží nepřátel svých, kterýchž dosáhl? Nebyla-liž by se nyní stala větší porážka Filistinských?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím více kdyby se byl směle najedl dnes lid z loupeží nepřátel svých, kterýchž dosáhl? Nebyla-liž by se nyní stala větší porážka Filistinských?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1SA 16:7",
+   "before": "Ale Hospodin řekl Samuelovi: Nehleď na tvárnost jeho a na zrůst postavy jeho, nebo jsem ho zavrhl; neboť nepatřím, nač patří člověk. Èlověk zajisté hledí na to, což jest před očima, ale Hospodin hledí k srdci.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ale Hospodin řekl Samuelovi: Nehleď na tvárnost jeho a na zrůst postavy jeho, nebo jsem ho zavrhl; neboť nepatřím, nač patří člověk. Člověk zajisté hledí na to, což jest před očima, ale Hospodin hledí k srdci.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1SA 17:58",
+   "before": "I řekl jemu Saul: Èí jsi syn, mládenče? Odpověděl David: Syn služebníka tvého Izai Betlémského.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl jemu Saul: Čí jsi syn, mládenče? Odpověděl David: Syn služebníka tvého Izai Betlémského.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1SA 25:2",
+   "before": "Èlověk pak nějaký byl v Maon, kterýž statek svůj měl na Karmeli. A byl člověk ten možný velmi, nebo měl tři tisíce ovec a tisíc koz, a tehdáž rovně střihl ovce své na Karmeli.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk pak nějaký byl v Maon, kterýž statek svůj měl na Karmeli. A byl člověk ten možný velmi, nebo měl tři tisíce ovec a tisíc koz, a tehdáž rovně střihl ovce své na Karmeli.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1SA 30:13",
+   "before": "Zatím řekl jemu David: Èí jsi ty? A odkud jsi? Kterýž odpověděl: Rodem jsem z Egypta, služebník muže Amalechitského, a opustil mne pán můj, proto že jsem stonal, dnes třetí den.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Zatím řekl jemu David: Čí jsi ty? A odkud jsi? Kterýž odpověděl: Rodem jsem z Egypta, služebník muže Amalechitského, a opustil mne pán můj, proto že jsem stonal, dnes třetí den.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2SA 3:12",
+   "before": "A tak poslal Abner posly k Davidovi na místě svém, řka: Èí jest země? A aby řekli: Učiň smlouvu se mnou, a aj, ruka má bude s tebou, abych obrátil k tobě všecken Izrael.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A tak poslal Abner posly k Davidovi na místě svém, řka: Čí jest země? A aby řekli: Učiň smlouvu se mnou, a aj, ruka má bude s tebou, abych obrátil k tobě všecken Izrael.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2SA 3:28",
+   "before": "To když potom David uslyšel, řekl: Èist jsem já i království mé před Hospodinem až na věky od krve Abnera syna Nerova.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "To když potom David uslyšel, řekl: Čist jsem já i království mé před Hospodinem až na věky od krve Abnera syna Nerova.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2SA 4:11",
+   "before": "Èím pak více lidi bezbožné, kteříž zamordovali muže spravedlivého v domě jeho na ložci jeho? A nyní, zdaliž nebudu vyhledávati krve jeho z ruky vaší, a nevyhladím vás z země?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím pak více lidi bezbožné, kteříž zamordovali muže spravedlivého v domě jeho na ložci jeho? A nyní, zdaliž nebudu vyhledávati krve jeho z ruky vaší, a nevyhladím vás z země?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2SA 15:6",
+   "before": "Èiníval pak Absolon tím způsobem všemu Izraelovi, kterýž pro rozsudek přicházel k králi; a tak obracel k sobě Absolon srdce mužů Izraelských.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činíval pak Absolon tím způsobem všemu Izraelovi, kterýž pro rozsudek přicházel k králi; a tak obracel k sobě Absolon srdce mužů Izraelských.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2SA 22:34",
+   "before": "Èiní nohy mé jako laní, a na vysokých místech mých postavuje mne.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činí nohy mé jako laní, a na vysokých místech mých postavuje mne.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1KI 7:27",
+   "before": "Udělal také deset podstavků měděných. Ètyř loket zdélí byl podstavek jeden každý, a čtyř loket zšíří, a tří loket zvýší.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Udělal také deset podstavků měděných. Čtyř loket zdélí byl podstavek jeden každý, a čtyř loket zšíří, a tří loket zvýší.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1KI 7:38",
+   "before": "Udělal také deset umyvadel měděných. Ètyřidceti měr bralo v se jedno umyvadlo; čtyř loket bylo to každé umyvadlo, jedno umyvadlo na jednom podstavku, a tak na desíti podstavcích.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Udělal také deset umyvadel měděných. Čtyřidceti měr bralo v se jedno umyvadlo; čtyř loket bylo to každé umyvadlo, jedno umyvadlo na jednom podstavku, a tak na desíti podstavcích.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1KI 11:22",
+   "before": "Jemuž řekl Farao: Èehožť se nedostává u mne, že chceš odjíti do země své? I řekl: Ničeho, a však vždy mne propusť.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Jemuž řekl Farao: Čehožť se nedostává u mne, že chceš odjíti do země své? I řekl: Ničeho, a však vždy mne propusť.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1KI 14:22",
+   "before": "Èinil také lid Judský to, což zlého jest před Hospodinem, a k zůřivosti ho popudili hříchy svými, kterýmiž hřešili, více nežli otcové jejich všemi věcmi, kteréž činili.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činil také lid Judský to, což zlého jest před Hospodinem, a k zůřivosti ho popudili hříchy svými, kterýmiž hřešili, více nežli otcové jejich všemi věcmi, kteréž činili.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1KI 16:25",
+   "before": "Èinil pak Amri to, což jest zlého před oblíčejem Hospodinovým; nýbrž horší věci činil, než kdo ze všech, kteříž před ním byli.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činil pak Amri to, což jest zlého před oblíčejem Hospodinovým; nýbrž horší věci činil, než kdo ze všech, kteříž před ním byli.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2KI 5:13",
+   "before": "Ale přistoupivše služebníci jeho, mluvili k němu a řekli: Otče můj, jakkoli velikou věc prorok ten rozkázal by tobě, což bys neměl učiniti toho? Èím tedy více, kdyžť řekl: Umej se, a budeš čist.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ale přistoupivše služebníci jeho, mluvili k němu a řekli: Otče můj, jakkoli velikou věc prorok ten rozkázal by tobě, což bys neměl učiniti toho? Čím tedy více, kdyžť řekl: Umej se, a budeš čist.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CH 25:11",
+   "before": "Ètvrtý na Izara, synům jeho a bratřím jeho dvanácti.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvrtý na Izara, synům jeho a bratřím jeho dvanácti.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CH 25:21",
+   "before": "Ètrnáctý na Mattitiáše, synům a bratřím jeho dvanácti.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtrnáctý na Mattitiáše, synům a bratřím jeho dvanácti.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CH 25:31",
+   "before": "Ètyřmecítmý na Romantiezera, synům a bratřím jeho dvanácti.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyřmecítmý na Romantiezera, synům a bratřím jeho dvanácti.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CH 27:7",
+   "before": "Ètvrtého houfu kníže na čtvrtý měsíc Azael, bratr Joábův, a Zebadiáš syn jeho po něm, a v houfě jeho čtyřmecítma tisíců.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvrtého houfu kníže na čtvrtý měsíc Azael, bratr Joábův, a Zebadiáš syn jeho po něm, a v houfě jeho čtyřmecítma tisíců.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CH 29:29",
+   "before": "Èinové pak Davida krále první i poslední popsáni jsou v knize Samuele proroka, a v knize Nátana proroka, též v knize Gáda proroka,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činové pak Davida krále první i poslední popsáni jsou v knize Samuele proroka, a v knize Nátana proroka, též v knize Gáda proroka,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2CH 33:2",
+   "before": "Èinil pak to, což jest zlého před očima Hospodinovýma, vedlé ohavností těch národů, kteréž Hospodin vyhnal před syny Izraelskými.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činil pak to, což jest zlého před očima Hospodinovýma, vedlé ohavností těch národů, kteréž Hospodin vyhnal před syny Izraelskými.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EZR 8:33",
+   "before": "Ètvrtého pak dne odváženo jest stříbro a zlato, a nádobí to v domě Boha našeho k ruce Meremota syna Uriáše kněze, s nímž byl Eleazar syn Fínesův, a pomocníci jejich Jozabad syn Jesua, a Noadiáš syn Binnui, Levítové,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvrtého pak dne odváženo jest stříbro a zlato, a nádobí to v domě Boha našeho k ruce Meremota syna Uriáše kněze, s nímž byl Eleazar syn Fínesův, a pomocníci jejich Jozabad syn Jesua, a Noadiáš syn Binnui, Levítové,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NEH 2:4",
+   "before": "Opět mi řekl král: Èeho žádáš? Mezi tím modlil jsem se Bohu nebeskému.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Opět mi řekl král: Čeho žádáš? Mezi tím modlil jsem se Bohu nebeskému.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NEH 8:18",
+   "before": "Èetl pak v knize zákona Božího na každý den, od prvního dne až do posledního, a drželi slavnost za sedm dní. Osmého pak dne byl svátek podlé obyčeje.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Četl pak v knize zákona Božího na každý den, od prvního dne až do posledního, a drželi slavnost za sedm dní. Osmého pak dne byl svátek podlé obyčeje.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "NEH 9:10",
+   "before": "A ukazovals znamení a zázraky na Faraonovi i na všech služebnících jeho, i na všem lidu země jeho; nebo věděl jsi, že jsou pýchu provodili nad nimi. Èímž jsi dobyl sobě jména, jakž se to podnes vidí.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A ukazovals znamení a zázraky na Faraonovi i na všech služebnících jeho, i na všem lidu země jeho; nebo věděl jsi, že jsou pýchu provodili nad nimi. Čímž jsi dobyl sobě jména, jakž se to podnes vidí.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EST 2:22",
+   "before": "Èehož dověděv se Mardocheus, oznámil to Ester královně, Ester pak oznámila králi jménem Mardocheovým.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čehož dověděv se Mardocheus, oznámil to Ester královně, Ester pak oznámila králi jménem Mardocheovým.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EST 6:3",
+   "before": "Tedy řekl král: Èím jest poctěn, neb jak zveleben Mardocheus za to? Odpověděli služebníci královští, dvořané jeho: Není jemu nic dáno.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Tedy řekl král: Čím jest poctěn, neb jak zveleben Mardocheus za to? Odpověděli služebníci královští, dvořané jeho: Není jemu nic dáno.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 3:23",
+   "before": "Èlověku, jehož cesta skryta jest, a jehož Bůh přistřel?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověku, jehož cesta skryta jest, a jehož Bůh přistřel?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 4:19",
+   "before": "Èím více při těch, kteříž bydlejí v domích hliněných, jejichž základ jest na prachu, a setříni bývají snáze než mol.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím více při těch, kteříž bydlejí v domích hliněných, jejichž základ jest na prachu, a setříni bývají snáze než mol.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 11:4",
+   "before": "Nebo jsi řekl: Èisté jest učení mé, a čist jsem, ó Bože, před očima tvýma.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Nebo jsi řekl: Čisté jest učení mé, a čist jsem, ó Bože, před očima tvýma.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 14:1",
+   "before": "Èlověk narozený z ženy jest krátkého věku a plný lopotování.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk narozený z ženy jest krátkého věku a plný lopotování.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 15:9",
+   "before": "Co víš, čehož bychom nevěděli? Èemu rozumíš, aby toho při nás nebylo?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Co víš, čehož bychom nevěděli? Čemu rozumíš, aby toho při nás nebylo?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 21:17",
+   "before": "Èasto-liž svíce bezbožných hasne? Přichází-liž na ně bída jejich? Poděluje-liž je bolestmi Bůh v hněvě svém?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Často-liž svíce bezbožných hasne? Přichází-liž na ně bída jejich? Poděluje-liž je bolestmi Bůh v hněvě svém?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 28:28",
+   "before": "Èlověku pak řekl: Aj, bázeň Páně jest moudrost, a odstoupiti od zlého rozumnost.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověku pak řekl: Aj, bázeň Páně jest moudrost, a odstoupiti od zlého rozumnost.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 32:16",
+   "before": "Èekal jsem zajisté, však poněvadž nemluví, ale mlčí, a neodpovídají více,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čekal jsem zajisté, však poněvadž nemluví, ale mlčí, a neodpovídají více,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 33:9",
+   "before": "Èist jsem, bez přestoupení, nevinný jsem, a nepravosti při mně není.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čist jsem, bez přestoupení, nevinný jsem, a nepravosti při mně není.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 34:17",
+   "before": "Ješto ten, kterýž by v nenávisti měl soud, zdaliž by panovati mohl? Èili toho, jenž jest svrchovaně spravedlivý, za nešlechetného vyhlásíš?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ješto ten, kterýž by v nenávisti měl soud, zdaliž by panovati mohl? Čili toho, jenž jest svrchovaně spravedlivý, za nešlechetného vyhlásíš?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 36:23",
+   "before": "Kdo jemu vyměřil cestu jeho? Kdo jemu smí říci: Èiníš nepravost?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Kdo jemu vyměřil cestu jeho? Kdo jemu smí říci: Činíš nepravost?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 39:18",
+   "before": "Èasem svým zhůru se vznášeje, posmívá se koni i jezdci jeho.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Časem svým zhůru se vznášeje, posmívá se koni i jezdci jeho.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JOB 40:4",
+   "before": "Èili máš rámě jako Bůh silný, a hlasem jako on hřímáš?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čili máš rámě jako Bůh silný, a hlasem jako on hřímáš?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 5:7",
+   "before": "Zatratíš mluvící lež. Èlověka ukrutného a lstivého v ohavnosti má Hospodin.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Zatratíš mluvící lež. Člověka ukrutného a lstivého v ohavnosti má Hospodin.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 7:5",
+   "before": "Èinil-li jsem zle tomu, kdož se ke mně pokojně choval, (nýbrž spomáhal jsem protivícímu se mi bez příčiny),",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činil-li jsem zle tomu, kdož se ke mně pokojně choval, (nýbrž spomáhal jsem protivícímu se mi bez příčiny),",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 10:9",
+   "before": "Èíhá v skrytě jako lev v jeskyni své, číhá, aby pochytil chudého, uchvacujeť jej, a táhne pod sítku svou.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Číhá v skrytě jako lev v jeskyni své, číhá, aby pochytil chudého, uchvacujeť jej, a táhne pod sítku svou.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 17:14",
+   "before": "Rukou svou od lidí, ó Hospodine, od lidí světských, jichžto oddíl jest v tomto životě, a jejichž břicho ty z špižírny své naplňuješ. Èímž i synové jejich nasyceni bývají, a ostatků zanechávají maličkým svým.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Rukou svou od lidí, ó Hospodine, od lidí světských, jichžto oddíl jest v tomto životě, a jejichž břicho ty z špižírny své naplňuješ. Čímž i synové jejich nasyceni bývají, a ostatků zanechávají maličkým svým.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 18:34",
+   "before": "Èiní nohy mé jako laní, a na vysokostech mých postavuje mne.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činí nohy mé jako laní, a na vysokostech mých postavuje mne.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 49:21",
+   "before": "Summou: Èlověk jsa ve cti, neusrozumí-li sobě, bývá učiněn podobný hovadům, kteráž hynou.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Summou: Člověk jsa ve cti, neusrozumí-li sobě, bývá učiněn podobný hovadům, kteráž hynou.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 92:7",
+   "before": "Èlověk hovadný nezná toho, aniž blázen rozumí tomu,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk hovadný nezná toho, aniž blázen rozumí tomu,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 103:6",
+   "before": "Èiní, což spravedlivého jest, Hospodin, a soudy všechněm utištěným.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činí, což spravedlivého jest, Hospodin, a soudy všechněm utištěným.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 104:15",
+   "before": "A víno, jenž obveseluje srdce člověka. Èiní, aby se stkvěla tvář od oleje, ano i pokrmem zdržuje život lidský.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A víno, jenž obveseluje srdce člověka. Činí, aby se stkvěla tvář od oleje, ano i pokrmem zdržuje život lidský.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 104:23",
+   "before": "Èlověk vychází ku práci své, a k dílu svému až do večera.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk vychází ku práci své, a k dílu svému až do večera.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 116:12",
+   "before": "Èím se odplatím Hospodinu za všecka dobrodiní jeho mně učiněná?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím se odplatím Hospodinu za všecka dobrodiní jeho mně učiněná?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 119:121",
+   "before": "Ajin Èiním soud a spravedlnost, nevydávejž mne mým násilníkům.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ajin Činím soud a spravedlnost, nevydávejž mne mým násilníkům.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 119:126",
+   "before": "Èasť jest, abys se přičinil, Hospodine; zrušili zákon tvůj.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Časť jest, abys se přičinil, Hospodine; zrušili zákon tvůj.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 140:12",
+   "before": "Èlověk utrhač nebude upevněn na zemi, a muž ukrutný, zlostí polapen jsa, padne.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk utrhač nebude upevněn na zemi, a muž ukrutný, zlostí polapen jsa, padne.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PSA 144:4",
+   "before": "Èlověk marnosti podobný jest, dnové jeho jako stín pomíjející.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk marnosti podobný jest, dnové jeho jako stín pomíjející.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 6:12",
+   "before": "Èlověk nešlechetný, muž nepravý chodí v převrácenosti úst.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk nešlechetný, muž nepravý chodí v převrácenosti úst.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 10:24",
+   "before": "Èeho se bojí bezbožný, to přichází na něj; ale čehož žádají spravedliví, dává Bůh.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeho se bojí bezbožný, to přichází na něj; ale čehož žádají spravedliví, dává Bůh.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 11:17",
+   "before": "Èlověk účinný dobře činí životu svému, ale ukrutný kormoutí tělo své.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk účinný dobře činí životu svému, ale ukrutný kormoutí tělo své.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 11:25",
+   "before": "Èlověk štědrý bývá bohatší, a kdož svlažuje, také sám bude zavlažen.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk štědrý bývá bohatší, a kdož svlažuje, také sám bude zavlažen.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 12:23",
+   "before": "Èlověk opatrný tají umění, ale srdce bláznů vyvolává bláznovství.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk opatrný tají umění, ale srdce bláznů vyvolává bláznovství.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 16:26",
+   "before": "Èlověk pracovitý pracuje sobě, nebo ponoukají ho ústa jeho.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk pracovitý pracuje sobě, nebo ponoukají ho ústa jeho.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 17:18",
+   "before": "Èlověk bláznivý ruku dávaje, činí slib před přítelem svým.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk bláznivý ruku dávaje, činí slib před přítelem svým.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 20:9",
+   "before": "Kdo může říci: Očistil jsem srdce své? Èist jsem od hříchu svého?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Kdo může říci: Očistil jsem srdce své? Čist jsem od hříchu svého?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 21:16",
+   "before": "Èlověk bloudící z cesty rozumnosti v shromáždění mrtvých odpočívati bude.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk bloudící z cesty rozumnosti v shromáždění mrtvých odpočívati bude.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 26:28",
+   "before": "Èlověk jazyka ošemetného v nenávisti má ponížené, a ústy úlisnými způsobuje pád.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk jazyka ošemetného v nenávisti má ponížené, a ústy úlisnými způsobuje pád.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 28:17",
+   "before": "Èlověka, kterýž násilí činí krvi lidské, ani nad jamou, když utíká, žádný ho nezadrží.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověka, kterýž násilí činí krvi lidské, ani nad jamou, když utíká, žádný ho nezadrží.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 28:22",
+   "before": "Èlověk závistivý chvátá k statku, nic nevěda, že nouze na něj přijde.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk závistivý chvátá k statku, nic nevěda, že nouze na něj přijde.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 29:1",
+   "before": "Èlověk, kterýž často kárán bývaje, zatvrzuje šíji, rychle potřín bude, tak že neprospěje žádné lékařství.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk, kterýž často kárán bývaje, zatvrzuje šíji, rychle potřín bude, tak že neprospěje žádné lékařství.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 29:5",
+   "before": "Èlověk, kterýž pochlebuje příteli svému, rozprostírá sít před nohama jeho.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk, kterýž pochlebuje příteli svému, rozprostírá sít před nohama jeho.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 29:22",
+   "before": "Èlověk hněvivý vzbuzuje svár, a prchlivý mnoho hřeší.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověk hněvivý vzbuzuje svár, a prchlivý mnoho hřeší.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "PRO 30:24",
+   "before": "Ètyry tyto věci jsou malé na zemi, a však jsou moudřejší nad mudrce:",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyry tyto věci jsou malé na zemi, a však jsou moudřejší nad mudrce:",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 2:26",
+   "before": "Èlověku zajisté, kterýž se líbí jemu, dává moudrost, umění a veselí; hříšníku pak dává trápení, aby shromažďoval a hrnul, čehož by zanechal tomu, kterýž se líbí Bohu. I to také jest marnost a trápení ducha.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověku zajisté, kterýž se líbí jemu, dává moudrost, umění a veselí; hříšníku pak dává trápení, aby shromažďoval a hrnul, čehož by zanechal tomu, kterýž se líbí Bohu. I to také jest marnost a trápení ducha.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:3",
+   "before": "Èas mordování a čas hojení, čas boření a čas stavení;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas mordování a čas hojení, čas boření a čas stavení;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:4",
+   "before": "Èas pláče a čas smíchu, čas smutku a čas proskakování;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas pláče a čas smíchu, čas smutku a čas proskakování;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:5",
+   "before": "Èas rozmítání kamení a čas shromažďování kamení, čas objímání a čas vzdálení se od objímání;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas rozmítání kamení a čas shromažďování kamení, čas objímání a čas vzdálení se od objímání;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:6",
+   "before": "Èas hledání a čas ztracení, čas chování a čas zavržení;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas hledání a čas ztracení, čas chování a čas zavržení;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:7",
+   "before": "Èas roztrhování a čas sšívání, čas mlčení a čas mluvení;",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas roztrhování a čas sšívání, čas mlčení a čas mluvení;",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 3:8",
+   "before": "Èas milování a čas nenávidění, čas boje a čas pokoje.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čas milování a čas nenávidění, čas boje a čas pokoje.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 6:10",
+   "before": "Èímžkoli jest, dávno jest tím nazván, a známé bylo, že člověk býti měl, a že se nebude moci souditi s silnějším, nežli jest sám.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čímžkoli jest, dávno jest tím nazván, a známé bylo, že člověk býti měl, a že se nebude moci souditi s silnějším, nežli jest sám.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 7:10",
+   "before": "Neříkej: Èím jest to, že dnové první lepší byli nežli tito? Nebo bys se nemoudře na to vytazoval.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Neříkej: Čím jest to, že dnové první lepší byli nežli tito? Nebo bys se nemoudře na to vytazoval.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 7:28",
+   "before": "Èeho pak přesto hledala duše má, však jsem nenalezl: Muže jednoho z tisíce našel jsem, ale ženy mezi tolika jsem nenalezl.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeho pak přesto hledala duše má, však jsem nenalezl: Muže jednoho z tisíce našel jsem, ale ženy mezi tolika jsem nenalezl.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ECC 12:9",
+   "before": "Èím pak byl kazatel moudřejší, tím více vyučoval lid umění, a rozvažoval, zpytoval, i složil množství přísloví.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím pak byl kazatel moudřejší, tím více vyučoval lid umění, a rozvažoval, zpytoval, i složil množství přísloví.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 20:2",
+   "before": "Èasu toho mluvil Hospodin skrze Izaiáše syna Amosova, řka: Jdi a slož žíni z bedr svých, a obuv svou zzuj s noh svých. I učinil tak, a chodil nahý a bosý.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Času toho mluvil Hospodin skrze Izaiáše syna Amosova, řka: Jdi a slož žíni z bedr svých, a obuv svou zzuj s noh svých. I učinil tak, a chodil nahý a bosý.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 26:3",
+   "before": "Èlověka spoléhajícího na tě ostříháš v pokoji; v pokoji, nebo v tebe doufá.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověka spoléhajícího na tě ostříháš v pokoji; v pokoji, nebo v tebe doufá.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 29:11",
+   "before": "Protož jest vám všeliké vidění podobné slovům knihy zapečetěné, kterouž dadí-li tomu, kterýž zná písmo, řkouce: Èti ji medle, i řekne: Nemohu, nebo zapečetěná jest.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Protož jest vám všeliké vidění podobné slovům knihy zapečetěné, kterouž dadí-li tomu, kterýž zná písmo, řkouce: Čti ji medle, i řekne: Nemohu, nebo zapečetěná jest.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 29:12",
+   "before": "Pakli dadí knihu tomu, kterýž nezná písma, řkouce: Èti ji medle, tedy dí: Neznám písma.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Pakli dadí knihu tomu, kterýž nezná písma, řkouce: Čti ji medle, tedy dí: Neznám písma.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 44:9",
+   "before": "Ti, kteříž formují rytiny, všickni nic nejsou; tolikéž ty milostné jejich nic neprospívají. Èehož ony sobě samy svědectvím jsou; nic nevidí, aniž čeho znají, aby se styděti mohly.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ti, kteříž formují rytiny, všickni nic nejsou; tolikéž ty milostné jejich nic neprospívají. Čehož ony sobě samy svědectvím jsou; nic nevidí, aniž čeho znají, aby se styděti mohly.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 44:16",
+   "before": "Èástku jeho pálí ohněm, při druhé částce jeho maso jí, peče pečeni, a nasycen bývá. Zhřívá se také, a říká: Aha, zhřel jsem se, viděl jsem oheň.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Částku jeho pálí ohněm, při druhé částce jeho maso jí, peče pečeni, a nasycen bývá. Zhřívá se také, a říká: Aha, zhřel jsem se, viděl jsem oheň.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 59:9",
+   "before": "Protož vzdálil se od nás soud, a nedochází nás spravedlnost. Èekáme-li na světlo, aj, tma, pakli na blesk, v mrákotách chodíme.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Protož vzdálil se od nás soud, a nedochází nás spravedlnost. Čekáme-li na světlo, aj, tma, pakli na blesk, v mrákotách chodíme.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ISA 64:4",
+   "before": "Èehož se od věků neslýchalo, a ušima nepochopilo, oko nevídalo Boha kromě tebe, aby tak činil tomu, kterýž naň očekává.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čehož se od věků neslýchalo, a ušima nepochopilo, oko nevídalo Boha kromě tebe, aby tak činil tomu, kterýž naň očekává.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 5:31",
+   "before": "Proroci prorokují lživě, a kněží panují skrze ně, a lid můj miluje to. Èeho byste pak neučinili naposledy?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Proroci prorokují lživě, a kněží panují skrze ně, a lid můj miluje to. Čeho byste pak neučinili naposledy?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 7:30",
+   "before": "Èinili zajisté synové Judovi, což zlého jest před očima mýma, dí Hospodin. Nastavěli ohavností svých v domě tom, kterýž nazván jest od jména mého, aby poškvrnili jej.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činili zajisté synové Judovi, což zlého jest před očima mýma, dí Hospodin. Nastavěli ohavností svých v domě tom, kterýž nazván jest od jména mého, aby poškvrnili jej.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 8:15",
+   "before": "Èekej pokoje, ale nic dobrého, času uzdravení, ale aj, hrůza.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čekej pokoje, ale nic dobrého, času uzdravení, ale aj, hrůza.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 14:19",
+   "before": "Zdaliž do konce zamítáš Judu? Zdali Sion oškliví sobě duše tvá? Proč nás biješ, tak abychom již nebyli uzdraveni? Èekáme-li pokoje, a aj, nic dobrého pakli času uzdravení, a aj, hrůza.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Zdaliž do konce zamítáš Judu? Zdali Sion oškliví sobě duše tvá? Proč nás biješ, tak abychom již nebyli uzdraveni? Čekáme-li pokoje, a aj, nic dobrého pakli času uzdravení, a aj, hrůza.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 32:18",
+   "before": "Èiníš milosrdenství nad tisíci, a odplacíš za nepravost otců do lůna synů jejich po nich, Bůh veliký, silný, mocný, jehož jméno Hospodin zástupů,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činíš milosrdenství nad tisíci, a odplacíš za nepravost otců do lůna synů jejich po nich, Bůh veliký, silný, mocný, jehož jméno Hospodin zástupů,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JER 44:14",
+   "before": "Tak že nebude, kdo by ušel, neb pozůstal z ostatků Judských, kteříž přišli do země Egyptské, aby tam byli pohostinu, aby se zase navrátiti mohli do země Judské. Èímž se však troštují, že se zase navrátí, aby přebývali tam, ale nenavrátíť se, než ti, kteříž sami ujdou.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Tak že nebude, kdo by ušel, neb pozůstal z ostatků Judských, kteříž přišli do země Egyptské, aby tam byli pohostinu, aby se zase navrátiti mohli do země Judské. Čímž se však troštují, že se zase navrátí, aby přebývali tam, ale nenavrátíť se, než ti, kteříž sami ujdou.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LAM 4:7",
+   "before": "Èistší byli Nazareové její než sníh, bělejší než mléko, rděla se těla jejich více než drahé kamení, jako by z zafiru vytesáni byli.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čistší byli Nazareové její než sníh, bělejší než mléko, rděla se těla jejich více než drahé kamení, jako by z zafiru vytesáni byli.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EZK 10:14",
+   "before": "Ètyři tváři mělo každé. Tvář první tvář cherubínová, tvář pak druhá tvář člověčí, a třetí tvář lvová, čtvrtá pak tvář orličí.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyři tváři mělo každé. Tvář první tvář cherubínová, tvář pak druhá tvář člověčí, a třetí tvář lvová, čtvrtá pak tvář orličí.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EZK 40:41",
+   "before": "Ètyři štokové s jedné, a čtyři štokové s druhé strany po boku brány, osm štoků, na nichž zabíjeli.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyři štokové s jedné, a čtyři štokové s druhé strany po boku brány, osm štoků, na nichž zabíjeli.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "EZK 40:42",
+   "before": "Ètyři pak štokové k zápalu byli z kamení tesaného, zdélí půldruhého lokte, a zšíří půldruhého lokte, a zvýší lokte jednoho, na nichž nechávali nádobí, kterýmž zabíjeli k zápalům a obětem.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtyři pak štokové k zápalu byli z kamení tesaného, zdélí půldruhého lokte, a zšíří půldruhého lokte, a zvýší lokte jednoho, na nichž nechávali nádobí, kterýmž zabíjeli k zápalům a obětem.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HOS 4:7",
+   "before": "Èím se více rozmohli, tím více hřešili proti mně; slávu jejich v pohanění směním.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím se více rozmohli, tím více hřešili proti mně; slávu jejich v pohanění směním.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HOS 10:1",
+   "before": "Izrael jest vinný kmen prázdný, ovoce skládá sobě. Èím více mívá ovoce svého, tím více rozmnožuje oltáře, a čím lepší jest země jeho, tím více vzdělává obrazy.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Izrael jest vinný kmen prázdný, ovoce skládá sobě. Čím více mívá ovoce svého, tím více rozmnožuje oltáře, a čím lepší jest země jeho, tím více vzdělává obrazy.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MIC 6:6",
+   "before": "Èímž předejdu Hospodina? Skloniti-liž se mám před Bohem nejvyšším? Předejdu-liž ho zápaly, volky ročními?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čímž předejdu Hospodina? Skloniti-liž se mám před Bohem nejvyšším? Předejdu-liž ho zápaly, volky ročními?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HAB 1:13",
+   "before": "Èistéť jsou tvé oči, tak že na zlé věci hleděti, a na bezpráví se dívati nemůžeš. Pročež přehlídati máš nešlechetníkům a mlčeti, poněvadž bezbožník sehlcuje spravedlivějšího, než sám jest.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čistéť jsou tvé oči, tak že na zlé věci hleděti, a na bezpráví se dívati nemůžeš. Pročež přehlídati máš nešlechetníkům a mlčeti, poněvadž bezbožník sehlcuje spravedlivějšího, než sám jest.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ZEC 12:13",
+   "before": "Èeled domu Léví obzvláštně, a ženy jejich obzvláštně, čeled Semei obzvláštně, a ženy jejich obzvláštně,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čeled domu Léví obzvláštně, a ženy jejich obzvláštně, čeled Semei obzvláštně, a ženy jejich obzvláštně,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAL 1:7",
+   "before": "Kteříž přinášejíce na oltář můj obět poškvrněnou, říkáte: Èímž jsme tě poškvrnili? Tím, když říkáte: Stůl Hospodinův v pohrdání jest.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Kteříž přinášejíce na oltář můj obět poškvrněnou, říkáte: Čímž jsme tě poškvrnili? Tím, když říkáte: Stůl Hospodinův v pohrdání jest.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 6:31",
+   "before": "Nepečujtež tedy, říkajíce: Co budeme jísti? anebo: Co budeme píti? anebo: Èím se budeme odívati?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Nepečujtež tedy, říkajíce: Co budeme jísti? anebo: Co budeme píti? anebo: Čím se budeme odívati?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 17:15",
+   "before": "A řekl: Pane, smiluj se nad synem mým, nebo náměsičník jest, a bídně se trápí. Èasto zajisté padá do ohně a častokrát do vody.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A řekl: Pane, smiluj se nad synem mým, nebo náměsičník jest, a bídně se trápí. Často zajisté padá do ohně a častokrát do vody.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 19:20",
+   "before": "Dí jemu mládenec: Všeho toho ostříhal jsem od své mladosti. Èehož mi se ještě nedostává?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Dí jemu mládenec: Všeho toho ostříhal jsem od své mladosti. Čehož mi se ještě nedostává?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 20:15",
+   "before": "Zdaliž mi nesluší v mém učiniti, což chci? Èili oko tvé nešlechetné jest, že já dobrý jsem?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Zdaliž mi nesluší v mém učiniti, což chci? Čili oko tvé nešlechetné jest, že já dobrý jsem?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 21:28",
+   "before": "Ale co se vám zdá? Èlověk jeden měl dva syny. A přistoupiv k prvnímu, řekl: Synu, jdi na vinici mou dnes a dělej.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ale co se vám zdá? Člověk jeden měl dva syny. A přistoupiv k prvnímu, řekl: Synu, jdi na vinici mou dnes a dělej.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 22:20",
+   "before": "I řekl jim: Èí jest tento obraz a svrchu napsání?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl jim: Čí jest tento obraz a svrchu napsání?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 22:42",
+   "before": "Řka: Co se vám zdá o Kristu? Èí jest syn? Řkou jemu: Davidův.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Řka: Co se vám zdá o Kristu? Čí jest syn? Řkou jemu: Davidův.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 25:45",
+   "before": "Tedy odpoví jim, řka: Amen pravím vám: Èehož jste koli nečinili jednomu z nejmenších těchto, mně jste nečinili.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Tedy odpoví jim, řka: Amen pravím vám: Čehož jste koli nečinili jednomu z nejmenších těchto, mně jste nečinili.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 26:18",
+   "before": "On pak řekl: Jděte tam k jednomu do města, a rcete jemu: Vzkázalť Mistr: Èas můj blízko jest, u tebeť jísti budu beránka s učedlníky svými.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "On pak řekl: Jděte tam k jednomu do města, a rcete jemu: Vzkázalť Mistr: Čas můj blízko jest, u tebeť jísti budu beránka s učedlníky svými.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MAT 27:24",
+   "before": "A vida Pilát, že by nic neprospěl, ale že by větší rozbroj byl, vzav vodu, umyl ruce před lidem, řka: Èist jsem já od krve spravedlivého tohoto. Vy vizte.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A vida Pilát, že by nic neprospěl, ale že by větší rozbroj byl, vzav vodu, umyl ruce před lidem, řka: Čist jsem já od krve spravedlivého tohoto. Vy vizte.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MRK 1:15",
+   "before": "Pravě: Že se naplnil čas, a přiblížilo se království Boží. Èiňte pokání, a věřte evangelium.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Pravě: Že se naplnil čas, a přiblížilo se království Boží. Čiňte pokání, a věřte evangelium.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MRK 7:9",
+   "before": "I pravil jim: Èistě vy rušíte přikázání Boží, abyste ustanovení své zachovali.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I pravil jim: Čistě vy rušíte přikázání Boží, abyste ustanovení své zachovali.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "MRK 12:16",
+   "before": "A oni podali mu. Tedy řekl jim: Èí jest tento obraz a nápis? A oni řekli mu: Císařův.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A oni podali mu. Tedy řekl jim: Čí jest tento obraz a nápis? A oni řekli mu: Císařův.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 5:20",
+   "before": "Kterýžto viděv víru jejich, řekl mu: Èlověče, odpuštěniť jsou tobě hříchové tvoji.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Kterýžto viděv víru jejich, řekl mu: Člověče, odpuštěniť jsou tobě hříchové tvoji.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 10:30",
+   "before": "I odpověděv Ježíš, řekl: Èlověk jeden šel z Jeruzaléma do Jericho, i upadl mezi lotry. Kteříž obloupivše jej a zranivše, odešli, odpolu živého nechavše.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I odpověděv Ježíš, řekl: Člověk jeden šel z Jeruzaléma do Jericho, i upadl mezi lotry. Kteříž obloupivše jej a zranivše, odešli, odpolu živého nechavše.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 12:14",
+   "before": "A on řekl jemu: Èlověče, kdo mne ustavil soudcí aneb děličem nad vámi?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A on řekl jemu: Člověče, kdo mne ustavil soudcí aneb děličem nad vámi?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 12:16",
+   "before": "Pověděl jim také i podobenství, řka: Èlověka jednoho bohatého hojné úrody pole přineslo.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Pověděl jim také i podobenství, řka: Člověka jednoho bohatého hojné úrody pole přineslo.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 13:6",
+   "before": "Pověděl pak toto podobenství: Èlověk jeden měl strom fíkový štípený na vinici své. I přišel, hledaje ovoce na něm, ale nenalezl.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Pověděl pak toto podobenství: Člověk jeden měl strom fíkový štípený na vinici své. I přišel, hledaje ovoce na něm, ale nenalezl.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 13:18",
+   "before": "I řekl Ježíš: Èemu podobno jest království Boží a k čemu je přirovnám?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl Ježíš: Čemu podobno jest království Boží a k čemu je přirovnám?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 14:5",
+   "before": "A odpověděv k nim řekl: Èí z vás osel anebo vůl upadl by do studnice, a ne ihned by ho vytáhl v den sobotní?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A odpověděv k nim řekl: Čí z vás osel anebo vůl upadl by do studnice, a ne ihned by ho vytáhl v den sobotní?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 14:16",
+   "before": "On pak řekl jemu: Èlověk jeden učinil večeři velikou, a pozval mnohých.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "On pak řekl jemu: Člověk jeden učinil večeři velikou, a pozval mnohých.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 15:11",
+   "before": "Řekl také Ježíš: Èlověk jeden měl dva syny.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Řekl také Ježíš: Člověk jeden měl dva syny.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 16:1",
+   "before": "Pravil pak i k učedlníkům svým: Èlověk jeden byl bohatý, kterýž měl šafáře; a ten obžalován jest před ním, jako by mrhal statek jeho.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Pravil pak i k učedlníkům svým: Člověk jeden byl bohatý, kterýž měl šafáře; a ten obžalován jest před ním, jako by mrhal statek jeho.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 16:9",
+   "before": "I jáť pravím vám: Èiňte sobě přátely z mamony nepravosti, aby, když byste zhynuli, přijali vás do věčných stanů.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I jáť pravím vám: Čiňte sobě přátely z mamony nepravosti, aby, když byste zhynuli, přijali vás do věčných stanů.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 19:12",
+   "before": "I řekl: Èlověk jeden rodu znamenitého odšel do daleké krajiny, aby přijal království a zase se navrátil.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl: Člověk jeden rodu znamenitého odšel do daleké krajiny, aby přijal království a zase se navrátil.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 20:9",
+   "before": "I počal lidu praviti podobenství toto: Èlověk jeden štípil vinici, a pronajal ji vinařům, a sám odšed podál byl tam za mnohé časy.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I počal lidu praviti podobenství toto: Člověk jeden štípil vinici, a pronajal ji vinařům, a sám odšed podál byl tam za mnohé časy.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 20:24",
+   "before": "Ukažte mi peníz. Èí má obraz a nápis? I odpověděvše, řekli: Císařův.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ukažte mi peníz. Čí má obraz a nápis? I odpověděvše, řekli: Císařův.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "LUK 22:60",
+   "before": "I řekl Petr: Èlověče, nevím, co pravíš. A hned, když on ještě mluvil, kohout zazpíval.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekl Petr: Člověče, nevím, co pravíš. A hned, když on ještě mluvil, kohout zazpíval.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JHN 2:20",
+   "before": "I řekli Židé: Ètyřidceti a šest let dělán jest chrám tento, a ty ve třech dnech vzděláš jej?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I řekli Židé: Čtyřidceti a šest let dělán jest chrám tento, a ty ve třech dnech vzděláš jej?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JHN 7:6",
+   "before": "I dí jim Ježíš: Èas můj ještě nepřišel, ale čas váš vždycky jest hotov.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I dí jim Ježíš: Čas můj ještě nepřišel, ale čas váš vždycky jest hotov.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "JHN 9:11",
+   "before": "On odpověděl a řekl: Èlověk ten, kterýž slove Ježíš, bláto učinil a pomazal očí mých, a řekl mi: Jdi k rybníku Siloe, a umej se. I odšed a umyv se, prohlédl jsem.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "On odpověděl a řekl: Člověk ten, kterýž slove Ježíš, bláto učinil a pomazal očí mých, a řekl mi: Jdi k rybníku Siloe, a umej se. I odšed a umyv se, prohlédl jsem.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ACT 4:14",
+   "before": "Èlověka také toho vidouce, an stojí s nimi, kterýž byl uzdraven, neměli co mluviti proti nim.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověka také toho vidouce, an stojí s nimi, kterýž byl uzdraven, neměli co mluviti proti nim.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ACT 6:13",
+   "before": "I vystavili falešné svědky, kteříž řekli: Èlověk tento nepřestává mluviti slov rouhavých proti místu tomuto svatému i proti Zákonu.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "I vystavili falešné svědky, kteříž řekli: Člověk tento nepřestává mluviti slov rouhavých proti místu tomuto svatému i proti Zákonu.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ACT 7:36",
+   "before": "A ten je vyvedl, čině divy a zázraky v zemi Egyptské a na moři Èerveném, i na poušti za čtyřidceti let.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A ten je vyvedl, čině divy a zázraky v zemi Egyptské a na moři Červeném, i na poušti za čtyřidceti let.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ACT 13:1",
+   "before": "Byli pak v církvi, kteráž byla v Antiochii, proroci a učitelé, jako Barnabáš a Šimon, kterýž měl příjmí Èerný, a Lucius Cyrenenský, a Manahen, kterýž byl spolu vychován s Herodesem tetrarchou, a Saul.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Byli pak v církvi, kteráž byla v Antiochii, proroci a učitelé, jako Barnabáš a Šimon, kterýž měl příjmí Černý, a Lucius Cyrenenský, a Manahen, kterýž byl spolu vychován s Herodesem tetrarchou, a Saul.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ROM 2:4",
+   "before": "Èili bohatstvím dobrotivosti jeho a snášelivosti i dlouhočekání pohrdáš, nevěda, že dobrotivost Boží ku pokání tebe vede?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čili bohatstvím dobrotivosti jeho a snášelivosti i dlouhočekání pohrdáš, nevěda, že dobrotivost Boží ku pokání tebe vede?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ROM 3:8",
+   "before": "A ne raději (jakž o nás zle mluví a jakož někteří praví, že bychom říkali,): Èiňme zlé věci, aby přišly dobré? Jichžto spravedlivé jest odsouzení.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A ne raději (jakž o nás zle mluví a jakož někteří praví, že bychom říkali,): Čiňme zlé věci, aby přišly dobré? Jichžto spravedlivé jest odsouzení.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ROM 5:9",
+   "before": "Èím tedy více nyní již ospravedlněni jsouce krví jeho, spaseni budeme skrze něho od hněvu.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím tedy více nyní již ospravedlněni jsouce krví jeho, spaseni budeme skrze něho od hněvu.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "ROM 11:7",
+   "before": "Což tedy? Èeho hledá Izrael, toho jest nedošel, ale vyvolení došli toho, jiní pak zatvrzeni jsou,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Což tedy? Čeho hledá Izrael, toho jest nedošel, ale vyvolení došli toho, jiní pak zatvrzeni jsou,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CO 2:9",
+   "before": "Ale kážeme, jakož psáno jest: Èehož oko nevídalo, ani ucho slýchalo, ani na srdce lidské vstoupilo, co jest připravil Bůh těm, kteříž jej milují.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Ale kážeme, jakož psáno jest: Čehož oko nevídalo, ani ucho slýchalo, ani na srdce lidské vstoupilo, co jest připravil Bůh těm, kteříž jej milují.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CO 9:10",
+   "before": "Èili naprosto pro nás to praví? Pro násť jistě to napsáno jest. Nebo kdo oře, v naději orati má; a kdo mlátí v naději, naděje své má účasten býti.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čili naprosto pro nás to praví? Pro násť jistě to napsáno jest. Nebo kdo oře, v naději orati má; a kdo mlátí v naději, naděje své má účasten býti.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CO 10:22",
+   "before": "Èili k hněvu popouzíme Pána? Zdali silnější jsme nežli on?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čili k hněvu popouzíme Pána? Zdali silnější jsme nežli on?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "1CO 11:22",
+   "before": "A což pak domů nemáte k jedení a ku pití? Èili církev Boží tupíte, a zahanbujete ty, kteříž nemají hojnosti pokrmů? Což vám dím? Chváliti budu vás? V tom jistě nechválím.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "A což pak domů nemáte k jedení a ku pití? Čili církev Boží tupíte, a zahanbujete ty, kteříž nemají hojnosti pokrmů? Což vám dím? Chváliti budu vás? V tom jistě nechválím.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "2CO 13:5",
+   "before": "Sami sebe zkušujte, jste-li u víře; sami sebe ohledujte. Èili sami sebe neznáte, že Ježíš Kristus jest v vás? Leč jste snad zavrženi.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Sami sebe zkušujte, jste-li u víře; sami sebe ohledujte. Čili sami sebe neznáte, že Ježíš Kristus jest v vás? Leč jste snad zavrženi.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "GAL 6:9",
+   "before": "Èiníce pak dobře, neoblevujme; nebo časem svým budeme žíti, neustávajíce.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činíce pak dobře, neoblevujme; nebo časem svým budeme žíti, neustávajíce.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "TIT 3:10",
+   "before": "Èlověka kacíře po jednom neb druhém napomínání vyvrz,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Člověka kacíře po jednom neb druhém napomínání vyvrz,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HEB 1:1",
+   "before": "Èastokrát a rozličnými způsoby mluvíval někdy Bůh otcům skrze proroky, v těchto pak posledních dnech mluvil nám skrze Syna svého,",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Častokrát a rozličnými způsoby mluvíval někdy Bůh otcům skrze proroky, v těchto pak posledních dnech mluvil nám skrze Syna svého,",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HEB 2:4",
+   "before": "Èemuž i Bůh svědectví vydával skrze divy a zázraky, a rozličné moci, i podělování Duchem svatým, podle vůle své.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čemuž i Bůh svědectví vydával skrze divy a zázraky, a rozličné moci, i podělování Duchem svatým, podle vůle své.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HEB 9:8",
+   "before": "Èímž Duch svatý ukazuje to, že ještě nebyla zjevena cesta k svatyni, dokudž první stánek trval.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čímž Duch svatý ukazuje to, že ještě nebyla zjevena cesta k svatyni, dokudž první stánek trval.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "HEB 9:14",
+   "before": "Èím více krev Kristova, kterýžto skrze Ducha věčného samého sebe obětoval nepoškvrněného Bohu, očistí svědomí vaše od skutků mrtvých k sloužení Bohu živému?",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čím více krev Kristova, kterýžto skrze Ducha věčného samého sebe obětoval nepoškvrněného Bohu, očistí svědomí vaše od skutků mrtvých k sloužení Bohu živému?",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "REV 2:16",
+   "before": "Èiniž pokání. Pakli nebudeš, přijdu na tebe brzy, a bojovatiť budu s nimi mečem úst svých.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Činiž pokání. Pakli nebudeš, přijdu na tebe brzy, a bojovatiť budu s nimi mečem úst svých.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  },
+  {
+   "ref": "REV 5:14",
+   "before": "Ètvero pak zvířat řeklo: Amen. A těch čtyřmecítma starců padlo, a klaněli se živému na věky věků.",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Čtvero pak zvířat řeklo: Amen. A těch čtyřmecítma starců padlo, a klaněli se živému na věky věků.",
+   "reason": "The source text was damaged by a character-set conversion error: the Czech capital letter \"Č\" (byte 0xC8 in the Windows-1250 character set) was decoded as \"È\" (byte 0xC8 in ISO 8859-1). \"È\" does not occur in Czech. Each affected letter is restored to \"Č\"; no other character is changed.",
+   "verified_from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT (Unicode Consortium, Windows-1250 table: 0xC8 = Č) and https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT (Unicode Consortium, ISO 8859-1 table: 0xC8 = È)",
+   "date": "2026-12-11",
+   "proposal": "bkr-E-grave-to-C-caron"
+  }
+ ],
+ "kept": "2026-12-11T21:59:44",
+ "files": [
+  {
+   "file": "01-CP1250.TXT",
+   "from": "https://www.unicode.org/Public/MAPPINGS/VENDORS/MICSFT/WINDOWS/CP1250.TXT",
+   "sha256": "e6535e3c81f4aff1a4b369c46e588a2423d6a75da341e01a6cea108c7542c19a",
+   "bytes": 9530
+  },
+  {
+   "file": "02-8859-1.TXT",
+   "from": "https://www.unicode.org/Public/MAPPINGS/ISO8859/8859-1.TXT",
+   "sha256": "2a06a462bf74ae65a77b700f235ac05156ac20f4aaefe39f09cc20d50628bb5e",
+   "bytes": 9995
+  }
+ ]
+}

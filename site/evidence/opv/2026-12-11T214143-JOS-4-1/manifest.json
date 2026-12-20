@@ -1,0 +1,35 @@
+{
+ "correction": [
+  {
+   "ref": "JOS 4:1",
+   "before": "بالکلیه گذشتند، خداوند یوشع را خطاب کرده، گفت:",
+   "source": "https://ebible.org/details.php?id=pesOPV",
+   "after": "و واقع شد که چون تمامی قوم از اردن بالکلیه گذشتند، خداوند یوشع را خطاب کرده، گفت:",
+   "reason": "In the printed Bible, Joshua 4:1 begins \"و واقع شد که چون تمامی قوم از اردن\"; the source split these opening words off the verse and marked them as a heading. They are restored to the verse and the false heading is removed.",
+   "verified_from": "https://archive.org/details/farsi-1895-bible-old-persian-version-print/page/n324/mode/1up (printed page 325, a reprint of the 1895 Persian Old Version text)",
+   "date": "2026-12-11",
+   "proposal": "opv-JOS-4-1-opening"
+  },
+  {
+   "ref": "JOS 4:1",
+   "before": "و واقع شد که چون تمامی قوم از اردن",
+   "source": "https://ebible.org/details.php?id=pesOPV",
+   "after": "",
+   "reason": "In the printed Bible, Joshua 4:1 begins \"و واقع شد که چون تمامی قوم از اردن\"; the source split these opening words off the verse and marked them as a heading. They are restored to the verse and the false heading is removed.",
+   "verified_from": "https://archive.org/details/farsi-1895-bible-old-persian-version-print/page/n324/mode/1up (printed page 325, a reprint of the 1895 Persian Old Version text)",
+   "date": "2026-12-11",
+   "proposal": "opv-JOS-4-1-opening",
+   "kind": "heading",
+   "kindOf": "s"
+  }
+ ],
+ "kept": "2026-12-11T21:41:45",
+ "files": [
+  {
+   "file": "01-n324_w2000.jpg",
+   "from": "https://archive.org/download/farsi-1895-bible-old-persian-version-print/page/n324_w2000.jpg",
+   "sha256": "ebbe65f3ecc18071b077d2af6d9c9042ca3eaf00bd37dd6f443e5354710ee063",
+   "bytes": 505845
+  }
+ ]
+}

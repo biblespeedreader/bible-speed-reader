@@ -1,0 +1,36 @@
+<!-- title: Codso tarjumaad | nav: request | description: Codso tarjumaad Kitaab ama luuqad, ama soo dir fikrad ku saabsan app-ka. -->
+<h1>Codso tarjumaad ama soo dir fikrad</h1>
+<p class="lead">Noo sheeg luuqadda ama Kitaabka aad u baahan tahay, soo sheeg qalad, ama noo sheeg waxa app-ka hagaajin lahaa. Codsiyadu waxay naga caawiyaan inaan go’aansanno Kitaabbada aan ku darayno marka xigta. Waxaad sidoo kale soo sheegi kartaa nuqul app-ka ah oo qof iibinayo ama u soo bandhigayo inuu kayaga yahay: farriintaada ku sheeg meesha aad ku aragtay.</p>
+
+<div class="note warn">
+  <p><strong>Ha qorin wax ku aqoonsiinaya adiga ama qof kale:</strong> magacyo, iimaylo, lambarro taleefan, kaniisado, ama meelo. Halkan kama jawaabi karno farriimaha, waxaannuna kaydinaa waxa aad qorto iyo taariikhda oo keliya.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Maxay ku saabsan tahay?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Tarjumaad Kitaab ama luuqad</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Qalad ama dhibaato app-ka ku jirta</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Fikrad ku saabsan app-ka ama boggan</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Nuqul qof iibinayo, ama nuqul la beddelay oo magacayaga isticmaalaya</label>
+  </fieldset>
+
+  <label for="language">Luuqadda <span class="muted">(codsiga tarjumaadda)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="tusaale Faarsi, Tigrinya, Carabi">
+
+  <label for="translation">Tarjumaadda, haddii aad taqaan <span class="muted">(ikhtiyaari)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="tusaale Kitaabka Faarsiga Hore 1895">
+
+  <label for="message">Farriin <span class="muted">(ikhtiyaari codsiga tarjumaadda)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Ilaa 1000 xaraf. Luuqad kasta waad ku qori kartaa. Qalad, sheeg waxa aad samaysay, waxa dhacay, iyo nooca app-ka (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Goobtan bannaan u daa</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Dir</button>
+</form>
+
+<p class="muted small">Tarjumaad waxaannu ku darnaa oo keliya marka ay tahay hantida guud ama shati xor ah leedahay, daacad tahay, oo il la isku halayn karo ka timid (eeg <a href="bibles.html">Kitaabbada aannu isticmaalno</a>). Codsi Kitaab xuquuq daabacaad leh wuxuu naga caawiyaa inaan ogaanno meesha aan ka codsanno daabacayaasha oggolaansho.</p>

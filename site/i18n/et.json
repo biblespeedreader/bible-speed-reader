@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Eesti: see en.json. Please have a native-speaking believer check this.",
+  "name": "Eesti",
+  "dir": "ltr",
+  "skip": "Mine sisu juurde",
+  "languages": "Keel",
+  "site_nav": "Sait",
+  "nav": {
+    "index": "Avaleht",
+    "reading": "Lugemine",
+    "download": "Allalaadimine",
+    "access": "Juurdepääs",
+    "tools": "Tööriistad",
+    "read": "Loe veebis",
+    "security": "Turvalisus",
+    "bibles": "Piiblid",
+    "mission": "Missioon",
+    "editions": "Tulemas",
+    "source": "Lähtekood",
+    "request": "Soovid"
+  },
+  "here": {
+    "onion": "onion-saidil",
+    "i2p": "I2P-saidil",
+    "web": "tavalisel saidil"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader on kõigile tasuta, igavesti.</strong> Ei hinda, ei reklaame, ei kontosid, ei jälgimist.",
+    "Olete {here}. Meil on kolm saiti: tavaline sait, onion-sait Tori jaoks ja I2P-sait, kõigil sama rakendus ja samad kontrollsummad (vt <a href=\"access.html\">Juurdepääs</a>). Laadige rakendus alla ainult ühelt neist ja kontrollige kontrollsummat.",
+    "See sait ei kasuta JavaScripti, küpsiseid ega väliseid ressursse.",
+    "<a href=\"mission.html#pray\">Palvetage meie eest</a>."
+  ],
+  "addr_tba": "aadress avaldatakse hiljem",
+  "how_to_install": "Kuidas paigaldada",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 või uuem, 64-bitisel telefonil (peaaegu kõik telefonid alates 2017. aastast). Valige üks neist kahest või allpool Speed Reader Lite vanemate ja odavate telefonide jaoks.",
+      "files": {
+        "android": "Ingliskeelne väljaanne: KJV, BSB, heebrea- ja kreekakeelsed tekstid, inglise, heebrea ja kreeka häältega",
+        "android-intl": "Full International: kõik Piiblid ({language_count} keelt) ja kõik hääled sisseehitatud. Suur allalaadimine"
+      },
+      "steps": "<ol>\n  <li>Laadige fail oma telefoni või kopeerige see sinna arvutist või mälukaardilt.</li>\n  <li>Avage fail. Kui Android küsib, lubage brauseril või failihalduril <em>installida tundmatuid rakendusi</em>. See on ootuspärane: rakendus ei tule rakenduste poest.</li>\n  <li>Puudutage <em>Installi</em>, seejärel avage Bible Speed Reader.</li>\n</ol>\n<p>Ingliskeelne väljaanne ja Full International on eraldi rakendused, mis on allkirjastatud sama võtmega: võite paigaldada mõlemad kõrvuti. Uuendamiseks paigaldage sama väljaande uuem fail vana peale. Teie märkmed ja järjehoidjad jäävad alles.</p>\n<p><strong>Full International sisaldab kõike.</strong> Kui soovite alles hoida ainult seda, mida vajate: rakenduses peidab <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> keeled, mida te ei loe (midagi ei kustutata). Ruumi vabastamiseks <em>🪶 Slim down</em>: Android ei saa paigaldatud rakendust väiksemaks teha, seega salvestab rakendus teie keelte Piiblid ja hääled failidena ning näitab samme: paigaldage Speed Reader Lite, lisage sellele failid ja seejärel eemaldage Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Väike rakendus vanematele ja odavatele telefonidele, Android 8.0 või uuem. Sellel on kuus Piiblit, mis on kõigis väljaannetes (KJV, BSB, WLC, LXX, SBLGNT, BYZ), ja ühe piirkonna Piiblid, kuid ilma häälteta: lisage soovitud hääled hiljem. Telefonis on selle nimi <em>Speed Reader</em> ja see paigaldub teiste väljaannete kõrvale. Valige oma piirkond: 64-bitine enamikule telefonidele alates 2017. aastast, 32-bitine vanematele.",
+      "regions": {
+        "lite-africa": "Aafrika",
+        "lite-south-asia": "Lõuna-Aasia",
+        "lite-east-asia": "Ida- ja Kagu-Aasia",
+        "lite-middle-east": "Lähis-Ida ja Kesk-Aasia",
+        "lite-europe-americas": "Euroopa ja Ameerika"
+      },
+      "abi": {
+        "arm64": "64-bitised telefonid",
+        "armv7": "32-bitised telefonid (vanemad)"
+      },
+      "steps": "<ol>\n  <li>Pole kindel? Proovige kõigepealt 64-bitist. Kui Android ütleb, et rakendus ei ühildu, kasutage 32-bitist.</li>\n  <li>Paigaldage see nagu teised väljaanded (vt Android ülal).</li>\n  <li>Kuulamiseks laadige alla hääl jaotisest <a href=\"#voices\">Hääled</a> või <a href=\"#langpacks\">keelepakett</a>, seejärel valige <em>⚙ Settings → 📚 Library → Add from a file</em>. Võite valida mitu faili korraga.</li>\n  <li>Teise piirkonna Piibel: selle keelepakett lisab selle samamoodi.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 või 11, 64-bitine. Ingliskeelne väljaanne: KJV, BSB, heebrea- ja kreekakeelsed tekstid, inglise, heebrea ja kreeka häältega. Teised keeled: lisage <a href=\"#langpacks\">keelepaketid</a>.",
+      "files": {
+        "windows-setup": "Paigaldaja: paigaldab teie eest, ilma administraatori paroolita",
+        "windows": "Või: rakendus zip-failis, töötab oma kaustast"
+      },
+      "steps": "<ol>\n  <li>Pange paigaldusfail kausta. Teiste keelte jaoks pakkige keelepakett lahti samasse kausta, nii et kaust <em>Language packs</em> oleks paigaldaja kõrval.</li>\n  <li>Käivitage paigaldaja. Kui Windows SmartScreen teid hoiatab, valige <em>Rohkem teavet</em> → <em>Käivita siiski</em>.</li>\n  <li>Paigaldaja näitab kaustas <em>Language packs</em> olevaid keeli: märkige soovitud ja valige <em>Install</em>. Kui rakendus avaneb, on need selle keelte loendis juba märgitud: kinnitage ja see lisab need. Hiljem: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Eemaldamine: Windowsis <em>Sätted → Rakendused → Bible Speed Reader → Desinstalli</em>.</li>\n</ol>\n<p>Zip-fail: paremklõpsake sellel, valige <em>Ekstrakti kõik</em>, avage kaust ja käivitage <em>Bible Speed Reader.exe</em>; keelepaketid lähevad selle kõrvale. Kui veateade mainib faili <code>VCRUNTIME140.dll</code> või <code>MSVCP140.dll</code>, paigaldage Microsofti <em>Visual C++ Redistributable (x64)</em> ja proovige uuesti.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Inteli protsessoriga Macid, macOS 13 (Ventura) või uuem. Versioon Apple Siliconiga (M1 ja uuemad) Macidele on tulemas.",
+      "files": {
+        "mac-dmg": "Kettatõmmis (.dmg)",
+        "mac-zip": "Või: rakendus zip-failis"
+      },
+      "steps": "<ol>\n  <li>Avage .dmg-fail ja lohistage <em>Bible Speed Reader</em> kausta <em>Rakendused</em>. (Zip-failist: avage see ja teisaldage rakendus kausta <em>Rakendused</em>.)</li>\n  <li>Esimesel korral Ctrl-klõpsake rakendusel kaustas <em>Rakendused</em>, valige <em>Ava</em>, seejärel uuesti <em>Ava</em>.</li>\n  <li>Kui nuppu <em>Ava</em> pole, proovige rakendus üks kord avada, seejärel minge <em>Süsteemisätted</em> → <em>Privaatsus ja turvalisus</em> ning valige <em>Ava siiski</em>.</li>\n</ol>\n<p>macOS hoiatab, sest rakendus pole Apple'is registreeritud. Kontrollige esmalt allolevat kontrollsummat.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bitised arvutid (x86_64). Valige oma süsteemi fail.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Kõik distributsioonid (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Kasutage oma faili rida: esimest .deb jaoks, siis .rpm, siis Arch, siis AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Arvutitele, milles töötab Tails 7 või uuem koos Persistent Storage'iga. Pole vaja administraatori parooli ega internetti. Sisaldab nende riikide keeli, kus usklikke taga kiusatakse, ja suuri maailmakeeli; teie valite, milliseid alles hoida.",
+      "files": {
+        "tails": "Tailsi pakett: rakendus ja selle paigaldusskript"
+      },
+      "steps": "<ol>\n  <li>Tailsis avage <em>Applications → Tails → Persistent Storage</em> ja lülitage sisse <em>Persistent Folder</em> ja <em>Dotfiles</em>. Taaskäivitage Tails ja avage Persistent Storage.</li>\n  <li>Laadige pakett alla (või kopeerige see USB-mälupulgalt), <a href=\"#verify\">kontrollige selle kontrollsummat</a> ja avage see: see pakib end lahti kausta.</li>\n  <li>Teisaldage kaust kausta <code>Persistent</code>, paremklõpsake selle sees, valige <em>Open in Terminal</em> ja käivitage: <code>sh install.sh</code></li>\n  <li>Avage Bible Speed Reader menüüst <em>Applications → Education</em>. Teie märkmed ja järjehoidjad salvestatakse krüpteeritud Persistent Storage'isse.</li>\n</ol>\n<p>Uuendamiseks tehke sama uuema paketiga. Kõik sammud: <a href=\"tools.html#tails\">Tailsiga arvutid</a>.</p>\n<p>Teised keeled: pakkige <a href=\"#langpacks\">keelepakett</a> kausta lahti enne käsu <code>sh install.sh</code> käivitamist. Skript küsib, milliseid keeli Persistent Storage'isse salvestada.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: väike Linuxi süsteem USB-mälupulgal (4 GB või rohkem) peaaegu iga 64-bitise arvuti jaoks. See käivitub otse Piibli rakendusse, sellel pole üldse võrku ja see unustab kõik, kui arvuti välja lülitatakse.",
+      "files": {
+        "live": "Live Linux USB tõmmis (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Kontrollige tõmmise kontrollsummat</a>.</li>\n  <li>Kirjutage see USB-mälupulgale (mälupulk kustutatakse) programmiga balenaEtcher (Windows, Mac, Linux), Rufus režiimis „DD image“ (Windows) või GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Pange mälupulk arvutisse, lülitage see sisse ja valige käivitusmenüüs USB-mälupulk (tavaliselt F12, F11, F9 või Esc).</li>\n</ol>\n<p>Sulgege rakendus, et saada menüü, mis saab mälupulga teisele kopeerida. Kõik sammud: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Sellel on kõik Piiblid ja kõik hääled: esimene ekraan küsib, milliseid keeli näidata.</p>"
+    },
+    "langpacks": {
+      "title": "Keelepaketid",
+      "req": "Ühe keele Piiblid ja hääled, kõigi väljaannete jaoks. Iga Piibli oleme allkirjastanud meie ja iga häält kontrollitakse rakenduse enda loendi järgi: kõik muudetu lükatakse tagasi.",
+      "all": "Kõik keeled ühes",
+      "deb": "pakett Debianile ja Ubuntule",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: pakkige pakett lahti nii, et selle kaust <em>Language packs</em> oleks rakenduse kõrval (paigaldaja või <em>Bible Speed Reader.exe</em>, AppImage-faili või Tailsi <em>install.sh</em> kõrval), seejärel avage rakendus ja märkige oma keel.</li>\n  <li>Telefon või Mac: pakkige see lahti, seejärel valige <em>⚙ Settings → 📚 Library → Add from a file</em> ning .bsr- ja .bsv-failid.</li>\n  <li>Debian või Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, seejärel märkige keel rakenduses.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrentid",
+      "warning": "<p><strong>Enne torrenti kasutamist teadke, kes teid näha võib.</strong> Torrent hangib faili teistelt, kellel see on, ja jagab seda allalaadimise ajal edasi. See tähendab:</p>\n<ul>\n  <li><strong>Igaüks, kes sama faili alla laadib, võib näha teie internetiaadressi.</strong> Mõned valitsused ja ettevõtted jälgivad torrenteid, et näha, kes mida alla laadib. Ka jälgur (server, mis allalaadijad omavahel kokku viib) näeb teie aadressi.</li>\n  <li><strong>VPN ainult nihutab usaldust.</strong> See peidab teie aadressi teiste eest torrentis, kuid VPN-i pakkuv ettevõte näeb, mida te teete.</li>\n  <li><strong>Kus Piibli lugemine on ohtlik, ärge kasutage tavalist torrentit.</strong> Kasutage meie onion-saiti Tor Browseriga või I2P-torrentit I2P sees, kus teie tegelikku aadressi ei näe. (Ärge käitage torrenteid Tori kaudu: see võib teie aadressi paljastada ja aeglustab Tori kõigi jaoks.)</li>\n  <li><strong>Ärge jätkake jagamist (seedimist) kodust piirangutega riigis.</strong> Peatage torrent, kui allalaadimine on lõppenud.</li>\n  <li><strong>Kontrollige alati kontrollsummat</strong> sellel, mille alla laadisite (vt <a href=\"#verify\">Kontrollige oma allalaadimist</a>). Torrent kontrollib iga tükki selle saabumisel, kuid ainult allkirjastatud kontrollsummade loend tõestab, et fail on meie oma.</li>\n</ul>\n<p>Kus torrentid on teile ohutud, on need hea viis aidata: igaüks, kes edasi jagab, teeb rakenduse hankimise kiiremaks ja blokeerimise raskemaks.</p>",
+      "req_web": "Avage magnetlink või laadige alla .torrent-fail torrentiprogrammis. Need kasutavad avalikke jälgureid ja torrentivõrku ennast, nii et need töötavad edasi ka siis, kui jälgurid blokeeritakse.",
+      "req_i2p": "I2P enda torrentiprogrammi jaoks (I2PSnark, I2P ruuteri konsoolis): laadige alla .torrent-fail ja lisage see sinna. Kõik jääb I2P sisse.",
+      "req_onion": "Onion-saidil torrenteid ei pakuta: torrenti käitamine Tori kaudu võib teie aadressi paljastada. Laadige alla otse siit või kasutage I2P-saidi torrenteid I2P sees.",
+      "magnet": "magnetlink",
+      "all": "Kõik allalaadimised ühes torrentis",
+      "not_yet": "Selle versiooni torrentid pole veel valmis."
+    },
+    "bibles": {
+      "title": "Iga Piibel eraldi: pange kokku oma",
+      "req": "Iga rakenduses olev Piibel on saadaval ka eraldi failina, allkirjastatud nagu rakendus. Valige ainult see, mida vajate: oma seadme rakendus, siis oma keelte Piiblid ja hääled. Väiksemad allalaadimised ja mitte midagi, mida te ei soovi.",
+      "steps": "<ol>\n  <li>Paigaldage oma seadme rakendus (Androidis on kõige väiksem Speed Reader Lite) ja <a href=\"#verify\">kontrollige selle kontrollsummat</a>.</li>\n  <li>Avage allpool oma keel ja laadige alla soovitud Piiblid ning selle hääl, kui see on olemas.</li>\n  <li>Rakenduses: ⚙ Settings → 📚 Library → <em>Add from a file</em> ja valige kõik failid korraga. Rakendus kontrollib iga faili ja lükkab muudetu tagasi.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Hääled",
+      "req": "Speed Reader Lite jaoks või ühe hääle lisamiseks mis tahes väljaandele (keelepakett sisaldab ka hääli). Laadige alla oma keele hääl ja lisage see rakenduses: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Rakendus kontrollib iga häälefaili ja lükkab muudetu tagasi.",
+      "files": {
+        "voice-en": "Inglise (kõik ingliskeelsed hääled)",
+        "voice-ar-female-arabic-1": "Araabia: naishääl",
+        "voice-fa-male-persian-1": "Pärsia: meeshääl 1",
+        "voice-fa-male-persian-2": "Pärsia: meeshääl 2",
+        "voice-fr-female-french-1": "Prantsuse: naishääl",
+        "voice-grc-female-greek-1": "Kreeka: naishääl",
+        "voice-he-male-hebrew-1": "Heebrea: meeshääl",
+        "voice-ko-female-korean-1": "Korea: naishääl"
+      },
+      "steps": "<ol>\n  <li>Laadige häälefail (.bsv) oma telefoni või kopeerige see sinna.</li>\n  <li>Rakenduses avage ⚙ Settings → 📚 Library → <em>Add from a file</em> ja valige fail.</li>\n  <li>Kui kuvatakse <em>Added</em>, valige hääl menüüs ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Hääli saab saata ka telefonist telefoni rakenduse jagamisnupuga.</p>",
+      "voice": "hääl"
+    },
+    "source": {
+      "title": "Kogu lähtekood",
+      "req": "Kõik, mida on vaja rakenduse kõigi väljaannete, Tailsi paketi, Live USB ja nende saitide ehitamiseks. Litsents GPL-3.0.",
+      "files": {
+        "source": "Lähtekood (.tar.gz)"
+      },
+      "summary": "Kuidas seda ehitada",
+      "steps": "<ol>\n  <li>Pakkige see lahti: <code>tar -xzf {source}</code></li>\n  <li>Lugege selle sees olevat faili <code>README.md</code>: see loetleb, mida iga ehitus vajab (Rust, Node.js ja Androidi jaoks Android SDK ja NDK).</li>\n  <li>Ehitage käsuga <code>tools/build-release.sh</code>, näiteks <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Häälemudelid ja kõnemootor pole meie kood, seega pole need kaasas: <code>tools/fetch-voices.sh</code> ja <code>tools/fetch-onnxruntime.sh</code> laadivad need alla ja kontrollivad iga faili lähtekoodis loetletud kontrollsummade järgi.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ja iPad (iOS) <span class=\"soon-tag\">Varsti</span></h2>\n<p class=\"req\">Versioon iPhone'ile ja iPadile on tulemas ning on tasuta nagu teisedki.</p>\n<p>Seni saate lugeda oma brauseris funktsiooniga <a href=\"read/\">Loe veebis</a>.<!--onion--> iPhone'is avage see sait rakenduses <em>Onion Browser</em>, mida Tor Project soovitab iOS-i jaoks. See oskab ka ette lugeda, kui otsustate sel külastusel hääle alla laadida.<!--/onion--><!--i2p--> iPhone'ile pole I2P-brauserit: avage selle asemel meie onion-sait rakenduses <em>Onion Browser</em>.<!--/i2p--><!--web--> See loeb ka ette rakenduse enda häältega, mis töötavad teie brauseris.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Piibel",
+    "language": "Keel",
+    "voice": "Hääl"
+  },
+  "bibles_menu": {
+    "label": "Piiblid",
+    "bibles": "Saadaolevad Piiblid",
+    "authentic": "Kuidas me neid muutumatuna hoiame",
+    "corrections": "Parandused",
+    "bsb": "BSB"
+  }
+}

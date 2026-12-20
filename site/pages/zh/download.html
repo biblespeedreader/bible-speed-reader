@@ -1,0 +1,44 @@
+<!-- title: 下载 | nav: download | description: 下载适用于 Android、Windows、Mac、Linux 和 Tails 的 Bible Speed Reader，或 Live U 盘版。iPhone 和 iPad 即将推出。 -->
+<h1>下载 Bible Speed Reader</h1>
+<p class="lead">版本 {{version}}。对所有人免费。每个下载都包含其圣经和语音，所以安装后您再也不需要互联网。完整国际版和 Live U 盘包含全部 {{bible_count}} 部圣经、{{language_count}} 种语言，以及我们所有的语音。英文应用和电脑应用包含英文、希伯来文和希腊文圣经及其语音；在电脑上，可以用语言包添加其他语言。Speed Reader Lite 包含希伯来文、希腊文和英文圣经以及其所在地区的圣经，不含语音。在 Android 上，英文版、完整国际版和 Lite 是彼此独立的应用：可以同时安装，互不替换。</p>
+
+<div class="note warn">
+  <p><strong>只从我们的三个网站之一下载本应用：</strong>普通网站、洋葱网站或 I2P 网站（见<a href="access.html">如何访问</a>）。来自其他任何地方的副本都可能被改动来监视您。安装之前，请把文件的 SHA-256 校验和与这里显示的核对（见<a href="#verify">核对您的下载</a>）。</p>
+</div>
+
+<p class="muted small">大多数文件都很大，因为语音在里面。Speed Reader Lite 很小（约 40 MB）：只添加您需要的语音。在电脑上，用语言包添加其他语言。<!--onion-->通过 Tor 下载可能需要一段时间；如果中断，请重新开始。<!--/onion--><!--i2p-->通过 I2P 下载可能需要很长时间，常常比 Tor 更久；如果中断，请重新开始。<!--/i2p-->您也可以从您信任的人那里得到副本，然后在这里核对它的校验和。</p>
+
+{{downloads}}
+
+<h2 id="verify">核对您的下载</h2>
+<p>校验和就像文件的指纹。只要改动一个字节，校验和就完全不同。把结果与上面为该文件显示的校验和比较。如果不一致，请不要安装。</p>
+<h3>Windows（PowerShell）</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac（终端）</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux（终端）</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails、Live U 盘和语音文件在 Linux 上用同样方法核对：<code>sha256sum {{file:live}}</code></p>
+<p>所有校验和都在一个文件中：<a href="files/SHA256SUMS">SHA256SUMS</a>。在 Linux 或 Mac 上，您可以一次核对所有已下载的文件：<code>sha256sum -c --ignore-missing SHA256SUMS</code>。</p>
+
+<h3>确认校验和是我们的</h3>
+<p>有人把本网站复制到一个假地址，就可能同时改动文件和校验和。为防止这种情况，我们用只有我们持有的发布者密钥为校验和清单签名。下载 <a href="files/SHA256SUMS">SHA256SUMS</a>、<a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> 和我们的公钥 <a href="files/publisher.pem">publisher.pem</a>，然后运行（OpenSSL 3 或更新版本；Linux 和 Mac）：</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>它必须显示 <em>Signature Verified Successfully</em>。密钥的指纹是 <span class="hash">{{publisher_fp}}</span>，与应用为每部真正的圣经显示的指纹相同。请保存一份 <code>publisher.pem</code>：如果以后访问时出现不同的密钥，不要信任它。</p>
+
+<h3 id="mismatch">如果校验和不一致</h3>
+<p>校验和不同并不一定表示有人改动了文件。最常见的原因是下载提前停止或被中断，无论它来自我们的网站、onion 或 I2P 网站、种子，还是别人给您的副本。请删除文件，重新下载，再核对一次。</p>
+<p>如果仍然不一致，请不要安装。从我们的另一个网站或您信任的人那里获取，并核对那份副本。如果问题依旧，请联系我们：biblespeedreader@proton.me。</p>
+
+<h3>Android：签名证书</h3>
+<p>Android 应用用我们的发布密钥签名。Android 不允许用别人签名的副本更新本应用。如果您有一台装了 Android SDK 的电脑，可以自己核对证书：</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>三个 Android 版本都用同一把密钥签名。</p>
+<p>证书的 SHA-256 摘要必须是：</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>应用内的圣经经文</h2>
+<p>应用中的每部圣经都经过签名。应用每次打开圣经都会检查签名，并拒绝被改动过的圣经。点按译本名称旁的 ✓：真正的圣经会显示 <em>Verified</em> 和我们的发布者指纹（<a href="authentic.html">原理</a>）：</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>如果某部圣经显示不同的指纹，或显示 <em>Unverified publisher</em>，它就不是来自我们。在 ⚙ Settings → 📚 Library 中添加的圣经和语音也以同样方式检查：应用会拒绝任何被改动过的文件。</p>
+<p>应用的源代码在<a href="source.html">源代码</a>页面。</p>

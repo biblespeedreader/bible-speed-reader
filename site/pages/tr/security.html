@@ -1,0 +1,67 @@
+<!-- title: Güvenlik | nav: security | description: Bible Speed Reader Kutsal Kitap metnini ve okuyucuyu nasıl korur. -->
+<h1>Sizi nasıl korur</h1>
+<p class="lead">Bu uygulamayı, Kutsal Kitap okudukları için izlenebilecek, aranabilecek veya cezalandırılabilecek insanlar için yaptık. Her parçası iki şeyi korumak için tasarlandı: her çevirinin aktardığı gibi korunan Tanrı'nın Sözü ve açığa çıkmamanız için sizin kendiniz.</p>
+
+<h2>Hiçbir çeviri gizlice değiştirilemez</h2>
+<ul class="checks">
+  <li><strong>Her Kutsal Kitap imzalıdır.</strong> Her metin dijital bir imza (Ed25519) taşır. Uygulama, bir Kutsal Kitabı her açtığında bunu kontrol eder ve tek bir harfi değiştirilmiş her kopyayı reddeder.</li>
+  <li><strong>Kimin yayımladığını görebilirsiniz.</strong> Kutsal Kitaplarımız <em>✓ Verified</em> ve yayıncı parmak izimizi gösterir: <span class="hash">{{publisher_fp}}</span>. Başkası tarafından imzalanmış bir Kutsal Kitap açıkça <em>Unverified publisher</em> olarak işaretlenir.</li>
+  <li><strong>Her çevirinin kelimeleri asla düzenlenmez.</strong> Yalnızca metnin kelime kelime gösterilebilmesi için biçimlendirme işaretlerini kaldırırız. Her Kutsal Kitap nereden geldiğini ve ona ne yapıldığını kaydeder (<a href="authentic.html">daha fazla</a>).</li>
+</ul>
+
+<h2>Hakkınızda hiçbir şey cihazınızdan çıkmaz</h2>
+<ul class="checks">
+  <li><strong>Tamamen çevrimdışı çalışır.</strong> Kutsal Kitaplar ve sesler uygulamanın içindedir (Speed Reader Lite ve bilgisayar uygulamaları eklediklerinizi tutar). Kurulduktan sonra asla internete ihtiyaç duymaz.</li>
+  <li><strong>Android'de hiçbir izin yok.</strong> 0.3.6 sürümünden beri Android uygulaması internet erişimi dahil hiçbir izin istemez, bu yüzden telefonunuzdan hiçbir şey gönderemez. Bunu telefonunuzun ayarlarında, uygulamanın izinleri altında kontrol edebilirsiniz.</li>
+  <li><strong>Hesap yok, izleme yok.</strong> Kayıt yok, analiz yok, reklam yok, çökme raporu yok, eve haber yok. Uygulamayı kimin kullandığını bilmiyoruz ve kimse bizi söylemeye zorlayamaz.</li>
+  <li><strong>Yerleşik sesler.</strong> Uygulama kendi sesleriyle sesli okur, telefonun veya bilgisayarın konuşma hizmetini asla kullanmaz; böylece başka kimse ne okuduğunuzu duymaz.</li>
+  <li><strong>Çevrimiçi olursa, yalnızca Tor.</strong> Uygulamanın içinde Tor ağı vardır. İleride çevrimiçi bir özellik eklenirse yalnızca Tor üzerinden bağlanır ve doğrudan bağlanmak yerine durur.</li>
+  <li><strong>Bulut yedekleme yok (Android).</strong> Okumanız, notlarınız ve yer imleriniz asla Google yedeğine veya başka bir telefona kopyalanmaz.</li>
+</ul>
+
+<h2>Cihazınız alınırsa koruma</h2>
+<ul class="checks">
+  <li><strong>Not kilidi.</strong> Notlar ve yer imleri bir parola cümlesiyle (AES-256 şifreleme) kilitlenebilir. Parola cümlesi olmadan okunamazlar.</li>
+  <li><strong>Gizli ekran (Android).</strong> Ekran görüntülerini engellemek ve son uygulamalar listesinde boş bir ekran göstermek için açın.</li>
+  <li><strong>Şifreli Kutsal Kitap dosyaları.</strong> Bir Kutsal Kitap yalnızca parola cümlesiyle açılan şifreli bir dosya olarak paylaşılabilir; böylece hafıza kartındaki veya telefondaki bir kopyayı başkası okuyamaz.</li>
+</ul>
+
+<h2>Gerçek indirmeler</h2>
+<ul class="checks">
+  <li><strong>İmzalı Android uygulaması.</strong> Android yalnızca yayın anahtarımızla imzalanmış güncellemeleri kabul eder (sertifika parmak izi <a href="download.html#verify">indirme sayfasında</a>).</li>
+  <li><strong>Her dosya için sağlama toplamları.</strong> İndirdiğinizin tam olarak yayımladığımız dosya olduğunu doğrulayabilirsiniz.</li>
+  <li><strong>Gizli iz yok.</strong> Dosyalarımız ve resimlerimiz, onları yapanlar hakkında isim, yer veya gizli ayrıntı içermez.</li>
+</ul>
+
+<h2>Bu site</h2>
+<ul class="checks">
+<!--onion-->  <li>Bu siteye yalnızca bir onion hizmeti olarak ulaşılabilir; böylece ne biz ne de ağı izleyen biri kimin ziyaret ettiğini göremez.</li>
+  <li>JavaScript, çerez, dış yazı tipi veya resim ya da izleyici kullanmaz. <em>Safest</em> düzeyindeki Tor Browser ile çalışır.</li>
+  <li><a href="read/">read/</a> adresindeki çevrimiçi okuyucu JavaScript gerektiren tek parçadır. Tor Browser onu engellerse uygulamayı kullanın: zaten günlük okuma için en güvenli seçenek odur.</li>
+  <li>Çevrimiçi okuyucu yalnızca siz isterseniz sesli okuyabilir. Ses her ziyarette Tor üzerinden indirilir ve yalnızca bellekte tutulur. Konuşma tarayıcınızda üretilir, bu yüzden okuduklarınız hiçbir yere gönderilmez. WebAssembly gerekir; Tor Browser buna yalnızca <em>Standard</em> düzeyde izin verir. Uygulama bunların hiçbiri olmadan çevrimdışı sesli okur.</li><!--/onion-->
+<!--i2p-->  <li>Bu siteye yalnızca I2P ağı içinden ulaşılabilir; böylece ne biz ne de ağı izleyen biri kimin ziyaret ettiğini göremez.</li>
+  <li>JavaScript, çerez, dış yazı tipi veya resim ya da izleyici kullanmaz. JavaScript kapalıyken çalışır.</li>
+  <li><a href="read/">read/</a> adresindeki çevrimiçi okuyucu JavaScript gerektiren tek parçadır. Tarayıcınız onu engellerse uygulamayı kullanın: zaten günlük okuma için en güvenli seçenek odur.</li>
+  <li>Çevrimiçi okuyucu yalnızca siz isterseniz sesli okuyabilir. Ses her ziyarette I2P üzerinden indirilir ve yalnızca bellekte tutulur. Konuşma tarayıcınızda üretilir, bu yüzden okuduklarınız hiçbir yere gönderilmez. JavaScript ve WebAssembly gerekir. Uygulama bunların hiçbiri olmadan çevrimdışı sesli okur.</li>
+  <li>Günlük tarayıcınızı değil, yalnızca I2P için ayarlanmış bir tarayıcı kullanın; böylece I2P siteleri ve normal siteler asla karışmaz.</li><!--/i2p-->
+<!--web-->  <li>Bu normal web sitesidir. İnternet sağlayıcınız ve ağı izleyen herkes ziyaret ettiğinizi görebilir ama ne okuduğunuzu göremez. <strong>Yaşadığınız yerde Kutsal Kitap okumak tehlikeliyse Tor Browser ile onion sitemizi ya da I2P sitemizi kullanın</strong> (bkz. <a href="access.html">Erişim</a>).</li>
+  <li>Sayfaları JavaScript, çerez, dış yazı tipi veya resim ya da izleyici kullanmaz.</li>
+  <li><a href="read/">read/</a> adresindeki çevrimiçi okuyucu JavaScript gerektirir. Uygulamanın kendi seslerini tarayıcınızda çalıştırarak sesli okur: ses bu siteden bir kez indirilir, kontrol edilir ve tarayıcı tarafından saklanır. Okuduklarınız hiçbir yere gönderilmez.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">İmanın kısıtlandığı yerlerde güvende kalmak</h2>
+<p>Hiçbir uygulama sizi görünmez yapamaz. Yaşadığınız yerde bir Kutsal Kitap taşımak tehlikeliyse şunları da düşünün:</p>
+<ul>
+  <li><strong>Telefonunuzu açabilen herkes uygulamanın kurulu olduğunu görebilir.</strong> Güçlü bir şifre kullanın ve cihazınızı kimin kontrol edebileceğini düşünün; örneğin sınırda, kontrol noktasında veya evde.</li>
+  <li><strong>Notlarınıza isim yazmayın.</strong> Diğer imanlıların isimlerini, yerlerini veya telefon numaralarını asla kaydetmeyin. Var olmayan bilgi bulunamaz.</li>
+  <li><strong>Not kilidini ve Android'de gizli ekranı kullanın.</strong></li>
+  <li><strong>Cihazınızı şifreli ve güncel tutun.</strong> Çoğu modern telefon, şifre ayarlıyken kendini şifreler.</li>
+<!--onion-->  <li><strong>Bu siteyi yalnızca Tor Browser ile ziyaret edin,</strong> ya da I2P sitemizi I2P için ayarlanmış bir tarayıcıyla; uygulamayı yalnızca sitelerimizden veya güvendiğiniz birinden, sağlama toplamını kontrol ederek alın.</li><!--/onion--><!--i2p-->  <li><strong>Bu siteyi yalnızca I2P için ayarlanmış bir tarayıcıyla ziyaret edin,</strong> ya da onion sitemizi Tor Browser ile; uygulamayı yalnızca sitelerimizden veya güvendiğiniz birinden, sağlama toplamını kontrol ederek alın.</li><!--/i2p--><!--web-->  <li><strong>Bu site yerine onion sitemizi Tor Browser ile ya da I2P sitemizi ziyaret edin,</strong> ve uygulamayı yalnızca sitelerimizden veya güvendiğiniz birinden, sağlama toplamını kontrol ederek alın (bkz. <a href="access.html">Erişim</a>).</li><!--/web-->
+  <li><strong>Elden ele paylaşın.</strong> Uygulama, uygulama mağazası ve internet olmadan hafıza kartıyla veya dosya aktarımıyla geçebilir. Uygulama mağazaları uygulamaları kaldırabilir ve kimin kurduğunu kaydedebilir.</li>
+  <li><strong>Bulunduğunuz yerin yasalarını bilin</strong> ve güvenilir yerel imanlılara nasıl güvende kaldıklarını sorun.</li>
+</ul>
+
+<blockquote class="verse">
+  Hapiste olanları siz de onlarla birlikte hapsedilmiş gibi hatırlayın. Eziyet görenleri unutmayın. Çünkü sizin de acı çekebilen bir bedeniniz var.
+  <cite>İbraniler 13:3 (Açık Lisans Temel Türkçe Tercüme İncil)</cite>
+</blockquote>

@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in 中文 (simplified): see en.json. Please have a native-speaking believer check this.",
+  "name": "中文",
+  "dir": "ltr",
+  "skip": "跳到正文",
+  "languages": "语言",
+  "site_nav": "网站",
+  "nav": {
+    "index": "首页",
+    "reading": "阅读方式",
+    "download": "下载",
+    "access": "如何访问",
+    "tools": "工具",
+    "read": "在线阅读",
+    "security": "安全",
+    "bibles": "圣经译本",
+    "mission": "使命",
+    "editions": "开发中",
+    "source": "源代码",
+    "request": "请求"
+  },
+  "here": {
+    "onion": "洋葱网站",
+    "i2p": "I2P 网站",
+    "web": "普通网站"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader 永远对所有人免费。</strong>不收费、无广告、无账号、无跟踪。",
+    "您现在在{here}。我们有三个网站：普通网站、供 Tor 使用的洋葱网站和 I2P 网站，提供相同的应用和相同的校验和（见<a href=\"access.html\">如何访问</a>）。只从其中之一获取应用，并核对校验和。",
+    "本网站不使用 JavaScript、Cookie 或任何外部资源。",
+    "请<a href=\"mission.html#pray\">为我们祷告</a>。"
+  ],
+  "addr_tba": "地址即将公布",
+  "how_to_install": "如何安装",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 或更新版本，64 位手机（2017 年以来生产的几乎所有手机）。请从这两个版本中选择一个，或选择下面为旧款和低价手机准备的 Speed Reader Lite。",
+      "files": {
+        "android": "英文版：KJV、BSB、希伯来文和希腊文经文，附英语、希伯来语和希腊语语音",
+        "android-intl": "完整国际版：所有圣经（{language_count} 种语言）和所有语音都已内置。下载文件很大"
+      },
+      "steps": "<ol>\n  <li>在手机上下载文件，或从电脑或存储卡复制到手机上。</li>\n  <li>打开文件。如果 Android 询问，请允许您的浏览器或文件管理器<em>安装未知应用</em>。这是正常的：本应用不是来自应用商店。</li>\n  <li>点按<em>安装</em>，然后打开 Bible Speed Reader。</li>\n</ol>\n<p>英文版和完整国际版是两个独立的应用，用同一把密钥签名：您可以同时安装两者。要更新，请把同一版本的新文件安装在旧版之上。您的笔记和书签会保留。</p>\n<p><strong>完整国际版包含一切。</strong>只保留您需要的：在应用中，<em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> 可以隐藏您不读的语言（不会删除任何内容）。要释放空间，使用 <em>🪶 Slim down</em>：Android 无法让已安装的应用变小，所以应用会把您所用语言的圣经和语音保存为文件，并显示步骤：安装 Speed Reader Lite，把这些文件添加进去，然后卸载完整国际版。</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite（Android）",
+      "req": "为旧款和低价手机准备的小应用，需要 Android 8.0 或更新版本。它包含每个版本都有的六部圣经（KJV、BSB、WLC、LXX、SBLGNT、BYZ）和一个地区的圣经，不含语音：以后再添加您需要的语音。它在手机上名为 <em>Speed Reader</em>，可与其他版本同时安装。请选择您的地区：2017 年以来的大多数手机选 64 位，较旧的手机选 32 位。",
+      "regions": {
+        "lite-africa": "非洲",
+        "lite-south-asia": "南亚",
+        "lite-east-asia": "东亚和东南亚",
+        "lite-middle-east": "中东和中亚",
+        "lite-europe-americas": "欧洲和美洲"
+      },
+      "abi": {
+        "arm64": "64 位手机",
+        "armv7": "32 位手机（较旧）"
+      },
+      "steps": "<ol>\n  <li>不确定选哪个？先试 64 位。如果 Android 说应用不兼容，就用 32 位。</li>\n  <li>像其他版本一样安装（见上面的 Android）。</li>\n  <li>要收听，请从<a href=\"#voices\">语音</a>或<a href=\"#langpacks\">语言包</a>下载语音，然后使用 <em>⚙ Settings → 📚 Library → Add from a file</em>。可以一次选择多个文件。</li>\n  <li>其他地区的圣经：用它的语言包以同样方式添加。</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 或 11，64 位。英文版：KJV、BSB、希伯来文和希腊文经文，附英语、希伯来语和希腊语语音。其他语言：添加<a href=\"#langpacks\">语言包</a>。",
+      "files": {
+        "windows-setup": "安装程序：为您安装，不需要管理员密码",
+        "windows": "或者：zip 压缩包中的应用，从其文件夹运行"
+      },
+      "steps": "<ol>\n  <li>把安装文件放进一个文件夹。需要其他语言时，把语言包解压到同一个文件夹，让 <em>Language packs</em> 文件夹位于安装程序旁边。</li>\n  <li>运行安装程序。如果 Windows SmartScreen 发出警告，请选择<em>更多信息</em> → <em>仍要运行</em>。</li>\n  <li>安装程序会列出 <em>Language packs</em> 文件夹中的语言：勾选您要的语言，然后点 <em>Install</em>。应用打开时，这些语言已在它的语言列表中勾选好：确认后应用就会添加它们。以后可在 <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> 中更改。</li>\n  <li>要移除：在 Windows 中打开<em>设置 → 应用 → Bible Speed Reader → 卸载</em>。</li>\n</ol>\n<p>zip 文件：右键点击它，选择<em>全部解压缩</em>，打开文件夹并运行 <em>Bible Speed Reader.exe</em>；语言包放在它旁边。如果出现提到 <code>VCRUNTIME140.dll</code> 或 <code>MSVCP140.dll</code> 的错误，请安装微软的 <em>Visual C++ Redistributable (x64)</em> 后再试。</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "使用 Intel 处理器、macOS 13（Ventura）或更新版本的 Mac。适用于 Apple 芯片 Mac（M1 及更新）的版本即将推出。",
+      "files": {
+        "mac-dmg": "磁盘映像（.dmg）",
+        "mac-zip": "或者：zip 压缩包中的应用"
+      },
+      "steps": "<ol>\n  <li>打开 .dmg，把 <em>Bible Speed Reader</em> 拖到<em>应用程序</em>。（使用 zip：打开它，然后把应用移到<em>应用程序</em>。）</li>\n  <li>第一次打开时，在<em>应用程序</em>中按住 Control 键点击应用，选择<em>打开</em>，然后再选<em>打开</em>。</li>\n  <li>如果没有<em>打开</em>按钮，先尝试打开一次应用，然后前往<em>系统设置</em> → <em>隐私与安全性</em>，选择<em>仍要打开</em>。</li>\n</ol>\n<p>macOS 会发出警告，因为本应用没有在 Apple 登记。请先核对下面的校验和。</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64 位电脑（x86_64）。请选择适合您系统的文件。",
+      "files": {
+        "deb": "Debian、Ubuntu、Mint（.deb）",
+        "rpm": "Fedora、openSUSE（.rpm）",
+        "arch": "Arch、Manjaro（.pkg.tar.zst）",
+        "appimage": "任何发行版（AppImage）"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>使用与您的文件对应的那一行：第一行用于 .deb，然后是 .rpm、Arch 和 AppImage。</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "适用于运行 Tails 7 或更新版本、并启用了持久存储（Persistent Storage）的电脑。不需要管理密码，也不需要联网。自带信徒受逼迫之国家的语言和世界主要语言；保留哪些由您选择。",
+      "files": {
+        "tails": "Tails 软件包：应用及其安装脚本"
+      },
+      "steps": "<ol>\n  <li>在 Tails 中打开<em>应用程序 → Tails → 持久存储</em>，开启<em>持久文件夹</em>和 <em>Dotfiles</em>。重启 Tails 并解锁您的持久存储。</li>\n  <li>下载软件包（或从 U 盘复制），<a href=\"#verify\">核对校验和</a>，然后打开它：它会解压成一个文件夹。</li>\n  <li>把文件夹移到 <code>Persistent</code>，在文件夹内右键点击，选择<em>在终端中打开</em>，然后运行：<code>sh install.sh</code></li>\n  <li>从<em>应用程序 → 教育</em>打开 Bible Speed Reader。您的笔记和书签保存在加密的持久存储中。</li>\n</ol>\n<p>要更新，用新的软件包重复同样的步骤。完整步骤：<a href=\"tools.html#tails\">Tails 电脑</a>。</p>\n<p>其他语言：运行 <code>sh install.sh</code> 之前，把<a href=\"#langpacks\">语言包</a>解压到该文件夹中。它会询问要在持久存储中保留哪些语言。</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live U 盘（Linux）",
+      "req": "Live Linux U 盘：U 盘（4 GB 或以上）上的一个小型 Linux 系统，适用于几乎任何 64 位电脑。它直接启动进入圣经应用，完全不联网，关机后会忘记一切。",
+      "files": {
+        "live": "Live Linux U 盘映像（.iso）"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">核对映像的校验和</a>。</li>\n  <li>把它写入 U 盘（这会清空 U 盘），可用 balenaEtcher（Windows、Mac、Linux）、\"DD 映像\"模式的 Rufus（Windows）或 GNOME 磁盘 → <em>恢复磁盘映像</em>（Linux）。</li>\n  <li>把 U 盘插入电脑，开机，并在启动菜单中选择 U 盘（通常是 F12、F11、F9 或 Esc）。</li>\n</ol>\n<p>关闭应用后会出现一个菜单，可以把 U 盘复制到另一个 U 盘。完整步骤：<a href=\"tools.html#live\">Live U 盘</a>。</p>\n<p>它包含所有圣经和所有语音：第一个画面会询问要显示哪些语言。</p>"
+    },
+    "langpacks": {
+      "title": "语言包",
+      "req": "一种语言的圣经和语音，适用于任何版本。每部圣经都由我们签名，每个语音都会与应用自带的清单核对：任何被改动的文件都会被拒绝。",
+      "all": "所有语言合一",
+      "deb": "用于 Debian 和 Ubuntu 的软件包",
+      "steps": "<ol>\n  <li>Windows、Linux、Tails：解压语言包，使其 <em>Language packs</em> 文件夹位于应用旁边（安装程序或 <em>Bible Speed Reader.exe</em>、AppImage 或 Tails 的 <em>install.sh</em> 旁边），然后打开应用并勾选您的语言。</li>\n  <li>手机或 Mac：解压后，使用 <em>⚙ Settings → 📚 Library → Add from a file</em>，选择 .bsr 和 .bsv 文件。</li>\n  <li>Debian 或 Ubuntu：<code>sudo apt install ./bible-speed-reader-lang-….deb</code>，然后在应用中勾选该语言。</li>\n</ol>"
+    },
+    "voices": {
+      "title": "语音",
+      "req": "用于 Speed Reader Lite，或为任何版本添加一个语音（语言包里也有语音）。下载您语言的语音，然后在应用中添加：⚙ Settings → 📚 Library → <em>Add from a file</em>。应用会检查每个语音文件，拒绝被改动过的文件。",
+      "files": {
+        "voice-en": "英语（全部英语语音）",
+        "voice-ar-female-arabic-1": "阿拉伯语：女声",
+        "voice-fa-male-persian-1": "波斯语：男声 1",
+        "voice-fa-male-persian-2": "波斯语：男声 2",
+        "voice-fr-female-french-1": "法语：女声",
+        "voice-grc-female-greek-1": "希腊语：女声",
+        "voice-he-male-hebrew-1": "希伯来语：男声",
+        "voice-ko-female-korean-1": "韩语：女声"
+      },
+      "steps": "<ol>\n  <li>在手机上下载语音文件（.bsv），或复制到手机上。</li>\n  <li>在应用中打开 ⚙ Settings → 📚 Library → <em>Add from a file</em>，选择该文件。</li>\n  <li>显示 <em>Added</em> 后，在 ⚙ Settings → 🔊 Listening 中选择这个语音。</li>\n</ol>\n<p>语音也可以用应用的分享按钮从一部手机传到另一部手机。</p>",
+      "voice": "语音"
+    },
+    "source": {
+      "title": "完整源代码",
+      "req": "构建本应用各个版本、Tails 软件包、Live U 盘和这些网站所需的一切。GPL-3.0 许可证。",
+      "files": {
+        "source": "源代码（.tar.gz）"
+      },
+      "summary": "如何构建",
+      "steps": "<ol>\n  <li>解压：<code>tar -xzf {source}</code></li>\n  <li>阅读其中的 <code>README.md</code>（英文）：它列出了每种构建所需的东西（Rust、Node.js，以及 Android 所需的 Android SDK 和 NDK）。</li>\n  <li>用 <code>tools/build-release.sh</code> 构建，例如 <code>tools/build-release.sh linux</code>。</li>\n</ol>\n<p>语音模型和语音引擎不是我们的代码，所以不在其中：<code>tools/fetch-voices.sh</code> 和 <code>tools/fetch-onnxruntime.sh</code> 会下载它们，并按源代码中写明的校验和逐一核对每个文件。</p>"
+    },
+    "bibles": {
+      "title": "每本圣经单独下载：自己挑选",
+      "req": "应用中的每一本圣经也都是一个单独的文件，和应用一样经过签名。只拿您需要的：先拿适合您设备的应用，再拿您语言的圣经和语音。下载更小，也没有您不想要的东西。",
+      "steps": "<ol>\n  <li>安装适合您设备的应用（在 Android 上，Speed Reader Lite 最小），并<a href=\"#verify\">核对它的校验和</a>。</li>\n  <li>在下面打开您的语言，下载您要的圣经，如有语音也一并下载。</li>\n  <li>在应用中：⚙ Settings → 📚 Library → <em>Add from a file</em>，一次选中所有文件。应用会检查每个文件，并拒绝被改动过的文件。</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "种子（Torrent）",
+      "warning": "<p><strong>使用种子之前，先了解谁能看到您。</strong>种子从拥有该文件的其他人那里下载文件，并在您下载时把它分享出去。这意味着：</p>\n<ul>\n  <li><strong>下载同一个文件的每个人都能看到您的网络地址。</strong>有些政府和公司会监视种子，看谁在下载什么。Tracker（为下载者互相牵线的服务器）也能看到您的地址。</li>\n  <li><strong>VPN 只是把信任转移到别处。</strong>它对种子中的其他人隐藏您的地址，但 VPN 公司能看到您在做什么。</li>\n  <li><strong>在读圣经有危险的地方，不要使用普通种子。</strong>请用 Tor 浏览器访问我们的 onion 网站，或在 I2P 内部使用 I2P 种子，那里不会显示您的真实地址。（不要通过 Tor 运行种子：这可能暴露您的地址，并会让所有人的 Tor 变慢。）</li>\n  <li><strong>在受限制的国家，不要在家里持续做种分享。</strong>下载完成后，请停止种子。</li>\n  <li><strong>一定要核对您下载内容的校验和</strong>（见<a href=\"#verify\">核对您的下载</a>）。种子会在每一块到达时检查它，但只有签名的校验和列表才能证明文件来自我们。</li>\n</ul>\n<p>在种子对您来说安全的地方，它是很好的帮助方式：每一个持续分享的人，都让应用更快送达，也更难被封锁。</p>",
+      "req_web": "在种子软件中打开磁力链接，或下载 .torrent 文件。它们使用公共 tracker 和种子网络本身，所以即使 tracker 被封锁也仍能使用。",
+      "req_i2p": "适用于 I2P 自带的种子软件（I2P 路由器控制台中的 I2PSnark）：下载 .torrent 文件并在那里添加。一切都留在 I2P 内部。",
+      "req_onion": "onion 网站不提供种子：通过 Tor 运行种子可能暴露您的地址。请直接在这里下载，或在 I2P 内部使用 I2P 网站的种子。",
+      "magnet": "磁力链接",
+      "all": "全部下载合在一个种子里",
+      "not_yet": "这个版本的种子还没有准备好。"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone 和 iPad（iOS） <span class=\"soon-tag\">即将推出</span></h2>\n<p class=\"req\">适用于 iPhone 和 iPad 的版本正在准备中，它也会像其他版本一样免费。</p>\n<p>在此之前，您可以用<a href=\"read/\">在线阅读</a>在浏览器中阅读。<!--onion-->在 iPhone 上，请用 <em>Onion Browser</em> 打开本网站，这是 Tor 项目为 iOS 推荐的浏览器。如果您选择在那次访问中下载语音，它也可以朗读。<!--/onion--><!--i2p-->iPhone 没有 I2P 浏览器：请改用 <em>Onion Browser</em> 打开我们的洋葱网站。<!--/i2p--><!--web-->它也能朗读，使用在您浏览器中运行的应用自带语音。<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "圣经",
+    "language": "语言",
+    "voice": "语音"
+  },
+  "bibles_menu": {
+    "label": "圣经译本",
+    "bibles": "现有圣经",
+    "authentic": "我们如何保持译本原样",
+    "corrections": "更正",
+    "bsb": "BSB 译本"
+  }
+}

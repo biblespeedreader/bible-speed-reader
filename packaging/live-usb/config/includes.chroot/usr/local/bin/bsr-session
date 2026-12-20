@@ -1,0 +1,37 @@
+#!/bin/bash
+# The Live system's whole session: the Bible app full-screen; when it's closed, a short menu.
+# Keyboard: English, Arabic, Persian and French to start; "Keyboard layouts" in the menu chooses
+# others from every layout (up to four, bsr-keyboard). Alt+Shift switches between them.
+export XKB_DEFAULT_OPTIONS="grp:alt_shift_toggle"
+export WEBKIT_DISABLE_DMABUF_RENDERER=1
+# Graphics: the computer's own first. Where that can't start (no 3D, e.g. a virtual machine or a
+# graphics chip Mesa can't drive, "Unable to create the wlroots renderer"), the screen is drawn in
+# software (pixman) from then on. Messages go to /tmp/bsr-session.log (in memory, gone at power-off).
+render=""
+while true; do
+  clear
+  echo "Opening the Bible…"
+  started=$SECONDS
+  env ${render:+WLR_RENDERER=$render} XKB_DEFAULT_LAYOUT="$(bsr-keyboard layouts)" \
+    cage -s -- bible-speed-reader >>/tmp/bsr-session.log 2>&1
+  rc=$?
+  if [ "$rc" -ne 0 ] && [ -z "$render" ] && [ $((SECONDS - started)) -lt 15 ]; then
+    render=pixman
+    continue
+  fi
+  choice=$(whiptail --title "Bible Speed Reader Live" --nocancel --menu \
+    "Nothing you did is kept: everything is forgotten when the computer is turned off.\nKeyboard now: $(bsr-keyboard layouts | tr ',' ' ') (Alt+Shift switches)" 18 74 7 \
+    1 "Open the Bible again" \
+    2 "Keyboard layouts (choose up to four)" \
+    3 "How the keyboard works" \
+    4 "Copy this USB to another USB stick" \
+    5 "Restart the computer" \
+    6 "Turn off the computer" 3>&1 1>&2 2>&3) || choice=1
+  case $choice in
+    2) bsr-keyboard choose ;;
+    3) bsr-keyboard tutorial ;;
+    4) sudo /usr/local/sbin/bsr-copy-usb; read -rp "Press Enter to go back." _ ;;
+    5) sudo systemctl reboot ;;
+    6) sudo systemctl poweroff ;;
+  esac
+done

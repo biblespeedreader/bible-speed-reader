@@ -1,0 +1,36 @@
+<!-- title: Затражите превод | nav: request | description: Затражите превод Библије или језик, или пошаљите повратне информације о апликацији. -->
+<h1>Затражите превод или пошаљите повратне информације</h1>
+<p class="lead">Реците нам који језик или Библију вам треба, пријавите грешку или нам реците шта би побољшало апликацију. Захтеви нам помажу да одлучимо које Библије да додамо следеће. Можете нам пријавити и копију апликације која се продаје или представља као наша: у поруци напишите где сте је видели.</p>
+
+<div class="note warn">
+  <p><strong>Не пишите ништа што идентификује вас или друге:</strong> без имена, имејл адреса, бројева телефона, цркава или места. Не можемо да одговарамо на поруке овде, а чувамо само оно што напишете и датум.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>О чему се ради?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Превод Библије или језик</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Грешка или проблем у апликацији</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Повратне информације о апликацији или овом сајту</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Копија која се продаје, или измењена копија са нашим именом</label>
+  </fieldset>
+
+  <label for="language">Језик <span class="muted">(за захтев за превод)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="нпр. персијски, тигриња, арапски">
+
+  <label for="translation">Превод, ако га знате <span class="muted">(необавезно)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="нпр. Old Persian Bible 1895">
+
+  <label for="message">Порука <span class="muted">(необавезна за захтев за превод)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">До 1.000 знакова. Можете писати на било ком језику. За грешку напишите шта сте радили, шта се догодило и верзију апликације (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Оставите ово поље празно</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Пошаљи</button>
+</form>
+
+<p class="muted small">Превод додајемо само ако је без ауторских права или под слободном лиценцом, веран и из поузданог извора (видите <a href="bibles.html">Библије које користимо</a>). Захтев за Библију заштићену ауторским правом помаже нам да знамо које издаваче да замолимо за дозволу.</p>

@@ -1,0 +1,70 @@
+<!-- title: Pristup | nav: access | description: Naše tri stranice: obična stranica, onion stranica za Tor i I2P stranica, i kako sigurno doći do svake. -->
+<h1>Kako pristupiti ovoj stranici</h1>
+<p class="lead">Bible Speed Reader ima tri stranice s istom aplikacijom, istim Biblijama i istim potpisanim kontrolnim zbrojevima. Odaberite onu koja je najsigurnija ondje gdje živite.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Nalazite se na običnoj stranici.</strong> Ako je ondje gdje živite čitanje Biblije opasno, umjesto nje koristite onion stranicu ili I2P stranicu.</p><!--/web-->
+<!--onion-->  <p><strong>Nalazite se na onion stranici,</strong> preko Tora. Nju preporučujemo ako je ondje gdje živite čitanje Biblije opasno.</p><!--/onion-->
+<!--i2p-->  <p><strong>Nalazite se na I2P stranici,</strong> preko mreže I2P. Jednako je privatna kao onion stranica, za slučaj kad je Tor blokiran ili ako već koristite I2P.</p><!--/i2p-->
+</div>
+
+<h2>Koju trebam koristiti?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Obična stranica</h3>
+    <p><strong>Za:</strong> svakoga ondje gdje Biblija nije ograničena.</p>
+    <p><strong>Trebate:</strong> bilo koji preglednik.</p>
+    <p><strong>Online čitač:</strong> čita naglas glasovima aplikacije.</p>
+    <p><strong>Privatnost:</strong> vaš pružatelj interneta vidi da je posjećujete, ali ne i što čitate.</p>
+  </div>
+  <div class="card">
+    <h3>Onion stranica (Tor)</h3>
+    <p><strong>Za:</strong> svakoga tko je u opasnosti. <strong>Preporučeno.</strong></p>
+    <p><strong>Trebate:</strong> Tor Browser, ili Onion Browser na iPhoneu.</p>
+    <p><strong>Online čitač:</strong> ništa se ne sprema. Čitanje naglas ako želite, s glasom preuzetim pri svakom posjetu.</p>
+    <p><strong>Privatnost:</strong> nitko tko nadzire ne može vidjeti tko je posjećuje, pa ni mi.</p>
+  </div>
+  <div class="card">
+    <h3>I2P stranica</h3>
+    <p><strong>Za:</strong> svakoga u opasnosti gdje je Tor blokiran, ili tko već koristi I2P.</p>
+    <p><strong>Trebate:</strong> program I2P i preglednik postavljen za njega.</p>
+    <p><strong>Online čitač:</strong> ništa se ne sprema. Čitanje naglas ako želite, s glasom preuzetim pri svakom posjetu.</p>
+    <p><strong>Privatnost:</strong> nitko tko nadzire ne može vidjeti tko je posjećuje, pa ni mi.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Naše adrese</h2>
+<ul>
+  <li><strong>Obična stranica:</strong> {{addr:web}}</li>
+  <li><strong>Onion stranica:</strong> {{addr:onion}}</li>
+  <li><strong>I2P stranica:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Lažne kopije stranice mogu izgledati točno kao naša.</strong> Provjerite cijelu adresu, slovo po slovo, prema onoj koju ste dobili od nekoga kome vjerujete, i spremite je u oznake. Koju god stranicu koristili, provjerite kontrolni zbroj svakog preuzimanja: popis preuzimanja potpisan je našim izdavačkim ključem, otisak <code>{{publisher_fp}}</code>, i isti je na sve tri stranice (vidi <a href="download.html#verify">Provjerite svoje preuzimanje</a>). Ako se kontrolni zbroj ne podudara, najprije izbrišite datoteku i preuzmite je ponovno: prekinuto preuzimanje najčešći je uzrok. Ako se i dalje ne podudara, nemojte je instalirati (vidi <a href="download.html#mismatch">Ako se kontrolni zbroj ne podudara</a>).</p>
+</div>
+
+<h2 id="web">Obična stranica</h2>
+<p>Otvorite adresu u bilo kojem pregledniku. Ništa drugo nije potrebno.</p>
+<p>Online čitač preuzima svoje glasove kad prvi put slušate (engleski oko 100 MB, hebrejski ili grčki oko 65 MB), pa počnite na Wi-Fiju. Vaše postavke, bilješke i oznake sprema samo u ovaj preglednik.</p>
+
+<h2 id="onion">Onion stranica, s Torom</h2>
+<ol>
+  <li><strong>Nabavite Tor Browser</strong> s <code>torproject.org</code> (Windows, Mac, Linux i Android). Na iPhoneu i iPadu koristite <em>Onion Browser</em>, preglednik koji Tor Project preporučuje za iOS.</li>
+  <li><strong>Ako je stranica Tor Projecta blokirana,</strong> zatražite kopiju od usluge GetTor (vidi <code>gettor.torproject.org</code>), ili je nabavite od nekoga kome vjerujete.</li>
+  <li><strong>Otvorite Tor Browser i povežite se.</strong> Ako je sam Tor blokiran ondje gdje živite, koristite most: u postavkama veze Tor Browsera odaberite ugrađeni most poput <em>Snowflake</em> ili <em>obfs4</em>.</li>
+  <li><strong>Upišite onion adresu</strong> točno i spremite je u oznake.</li>
+  <li><strong>Za najveću sigurnost</strong> postavite razinu sigurnosti Tor Browsera na <em>Safest</em>. Naše stranice rade na toj razini. Online čitač treba JavaScript, pa ne radi na <em>Safest</em>: umjesto njega koristite aplikaciju.</li>
+</ol>
+
+<h2 id="i2p">I2P stranica</h2>
+<ol>
+  <li><strong>Instalirajte I2P</strong> s <code>geti2p.net</code>, ili manji <em>i2pd</em> s <code>i2pd.website</code>, na Windows, Mac ili Linux. Na Androidu koristite aplikaciju I2P s iste stranice ili s F-Droida. Za iPhone ne postoji aplikacija I2P; umjesto toga koristite onion stranicu s Onion Browserom.</li>
+  <li><strong>Pokrenite ga i pričekajte.</strong> Prvi put pridruživanje mreži traje nekoliko minuta. Ostavite ga da radi.</li>
+  <li><strong>Koristite preglednik postavljen samo za I2P,</strong> a ne svoj svakodnevni preglednik. Instalacija I2P-a za Windows može ga postaviti umjesto vas. Inače napravite zaseban profil preglednika koji koristi HTTP proxy <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Upišite I2P adresu</strong> točno i spremite je u oznake.</li>
+  <li><strong>Isključite JavaScript</strong> za najveću sigurnost. Naše stranice rade i bez njega. Online čitač treba JavaScript; ako ga držite isključenim, umjesto njega koristite aplikaciju.</li>
+</ol>
+<p class="muted small">I2P je sporiji od Tora, pa velika preuzimanja dugo traju. Ako neko stane, pokrenite ga ponovno.</p>
+
+<h2 id="app">Najsigurniji način: aplikacija</h2>
+<p>Nakon instalacije aplikacija uopće ne treba internet, stranicu ni mrežu. Može se prenositi od osobe do osobe memorijskom karticom ili prijenosom datoteka, a svaka se kopija može provjeriti prema potpisanim kontrolnim zbrojevima. Vidi <a href="download.html">Preuzimanje</a> i <a href="security.html#stay-safe">Ostati siguran</a>.</p>

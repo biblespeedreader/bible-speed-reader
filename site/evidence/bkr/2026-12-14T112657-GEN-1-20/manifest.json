@@ -1,0 +1,23 @@
+{
+ "correction": [
+  {
+   "ref": "GEN 1:20",
+   "before": "Řekl ještě Bůh: Vydejte vody hmyz duše živé v hojnosti, a",
+   "source": "https://ebible.org/details.php?id=ces1613",
+   "after": "Řekl ještě Bůh: Vydejte vody hmyz duše živé v hojnosti, a ptactvo, kteréž by létalo nad zemí pod oblohou nebeskou!",
+   "reason": "The digital text of Genesis 1:20 stops in the middle of the sentence (\"…v hojnosti, a\"); the end of the verse was lost in conversion. The missing words are restored from CrossWire's copy of the same Bible kralická, which has the whole verse. Nothing else in the verse is changed.",
+   "verified_from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=CzeBKR (CrossWire copy of the Bible kralická, Genesis 1:20)",
+   "date": "2026-12-14",
+   "proposal": "bkr-GEN-1-20-cut-off"
+  }
+ ],
+ "kept": "2026-12-14T11:26:57",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=CzeBKR",
+   "sha256": "77adad6172b94e5ec0d2b0e81e0c8509222494ac5d9e0be0ac504a49db5a7259",
+   "bytes": 4174
+  }
+ ]
+}

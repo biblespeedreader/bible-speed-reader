@@ -1,0 +1,67 @@
+<!-- title: 安全 | nav: security | description: Bible Speed Reader 如何保护圣经经文和阅读它的人。 -->
+<h1>应用如何保护您</h1>
+<p class="lead">我们为那些可能因读圣经而被监视、搜查或惩罚的人制作这个应用。它的每个部分都是为保护两样东西而设计的：神的话语，完全按照每个译本的原样保存；以及您，使您不致暴露。</p>
+
+<h2>任何译本都不能被暗中改动</h2>
+<ul class="checks">
+  <li><strong>每部圣经都经过签名。</strong>每个文本都带有数字签名（Ed25519）。应用每次打开圣经都会检查签名，哪怕只改动了一个字母的副本也会被拒绝。</li>
+  <li><strong>您可以看到是谁发布的。</strong>我们的圣经显示 <em>✓ Verified</em> 和我们的发布者指纹 <span class="hash">{{publisher_fp}}</span>。由其他任何人签名的圣经会被清楚地标为 <em>Unverified publisher</em>。</li>
+  <li><strong>每个译本的措辞从不被编辑。</strong>我们只去除格式标记，使经文能逐词显示。每部圣经都记录它的来源以及对它做过的处理（<a href="authentic.html">了解更多</a>）。</li>
+</ul>
+
+<h2>关于您的任何信息都不会离开您的设备</h2>
+<ul class="checks">
+  <li><strong>完全离线运行。</strong>圣经和语音都在应用里面（Speed Reader Lite 和电脑应用会保存您添加的）。安装之后，它永远不需要互联网。</li>
+  <li><strong>在 Android 上不需要任何权限。</strong>从 0.3.6 版起，Android 应用不要求任何权限，连联网权限都没有，所以它无法从您的手机发送任何东西。您可以在手机设置的应用权限中查看。</li>
+  <li><strong>没有账号，没有跟踪。</strong>不用注册，没有分析，没有广告，没有崩溃报告，不会往回发送任何东西。我们不知道谁在使用这个应用，也无法被迫说出来。</li>
+  <li><strong>语音内置。</strong>应用用自己的语音朗读，从不使用您手机或电脑的语音服务，所以别人听不到您在读什么。</li>
+  <li><strong>如果联网，只走 Tor。</strong>应用内置了 Tor 网络。如果将来加入任何联网功能，它只会通过 Tor 连接，宁可停止也不会直接连接。</li>
+  <li><strong>没有云备份（Android）。</strong>您的阅读、笔记和书签绝不会被复制到 Google 备份或另一部手机上。</li>
+</ul>
+
+<h2>如果您的设备被拿走</h2>
+<ul class="checks">
+  <li><strong>给笔记加锁。</strong>笔记和书签可以用密码短语加锁（AES-256 加密）。没有密码短语就无法读取。</li>
+  <li><strong>隐私屏幕（Android）。</strong>开启后可阻止截屏，并在最近使用的应用列表中显示空白画面。</li>
+  <li><strong>加密的圣经文件。</strong>圣经可以作为加密文件分享，只有用密码短语才能打开，所以存储卡或手机上的副本别人无法读取。</li>
+</ul>
+
+<h2>真正的下载</h2>
+<ul class="checks">
+  <li><strong>已签名的 Android 应用。</strong>Android 只接受用我们的发布密钥签名的更新（证书指纹见<a href="download.html#verify">下载页面</a>）。</li>
+  <li><strong>每个文件都有校验和。</strong>您可以确认您的下载就是我们发布的那个文件。</li>
+  <li><strong>没有隐藏的痕迹。</strong>我们的文件和图片不带有制作者的名字、位置或其他隐藏信息。</li>
+</ul>
+
+<h2>本网站</h2>
+<ul class="checks">
+<!--onion-->  <li>它只能作为洋葱服务访问，所以我们和任何监视网络的人都看不到谁在访问它。</li>
+  <li>它不使用 JavaScript、Cookie、外部字体或图片，也没有跟踪器。它可以在 Tor Browser 设为 <em>Safest</em> 时使用。</li>
+  <li><a href="read/">read/</a> 的在线阅读器是唯一需要 JavaScript 的部分。如果您的 Tor Browser 阻止了它，请改用应用：无论如何，日常阅读用应用都更安全。</li>
+  <li>在线阅读器可以朗读，但只在您选择时。语音在每次访问时通过 Tor 下载，只保存在内存中。语音在您的浏览器中生成，所以您读的内容不会发送到任何地方。它需要 WebAssembly，Tor Browser 只在 <em>Standard</em> 级别允许。应用不需要这些就能离线朗读。</li><!--/onion-->
+<!--i2p-->  <li>它只能在 I2P 网络内部访问，所以我们和任何监视网络的人都看不到谁在访问它。</li>
+  <li>它不使用 JavaScript、Cookie、外部字体或图片，也没有跟踪器。关闭 JavaScript 也能使用。</li>
+  <li><a href="read/">read/</a> 的在线阅读器是唯一需要 JavaScript 的部分。如果您的浏览器阻止了它，请改用应用：无论如何，日常阅读用应用都更安全。</li>
+  <li>在线阅读器可以朗读，但只在您选择时。语音在每次访问时通过 I2P 下载，只保存在内存中。语音在您的浏览器中生成，所以您读的内容不会发送到任何地方。它需要 JavaScript 和 WebAssembly。应用不需要这些就能离线朗读。</li>
+  <li>请使用只为 I2P 设置的浏览器，不要用平时的浏览器，这样 I2P 网站和普通网站永远不会混在一起。</li><!--/i2p-->
+<!--web-->  <li>这是普通网站。您的网络服务商和任何监视网络的人都能看到您访问它，但看不到您读什么。<strong>如果在您所在之处读圣经有危险，请改用 Tor Browser 访问我们的洋葱网站，或访问我们的 I2P 网站</strong>（见<a href="access.html">如何访问</a>）。</li>
+  <li>它的页面不使用 JavaScript、Cookie、外部字体或图片，也没有跟踪器。</li>
+  <li><a href="read/">read/</a> 的在线阅读器需要 JavaScript。它用在您浏览器中运行的应用自带语音朗读：语音从本网站下载一次，经过核对，由浏览器保存。您读的内容绝不会发送到任何地方。</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">在信仰受限制之处保持安全</h2>
+<p>没有任何应用能让您隐形。如果在您所在之处拥有圣经有危险，也请考虑以下几点：</p>
+<ul>
+  <li><strong>任何能打开您手机的人都能看到装了这个应用。</strong>请使用强密码，并想一想谁可能检查您的设备，例如在边境、检查站或家里。</li>
+  <li><strong>不要在笔记中写名字。</strong>绝不要记下其他信徒的名字、地点或电话号码。不存在的信息就无法被找到。</li>
+  <li><strong>使用笔记锁，在 Android 上还要使用隐私屏幕。</strong></li>
+  <li><strong>保持设备加密并及时更新。</strong>大多数现代手机在设置了密码后会自动加密。</li>
+<!--onion-->  <li><strong>只用 Tor Browser 访问本网站，</strong>或用为 I2P 设置的浏览器访问我们的 I2P 网站，并且只从我们的网站或您信任的人那里获取应用，同时核对校验和。</li><!--/onion--><!--i2p-->  <li><strong>只用为 I2P 设置的浏览器访问本网站，</strong>或用 Tor Browser 访问我们的洋葱网站，并且只从我们的网站或您信任的人那里获取应用，同时核对校验和。</li><!--/i2p--><!--web-->  <li><strong>用 Tor Browser 访问我们的洋葱网站，或访问我们的 I2P 网站，</strong>而不是本网站，并且只从我们的网站或您信任的人那里获取应用，同时核对校验和（见<a href="access.html">如何访问</a>）。</li><!--/web-->
+  <li><strong>人传人地分享。</strong>应用可以通过存储卡或文件传输传递，不需要应用商店，也不需要互联网。应用商店可能下架应用，并记录谁安装了它。</li>
+  <li><strong>了解您所在之处的法律，</strong>并请教可信的本地信徒他们如何保持安全。</li>
+</ul>
+
+<blockquote class="verse">
+  你们要记念被捆绑的人，好像与他们同受捆绑；也要记念遭苦害的人，想到自己也在肉身之内。
+  <cite>希伯来书 13:3 (圣经 和合本)</cite>
+</blockquote>

@@ -1,0 +1,67 @@
+<!-- title: Bezpečnost | nav: security | description: Jak Bible Speed Reader chrání text Bible a ty, kdo ho čtou. -->
+<h1>Jak vás aplikace chrání</h1>
+<p class="lead">Tuto aplikaci stavíme pro lidi, kteří mohou být sledováni, prohledáváni nebo trestáni za čtení Bible. Každá její část je navržena tak, aby chránila dvě věci: Boží slovo, zachované přesně tak, jak ho každý překlad podává, a vás, abyste nebyli odhaleni.</p>
+
+<h2>Žádný překlad nelze tajně změnit</h2>
+<ul class="checks">
+  <li><strong>Každá Bible je podepsaná.</strong> Každý text nese digitální podpis (Ed25519). Aplikace ho ověří pokaždé, když Bibli otevře, a odmítne každou kopii, ve které bylo změněno byť jediné písmeno.</li>
+  <li><strong>Vidíte, kdo ji vydal.</strong> Naše Bible ukazují <em>✓ Verified</em> a náš vydavatelský otisk, <span class="hash">{{publisher_fp}}</span>. Bible podepsaná někým jiným je zřetelně označena <em>Unverified publisher</em>.</li>
+  <li><strong>Znění překladu se nikdy neupravuje.</strong> Odstraňujeme jen formátovací značky, aby se text dal zobrazit slovo po slovu. Každá Bible uvádí, odkud pochází a co se s ní udělalo (<a href="authentic.html">více</a>).</li>
+</ul>
+
+<h2>Nic o vás neopouští vaše zařízení</h2>
+<ul class="checks">
+  <li><strong>Funguje zcela bez internetu.</strong> Bible a hlasy jsou v aplikaci (Speed Reader Lite a počítačové aplikace si ponechají ty, které přidáte). Po instalaci už nikdy nepotřebuje internet.</li>
+  <li><strong>Na Androidu žádná oprávnění.</strong> Od verze 0.3.6 aplikace pro Android nežádá vůbec žádná oprávnění, ani přístup k internetu, takže z vašeho telefonu nemůže nic odeslat. Můžete to ověřit v nastavení telefonu, v oprávněních aplikace.</li>
+  <li><strong>Žádný účet, žádné sledování.</strong> Žádná registrace, žádná analytika, žádné reklamy, žádná hlášení pádů, nic se neposílá domů. Nevíme, kdo aplikaci používá, a nikdo nás nemůže přinutit to říct.</li>
+  <li><strong>Vestavěné hlasy.</strong> Aplikace předčítá vlastními hlasy, nikdy hlasovou službou telefonu nebo počítače, takže nikdo jiný neslyší, co čtete.</li>
+  <li><strong>Jen Tor, pokud se někdy připojí online.</strong> Aplikace má zabudovanou síť Tor. Pokud se někdy přidá online funkce, připojí se jen přes Tor a raději se zastaví, než by se připojila přímo.</li>
+  <li><strong>Žádné zálohy v cloudu (Android).</strong> Vaše čtení, poznámky a záložky se nikdy nekopírují do záloh Googlu ani do jiného telefonu.</li>
+</ul>
+
+<h2>Ochrana, pokud vám zařízení vezmou</h2>
+<ul class="checks">
+  <li><strong>Zamkněte své poznámky.</strong> Poznámky a záložky lze zamknout heslovou frází (šifrování AES-256). Bez heslové fráze je nelze přečíst.</li>
+  <li><strong>Obrazovka soukromí (Android).</strong> Zapněte ji, aby blokovala snímky obrazovky a v seznamu nedávných aplikací ukazovala prázdnou obrazovku.</li>
+  <li><strong>Šifrované soubory Bible.</strong> Bibli lze sdílet jako šifrovaný soubor, který se otevře jen heslovou frází, takže kopii na paměťové kartě nebo v telefonu nikdo jiný nepřečte.</li>
+</ul>
+
+<h2>Pravá stažení</h2>
+<ul class="checks">
+  <li><strong>Podepsaná aplikace pro Android.</strong> Android přijme jen aktualizace podepsané naším vydávacím klíčem (otisk certifikátu je na <a href="download.html#verify">stránce stažení</a>).</li>
+  <li><strong>Kontrolní součty pro každý soubor.</strong> Můžete si ověřit, že vaše stažení je přesně ten soubor, který jsme vydali.</li>
+  <li><strong>Žádné skryté stopy.</strong> Naše soubory a obrázky neobsahují jména, místa ani jiné skryté údaje o těch, kdo je vytvořili.</li>
+</ul>
+
+<h2>Tento web</h2>
+<ul class="checks">
+<!--onion-->  <li>Je dostupný jen jako onion služba, takže ani my, ani nikdo, kdo sleduje síť, nevidí, kdo ho navštěvuje.</li>
+  <li>Nepoužívá JavaScript, cookies, externí písma ani obrázky a žádné sledovače. Funguje s Tor Browserem nastaveným na <em>Safest</em>.</li>
+  <li>Online čtečka na <a href="read/">read/</a> je jediná část, která potřebuje JavaScript. Pokud ji váš Tor Browser blokuje, použijte místo ní aplikaci: pro pravidelné čtení je stejně bezpečnější volbou.</li>
+  <li>Online čtečka může předčítat, jen pokud si to zvolíte. Hlas se stahuje přes Tor při každé návštěvě a drží se jen v paměti. Řeč vzniká ve vašem prohlížeči, takže nic, co čtete, se nikam neodesílá. Potřebuje WebAssembly, které Tor Browser povoluje jen na <em>Standard</em>. Aplikace předčítá bez internetu, bez čehokoli z toho.</li><!--/onion-->
+<!--i2p-->  <li>Je dostupný jen uvnitř sítě I2P, takže ani my, ani nikdo, kdo sleduje síť, nevidí, kdo ho navštěvuje.</li>
+  <li>Nepoužívá JavaScript, cookies, externí písma ani obrázky a žádné sledovače. Funguje s vypnutým JavaScriptem.</li>
+  <li>Online čtečka na <a href="read/">read/</a> je jediná část, která potřebuje JavaScript. Pokud ji váš prohlížeč blokuje, použijte místo ní aplikaci: pro pravidelné čtení je stejně bezpečnější volbou.</li>
+  <li>Online čtečka může předčítat, jen pokud si to zvolíte. Hlas se stahuje přes I2P při každé návštěvě a drží se jen v paměti. Řeč vzniká ve vašem prohlížeči, takže nic, co čtete, se nikam neodesílá. Potřebuje JavaScript a WebAssembly. Aplikace předčítá bez internetu, bez čehokoli z toho.</li>
+  <li>Použijte prohlížeč nastavený jen pro I2P, ne svůj běžný prohlížeč, aby se weby I2P a běžné weby nikdy nesmíchaly.</li><!--/i2p-->
+<!--web-->  <li>Toto je běžný web. Váš poskytovatel internetu a kdokoli, kdo sleduje síť, vidí, že ho navštěvujete, ale ne co čtete. <strong>Pokud je tam, kde žijete, čtení Bible nebezpečné, použijte místo toho náš onion web s Tor Browserem nebo náš web I2P</strong> (viz <a href="access.html">Přístup</a>).</li>
+  <li>Jeho stránky nepoužívají JavaScript, cookies, externí písma ani obrázky a žádné sledovače.</li>
+  <li>Online čtečka na <a href="read/">read/</a> potřebuje JavaScript. Předčítá vlastními hlasy aplikace, které běží ve vašem prohlížeči: hlas se z tohoto webu stáhne jednou, ověří se a prohlížeč si ho ponechá. To, co čtete, se nikdy nikam neodesílá.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Jak zůstat v bezpečí tam, kde je víra omezována</h2>
+<p>Žádná aplikace vás nemůže učinit neviditelnými. Pokud je tam, kde žijete, vlastnictví Bible nebezpečné, myslete také na toto:</p>
+<ul>
+  <li><strong>Kdokoli, kdo může otevřít váš telefon, vidí, že je aplikace nainstalovaná.</strong> Používejte silný přístupový kód a myslete na to, kdo může vaše zařízení zkontrolovat, například na hranici, na kontrolním stanovišti nebo doma.</li>
+  <li><strong>Nepište do poznámek jména.</strong> Nikdy si nezapisujte jména, místa ani telefonní čísla jiných věřících. Údaje, které neexistují, nelze najít.</li>
+  <li><strong>Používejte zámek poznámek a na Androidu obrazovku soukromí.</strong></li>
+  <li><strong>Udržujte zařízení šifrované a aktualizované.</strong> Většina moderních telefonů se šifruje sama, když je nastaven přístupový kód.</li>
+<!--onion-->  <li><strong>Tento web navštěvujte jen s Tor Browserem,</strong> nebo náš web I2P s prohlížečem nastaveným pro I2P, a aplikaci získávejte jen z našich webů nebo od někoho, komu důvěřujete, a ověřte kontrolní součet.</li><!--/onion--><!--i2p-->  <li><strong>Tento web navštěvujte jen s prohlížečem nastaveným pro I2P,</strong> nebo náš onion web s Tor Browserem, a aplikaci získávejte jen z našich webů nebo od někoho, komu důvěřujete, a ověřte kontrolní součet.</li><!--/i2p--><!--web-->  <li><strong>Navštěvujte náš onion web s Tor Browserem, nebo náš web I2P,</strong> ne tento web, a aplikaci získávejte jen z našich webů nebo od někoho, komu důvěřujete, a ověřte kontrolní součet (viz <a href="access.html">Přístup</a>).</li><!--/web-->
+  <li><strong>Sdílejte z člověka na člověka.</strong> Aplikaci lze předat paměťovou kartou nebo přenosem souborů, bez obchodu s aplikacemi a bez internetu. Obchody s aplikacemi mohou aplikace odstranit a zaznamenat, kdo je nainstaloval.</li>
+  <li><strong>Znejte zákony tam, kde jste,</strong> a zeptejte se důvěryhodných místních věřících, jak zůstávají v bezpečí.</li>
+</ul>
+
+<blockquote class="verse">
+  Pomněte na vězně, jako byste spolu vězňové byli, na soužené, jakožto ti, jenž také v těle jste.
+  <cite>Židům 13:3 (Bible kralická 1613)</cite>
+</blockquote>

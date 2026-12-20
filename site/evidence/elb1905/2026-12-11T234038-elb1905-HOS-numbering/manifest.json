@@ -1,0 +1,229 @@
+{
+ "correction": [
+  {
+   "ref": "HOS 12:1",
+   "kind": "renumber",
+   "was": "HOS 11:12",
+   "before": "HOS 11:12: (012:1) Mit Lüge hat Ephraim mich umringt, und das Haus Israel mit Trug; und Juda ist immer noch zügellos gegen Gott und gegen den Heiligen, der treu ist.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Mit Lüge hat Ephraim mich umringt, und das Haus Israel mit Trug; und Juda ist immer noch zügellos gegen Gott und gegen den Heiligen, der treu ist.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:2",
+   "kind": "renumber",
+   "was": "HOS 12:1",
+   "before": "HOS 12:1: (012:2) Ephraim weidet sich an Wind und jagt dem Ostwinde nach; den ganzen Tag mehrt es Lüge und Gewalttat; und sie schließen einen Bund mit Assyrien, und Öl wird nach Ägypten gebracht.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Ephraim weidet sich an Wind und jagt dem Ostwinde nach; den ganzen Tag mehrt es Lüge und Gewalttat; und sie schließen einen Bund mit Assyrien, und Öl wird nach Ägypten gebracht.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:3",
+   "kind": "renumber",
+   "was": "HOS 12:2",
+   "before": "HOS 12:2: (012:3) Auch mit Juda hat Jehova einen Rechtsstreit; und er wird Jakob heimsuchen nach seinen Wegen, nach seinen Handlungen ihm vergelten. -",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Auch mit Juda hat Jehova einen Rechtsstreit; und er wird Jakob heimsuchen nach seinen Wegen, nach seinen Handlungen ihm vergelten. -",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:4",
+   "kind": "renumber",
+   "was": "HOS 12:3",
+   "before": "HOS 12:3: (012:4) Im Mutterleibe hielt er seines Bruders Ferse, und in seiner Manneskraft kämpfte er mit Gott:",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Im Mutterleibe hielt er seines Bruders Ferse, und in seiner Manneskraft kämpfte er mit Gott:",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:5",
+   "kind": "renumber",
+   "was": "HOS 12:4",
+   "before": "HOS 12:4: (012:5) er kämpfte mit dem Engel und überwand, er weinte und flehte zu ihm; zu Bethel fand er ihn, und daselbst redete er mit uns.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "er kämpfte mit dem Engel und überwand, er weinte und flehte zu ihm; zu Bethel fand er ihn, und daselbst redete er mit uns.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:6",
+   "kind": "renumber",
+   "was": "HOS 12:5",
+   "before": "HOS 12:5: (012:6) Und Jehova, der Gott der Heerscharen, Jehova ist sein Gedenkname.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Jehova, der Gott der Heerscharen, Jehova ist sein Gedenkname.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:7",
+   "kind": "renumber",
+   "was": "HOS 12:6",
+   "before": "HOS 12:6: (012:7) Du denn, kehre um zu deinem Gott; bewahre Güte und Recht, und hoffe beständig auf deinen Gott.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Du denn, kehre um zu deinem Gott; bewahre Güte und Recht, und hoffe beständig auf deinen Gott.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:8",
+   "kind": "renumber",
+   "was": "HOS 12:7",
+   "before": "HOS 12:7: (012:8) Ein Kaufmann ist er; in seiner Hand ist eine Waage des Betrugs, er liebt zu übervorteilen.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Ein Kaufmann ist er; in seiner Hand ist eine Waage des Betrugs, er liebt zu übervorteilen.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:9",
+   "kind": "renumber",
+   "was": "HOS 12:8",
+   "before": "HOS 12:8: (012:9) Und Ephraim spricht: ich bin doch reich geworden, habe mir Vermögen erworben; in all meinem Erwerb wird man mir keine Ungerechtigkeit nachweisen, welche Sünde wäre.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Ephraim spricht: ich bin doch reich geworden, habe mir Vermögen erworben; in all meinem Erwerb wird man mir keine Ungerechtigkeit nachweisen, welche Sünde wäre.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:10",
+   "kind": "renumber",
+   "was": "HOS 12:9",
+   "before": "HOS 12:9: (012:10) Ich aber bin Jehova, dein Gott, vom Lande Ägypten her; ich werde dich wieder in Zelten wohnen lassen wie in den Tagen der Festfeier.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Ich aber bin Jehova, dein Gott, vom Lande Ägypten her; ich werde dich wieder in Zelten wohnen lassen wie in den Tagen der Festfeier.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:11",
+   "kind": "renumber",
+   "was": "HOS 12:10",
+   "before": "HOS 12:10: (012:11) Und ich habe zu den Propheten geredet, ja, ich habe Gesichte vermehrt und durch die Propheten in Gleichnissen geredet.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und ich habe zu den Propheten geredet, ja, ich habe Gesichte vermehrt und durch die Propheten in Gleichnissen geredet.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:12",
+   "kind": "renumber",
+   "was": "HOS 12:11",
+   "before": "HOS 12:11: (012:12) Wenn Gilead Frevel ist, so werden sie nur Nichtiges werden. In Gilgal opferten sie Stiere; so werden auch ihre Altäre wie Steinhaufen sein auf den Furchen des Feldes.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Wenn Gilead Frevel ist, so werden sie nur Nichtiges werden. In Gilgal opferten sie Stiere; so werden auch ihre Altäre wie Steinhaufen sein auf den Furchen des Feldes.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:13",
+   "kind": "renumber",
+   "was": "HOS 12:12",
+   "before": "HOS 12:12: (012:13) Und Jakob entfloh nach dem Gefilde von Aram, und Israel diente um ein Weib und hütete um ein Weib.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Jakob entfloh nach dem Gefilde von Aram, und Israel diente um ein Weib und hütete um ein Weib.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:14",
+   "kind": "renumber",
+   "was": "HOS 12:13",
+   "before": "HOS 12:13: (012:14) Und Jehova führte Israel durch einen Propheten aus Ägypten herauf, und durch einen Propheten wurde es gehütet.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und Jehova führte Israel durch einen Propheten aus Ägypten herauf, und durch einen Propheten wurde es gehütet.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  },
+  {
+   "ref": "HOS 12:15",
+   "kind": "renumber",
+   "was": "HOS 12:14",
+   "before": "HOS 12:14: (012:15) Ephraim erzürnte ihn bitterlich, und sein Herr wird seine Blutschuld auf ihm lassen und seine Schmähung ihm vergelten.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Ephraim erzürnte ihn bitterlich, und sein Herr wird seine Blutschuld auf ihm lassen und seine Schmähung ihm vergelten.",
+   "reason": "The eBible digital text of the Elberfelder 1905 is laid out in English (KJV) verse numbering, with the Hebrew verse numbers that the printed Elberfelder follows written in brackets inside the text. In Hosea 11-12 the numbering is restored from those bracketed numbers and the brackets removed. No word was changed. Checked against a second copy of the Elberfelder 1905 (Hosea 12: same 15 verses) and the Hebrew verse counts (Hosea 11: 11 verses, 12: 15).",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-HOS-numbering"
+  }
+ ],
+ "kept": "2026-12-11T23:40:39",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/hosea/12/",
+   "sha256": "865c2b5d69045284e127112d434001aa922c9770a8319b03533296e2d7a9ac2d",
+   "bytes": 15949
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "457610b5e0a0ceb65455e486ea753d7025fdd9cb879910d4a4d8deeeb5925ee7",
+   "bytes": 5338
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "55ff1f44cde9c6f913f9c25329e62087801e2ec28cc7b2644c51a61f654b03ff",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-HOS-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "27889f468ad917c25efca914a0d0130deee72cb083d4857ce374a3ffc61e8a32",
+   "bytes": 4374
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  },
+  {
+   "file": "07-elb1905-HOS-book-before.json",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "358908d86b765919321b831be9c86f31fa3183c607b3dd1069cb6984c63c2e53",
+   "bytes": 29391
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+<!-- title: Veiligheid | nav: security | description: Hoe Bible Speed Reader de Bijbeltekst beschermt, en de mensen die hem lezen. -->
+<h1>Hoe de app je beschermt</h1>
+<p class="lead">We maken deze app voor mensen die in de gaten gehouden, doorzocht of gestraft kunnen worden omdat ze de Bijbel lezen. Elk deel ervan is bedoeld om twee dingen te beschermen: Gods Woord, precies bewaard zoals elke vertaling het geeft, en jou, zodat je niet ontmaskerd wordt.</p>
+
+<h2>Geen enkele vertaling kan stiekem veranderd worden</h2>
+<ul class="checks">
+  <li><strong>Elke Bijbel is ondertekend.</strong> Elke tekst draagt een digitale handtekening (Ed25519). De app controleert die elke keer dat hij een Bijbel opent, en weigert elke kopie waarin ook maar één letter veranderd is.</li>
+  <li><strong>Je ziet wie hem uitgaf.</strong> Onze Bijbels tonen <em>✓ Verified</em> en de vingerafdruk van onze uitgever, <span class="hash">{{publisher_fp}}</span>. Een Bijbel die door iemand anders is ondertekend, krijgt duidelijk het label <em>Unverified publisher</em>.</li>
+  <li><strong>De tekst van een vertaling wordt nooit bewerkt.</strong> We halen alleen opmaaktekens weg, zodat de tekst woord voor woord getoond kan worden. Elke Bijbel legt vast waar hij vandaan komt en wat ermee gedaan is (<a href="authentic.html">meer</a>).</li>
+</ul>
+
+<h2>Niets over jou verlaat je apparaat</h2>
+<ul class="checks">
+  <li><strong>Werkt helemaal zonder internet.</strong> De Bijbels en stemmen zitten in de app (Speed Reader Lite en de computerapps bewaren de Bijbels en stemmen die je toevoegt). Na de installatie heeft hij nooit internet nodig.</li>
+  <li><strong>Geen rechten op Android.</strong> Sinds versie 0.3.6 vraagt de Android-app om geen enkele toestemming, zelfs niet om internettoegang, dus hij kan niets van je telefoon versturen. Je kunt dit controleren in de instellingen van je telefoon, bij de rechten van de app.</li>
+  <li><strong>Geen account, geen tracking.</strong> Geen aanmelding, geen statistieken, geen advertenties, geen crashrapporten, niets wordt naar ons gestuurd. We weten niet wie de app gebruikt, en niemand kan ons dwingen het te vertellen.</li>
+  <li><strong>Ingebouwde stemmen.</strong> De app leest voor met zijn eigen stemmen, nooit met de spraakdienst van je telefoon of computer, dus niemand anders hoort wat je leest.</li>
+  <li><strong>Alleen Tor, als hij ooit online gaat.</strong> De app heeft het Tor-netwerk ingebouwd. Als er ooit een onlinefunctie bijkomt, maakt die alleen verbinding via Tor, en stopt hij liever dan dat hij direct verbinding maakt.</li>
+  <li><strong>Geen cloudback-up (Android).</strong> Je lezen, notities en bladwijzers worden nooit gekopieerd naar de back-ups van Google of naar een andere telefoon.</li>
+</ul>
+
+<h2>Bescherming als je apparaat wordt afgepakt</h2>
+<ul class="checks">
+  <li><strong>Vergrendel je notities.</strong> Notities en bladwijzers kunnen met een wachtwoord worden vergrendeld (AES-256-versleuteling). Zonder het wachtwoord zijn ze niet te lezen.</li>
+  <li><strong>Privacyscherm (Android).</strong> Zet het aan om schermafbeeldingen te blokkeren en een leeg scherm te tonen in de lijst met recente apps.</li>
+  <li><strong>Versleutelde Bijbelbestanden.</strong> Een Bijbel kan gedeeld worden als versleuteld bestand dat alleen met een wachtwoord opengaat, zodat een kopie op een geheugenkaart of telefoon door niemand anders gelezen kan worden.</li>
+</ul>
+
+<h2>Echte downloads</h2>
+<ul class="checks">
+  <li><strong>Ondertekende Android-app.</strong> Android accepteert alleen updates die met onze releasesleutel zijn ondertekend (de vingerafdruk van het certificaat staat op de <a href="download.html#verify">downloadpagina</a>).</li>
+  <li><strong>Controlesommen voor elk bestand.</strong> Je kunt bevestigen dat je precies het bestand hebt gedownload dat wij gepubliceerd hebben.</li>
+  <li><strong>Geen verborgen sporen.</strong> Onze bestanden en afbeeldingen bevatten geen namen, plaatsen of andere verborgen gegevens over de mensen die ze gemaakt hebben.</li>
+</ul>
+
+<h2>Deze site</h2>
+<ul class="checks">
+<!--onion-->  <li>Hij is alleen beschikbaar als onion-dienst, dus noch wij noch iemand die het netwerk in de gaten houdt kan zien wie hem bezoekt.</li>
+  <li>Hij gebruikt geen JavaScript, geen cookies, geen lettertypen of afbeeldingen van buitenaf, en geen trackers. Hij werkt met Tor Browser op <em>Safest</em>.</li>
+  <li>De online lezer op <a href="read/">read/</a> is het enige deel dat JavaScript nodig heeft. Als je Tor Browser het blokkeert, gebruik dan de app: voor regelmatig lezen is die hoe dan ook de veiligere keuze.</li>
+  <li>De online lezer kan voorlezen, alleen als je dat wilt. De stem wordt bij elk bezoek via Tor gedownload en alleen in het geheugen bewaard. De spraak wordt in je browser gemaakt, dus niets van wat je leest wordt ergens heen gestuurd. Hij heeft WebAssembly nodig, wat Tor Browser alleen toestaat op het niveau <em>Standard</em>. De app leest zonder internet voor en zonder dit alles.</li><!--/onion-->
+<!--i2p-->  <li>Hij is alleen beschikbaar binnen het I2P-netwerk, dus noch wij noch iemand die het netwerk in de gaten houdt kan zien wie hem bezoekt.</li>
+  <li>Hij gebruikt geen JavaScript, geen cookies, geen lettertypen of afbeeldingen van buitenaf, en geen trackers. Hij werkt met JavaScript uitgeschakeld.</li>
+  <li>De online lezer op <a href="read/">read/</a> is het enige deel dat JavaScript nodig heeft. Als je browser het blokkeert, gebruik dan de app: voor regelmatig lezen is die hoe dan ook de veiligere keuze.</li>
+  <li>De online lezer kan voorlezen, alleen als je dat wilt. De stem wordt bij elk bezoek via I2P gedownload en alleen in het geheugen bewaard. De spraak wordt in je browser gemaakt, dus niets van wat je leest wordt ergens heen gestuurd. Hij heeft JavaScript en WebAssembly nodig. De app leest zonder internet voor en zonder dit alles.</li>
+  <li>Gebruik een browser die alleen voor I2P is ingesteld, niet je dagelijkse, zodat I2P-sites en gewone sites nooit door elkaar lopen.</li><!--/i2p-->
+<!--web-->  <li>Dit is de gewone website. Je internetaanbieder, en iedereen die het netwerk in de gaten houdt, kan zien dat je hem bezoekt, al ziet hij niet wat je leest. <strong>Als het lezen van de Bijbel gevaarlijk is waar je woont, gebruik dan onze onion-site in Tor Browser, of onze I2P-site</strong> (zie <a href="access.html">Hoe je ons bereikt</a>).</li>
+  <li>De pagina’s gebruiken geen JavaScript, geen cookies, geen lettertypen of afbeeldingen van buitenaf, en geen trackers.</li>
+  <li>De online lezer op <a href="read/">read/</a> heeft JavaScript nodig. Hij leest voor met de eigen stemmen van de app, die in je browser draaien: de stem wordt één keer van deze site gedownload, gecontroleerd en door je browser bewaard. Wat je leest wordt nooit ergens heen gestuurd.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Veilig blijven waar het geloof beperkt wordt</h2>
+<p>Geen enkele app maakt je onzichtbaar. Als het bezitten van een Bijbel gevaarlijk is waar je woont, denk dan ook hieraan:</p>
+<ul>
+  <li><strong>Iedereen die je telefoon kan openen, ziet dat de app geïnstalleerd is.</strong> Gebruik een sterke schermvergrendeling, en denk na over wie je apparaat zou kunnen controleren, bijvoorbeeld aan een grens, bij een controlepost of thuis.</li>
+  <li><strong>Zet geen namen in je notities.</strong> Schrijf nooit namen, plaatsen of telefoonnummers van andere gelovigen op. Informatie die er niet is, kan niet gevonden worden.</li>
+  <li><strong>Gebruik het notitieslot, en op Android het privacyscherm.</strong></li>
+  <li><strong>Houd je apparaat versleuteld en bijgewerkt.</strong> De meeste moderne telefoons versleutelen zichzelf als er een schermvergrendeling is ingesteld.</li>
+<!--onion-->  <li><strong>Bezoek deze site alleen in Tor Browser</strong>, of onze I2P-site in een browser die voor I2P is ingesteld, en haal de app alleen van onze sites of van iemand die je vertrouwt, met de controlesom gecontroleerd.</li><!--/onion--><!--i2p-->  <li><strong>Bezoek deze site alleen in een browser die voor I2P is ingesteld</strong>, of onze onion-site in Tor Browser, en haal de app alleen van onze sites of van iemand die je vertrouwt, met de controlesom gecontroleerd.</li><!--/i2p--><!--web-->  <li><strong>Bezoek onze onion-site in Tor Browser, of onze I2P-site,</strong> niet deze website, en haal de app alleen van onze sites of van iemand die je vertrouwt, met de controlesom gecontroleerd (zie <a href="access.html">Hoe je ons bereikt</a>).</li><!--/web-->
+  <li><strong>Geef het van hand tot hand door.</strong> De app kan worden doorgegeven op een geheugenkaart of via bestandsoverdracht, zonder appwinkel en zonder internet. Appwinkels kunnen apps verwijderen en bijhouden wie ze geïnstalleerd heeft.</li>
+  <li><strong>Ken de wet waar je bent,</strong> en vraag vertrouwde plaatselijke gelovigen hoe zij veilig blijven.</li>
+</ul>
+
+<blockquote class="verse">
+  Gedenkt der gevangenen, alsof gij mede gevangen waart; en dergenen, die kwalijk gehandeld worden, alsof gij ook zelven in het lichaam kwalijk gehandeld waart.
+  <cite>Hebreeën 13:3 (De Heilige Schrift 1917)</cite>
+</blockquote>

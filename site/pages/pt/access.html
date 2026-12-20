@@ -1,0 +1,70 @@
+<!-- title: Como acessar | nav: access | description: Nossos três sites: o site normal, o site onion para o Tor e o site I2P, e como chegar a cada um com segurança. -->
+<h1>Como acessar este site</h1>
+<p class="lead">O Bible Speed Reader tem três sites com o mesmo aplicativo, as mesmas Bíblias e as mesmas somas de verificação assinadas. Escolha o que for mais seguro onde você vive.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Você está no site normal.</strong> Se ler a Bíblia é perigoso onde você vive, use o site onion ou o site I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Você está no site onion,</strong> pelo Tor. É o que recomendamos se ler a Bíblia é perigoso onde você vive.</p><!--/onion-->
+<!--i2p-->  <p><strong>Você está no site I2P,</strong> pela rede I2P. Ele é tão privado quanto o site onion, para quando o Tor está bloqueado ou você já usa I2P.</p><!--/i2p-->
+</div>
+
+<h2>Qual devo usar?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Site normal</h3>
+    <p><strong>Para:</strong> qualquer pessoa onde a Bíblia não é restrita.</p>
+    <p><strong>Precisa de:</strong> qualquer navegador.</p>
+    <p><strong>Leitor online:</strong> lê em voz alta com as vozes do aplicativo.</p>
+    <p><strong>Privacidade:</strong> o seu provedor de internet pode ver que você o visita, mas não o que você lê.</p>
+  </div>
+  <div class="card">
+    <h3>Site onion (Tor)</h3>
+    <p><strong>Para:</strong> qualquer pessoa em risco. <strong>Recomendado.</strong></p>
+    <p><strong>Precisa de:</strong> Tor Browser, ou Onion Browser no iPhone.</p>
+    <p><strong>Leitor online:</strong> nada é salvo. Leitura em voz alta se você quiser, baixando a voz a cada visita.</p>
+    <p><strong>Privacidade:</strong> ninguém que esteja observando pode ver quem visita, nem nós.</p>
+  </div>
+  <div class="card">
+    <h3>Site I2P</h3>
+    <p><strong>Para:</strong> qualquer pessoa em risco onde o Tor está bloqueado, ou que já usa I2P.</p>
+    <p><strong>Precisa de:</strong> o programa I2P e um navegador configurado para ele.</p>
+    <p><strong>Leitor online:</strong> nada é salvo. Leitura em voz alta se você quiser, baixando a voz a cada visita.</p>
+    <p><strong>Privacidade:</strong> ninguém que esteja observando pode ver quem visita, nem nós.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Nossos endereços</h2>
+<ul>
+  <li><strong>Site normal:</strong> {{addr:web}}</li>
+  <li><strong>Site onion:</strong> {{addr:onion}}</li>
+  <li><strong>Site I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Cópias falsas de um site podem parecer exatamente iguais ao nosso.</strong> Confira o endereço inteiro, letra por letra, com um que você recebeu de alguém de confiança, e salve-o nos favoritos. Seja qual for o site, confira a soma de verificação de cada download: a lista de downloads é assinada com a nossa chave de editor, impressão digital <code>{{publisher_fp}}</code>, e é a mesma nos três sites (veja <a href="download.html#verify">Confira o seu download</a>). Se uma soma de verificação não bater, primeiro apague o arquivo e baixe de novo: um download interrompido é a causa mais comum. Se ainda não bater, não instale (veja <a href="download.html#mismatch">Se a soma de verificação não bater</a>).</p>
+</div>
+
+<h2 id="web">O site normal</h2>
+<p>Abra o endereço em qualquer navegador. Não precisa de mais nada.</p>
+<p>O leitor online baixa as vozes na primeira vez que você ouve (inglês cerca de 100 MB, hebraico ou grego cerca de 65 MB), então comece no Wi-Fi. Ele guarda as suas configurações, notas e marcadores só neste navegador.</p>
+
+<h2 id="onion">O site onion, com o Tor</h2>
+<ol>
+  <li><strong>Obtenha o Tor Browser</strong> em <code>torproject.org</code> (Windows, Mac, Linux e Android). No iPhone e no iPad, use o <em>Onion Browser</em>, o navegador que o Projeto Tor recomenda para iOS.</li>
+  <li><strong>Se o site do Projeto Tor estiver bloqueado,</strong> peça uma cópia ao serviço GetTor (veja <code>gettor.torproject.org</code>), ou consiga-a com alguém de confiança.</li>
+  <li><strong>Abra o Tor Browser e conecte-se.</strong> Se o próprio Tor estiver bloqueado onde você vive, use uma ponte: nas configurações de conexão do Tor Browser, escolha uma ponte embutida como <em>Snowflake</em> ou <em>obfs4</em>.</li>
+  <li><strong>Digite o endereço onion</strong> exatamente e salve-o nos favoritos.</li>
+  <li><strong>Para máxima segurança,</strong> ajuste o nível de segurança do Tor Browser para <em>Safest</em> (o mais seguro). As nossas páginas funcionam nesse nível. O leitor online precisa de JavaScript, então não funciona em <em>Safest</em>: use o aplicativo.</li>
+</ol>
+
+<h2 id="i2p">O site I2P</h2>
+<ol>
+  <li><strong>Instale o I2P</strong> de <code>geti2p.net</code>, ou o menor <em>i2pd</em> de <code>i2pd.website</code>, no Windows, Mac ou Linux. No Android, use o aplicativo I2P do mesmo site ou do F-Droid. Não há aplicativo I2P para iPhone; use o site onion com o Onion Browser.</li>
+  <li><strong>Inicie-o e espere.</strong> Na primeira vez, leva vários minutos para entrar na rede. Deixe-o rodando.</li>
+  <li><strong>Use um navegador configurado só para I2P,</strong> não o seu navegador do dia a dia. O instalador do I2P para Windows pode configurar um para você. Caso contrário, crie um perfil de navegador separado que use o proxy HTTP <code>127.0.0.1</code>, porta <code>4444</code>.</li>
+  <li><strong>Digite o endereço I2P</strong> exatamente e salve-o nos favoritos.</li>
+  <li><strong>Desative o JavaScript</strong> para máxima segurança. As nossas páginas funcionam sem ele. O leitor online precisa de JavaScript; se você o mantiver desativado, use o aplicativo.</li>
+</ol>
+<p class="muted small">O I2P é mais lento que o Tor, então downloads grandes demoram muito. Se um parar, comece de novo.</p>
+
+<h2 id="app">O jeito mais seguro: o aplicativo</h2>
+<p>Depois de instalado, o aplicativo não precisa de internet nenhuma, nem de site, nem de rede. Ele pode passar de pessoa para pessoa por cartão de memória ou transferência de arquivos, e cada cópia pode ser conferida com as somas de verificação assinadas. Veja <a href="download.html">Baixar</a> e <a href="security.html#stay-safe">Mantendo-se seguro</a>.</p>

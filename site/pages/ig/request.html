@@ -1,0 +1,36 @@
+<!-- title: Rịọ nsụgharị | nav: request | description: Rịọ nsụgharị Baịbụl ma ọ bụ asụsụ, ma ọ bụ ziga echiche gbasara ngwa ahụ. -->
+<h1>Rịọ nsụgharị ma ọ bụ ziga echiche</h1>
+<p class="lead">Gwa anyị asụsụ ma ọ bụ Baịbụl unu chọrọ, kọọ banyere njehie, ma ọ bụ kwuo ihe ga-eme ka ngwa ahụ ka mma. Arịrịọ na-enyere anyị aka ikpebi Baịbụl anyị ga-etinye ọzọ. Unu nwekwara ike ịkọ banyere mbipụta ngwa ahụ mmadụ na-ere ma ọ bụ na-akpọ nke anyị: kwuo n'ozi unu ebe unu hụrụ ya.</p>
+
+<div class="note warn">
+  <p><strong>Edela ihe ọ bụla nwere ike ikpughe unu ma ọ bụ onye ọzọ:</strong> enweghị aha, email, nọmba ekwentị, nzukọ, ma ọ bụ ebe. Anyị enweghị ike ịza ozi ebe a, anyị na-echekwakwa naanị ihe unu pịnyere na ụbọchị ahụ.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Gịnị ka nke a gbasara?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Nsụgharị Baịbụl ma ọ bụ asụsụ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Njehie ma ọ bụ nsogbu na ngwa ahụ</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Echiche gbasara ngwa ahụ ma ọ bụ saịtị a</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Mbipụta mmadụ na-ere, ma ọ bụ mbipụta a gbanwere na-eji aha anyị</label>
+  </fieldset>
+
+  <label for="language">Asụsụ <span class="muted">(maka arịrịọ nsụgharị)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="dịka Peshian, Tigrinya, Arabik">
+
+  <label for="translation">Nsụgharị, ma ọ bụrụ na unu maara ya <span class="muted">(ọ bụghị iwu)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="dịka Baịbụl Peshian Ochie 1895">
+
+  <label for="message">Ozi <span class="muted">(ọ bụghị iwu maka arịrịọ nsụgharị)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Ruo mkpụrụedemede 1000. Unu nwere ike ide ya n'asụsụ ọ bụla. Maka njehie, kwuo ihe unu mere, ihe mere, na ụdị ngwa ahụ (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Hapụ ohere a ka ọ tọgbọrọ chakoo</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Ziga</button>
+</form>
+
+<p class="muted small">Anyị na-etinye nsụgharị naanị mgbe ọ bụ ihe onwunwe ọha ma ọ bụ nwere ikike nnwere onwe, kwesịrị ntụkwasị obi, ma si n'isi mmalite a tụkwasịrị obi (lee <a href="bibles.html">Baịbụl anyị na-eji</a>). Arịrịọ maka Baịbụl nwere ikike nwebiisinka na-enyere anyị aka ịmata ebe anyị ga-arịọ ndị mbipụta ikike.</p>

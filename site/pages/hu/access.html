@@ -1,0 +1,70 @@
+<!-- title: Elérés | nav: access | description: Három webhelyünk: a hagyományos webhely, az onion webhely a Torhoz és az I2P webhely, és hogyan érheti el mindegyiket biztonságosan. -->
+<h1>Hogyan érheti el ezt a webhelyet</h1>
+<p class="lead">A Bible Speed Readernek három webhelye van, ugyanazzal az alkalmazással, ugyanazokkal a Bibliákkal és ugyanazokkal az aláírt ellenőrzőösszegekkel. Válassza azt, amelyik a legbiztonságosabb ott, ahol él.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Ön a hagyományos webhelyen van.</strong> Ha ott, ahol él, veszélyes a Bibliát olvasni, használja helyette az onion webhelyet vagy az I2P webhelyet.</p><!--/web-->
+<!--onion-->  <p><strong>Ön az onion webhelyen van,</strong> Toron keresztül. Ezt ajánljuk, ha ott, ahol él, veszélyes a Bibliát olvasni.</p><!--/onion-->
+<!--i2p-->  <p><strong>Ön az I2P webhelyen van,</strong> az I2P hálózaton keresztül. Ugyanolyan privát, mint az onion webhely, arra az esetre, ha a Tor le van tiltva, vagy ha már használja az I2P-t.</p><!--/i2p-->
+</div>
+
+<h2>Melyiket használjam?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Hagyományos webhely</h3>
+    <p><strong>Kinek:</strong> mindenkinek, ahol a Biblia nincs korlátozva.</p>
+    <p><strong>Szükséges:</strong> bármilyen böngésző.</p>
+    <p><strong>Az online olvasó:</strong> az alkalmazás hangjaival olvas fel.</p>
+    <p><strong>Adatvédelem:</strong> az internetszolgáltatója látja, hogy meglátogatja, de azt nem, hogy mit olvas.</p>
+  </div>
+  <div class="card">
+    <h3>Onion webhely (Tor)</h3>
+    <p><strong>Kinek:</strong> mindenkinek, aki veszélyben van. <strong>Ajánlott.</strong></p>
+    <p><strong>Szükséges:</strong> Tor Browser, vagy iPhone-on Onion Browser.</p>
+    <p><strong>Az online olvasó:</strong> semmit sem ment. Felolvasás, ha akarja, minden látogatáskor letöltött hanggal.</p>
+    <p><strong>Adatvédelem:</strong> senki, aki figyel, nem látja, ki látogatja, és mi sem.</p>
+  </div>
+  <div class="card">
+    <h3>I2P webhely</h3>
+    <p><strong>Kinek:</strong> mindenkinek, aki veszélyben van ott, ahol a Tor le van tiltva, vagy aki már használja az I2P-t.</p>
+    <p><strong>Szükséges:</strong> az I2P program és egy hozzá beállított böngésző.</p>
+    <p><strong>Az online olvasó:</strong> semmit sem ment. Felolvasás, ha akarja, minden látogatáskor letöltött hanggal.</p>
+    <p><strong>Adatvédelem:</strong> senki, aki figyel, nem látja, ki látogatja, és mi sem.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Címeink</h2>
+<ul>
+  <li><strong>Hagyományos webhely:</strong> {{addr:web}}</li>
+  <li><strong>Onion webhely:</strong> {{addr:onion}}</li>
+  <li><strong>I2P webhely:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Egy webhely hamis másolatai pontosan úgy nézhetnek ki, mint a miénk.</strong> Ellenőrizze a teljes címet, betűről betűre, egy olyan címmel szemben, amelyet valakitől kapott, akiben megbízik, és tegye könyvjelzőbe. Bármelyik webhelyet használja, ellenőrizze minden letöltés ellenőrzőösszegét: a letöltési lista kiadói kulcsunkkal van aláírva, ujjlenyomat <code>{{publisher_fp}}</code>, és mindhárom webhelyen ugyanaz (lásd <a href="download.html#verify">Ellenőrizze a letöltést</a>). Ha egy ellenőrzőösszeg nem egyezik, először törölje a fájlt, és töltse le újra: a megszakadt letöltés a leggyakoribb ok. Ha még mindig nem egyezik, ne telepítse (lásd <a href="download.html#mismatch">Ha az ellenőrzőösszeg nem egyezik</a>).</p>
+</div>
+
+<h2 id="web">A hagyományos webhely</h2>
+<p>Nyissa meg a címet bármely böngészőben. Másra nincs szükség.</p>
+<p>Az online olvasó az első hallgatáskor tölti le a hangjait (angol kb. 100 MB, héber vagy görög kb. 65 MB), ezért Wi-Fi-n kezdje. A beállításait, jegyzeteit és könyvjelzőit csak ebben a böngészőben tárolja.</p>
+
+<h2 id="onion">Az onion webhely, Torral</h2>
+<ol>
+  <li><strong>Szerezze be a Tor Browsert</strong> a <code>torproject.org</code> oldalról (Windows, Mac, Linux és Android). iPhone-on és iPaden használja az <em>Onion Browser</em> alkalmazást, amelyet a Tor Project iOS-re ajánl.</li>
+  <li><strong>Ha a Tor Project webhelye le van tiltva,</strong> kérjen egy példányt a GetTor szolgáltatástól (lásd <code>gettor.torproject.org</code>), vagy szerezze be valakitől, akiben megbízik.</li>
+  <li><strong>Nyissa meg a Tor Browsert, és csatlakozzon.</strong> Ha ott, ahol él, maga a Tor le van tiltva, használjon hidat: a Tor Browser kapcsolódási beállításaiban válasszon egy beépített hidat, például <em>Snowflake</em> vagy <em>obfs4</em>.</li>
+  <li><strong>Írja be az onion címet</strong> pontosan, és tegye könyvjelzőbe.</li>
+  <li><strong>A legnagyobb biztonság érdekében</strong> állítsa a Tor Browser biztonsági szintjét <em>Safest</em> értékre. Oldalaink ezen a szinten is működnek. Az online olvasónak JavaScript kell, ezért <em>Safest</em> szinten nem fut: használja helyette az alkalmazást.</li>
+</ol>
+
+<h2 id="i2p">Az I2P webhely</h2>
+<ol>
+  <li><strong>Telepítse az I2P-t</strong> a <code>geti2p.net</code> oldalról, vagy a kisebb <em>i2pd</em> programot az <code>i2pd.website</code> oldalról, Windowsra, Macre vagy Linuxra. Androidon használja az I2P alkalmazást ugyanarról a webhelyről vagy az F-Droidból. iPhone-ra nincs I2P alkalmazás; használja helyette az onion webhelyet az Onion Browserrel.</li>
+  <li><strong>Indítsa el, és várjon.</strong> Az első alkalommal a hálózathoz való csatlakozás több percig tart. Hagyja futni.</li>
+  <li><strong>Használjon csak I2P-re beállított böngészőt,</strong> ne a mindennapi böngészőjét. A Windowsos I2P telepítő beállíthat Önnek egyet. Különben hozzon létre egy külön böngészőprofilt, amely a <code>127.0.0.1</code> HTTP-proxyt használja, <code>4444</code> porttal.</li>
+  <li><strong>Írja be az I2P címet</strong> pontosan, és tegye könyvjelzőbe.</li>
+  <li><strong>Kapcsolja ki a JavaScriptet</strong> a legnagyobb biztonság érdekében. Oldalaink nélküle is működnek. Az online olvasónak JavaScript kell; ha kikapcsolva tartja, használja helyette az alkalmazást.</li>
+</ol>
+<p class="muted small">Az I2P lassabb a Tornál, ezért a nagy letöltések sokáig tartanak. Ha valamelyik megáll, indítsa újra.</p>
+
+<h2 id="app">A legbiztonságosabb út: az alkalmazás</h2>
+<p>Telepítés után az alkalmazásnak egyáltalán nincs szüksége internetre, webhelyre vagy hálózatra. Kézről kézre adható memóriakártyán vagy fájlátvitellel, és minden példány ellenőrizhető az aláírt ellenőrzőösszegekkel. Lásd <a href="download.html">Letöltés</a> és <a href="security.html#stay-safe">Biztonságban maradni</a>.</p>

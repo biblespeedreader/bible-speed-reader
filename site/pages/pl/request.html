@@ -1,0 +1,36 @@
+<!-- title: Poproś o przekład | nav: request | description: Poproś o przekład Biblii lub język albo wyślij opinię o aplikacji. -->
+<h1>Poproś o przekład lub wyślij opinię</h1>
+<p class="lead">Powiedz nam, jakiego języka lub jakiej Biblii potrzebujesz, zgłoś błąd albo powiedz, co ulepszyłoby aplikację. Prośby pomagają nam zdecydować, które Biblie dodać jako następne. Możesz też zgłosić kopię aplikacji, którą ktoś sprzedaje lub podaje za naszą: napisz w wiadomości, gdzie ją widziałeś.</p>
+
+<div class="note warn">
+  <p><strong>Nie pisz niczego, co identyfikuje ciebie lub kogokolwiek innego:</strong> żadnych imion, adresów e-mail, numerów telefonów, kościołów ani miejsc. Nie możemy tutaj odpowiadać na wiadomości i przechowujemy tylko to, co wpiszesz, oraz datę.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Czego to dotyczy?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Przekładu Biblii lub języka</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Błędu lub problemu w aplikacji</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Opinii o aplikacji lub tej stronie</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopii, którą ktoś sprzedaje, lub zmienionej kopii używającej naszej nazwy</label>
+  </fieldset>
+
+  <label for="language">Język <span class="muted">(przy prośbie o przekład)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="np. perski, tigrinia, arabski">
+
+  <label for="translation">Przekład, jeśli go znasz <span class="muted">(nieobowiązkowo)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="np. Stara Biblia perska 1895">
+
+  <label for="message">Wiadomość <span class="muted">(nieobowiązkowa przy prośbie o przekład)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Do 1000 znaków. Możesz pisać w dowolnym języku. Przy błędzie napisz, co zrobiłeś, co się stało, i wersję aplikacji (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Zostaw to pole puste</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Wyślij</button>
+</form>
+
+<p class="muted small">Dodajemy przekład tylko wtedy, gdy jest w domenie publicznej lub na wolnej licencji, wierny i z wiarygodnego źródła (zob. <a href="bibles.html">Biblie, których używamy</a>). Prośba o Biblię chronioną prawem autorskim pomaga nam wiedzieć, gdzie prosić wydawców o pozwolenie.</p>

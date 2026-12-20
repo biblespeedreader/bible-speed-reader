@@ -1,0 +1,44 @@
+<!-- title: Unduh | nav: download | description: Unduh Bible Speed Reader untuk Android, Windows, Mac, Linux, dan Tails, atau sebagai Live USB. iPhone dan iPad segera hadir. -->
+<h1>Unduh Bible Speed Reader</h1>
+<p class="lead">Versi {{version}}. Gratis untuk semua orang. Setiap unduhan berisi Alkitab dan suaranya, jadi setelah terpasang Anda tidak pernah memerlukan internet. Internasional Lengkap dan Live USB berisi semua {{bible_count}} Alkitab, dalam {{language_count}} bahasa, dengan semua suara kami. Aplikasi bahasa Inggris dan aplikasi komputer berisi Alkitab bahasa Inggris, Ibrani, dan Yunani dengan suaranya; di komputer, tambahkan bahasa lain dengan paket bahasa. Speed Reader Lite berisi Alkitab Ibrani, Yunani, dan Inggris ditambah Alkitab wilayah Anda, tanpa suara. Di Android, aplikasi bahasa Inggris, Internasional Lengkap, dan Lite adalah aplikasi terpisah: Anda bisa memasangnya berdampingan, dan tidak ada yang menggantikan yang lain.</p>
+
+<div class="note warn">
+  <p><strong>Unduh aplikasi ini hanya dari salah satu dari tiga situs kami:</strong> situs biasa, situs onion, atau situs I2P (lihat <a href="access.html">Cara mengakses</a>). Salinan dari tempat lain mungkin telah diubah untuk memata-matai Anda. Sebelum memasang, cocokkan checksum SHA-256 berkas dengan yang ditampilkan di sini (lihat <a href="#verify">Periksa unduhan Anda</a>).</p>
+</div>
+
+<p class="muted small">Kebanyakan berkas berukuran besar karena suara ada di dalamnya. Speed Reader Lite kecil (sekitar 40 MB): tambahkan hanya suara yang Anda perlukan. Di komputer, tambahkan bahasa lain dengan paket bahasa. <!--onion-->Melalui Tor, unduhan bisa memakan waktu; jika berhenti, mulai lagi.<!--/onion--><!--i2p-->Melalui I2P, unduhan bisa sangat lama, sering lebih lama daripada Tor; jika berhenti, mulai lagi.<!--/i2p--> Anda juga bisa mendapatkan salinan dari orang yang Anda percayai dan memeriksa checksum-nya di sini.</p>
+
+{{downloads}}
+
+<h2 id="verify">Periksa unduhan Anda</h2>
+<p>Checksum seperti sidik jari sebuah berkas. Jika satu bita saja berubah, checksum menjadi sama sekali berbeda. Bandingkan hasilnya dengan checksum yang ditampilkan di atas untuk berkas itu. Jika tidak cocok, jangan pasang.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB, dan berkas suara diperiksa dengan cara yang sama, di Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Semua checksum dalam satu berkas: <a href="files/SHA256SUMS">SHA256SUMS</a>. Di Linux atau Mac Anda bisa memeriksa semua berkas yang Anda unduh sekaligus: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3>Pastikan checksum itu milik kami</h3>
+<p>Seseorang yang menyalin situs ini ke alamat palsu bisa mengubah berkas dan checksum-nya sekaligus. Untuk mencegahnya, kami menandatangani daftar checksum dengan kunci penerbit kami, yang hanya kami miliki. Unduh <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a>, dan kunci publik kami <a href="files/publisher.pem">publisher.pem</a>, lalu jalankan (OpenSSL 3 atau lebih baru; Linux dan Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Hasilnya harus <em>Signature Verified Successfully</em>. Sidik jari kunci adalah <span class="hash">{{publisher_fp}}</span>, sama dengan yang ditampilkan aplikasi untuk setiap Alkitab asli. Simpan salinan <code>publisher.pem</code>: jika suatu kali ditawarkan kunci yang berbeda, jangan percayai.</p>
+
+<h3 id="mismatch">Jika checksum tidak cocok</h3>
+<p>Checksum yang berbeda tidak selalu berarti seseorang telah mengubah berkasnya. Paling sering unduhan berhenti terlalu cepat atau terputus, baik dari situs web kami, situs onion atau I2P, torrent, maupun salinan yang diberikan seseorang kepada Anda. Hapus berkasnya, unduh lagi, lalu periksa lagi.</p>
+<p>Jika masih tidak cocok, jangan pasang. Ambil dari situs kami yang lain, atau dari orang yang Anda percayai, lalu periksa salinan itu. Jika masih ada masalah, hubungi kami: biblespeedreader@proton.me.</p>
+
+<h3>Android: sertifikat penandatanganan</h3>
+<p>Aplikasi Android ditandatangani dengan kunci rilis kami. Android tidak akan memperbarui aplikasi dengan salinan yang ditandatangani orang lain. Jika Anda punya komputer dengan Android SDK, Anda bisa memeriksa sertifikatnya sendiri:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ketiga edisi Android ditandatangani dengan kunci yang sama.</p>
+<p>Digest SHA-256 sertifikat harus:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Teks Alkitab di dalam aplikasi</h2>
+<p>Setiap Alkitab di dalam aplikasi ditandatangani. Aplikasi memeriksa tanda tangan setiap kali membuka Alkitab dan menolak yang telah diubah. Ketuk ✓ di samping nama terjemahan: Alkitab asli menampilkan <em>Verified</em> dan sidik jari penerbit kami (<a href="authentic.html">cara kerjanya</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Jika suatu Alkitab menampilkan sidik jari lain, atau <em>Unverified publisher</em>, Alkitab itu tidak berasal dari kami. Alkitab dan suara yang ditambahkan lewat ⚙ Settings → 📚 Library diperiksa dengan cara yang sama: aplikasi menolak yang telah diubah.</p>
+<p>Kode sumber aplikasi ada di <a href="source.html">Kode sumber</a>.</p>

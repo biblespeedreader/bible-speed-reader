@@ -1,0 +1,167 @@
+{
+  "_comment": "The site's own words around the pages (site/pages/*.html; translations in site/pages/<lang>/). {name} fills in a value; HTML is allowed.",
+  "name": "Nederlands",
+  "dir": "ltr",
+  "skip": "Naar de inhoud",
+  "languages": "Taal",
+  "site_nav": "Site",
+  "nav": {
+    "index": "Home",
+    "reading": "Hoe je leest",
+    "download": "Downloaden",
+    "access": "Hoe je ons bereikt",
+    "tools": "Hulpmiddelen",
+    "read": "Online lezen",
+    "security": "Veiligheid",
+    "bibles": "Bijbels",
+    "mission": "Missie",
+    "editions": "In voorbereiding",
+    "source": "Broncode",
+    "request": "Verzoeken"
+  },
+  "here": {
+    "onion": "op de onion-site",
+    "i2p": "op de I2P-site",
+    "web": "op de gewone website"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader is gratis voor iedereen, altijd.</strong> Geen kosten, geen advertenties, geen accounts, geen tracking.",
+    "Je bent {here}. We hebben er drie: een gewone website, een onion-site voor Tor en een I2P-site, allemaal met dezelfde app en dezelfde controlesommen (zie <a href=\"access.html\">Hoe je ons bereikt</a>). Download de app alleen van een van deze drie en controleer de controlesom.",
+    "Deze site gebruikt geen JavaScript, geen cookies en niets van buitenaf.",
+    "<a href=\"mission.html#pray\">Bid alsjeblieft voor ons</a>."
+  ],
+  "addr_tba": "adres volgt",
+  "how_to_install": "Zo installeer je het",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 of nieuwer, op een 64-bit telefoon (bijna elke telefoon die sinds 2017 is gemaakt). Kies een van deze twee, of Speed Reader Lite hieronder voor oudere en goedkopere telefoons.",
+      "files": {
+        "android": "Engelse editie: KJV, BSB, de Hebreeuwse en Griekse teksten, met Engelse, Hebreeuwse en Griekse stemmen",
+        "android-intl": "Volledig Internationaal: alle Bijbels (in {language_count} talen) en alle stemmen erin. Een groot bestand"
+      },
+      "steps": "<ol>\n  <li>Download het bestand op je telefoon, of kopieer het erheen vanaf een computer of geheugenkaart.</li>\n  <li>Open het bestand. Als Android het vraagt, sta je browser of bestandsbeheer toe om <em>onbekende apps te installeren</em>. Dat is de bedoeling: de app komt niet uit een appwinkel.</li>\n  <li>Tik op <em>Installeren</em> en open dan Bible Speed Reader.</li>\n</ol>\n<p>De Engelse editie en Volledig Internationaal zijn aparte apps, ondertekend met dezelfde sleutel: je kunt ze allebei naast elkaar installeren. Om bij te werken installeer je een nieuwer bestand van dezelfde editie over de oude heen. Je notities en bladwijzers blijven bewaard.</p>\n<p><strong>Volledig Internationaal bevat alles.</strong> Om alleen te houden wat je nodig hebt: in de app verbergt <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> de talen die je niet leest (er wordt niets verwijderd). Om ruimte vrij te maken, <em>🪶 Slim down</em>: Android kan een geïnstalleerde app niet kleiner maken, dus de app bewaart de Bijbels en stemmen van jouw talen als bestanden en laat de stappen zien: installeer Speed Reader Lite, voeg die bestanden eraan toe en verwijder dan Volledig Internationaal.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Een kleine app voor oudere en goedkopere telefoons, Android 8.0 of nieuwer. Hij heeft de zes Bijbels die in elke editie zitten (KJV, BSB, WLC, LXX, SBLGNT, BYZ) en de Bijbels van één regio, zonder stemmen erin: de stemmen die je nodig hebt voeg je later toe. Op de telefoon heet hij <em>Speed Reader</em> en hij wordt naast de andere edities geïnstalleerd. Kies je regio: 64-bit voor de meeste telefoons sinds 2017, 32-bit voor oudere.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Zuid-Azië",
+        "lite-east-asia": "Oost- en Zuidoost-Azië",
+        "lite-middle-east": "Midden-Oosten en Centraal-Azië",
+        "lite-europe-americas": "Europa en Amerika"
+      },
+      "abi": {
+        "arm64": "64-bit telefoons",
+        "armv7": "32-bit telefoons (ouder)"
+      },
+      "steps": "<ol>\n  <li>Weet je niet welke? Probeer eerst 64-bit. Als Android zegt dat de app niet compatibel is, gebruik dan 32-bit.</li>\n  <li>Installeer hem net als de andere edities (zie Android hierboven).</li>\n  <li>Om te luisteren download je een stem uit <a href=\"#voices\">Stemmen</a> of een <a href=\"#langpacks\">taalpakket</a>, en dan <em>⚙ Settings → 📚 Library → Add from a file</em>. Je kunt meerdere bestanden tegelijk kiezen.</li>\n  <li>Een Bijbel uit een andere regio: het taalpakket ervan voegt hem op dezelfde manier toe.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 of 11, 64-bit. De Engelse editie: KJV, BSB, de Hebreeuwse en Griekse teksten, met Engelse, Hebreeuwse en Griekse stemmen. Andere talen: voeg <a href=\"#langpacks\">taalpakketten</a> toe.",
+      "files": {
+        "windows-setup": "Installatieprogramma: installeert het voor je, geen beheerderswachtwoord nodig",
+        "windows": "Of: de app in een zip-bestand, gestart vanuit zijn eigen map"
+      },
+      "steps": "<ol>\n  <li>Zet het installatiebestand in een map. Voor andere talen pak je een taalpakket uit in dezelfde map, zodat de map <em>Language packs</em> naast het installatieprogramma staat.</li>\n  <li>Start het installatieprogramma. Als Windows SmartScreen waarschuwt, kies dan <em>Meer informatie</em> → <em>Toch uitvoeren</em>.</li>\n  <li>Het installatieprogramma toont de talen in de map <em>Language packs</em>: vink de talen aan die je wilt en dan <em>Install</em>. Als de app opent, zijn ze al aangevinkt in de talenlijst: bevestig, en hij voegt ze toe. Later: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Om te verwijderen: Windows <em>Instellingen → Apps → Bible Speed Reader → Verwijderen</em>.</li>\n</ol>\n<p>Het zip-bestand: klik er met de rechtermuisknop op, kies <em>Alles uitpakken</em>, open de map en start <em>Bible Speed Reader.exe</em>; taalpakketten komen ernaast. Als een fout <code>VCRUNTIME140.dll</code> of <code>MSVCP140.dll</code> noemt, installeer dan de <em>Visual C++ Redistributable (x64)</em> van Microsoft en probeer het opnieuw.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Macs met een Intel-processor en macOS 13 (Ventura) of nieuwer. Een versie voor Macs met Apple Silicon (M1 en nieuwer) is onderweg.",
+      "files": {
+        "mac-dmg": "Schijfkopie (.dmg)",
+        "mac-zip": "Of: de app in een zip-bestand"
+      },
+      "steps": "<ol>\n  <li>Open het .dmg-bestand en sleep <em>Bible Speed Reader</em> naar <em>Apps</em>. (Uit het zip-bestand: open het en zet de app dan in <em>Apps</em>.)</li>\n  <li>De eerste keer Control-klik je op de app in <em>Apps</em>, kies je <em>Open</em> en dan nog eens <em>Open</em>.</li>\n  <li>Is er geen knop <em>Open</em>, probeer de app dan één keer te openen, ga naar <em>Systeeminstellingen</em> → <em>Privacy en beveiliging</em> en kies <em>Open toch</em>.</li>\n</ol>\n<p>macOS waarschuwt omdat de app niet bij Apple is geregistreerd. Controleer eerst de controlesom hieronder.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bit pc’s (x86_64). Kies het bestand voor jouw systeem.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Elke distributie (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Gebruik de regel voor jouw bestand: de eerste voor .deb, dan .rpm, dan Arch, dan AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Voor computers met Tails 7 of nieuwer, met Persistente opslag (Persistent Storage). Geen beheerderswachtwoord en geen internet nodig. Bevat de talen van landen waar gelovigen vervolgd worden en de grote wereldtalen; je kiest zelf welke je houdt.",
+      "files": {
+        "tails": "Tails-pakket: de app en zijn installatiescript"
+      },
+      "steps": "<ol>\n  <li>Open in Tails <em>Applications → Tails → Persistent Storage</em> en zet <em>Persistent Folder</em> en <em>Dotfiles</em> aan. Start Tails opnieuw en ontgrendel de Persistente opslag.</li>\n  <li>Download het pakket (of kopieer het van een USB-stick), <a href=\"#verify\">controleer de controlesom</a> en open het: het wordt uitgepakt in een map.</li>\n  <li>Verplaats de map naar <code>Persistent</code>, klik erin met de rechtermuisknop en kies <em>Open in Terminal</em>, en voer dan uit: <code>sh install.sh</code></li>\n  <li>Open Bible Speed Reader via <em>Applications → Education</em>. Je notities en bladwijzers worden bewaard in de versleutelde Persistente opslag.</li>\n</ol>\n<p>Om bij te werken doe je hetzelfde met een nieuwer pakket. Alle stappen: <a href=\"tools.html#tails\">Computers met Tails</a>.</p>\n<p>Andere talen: pak een <a href=\"#langpacks\">taalpakket</a> uit in de map voordat je <code>sh install.sh</code> uitvoert. Het script vraagt welke talen je in de Persistente opslag wilt houden.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live-USB (Linux)",
+      "req": "Een Linux Live-USB: een klein Linux-systeem op een USB-stick (4 GB of groter) voor bijna elke 64-bit computer. Hij start direct in de Bijbel-app, heeft helemaal geen netwerk en vergeet alles als de computer uitgaat.",
+      "files": {
+        "live": "Linux Live-USB-image (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Controleer de controlesom van het image</a>.</li>\n  <li>Schrijf het op een USB-stick (de stick wordt gewist) met balenaEtcher (Windows, Mac, Linux), Rufus in de modus „DD image” (Windows) of GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Steek de stick in een computer, zet hem aan en kies de stick in het opstartmenu (meestal F12, F11, F9 of Esc).</li>\n</ol>\n<p>Sluit de app voor een menu dat de stick naar een andere kan kopiëren. Alle stappen: <a href=\"tools.html#live\">Live-USB</a>.</p>\n<p>Hij heeft alle Bijbels en alle stemmen: het eerste scherm vraagt welke talen je wilt zien.</p>"
+    },
+    "langpacks": {
+      "title": "Taalpakketten",
+      "req": "De Bijbels en stemmen van één taal, voor elke editie. Elke Bijbel is door ons ondertekend en elke stem wordt gecontroleerd met de eigen lijst van de app: alles wat veranderd is, wordt geweigerd.",
+      "all": "Alle talen in één",
+      "deb": "pakket voor Debian en Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: pak het pakket uit zodat de map <em>Language packs</em> naast de app staat (naast het installatieprogramma of <em>Bible Speed Reader.exe</em>, naast de AppImage, of naast <em>install.sh</em> voor Tails), open dan de app en vink je taal aan.</li>\n  <li>Telefoon of Mac: pak het uit, dan <em>⚙ Settings → 📚 Library → Add from a file</em> en kies de .bsr- en .bsv-bestanden.</li>\n  <li>Debian of Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, vink dan de taal aan in de app.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrents",
+      "warning": "<p><strong>Weet wie je kan zien voordat je een torrent gebruikt.</strong> Een torrent downloadt een bestand van andere mensen die het hebben, en deelt het tijdens het downloaden verder. Dat betekent:</p>\n<ul>\n  <li><strong>Iedereen die hetzelfde bestand downloadt, ziet je internetadres.</strong> Sommige overheden en bedrijven houden torrents in de gaten om te zien wie wat downloadt. De tracker (de server die downloaders met elkaar in contact brengt) ziet je adres ook.</li>\n  <li><strong>Een VPN verschuift alleen het vertrouwen.</strong> Hij verbergt je adres voor de anderen in de torrent, maar het VPN-bedrijf ziet wat je doet.</li>\n  <li><strong>Waar het lezen van de Bijbel gevaarlijk is, gebruik je geen gewone torrent.</strong> Gebruik onze onion-site in Tor Browser, of de I2P-torrent binnen I2P, waar je echte adres niet zichtbaar is. (Gebruik geen torrents via Tor: dat kan je adres prijsgeven en maakt Tor trager voor iedereen.)</li>\n  <li><strong>Deel niet verder (seeden) vanaf huis in een land met beperkingen.</strong> Stop de torrent zodra het downloaden klaar is.</li>\n  <li><strong>Controleer altijd de controlesom</strong> van wat je gedownload hebt (zie <a href=\"#verify\">Controleer je download</a>). Een torrent controleert elk stuk bij aankomst, maar alleen de ondertekende lijst met controlesommen toont dat het bestand van ons is.</li>\n</ul>\n<p>Waar torrents veilig voor je zijn, zijn ze een goede manier om te helpen: elke persoon die verder deelt maakt de app makkelijker te krijgen en moeilijker te blokkeren.</p>",
+      "req_web": "Open de magnetlink of download het .torrent-bestand in een torrentprogramma. Ze gebruiken publieke trackers en het torrentnetwerk zelf, dus ze blijven werken, ook als de trackers worden geblokkeerd.",
+      "req_i2p": "Voor het eigen torrentprogramma van I2P (I2PSnark, in de console van de I2P-router): download het .torrent-bestand en voeg het daar toe. Alles blijft binnen I2P.",
+      "req_onion": "De onion-site biedt geen torrents: een torrent via Tor kan je adres prijsgeven. Download hier direct, of gebruik de torrents van de I2P-site binnen I2P.",
+      "magnet": "magnetlink",
+      "all": "Alle bestanden in één torrent",
+      "not_yet": "De torrents voor deze versie zijn nog niet klaar."
+    },
+    "bibles": {
+      "title": "Elke Bijbel apart: stel je eigen set samen",
+      "req": "Elke Bijbel in de app is ook een eigen bestand, ondertekend net als de app. Neem alleen wat je nodig hebt: de app voor je apparaat, en dan de Bijbels en stemmen in jouw talen. Kleinere downloads, en niets wat je niet wilt.",
+      "steps": "<ol>\n  <li>Installeer de app voor je apparaat (op Android is Speed Reader Lite de kleinste) en <a href=\"#verify\">controleer de controlesom</a>.</li>\n  <li>Open hieronder je taal en download de Bijbels die je wilt, en de stem ervan als die er is.</li>\n  <li>In de app: ⚙ Settings → 📚 Library → <em>Add from a file</em> en kies alle bestanden tegelijk. De app controleert elk bestand en weigert er een dat veranderd is.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Stemmen",
+      "req": "Voor Speed Reader Lite, of om één stem toe te voegen aan een editie (een taalpakket heeft ook stemmen). Download de stem in je taal en voeg hem dan toe in de app: ⚙ Settings → 📚 Library → <em>Add from a file</em>. De app controleert elk stembestand en weigert er een dat veranderd is.",
+      "files": {
+        "voice-en": "Engels (alle Engelse stemmen)",
+        "voice-ar-female-arabic-1": "Arabisch: vrouwenstem",
+        "voice-fa-male-persian-1": "Perzisch: mannenstem 1",
+        "voice-fa-male-persian-2": "Perzisch: mannenstem 2",
+        "voice-fr-female-french-1": "Frans: vrouwenstem",
+        "voice-grc-female-greek-1": "Grieks: vrouwenstem",
+        "voice-he-male-hebrew-1": "Hebreeuws: mannenstem",
+        "voice-ko-female-korean-1": "Koreaans: vrouwenstem"
+      },
+      "steps": "<ol>\n  <li>Download het stembestand (.bsv) op je telefoon, of kopieer het erheen.</li>\n  <li>Open in de app ⚙ Settings → 📚 Library → <em>Add from a file</em> en kies het bestand.</li>\n  <li>Als er <em>Added</em> verschijnt, kies je de stem in ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Stemmen kun je ook van telefoon naar telefoon doorgeven met de knop Share in de app.</p>",
+      "voice": "stem"
+    },
+    "source": {
+      "title": "Volledige broncode",
+      "req": "Alles wat nodig is om elke editie van de app te bouwen, het Tails-pakket, de Live-USB en deze sites. Licentie GPL-3.0.",
+      "files": {
+        "source": "Broncode (.tar.gz)"
+      },
+      "summary": "Zo bouw je het",
+      "steps": "<ol>\n  <li>Pak het uit: <code>tar -xzf {source}</code></li>\n  <li>Lees <code>README.md</code> erin: daarin staat wat elke build nodig heeft (Rust, Node.js, en voor Android de Android SDK en NDK).</li>\n  <li>Bouw met <code>tools/build-release.sh</code>, bijvoorbeeld <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>De stemmodellen en de spraakengine zijn niet onze code, dus ze zitten er niet in: <code>tools/fetch-voices.sh</code> en <code>tools/fetch-onnxruntime.sh</code> downloaden ze en controleren elk bestand met de controlesommen die in de broncode staan.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone en iPad (iOS) <span class=\"soon-tag\">Binnenkort</span></h2>\n<p class=\"req\">We maken een versie voor iPhone en iPad, en die wordt gratis net als de rest.</p>\n<p>Tot die tijd kun je in je browser lezen met <a href=\"read/\">Online lezen</a>.<!--onion--> Open deze site op een iPhone in <em>Onion Browser</em>, de browser die het Tor Project aanraadt voor iOS. Hij kan ook voorlezen, als je ervoor kiest tijdens dit bezoek een stem te downloaden.<!--/onion--><!--i2p--> Er is geen I2P-browser voor de iPhone: open in plaats daarvan onze onion-site in <em>Onion Browser</em>.<!--/i2p--><!--web--> Hij leest ook voor, met de eigen stemmen van de app die in je browser draaien.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bijbel",
+    "language": "Taal",
+    "voice": "Stem"
+  },
+  "bibles_menu": {
+    "label": "Bijbels",
+    "bibles": "Beschikbare Bijbels",
+    "authentic": "Hoe we ze trouw houden",
+    "corrections": "Correcties",
+    "bsb": "BSB"
+  }
+}

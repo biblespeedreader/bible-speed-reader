@@ -1,0 +1,36 @@
+<!-- title: Запросить перевод | nav: request | description: Попросите перевод Библии или язык либо отправьте отзыв о приложении. -->
+<h1>Запросить перевод или отправить отзыв</h1>
+<p class="lead">Сообщите нам, какой язык или какая Библия вам нужны, сообщите об ошибке или расскажите, что сделало бы приложение лучше. Запросы помогают нам решить, какие Библии добавить дальше. Можно также сообщить о копии приложения, которую продают или выдают за нашу: напишите в сообщении, где вы её видели.</p>
+
+<div class="note warn">
+  <p><strong>Не пишите ничего, что выдаёт вас или других:</strong> ни имён, ни адресов почты, ни телефонов, ни церквей, ни мест. Мы не можем отвечать на сообщения отсюда и храним только то, что вы написали, и дату.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>О чём это?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Перевод Библии или язык</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Ошибка или проблема в приложении</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Отзыв о приложении или этом сайте</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Копию продают, или изменённая копия использует наше имя</label>
+  </fieldset>
+
+  <label for="language">Язык <span class="muted">(для запроса перевода)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="например: персидский, тигринья, арабский">
+
+  <label for="translation">Перевод, если знаете <span class="muted">(необязательно)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="например: Старая персидская Библия 1895 года">
+
+  <label for="message">Сообщение <span class="muted">(для запроса перевода необязательно)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">До 1 000 знаков. Можно писать на любом языке. Об ошибке напишите, что вы делали, что произошло и версию приложения (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Оставьте пустым</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Отправить</button>
+</form>
+
+<p class="muted small">Мы добавляем перевод, только если он в общественном достоянии или под свободной лицензией, верен и взят из надёжного источника (см. <a href="bibles.html">Библии, которые мы используем</a>). Запрос Библии, защищённой авторским правом, помогает понять, у каких издателей просить разрешения.</p>

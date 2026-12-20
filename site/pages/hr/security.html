@@ -1,0 +1,67 @@
+<!-- title: Sigurnost | nav: security | description: Kako Bible Speed Reader štiti biblijski tekst i one koji ga čitaju. -->
+<h1>Kako vas aplikacija čuva</h1>
+<p class="lead">Ovu aplikaciju gradimo za ljude koji mogu biti nadzirani, pretraživani ili kažnjavani zbog čitanja Biblije. Svaki njezin dio izrađen je da štiti dvije stvari: Božju riječ, sačuvanu točno onako kako je svaki prijevod donosi, i vas, kako ne biste bili otkriveni.</p>
+
+<h2>Nijedan prijevod ne može se potajno izmijeniti</h2>
+<ul class="checks">
+  <li><strong>Svaka Biblija je potpisana.</strong> Svaki tekst nosi digitalni potpis (Ed25519). Aplikacija ga provjerava svaki put kad otvori Bibliju i odbija svaku kopiju u kojoj je promijenjeno i jedno slovo.</li>
+  <li><strong>Možete vidjeti tko ju je objavio.</strong> Naše Biblije prikazuju <em>✓ Verified</em> i naš izdavački otisak, <span class="hash">{{publisher_fp}}</span>. Biblija koju je potpisao netko drugi jasno je označena <em>Unverified publisher</em>.</li>
+  <li><strong>Tekst prijevoda nikada se ne uređuje.</strong> Uklanjamo samo oznake oblikovanja, kako bi se tekst mogao prikazati riječ po riječ. Svaka Biblija navodi odakle dolazi i što je s njom učinjeno (<a href="authentic.html">više</a>).</li>
+</ul>
+
+<h2>Ništa o vama ne napušta vaš uređaj</h2>
+<ul class="checks">
+  <li><strong>Radi potpuno bez interneta.</strong> Biblije i glasovi nalaze se u aplikaciji (Speed Reader Lite i računalne aplikacije zadržavaju one koje dodate). Nakon instalacije nikada ne treba internet.</li>
+  <li><strong>Bez dopuštenja na Androidu.</strong> Od verzije 0.3.6 aplikacija za Android ne traži nikakva dopuštenja, čak ni pristup internetu, pa ne može ništa poslati s vašeg telefona. To možete provjeriti u postavkama telefona, pod dopuštenjima aplikacije.</li>
+  <li><strong>Bez računa, bez praćenja.</strong> Bez registracije, bez analitike, bez oglasa, bez izvješća o rušenju, ništa se ne šalje kući. Ne znamo tko koristi aplikaciju i ne mogu nas prisiliti da to kažemo.</li>
+  <li><strong>Ugrađeni glasovi.</strong> Aplikacija čita naglas vlastitim glasovima, nikada govornom uslugom telefona ili računala, pa nitko drugi ne čuje što čitate.</li>
+  <li><strong>Samo Tor, ako se ikada spoji na internet.</strong> Aplikacija ima ugrađenu mrežu Tor. Ako se ikada doda online značajka, povezivat će se samo preko Tora i radije će stati nego se spojiti izravno.</li>
+  <li><strong>Bez sigurnosnih kopija u oblaku (Android).</strong> Vaše čitanje, bilješke i oznake nikada se ne kopiraju u Googleove sigurnosne kopije ni na drugi telefon.</li>
+</ul>
+
+<h2>Zaštita ako vam uzmu uređaj</h2>
+<ul class="checks">
+  <li><strong>Zaključajte svoje bilješke.</strong> Bilješke i oznake mogu se zaključati lozinkom (AES-256 šifriranje). Bez lozinke ne mogu se pročitati.</li>
+  <li><strong>Zaslon privatnosti (Android).</strong> Uključite ga da blokira snimke zaslona i prikazuje prazan zaslon na popisu nedavnih aplikacija.</li>
+  <li><strong>Šifrirane datoteke Biblije.</strong> Biblija se može dijeliti kao šifrirana datoteka koja se otvara samo lozinkom, pa kopiju na memorijskoj kartici ili telefonu nitko drugi ne može pročitati.</li>
+</ul>
+
+<h2>Izvorna preuzimanja</h2>
+<ul class="checks">
+  <li><strong>Potpisana aplikacija za Android.</strong> Android prihvaća samo ažuriranja potpisana našim ključem za izdanja (otisak certifikata nalazi se na <a href="download.html#verify">stranici za preuzimanje</a>).</li>
+  <li><strong>Kontrolni zbrojevi za svaku datoteku.</strong> Možete potvrditi da je vaše preuzimanje točno datoteka koju smo objavili.</li>
+  <li><strong>Bez skrivenih tragova.</strong> Naše datoteke i slike ne sadrže imena, mjesta ni druge skrivene podatke o onima koji su ih izradili.</li>
+</ul>
+
+<h2>Ova stranica</h2>
+<ul class="checks">
+<!--onion-->  <li>Dostupna je samo kao onion usluga, pa ni mi ni itko tko nadzire mrežu ne može vidjeti tko je posjećuje.</li>
+  <li>Ne koristi JavaScript, kolačiće, vanjske fontove ni slike, ni alate za praćenje. Radi s Tor Browserom postavljenim na <em>Safest</em>.</li>
+  <li>Online čitač na <a href="read/">read/</a> jedini je dio kojem treba JavaScript. Ako ga vaš Tor Browser blokira, umjesto njega koristite aplikaciju: ionako je sigurniji izbor za redovito čitanje.</li>
+  <li>Online čitač može čitati naglas, samo ako to odaberete. Glas se preuzima preko Tora pri svakom posjetu i drži samo u memoriji. Govor nastaje u vašem pregledniku, pa se ništa što čitate ne šalje nikamo. Treba WebAssembly, koji Tor Browser dopušta samo na <em>Standard</em>. Aplikacija čita naglas bez interneta, bez ičega od toga.</li><!--/onion-->
+<!--i2p-->  <li>Dostupna je samo unutar mreže I2P, pa ni mi ni itko tko nadzire mrežu ne može vidjeti tko je posjećuje.</li>
+  <li>Ne koristi JavaScript, kolačiće, vanjske fontove ni slike, ni alate za praćenje. Radi s isključenim JavaScriptom.</li>
+  <li>Online čitač na <a href="read/">read/</a> jedini je dio kojem treba JavaScript. Ako ga vaš preglednik blokira, umjesto njega koristite aplikaciju: ionako je sigurniji izbor za redovito čitanje.</li>
+  <li>Online čitač može čitati naglas, samo ako to odaberete. Glas se preuzima preko I2P-a pri svakom posjetu i drži samo u memoriji. Govor nastaje u vašem pregledniku, pa se ništa što čitate ne šalje nikamo. Treba JavaScript i WebAssembly. Aplikacija čita naglas bez interneta, bez ičega od toga.</li>
+  <li>Koristite preglednik postavljen samo za I2P, a ne svoj svakodnevni preglednik, kako se I2P stranice i obične stranice nikada ne bi miješale.</li><!--/i2p-->
+<!--web-->  <li>Ovo je obična stranica. Vaš pružatelj interneta i svatko tko nadzire mrežu može vidjeti da je posjećujete, ali ne i što čitate. <strong>Ako je ondje gdje živite čitanje Biblije opasno, umjesto toga koristite našu onion stranicu s Tor Browserom ili našu I2P stranicu</strong> (vidi <a href="access.html">Pristup</a>).</li>
+  <li>Njezine stranice ne koriste JavaScript, kolačiće, vanjske fontove ni slike, ni alate za praćenje.</li>
+  <li>Online čitač na <a href="read/">read/</a> treba JavaScript. Čita naglas vlastitim glasovima aplikacije koji rade u vašem pregledniku: glas se s ove stranice preuzima jednom, provjerava i preglednik ga čuva. Ono što čitate nikada se nikamo ne šalje.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Ostati siguran ondje gdje je vjera ograničena</h2>
+<p>Nijedna aplikacija ne može vas učiniti nevidljivima. Ako je ondje gdje živite posjedovanje Biblije opasno, razmislite i o ovome:</p>
+<ul>
+  <li><strong>Svatko tko može otvoriti vaš telefon može vidjeti da je aplikacija instalirana.</strong> Koristite jaku šifru i razmislite tko može pregledati vaš uređaj, na primjer na granici, kontrolnoj točki ili kod kuće.</li>
+  <li><strong>Ne pišite imena u bilješke.</strong> Nikada ne zapisujte imena, mjesta ili telefonske brojeve drugih vjernika. Podaci koji ne postoje ne mogu se pronaći.</li>
+  <li><strong>Koristite zaključavanje bilješki i, na Androidu, zaslon privatnosti.</strong></li>
+  <li><strong>Držite uređaj šifriranim i ažuriranim.</strong> Većina modernih telefona sama se šifrira kad je postavljena šifra.</li>
+<!--onion-->  <li><strong>Posjećujte ovu stranicu samo s Tor Browserom,</strong> ili našu I2P stranicu s preglednikom postavljenim za I2P, a aplikaciju nabavljajte samo s naših stranica ili od nekoga kome vjerujete, i provjerite kontrolni zbroj.</li><!--/onion--><!--i2p-->  <li><strong>Posjećujte ovu stranicu samo s preglednikom postavljenim za I2P,</strong> ili našu onion stranicu s Tor Browserom, a aplikaciju nabavljajte samo s naših stranica ili od nekoga kome vjerujete, i provjerite kontrolni zbroj.</li><!--/i2p--><!--web-->  <li><strong>Posjećujte našu onion stranicu s Tor Browserom, ili našu I2P stranicu,</strong> a ne ovu stranicu, a aplikaciju nabavljajte samo s naših stranica ili od nekoga kome vjerujete, i provjerite kontrolni zbroj (vidi <a href="access.html">Pristup</a>).</li><!--/web-->
+  <li><strong>Dijelite od osobe do osobe.</strong> Aplikacija se može prenijeti memorijskom karticom ili prijenosom datoteka, bez trgovine aplikacija i bez interneta. Trgovine aplikacija mogu ukloniti aplikacije i zabilježiti tko ih je instalirao.</li>
+  <li><strong>Poznajte zakone ondje gdje jeste,</strong> i pitajte pouzdane mjesne vjernike kako ostaju sigurni.</li>
+</ul>
+
+<blockquote class="verse">
+  Ne zaboravljajte uznike u zatvoru. Suosjećajte s njima kao da ste i sami ondje. Suosjećajte sa zlostavljanima kao da njihove nevolje trpite na vlastitom tijelu.
+  <cite>Hebrejima 13:3 (Biblica® Open Knjiga o Kristu)</cite>
+</blockquote>

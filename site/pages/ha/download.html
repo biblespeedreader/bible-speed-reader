@@ -1,0 +1,44 @@
+<!-- title: Sauke | nav: download | description: Ku sauke Bible Speed Reader don Android, Windows, Mac, Linux da Tails, ko a matsayin flash na Live. iPhone da iPad nan ba da jimawa ba. -->
+<h1>Ku sauke Bible Speed Reader</h1>
+<p class="lead">Sigar {{version}}. Kyauta ga kowa. Kowane fayil yana da Littattafai Masu Tsarkinsa da muryoyinsa, don haka bayan girkawa ba ku buƙatar intanet. Na Ƙasa da Ƙasa Cikakke da flash na Live suna da dukan Littattafai Masu Tsarki ({{bible_count}}), a harsuna {{language_count}}, tare da dukan muryoyinmu. Manhajar Turanci da manhajojin kwamfuta suna da Littattafai Masu Tsarki na Turanci, Ibrananci da Hellenanci da muryoyinsu; a kwamfuta, ana ƙara sauran harsuna da fakitin harshe. Speed Reader Lite tana da Littattafai Masu Tsarki na Ibrananci, Hellenanci da Turanci da na yankinta, ba tare da muryoyi ba. A Android, manhajar Turanci, Na Ƙasa da Ƙasa Cikakke da Lite manhajoji ne daban-daban: kuna iya girka su gefe da gefe, babu wadda ke maye gurbin wata.</p>
+
+<div class="note warn">
+  <p><strong>Ku sauke wannan manhaja daga ɗaya daga cikin shafukanmu uku kawai:</strong> shafin intanet na yau da kullum, shafin onion, ko shafin I2P (duba <a href="access.html">Yadda ake shiga</a>). Kwafi daga ko’ina daban wataƙila an canja shi don a yi muku leƙen asiri. Kafin girkawa, ku kwatanta checksum na SHA-256 na fayil ɗin da wanda aka nuna a nan (duba <a href="#verify">Ku duba abin da kuka sauke</a>).</p>
+</div>
+
+<p class="muted small">Yawancin saukewa manya ne domin muryoyi suna ciki. Speed Reader Lite ƙarama ce (kusan 40 MB): ku ƙara muryoyin da kuke buƙata kawai. A kwamfuta, ana ƙara sauran harsuna da fakitin harshe. <!--onion-->Ta Tor, saukewa na iya ɗaukar lokaci; idan ta tsaya, ku sake farawa.<!--/onion--><!--i2p-->Ta I2P, saukewa na iya ɗaukar lokaci mai tsawo, sau da yawa fiye da ta Tor; idan ta tsaya, ku sake farawa.<!--/i2p--> Kuna iya samun kwafi daga wanda kuka amince da shi ku duba checksum ɗinsa a nan.</p>
+
+{{downloads}}
+
+<h2 id="verify">Ku duba abin da kuka sauke</h2>
+<p>Checksum kamar zanen yatsa ne na fayil. Idan ko byte ɗaya aka canja, checksum zai bambanta gaba ɗaya. Ku kwatanta sakamakon da checksum da aka nuna a sama don wannan fayil. Idan ba su yi daidai ba, kada ku girka shi.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Ana duba Tails, flash na Live da fayilolin murya haka nan, a Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Dukan checksum a fayil ɗaya: <a href="files/SHA256SUMS">SHA256SUMS</a>. A Linux ko Mac, kuna iya duba dukan abin da kuka sauke lokaci ɗaya: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Idan checksum bai yi daidai ba</h3>
+<p>Bambancin checksum ba koyaushe yana nufin wani ya canja fayil ɗin ba. Sau da yawa, saukewa ta tsaya da wuri ko ta katse, ko fayil ɗin daga shafin intanet ɗinmu ne, daga shafin onion ko I2P, daga torrent, ko daga kwafin da wani ya ba ku. Ku goge fayil ɗin, ku sake sauke shi, ku sake dubawa.</p>
+<p>Idan har yanzu bai yi daidai ba, kada ku girka shi. Ku samo shi daga wani shafinmu ko daga wanda kuka amince da shi, ku duba wannan kwafi. Idan matsalar ta ci gaba, ku tuntuɓe mu: biblespeedreader@proton.me.</p>
+
+<h3>Ku duba cewa checksum ɗin namu ne</h3>
+<p>Wanda ya kwafa wannan shafi zuwa adireshin ƙarya zai iya canja fayiloli da checksum tare. Don hana haka, muna sa hannu a kan jerin checksum da mabuɗin mawallafinmu, wanda mu kaɗai muke da shi. Ku sauke <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> da mabuɗinmu na jama’a <a href="files/publisher.pem">publisher.pem</a>, sannan ku kunna (OpenSSL 3 ko sabo; Linux da Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Dole ne ya nuna <em>Signature Verified Successfully</em>. Zanen yatsan mabuɗin shi ne <span class="hash">{{publisher_fp}}</span>, iri ɗaya da manhajar ke nunawa don kowane Littafi Mai Tsarki na gaske. Ku ajiye kwafin <code>publisher.pem</code>: idan a wata ziyara ta gaba aka ba ku wani mabuɗi daban, kada ku amince da shi.</p>
+
+<h3>Android: takardar shaidar sa hannu</h3>
+<p>An sa wa manhajar Android hannu da mabuɗin fitarwarmu. Android ba za ta bari a sabunta manhajar da kwafin da wani ya sa wa hannu ba. Idan kuna da kwamfuta mai Android SDK, kuna iya duba takardar shaidar da kanku:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Dukan bugu uku na Android an sa musu hannu da mabuɗi ɗaya.</p>
+<p>SHA-256 digest na takardar shaidar dole ya zama:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Rubuce-rubucen Littafi Mai Tsarki a cikin manhajar</h2>
+<p>Kowane Littafi Mai Tsarki a cikin manhajar an sa masa hannu. Manhajar tana duba sa hannun duk lokacin da ta buɗe Littafi Mai Tsarki, kuma tana ƙin wanda aka canja. Ku taɓa ✓ da ke gefen sunan fassarar: Littafi Mai Tsarki na gaske yana nuna <em>Verified</em> da zanen yatsan mawallafinmu (<a href="authentic.html">yadda yake aiki</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Idan wani Littafi Mai Tsarki ya taɓa nuna zanen yatsa daban ko <em>Unverified publisher</em>, ba daga gare mu yake ba. Ana duba Littattafai Masu Tsarki da muryoyin da kuka ƙara a ⚙ Settings → 📚 Library haka nan: manhajar tana ƙin wanda aka canja.</p>
+<p>Lambar tushe ta manhajar tana a shafin <a href="source.html">Lambar tushe</a>.</p>

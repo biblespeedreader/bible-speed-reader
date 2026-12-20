@@ -1,0 +1,36 @@
+<!-- title: Peti tradukon | nav: request | description: Petu Biblian tradukon aŭ lingvon, aŭ sendu komentojn pri la aplikaĵo. -->
+<h1>Petu tradukon aŭ sendu komentojn</h1>
+<p class="lead">Diru al ni, kiun lingvon aŭ Biblion vi bezonas, raportu cimon aŭ diru al ni, kio plibonigus la aplikaĵon. Petoj helpas nin decidi, kiujn Bibliojn aldoni poste. Vi ankaŭ povas raporti al ni kopion de la aplikaĵo vendatan aŭ prezentatan kiel nian: skribu en la mesaĝo, kie vi vidis ĝin.</p>
+
+<div class="note warn">
+  <p><strong>Skribu nenion, kio identigas vin aŭ aliajn:</strong> neniujn nomojn, retpoŝtajn adresojn, telefonnumerojn, preĝejojn aŭ lokojn. Ni ne povas respondi al mesaĝoj ĉi tie, kaj ni konservas nur tion, kion vi skribas, kaj la daton.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Pri kio temas?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Biblia traduko aŭ lingvo</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Cimo aŭ problemo en la aplikaĵo</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Komentoj pri la aplikaĵo aŭ ĉi tiu retejo</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopio vendata, aŭ ŝanĝita kopio uzanta nian nomon</label>
+  </fieldset>
+
+  <label for="language">Lingvo <span class="muted">(por tradukpeto)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ekz. persa, tigrinja, araba">
+
+  <label for="translation">Traduko, se vi konas ĝin <span class="muted">(nedeviga)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ekz. Old Persian Bible 1895">
+
+  <label for="message">Mesaĝo <span class="muted">(nedeviga por tradukpeto)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Ĝis 1000 signoj. Vi povas skribi en ajna lingvo. Por cimo, skribu kion vi faris, kio okazis, kaj la version de la aplikaĵo (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Lasu ĉi tiun kampon malplena</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Sendi</button>
+</form>
+
+<p class="muted small">Ni aldonas tradukon nur se ĝi estas sen kopirajto aŭ libere permesita, fidela kaj el fidinda fonto (vidu <a href="bibles.html">La Biblioj, kiujn ni uzas</a>). Peto por Biblio kun kopirajto helpas nin scii, kiujn eldonistojn peti pri permeso.</p>

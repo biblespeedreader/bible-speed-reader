@@ -1,0 +1,29 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 3:16",
+   "before": "Gumawa siya ng mga kadena para sa mga haligi at inilagay ang mga ito sa tuktok nito; gumawa rin siya ng isang daang granada at idinugtong ang mga ito sa mga kadena. *",
+   "source": "https://ebible.org/details.php?id=tglulb",
+   "after": "Gumawa siya ng mga kadena para sa mga haligi at inilagay ang mga ito sa tuktok nito; gumawa rin siya ng isang daang granada at idinugtong ang mga ito sa mga kadena.",
+   "reason": "A lone \"*\" at the end of the verse is a leftover mark from the translators' working text: it is not a word, the edition has no footnote for it to point to (none in all of 2 Chronicles, in either the eBible or the Door43 copy), and the English ULB that this translation follows has no note at this verse. Only the mark is removed; the wording is unchanged.",
+   "verified_from": "https://git.door43.org/Door43-Catalog/tl_ulb/src/branch/master/14-2CH.usfm (the publisher's copy, Door43, 2CH 3:16: no footnote in the file) and https://git.door43.org/Door43-Catalog/en_ulb/src/branch/master/14-2CH.usfm (English ULB 2CH 3:16: no footnote)",
+   "date": "2026-12-14",
+   "proposal": "tglulb-2CH-3-16-asterisk"
+  }
+ ],
+ "kept": "2026-12-14T10:33:36",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://git.door43.org/Door43-Catalog/tl_ulb/src/branch/master/14-2CH.usfm",
+   "sha256": "5df3bf00f740c73b397463130f0c11e87169853dc18d4e8efa89a2bbc3833549",
+   "bytes": 7059
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://git.door43.org/Door43-Catalog/en_ulb/src/branch/master/14-2CH.usfm",
+   "sha256": "4e14f3cf638c3e7a8ba20c8acfc841cb280ac209ba2ae9fed118d0352c80c4ab",
+   "bytes": 7059
+  }
+ ]
+}

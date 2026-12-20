@@ -1,0 +1,44 @@
+<!-- title: Preuzimanje | nav: download | description: Preuzmite Bible Speed Reader za Android, Windows, Mac, Linux i Tails, ili kao Live USB. iPhone i iPad uskoro. -->
+<h1>Preuzmite Bible Speed Reader</h1>
+<p class="lead">Verzija {{version}}. Besplatno za svakoga. Svako preuzimanje sadrži svoje Biblije i glasove, pa nakon instalacije nikada više ne trebate internet. Full International i Live USB imaju svih {{bible_count}} Biblija na {{language_count}} jezika, sa svim glasovima koje imamo. Engleska aplikacija i računalne aplikacije imaju engleske, hebrejske i grčke Biblije s njihovim glasovima; na računalu druge jezike dodajete jezičnim paketom. Speed Reader Lite ima hebrejske, grčke i engleske Biblije te Biblije svoje regije, bez glasova. Na Androidu su engleska aplikacija, Full International i Lite zasebne aplikacije: možete ih instalirati jednu uz drugu i nijedna ne zamjenjuje drugu.</p>
+
+<div class="note warn">
+  <p><strong>Preuzimajte ovu aplikaciju samo s jedne od naše tri stranice:</strong> obične stranice, onion stranice ili I2P stranice (vidi <a href="access.html">Pristup</a>). Kopija s drugog mjesta mogla je biti izmijenjena da vas špijunira. Prije instalacije usporedite SHA-256 kontrolni zbroj datoteke s onim prikazanim ovdje (vidi <a href="#verify">Provjerite svoje preuzimanje</a>).</p>
+</div>
+
+<p class="muted small">Većina datoteka je velika jer su glasovi unutra. Speed Reader Lite je mala (oko 40 MB): dodajte samo glasove koje trebate. Na računalu druge jezike dodajete jezičnim paketom. <!--onion-->Preko Tora preuzimanje može potrajati; ako stane, pokrenite ga ponovno.<!--/onion--><!--i2p-->Preko I2P-a preuzimanje može dugo trajati, često dulje nego preko Tora; ako stane, pokrenite ga ponovno.<!--/i2p--> Kopiju možete dobiti i od nekoga kome vjerujete te ovdje provjeriti njezin kontrolni zbroj.</p>
+
+{{downloads}}
+
+<h2 id="verify">Provjerite svoje preuzimanje</h2>
+<p>Kontrolni zbroj je poput otiska prsta datoteke. Ako se promijeni i jedan jedini bajt, kontrolni zbroj potpuno je drukčiji. Usporedite rezultat s kontrolnim zbrojem prikazanim gore za tu datoteku. Ako se ne podudaraju, nemojte instalirati.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB i glasovne datoteke provjeravaju se na isti način, na Linuxu: <code>sha256sum {{file:live}}</code></p>
+<p>Svi kontrolni zbrojevi u jednoj datoteci: <a href="files/SHA256SUMS">SHA256SUMS</a>. Na Linuxu ili Macu možete odjednom provjeriti sve preuzete datoteke: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Ako se kontrolni zbroj ne podudara</h3>
+<p>Drukčiji kontrolni zbroj ne znači uvijek da je netko izmijenio datoteku. Najčešće je preuzimanje završilo prerano ili je prekinuto, bilo da je došlo s naše stranice, s onion ili I2P stranice, iz torrenta ili iz kopije koju vam je netko dao. Izbrišite datoteku, preuzmite je ponovno i ponovno je provjerite.</p>
+<p>Ako se i dalje ne podudara, nemojte je instalirati. Nabavite je s druge naše stranice ili od nekoga kome vjerujete i provjerite tu kopiju. Ako i dalje imate poteškoća, javite nam se: biblespeedreader@proton.me.</p>
+
+<h3>Provjerite jesu li kontrolni zbrojevi naši</h3>
+<p>Netko tko kopira ovu stranicu na lažnu adresu mogao bi zajedno izmijeniti datoteke i kontrolne zbrojeve. Da to spriječimo, popis kontrolnih zbrojeva potpisujemo svojim izdavačkim ključem, koji imamo samo mi. Preuzmite <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> i naš javni ključ <a href="files/publisher.pem">publisher.pem</a>, zatim pokrenite (OpenSSL 3 ili noviji; Linux i Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Trebalo bi pisati <em>Signature Verified Successfully</em>. Otisak ključa je <span class="hash">{{publisher_fp}}</span>, isti koji aplikacija prikazuje za svaku izvornu Bibliju. Sačuvajte kopiju <code>publisher.pem</code>: ako vam kasniji posjet ponudi drukčiji ključ, ne vjerujte mu.</p>
+
+<h3>Android: certifikat za potpisivanje</h3>
+<p>Aplikacija za Android potpisana je našim ključem za izdanja. Android odbija ažurirati aplikaciju kopijom koju je potpisao netko drugi. Ako imate računalo s Android SDK-om, certifikat možete provjeriti sami:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Sva tri izdanja za Android potpisana su istim ključem.</p>
+<p>SHA-256 sažetak certifikata mora biti:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Biblijski tekstovi u aplikaciji</h2>
+<p>Svaka Biblija u aplikaciji je potpisana. Aplikacija provjerava potpis svaki put kad otvori Bibliju i odbija izmijenjenu. Dodirnite ✓ pokraj naziva prijevoda: izvorna Biblija prikazuje <em>Verified</em> i naš izdavački otisak (<a href="authentic.html">kako to radi</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Ako Biblija ikada prikaže drukčiji otisak, ili <em>Unverified publisher</em>, nije došla od nas. Biblije i glasovi dodani u ⚙ Settings → 📚 Library provjeravaju se na isti način: aplikacija odbija svaki koji je izmijenjen.</p>
+<p>Izvorni kod aplikacije nalazi se pod <a href="source.html">Izvorni kod</a>.</p>

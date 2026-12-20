@@ -1,0 +1,36 @@
+<!-- title: अनुवाद का अनुरोध करें | nav: request | description: बाइबल अनुवाद या भाषा का अनुरोध करें, या ऐप के बारे में राय भेजें। -->
+<h1>अनुवाद का अनुरोध करें या राय भेजें</h1>
+<p class="lead">हमें बताएँ कि आपको कौन-सी भाषा या बाइबल चाहिए, कोई गड़बड़ी बताएँ, या बताएँ कि ऐप को क्या बेहतर बनाएगा। अनुरोध हमें तय करने में मदद करते हैं कि आगे कौन-सी बाइबलें जोड़ें। आप ऐप की किसी ऐसी प्रति के बारे में भी बता सकते हैं जो बेची जा रही हो या हमारी बताकर दी जा रही हो: संदेश में लिखें कि आपने उसे कहाँ देखा।</p>
+
+<div class="note warn">
+  <p><strong>ऐसा कुछ न लिखें जिससे आपकी या किसी और की पहचान हो:</strong> न नाम, न ईमेल, न फ़ोन नंबर, न कलीसिया, न जगहें। हम यहाँ के संदेशों का जवाब नहीं दे सकते, और हम केवल वही रखते हैं जो आपने लिखा और तारीख।</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>यह किस बारे में है?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> बाइबल अनुवाद या भाषा</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ऐप में गड़बड़ी या समस्या</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ऐप या इस साइट के बारे में राय</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> बेची जा रही प्रति, या हमारा नाम इस्तेमाल करती बदली हुई प्रति</label>
+  </fieldset>
+
+  <label for="language">भाषा <span class="muted">(अनुवाद के अनुरोध के लिए)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="जैसे: फ़ारसी, तिग्रीन्या, अरबी">
+
+  <label for="translation">अनुवाद, अगर पता हो <span class="muted">(वैकल्पिक)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="जैसे: पुरानी फ़ारसी बाइबल 1895">
+
+  <label for="message">संदेश <span class="muted">(अनुवाद के अनुरोध में वैकल्पिक)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">1,000 अक्षरों तक। आप किसी भी भाषा में लिख सकते हैं। गड़बड़ी के लिए बताएँ कि आपने क्या किया, क्या हुआ, और ऐप का संस्करण (Settings → About)।</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">इसे ख़ाली छोड़ें</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">भेजें</button>
+</form>
+
+<p class="muted small">हम कोई अनुवाद तभी जोड़ते हैं जब वह सार्वजनिक डोमेन में या मुक्त लाइसेंस वाला हो, विश्वासयोग्य हो और भरोसेमंद स्रोत से हो (देखें <a href="bibles.html">हमारी बाइबलें</a>)। कॉपीराइट वाली बाइबल का अनुरोध हमें यह जानने में मदद करता है कि किन प्रकाशकों से अनुमति माँगें।</p>

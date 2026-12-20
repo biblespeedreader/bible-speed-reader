@@ -1,0 +1,36 @@
+<!-- title: പരിഭാഷ അഭ്യർത്ഥിക്കുക | nav: request | description: ഒരു ബൈബിൾ പരിഭാഷയോ ഭാഷയോ അഭ്യർത്ഥിക്കുക, അല്ലെങ്കിൽ ആപ്പിനെക്കുറിച്ച് അഭിപ്രായം അയയ്ക്കുക. -->
+<h1>പരിഭാഷ അഭ്യർത്ഥിക്കുക അല്ലെങ്കിൽ അഭിപ്രായം അയയ്ക്കുക</h1>
+<p class="lead">നിങ്ങൾക്ക് ഏത് ഭാഷ അല്ലെങ്കിൽ ബൈബിൾ വേണമെന്ന് പറയുക, പിശക് റിപ്പോർട്ട് ചെയ്യുക, അല്ലെങ്കിൽ ആപ്പ് എന്ത് മെച്ചപ്പെടുത്തുമെന്ന് പറയുക. അടുത്തതായി ഏത് ബൈബിളുകൾ ചേർക്കണമെന്ന് തീരുമാനിക്കാൻ അഭ്യർത്ഥനകൾ സഹായിക്കുന്നു. ആരെങ്കിലും വിൽക്കുന്നതോ ഞങ്ങളുടേതാണെന്ന് അവകാശപ്പെടുന്നതോ ആയ ആപ്പിന്റെ പകർപ്പും റിപ്പോർട്ട് ചെയ്യാം; എവിടെ കണ്ടുവെന്ന് സന്ദേശത്തിൽ പറയുക.</p>
+
+<div class="note warn">
+  <p><strong>നിങ്ങളെയോ മറ്റാരെയെങ്കിലുമോ തിരിച്ചറിയാൻ കഴിയുന്ന ഒന്നും എഴുതരുത്:</strong> പേരുകൾ, ഇമെയിൽ, ഫോൺ നമ്പറുകൾ, സഭകൾ, സ്ഥലങ്ങൾ വേണ്ട. ഇവിടെയുള്ള സന്ദേശങ്ങൾക്ക് ഞങ്ങൾക്ക് മറുപടി നൽകാൻ കഴിയില്ല; നിങ്ങൾ ടൈപ്പ് ചെയ്യുന്നതും തീയതിയും മാത്രമേ ഞങ്ങൾ സൂക്ഷിക്കൂ.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ഇത് എന്തിനെക്കുറിച്ചാണ്?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ബൈബിൾ പരിഭാഷ അല്ലെങ്കിൽ ഭാഷ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> ആപ്പിലെ പിശക് അല്ലെങ്കിൽ പ്രശ്നം</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ആപ്പിനെക്കുറിച്ചോ ഈ സൈറ്റിനെക്കുറിച്ചോ അഭിപ്രായം</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> ആരെങ്കിലും വിൽക്കുന്ന പകർപ്പ്, അല്ലെങ്കിൽ ഞങ്ങളുടെ പേര് ഉപയോഗിക്കുന്ന മാറ്റം വരുത്തിയ പകർപ്പ്</label>
+  </fieldset>
+
+  <label for="language">ഭാഷ <span class="muted">(പരിഭാഷാ അഭ്യർത്ഥനകൾക്ക്)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ഉദാ. പേർഷ്യൻ, Tigrinya, അറബി">
+
+  <label for="translation">പരിഭാഷ, അറിയാമെങ്കിൽ <span class="muted">(ഐച്ഛികം)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ഉദാ. പഴയ പേർഷ്യൻ ബൈബിൾ 1895">
+
+  <label for="message">സന്ദേശം <span class="muted">(പരിഭാഷാ അഭ്യർത്ഥനകൾക്ക് ഐച്ഛികം)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">പരമാവധി 1000 അക്ഷരങ്ങൾ. ഏത് ഭാഷയിലും എഴുതാം. പിശകിന്, നിങ്ങൾ എന്ത് ചെയ്തു, എന്ത് സംഭവിച്ചു, ആപ്പിന്റെ പതിപ്പ് (Settings → About) എന്നിവ പറയുക.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ഈ ഫീൽഡ് ശൂന്യമായി വിടുക</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">അയയ്ക്കുക</button>
+</form>
+
+<p class="muted small">പൊതുസഞ്ചയത്തിലുള്ളതോ സ്വതന്ത്ര ലൈസൻസുള്ളതോ, വിശ്വസനീയവും, വിശ്വസ്ത ഉറവിടത്തിൽ നിന്നുള്ളതുമായ പരിഭാഷകൾ മാത്രമേ ഞങ്ങൾ ചേർക്കൂ (<a href="bibles.html">ഞങ്ങൾ ഉപയോഗിക്കുന്ന ബൈബിളുകൾ</a> കാണുക). പകർപ്പവകാശമുള്ള ബൈബിളുകൾക്കുള്ള അഭ്യർത്ഥനകൾ, ഏത് പ്രസാധകരോട് അനുമതി ചോദിക്കണമെന്ന് അറിയാൻ സഹായിക്കുന്നു.</p>

@@ -1,0 +1,15 @@
+[package]
+name = "bsr-setup"
+description = "Windows setup program for Bible Speed Reader: installs the app for this user (no administrator rights) and opens its language picker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "bsr-setup"
+path = "src/main.rs"
+
+# The Start menu shortcut through Windows' own shell (IShellLink), so it doesn't depend on PowerShell.
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = ["Win32_UI_Shell", "Win32_System_Com", "Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader"] }

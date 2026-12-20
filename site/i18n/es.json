@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Español: see en.json. Please have a native-speaking believer check this.",
+  "name": "Español",
+  "dir": "ltr",
+  "skip": "Ir al contenido",
+  "languages": "Idioma",
+  "site_nav": "Sitio",
+  "nav": {
+    "index": "Inicio",
+    "reading": "Cómo leer",
+    "download": "Descargar",
+    "access": "Cómo acceder",
+    "tools": "Herramientas",
+    "read": "Leer en línea",
+    "security": "Seguridad",
+    "bibles": "Las Biblias",
+    "mission": "Misión",
+    "editions": "En desarrollo",
+    "source": "Código fuente",
+    "request": "Solicitudes"
+  },
+  "here": {
+    "onion": "el sitio onion",
+    "i2p": "el sitio I2P",
+    "web": "el sitio web normal"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader es gratis para todos, siempre.</strong> Sin precio, sin anuncios, sin cuentas, sin rastreo.",
+    "Está en {here}. Tenemos tres: el sitio web normal, un sitio onion para Tor y un sitio I2P, todos con la misma aplicación y las mismas sumas de verificación (vea <a href=\"access.html\">Cómo acceder</a>). Obtenga la aplicación solo de uno de ellos y compruebe la suma de verificación.",
+    "Este sitio no usa JavaScript, ni cookies, ni recursos externos.",
+    "Por favor, <a href=\"mission.html#pray\">ore por nosotros</a>."
+  ],
+  "addr_tba": "dirección por anunciar",
+  "how_to_install": "Cómo instalar",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 o más reciente, en un teléfono de 64 bits (casi todos los teléfonos fabricados desde 2017). Elija una de estas dos ediciones, o Speed Reader Lite más abajo para teléfonos antiguos o económicos.",
+      "files": {
+        "android": "Edición en inglés: KJV, BSB, los textos hebreo y griego, con voces en inglés, hebreo y griego",
+        "android-intl": "Internacional completa: todas las Biblias ({language_count} idiomas) y todas las voces incluidas. Descarga grande"
+      },
+      "steps": "<ol>\n  <li>Descargue el archivo en su teléfono, o cópielo allí desde una computadora o una tarjeta de memoria.</li>\n  <li>Abra el archivo. Si Android lo pide, permita que su navegador o su administrador de archivos <em>instale aplicaciones desconocidas</em>. Es normal: la aplicación no viene de una tienda de aplicaciones.</li>\n  <li>Toque <em>Instalar</em> y luego abra Bible Speed Reader.</li>\n</ol>\n<p>La edición en inglés y la Internacional completa son aplicaciones distintas, firmadas con la misma clave: puede instalar las dos, una al lado de la otra. Para actualizar, instale el archivo más nuevo de la misma edición sobre el anterior. Sus notas y marcadores se conservan.</p>\n<p><strong>La Internacional completa lo trae todo.</strong> Para quedarse solo con lo que necesita: en la aplicación, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> oculta los idiomas que no lee (no se borra nada). Para liberar espacio, <em>🪶 Slim down</em>: Android no puede hacer más pequeña una aplicación instalada, así que la aplicación guarda como archivos las Biblias y voces de sus idiomas y le muestra los pasos: instale Speed Reader Lite, añádale esos archivos y luego desinstale la Internacional completa.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Una aplicación pequeña para teléfonos antiguos o económicos, Android 8.0 o más reciente. Tiene las seis Biblias de todas las ediciones (KJV, BSB, WLC, LXX, SBLGNT, BYZ) y las Biblias de una región, sin voces incluidas: añada después las voces que quiera. En el teléfono se llama <em>Speed Reader</em> y se instala junto a las otras ediciones. Elija su región: 64 bits para la mayoría de los teléfonos fabricados desde 2017, 32 bits para los más antiguos.",
+      "regions": {
+        "lite-africa": "África",
+        "lite-south-asia": "Asia del Sur",
+        "lite-east-asia": "Asia Oriental y Sudeste Asiático",
+        "lite-middle-east": "Oriente Medio y Asia Central",
+        "lite-europe-americas": "Europa y América"
+      },
+      "abi": {
+        "arm64": "teléfonos de 64 bits",
+        "armv7": "teléfonos de 32 bits (antiguos)"
+      },
+      "steps": "<ol>\n  <li>¿No sabe cuál? Pruebe primero la de 64 bits. Si Android dice que la aplicación no es compatible, use la de 32 bits.</li>\n  <li>Instálela como las otras ediciones (vea Android arriba).</li>\n  <li>Para escuchar, descargue una voz de <a href=\"#voices\">Voces</a> o un <a href=\"#langpacks\">paquete de idioma</a>, y luego <em>⚙ Settings → 📚 Library → Add from a file</em>. Puede elegir varios archivos a la vez.</li>\n  <li>Una Biblia de otra región: su paquete de idioma la añade de la misma manera.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 u 11, de 64 bits. La edición en inglés: KJV, BSB, los textos hebreo y griego, con voces en inglés, hebreo y griego. Otros idiomas: añada <a href=\"#langpacks\">paquetes de idioma</a>.",
+      "files": {
+        "windows-setup": "Programa de instalación: instala por usted, sin contraseña de administrador",
+        "windows": "O bien: la aplicación en un zip, se ejecuta desde su carpeta"
+      },
+      "steps": "<ol>\n  <li>Ponga el archivo de instalación en una carpeta. Para otros idiomas, descomprima un paquete de idioma en la misma carpeta, de modo que la carpeta <em>Language packs</em> quede junto al instalador.</li>\n  <li>Ejecute el instalador. Si Windows SmartScreen le advierte, elija <em>Más información</em> → <em>Ejecutar de todas formas</em>.</li>\n  <li>El instalador muestra los idiomas de la carpeta <em>Language packs</em>: marque los que quiera y luego <em>Install</em>. Cuando la aplicación se abra, ya estarán marcados en su lista de idiomas: confirme, y los añade. Más tarde: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Para quitarla: en Windows, <em>Configuración → Aplicaciones → Bible Speed Reader → Desinstalar</em>.</li>\n</ol>\n<p>El zip: haga clic derecho, elija <em>Extraer todo</em>, abra la carpeta y ejecute <em>Bible Speed Reader.exe</em>; los paquetes de idioma van a su lado. Si un error menciona <code>VCRUNTIME140.dll</code> o <code>MSVCP140.dll</code>, instale el <em>Visual C++ Redistributable (x64)</em> de Microsoft y vuelva a intentarlo.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac con procesador Intel y macOS 13 (Ventura) o más reciente. Se prepara una versión para Mac con Apple Silicon (M1 y posteriores).",
+      "files": {
+        "mac-dmg": "Imagen de disco (.dmg)",
+        "mac-zip": "O bien: la aplicación en un zip"
+      },
+      "steps": "<ol>\n  <li>Abra el .dmg y arrastre <em>Bible Speed Reader</em> a <em>Aplicaciones</em>. (Con el zip: ábralo y mueva la aplicación a <em>Aplicaciones</em>.)</li>\n  <li>La primera vez, haga Control-clic en la aplicación en <em>Aplicaciones</em>, elija <em>Abrir</em> y luego <em>Abrir</em> otra vez.</li>\n  <li>Si no aparece el botón <em>Abrir</em>, intente abrir la aplicación una vez, vaya a <em>Ajustes del Sistema</em> → <em>Privacidad y seguridad</em> y elija <em>Abrir igualmente</em>.</li>\n</ol>\n<p>macOS avisa porque la aplicación no está registrada con Apple. Compruebe antes la suma de verificación más abajo.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "PC de 64 bits (x86_64). Elija el archivo para su sistema.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Cualquier distribución (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Use la línea de su archivo: la primera para .deb, luego .rpm, luego Arch y luego AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Para computadoras con Tails 7 o más reciente, con Almacenamiento Persistente. No hace falta contraseña de administración ni internet. Trae los idiomas de las naciones donde los creyentes son perseguidos y los grandes idiomas del mundo; usted elige cuáles conservar.",
+      "files": {
+        "tails": "Paquete para Tails: la aplicación y su script de instalación"
+      },
+      "steps": "<ol>\n  <li>En Tails, abra <em>Aplicaciones → Tails → Almacenamiento Persistente</em> y active <em>Carpeta persistente</em> y <em>Dotfiles</em>. Reinicie Tails y desbloquee su Almacenamiento Persistente.</li>\n  <li>Descargue el paquete (o cópielo de una memoria USB), <a href=\"#verify\">compruebe su suma de verificación</a> y ábralo: se descomprime en una carpeta.</li>\n  <li>Mueva la carpeta a <code>Persistent</code>, haga clic derecho dentro de ella, elija <em>Abrir en una terminal</em> y ejecute: <code>sh install.sh</code></li>\n  <li>Abra Bible Speed Reader desde <em>Aplicaciones → Educación</em>. Sus notas y marcadores se guardan en su Almacenamiento Persistente cifrado.</li>\n</ol>\n<p>Para actualizar, haga lo mismo con el paquete más nuevo. Pasos completos: <a href=\"tools.html#tails\">Computadoras con Tails</a>.</p>\n<p>Otros idiomas: descomprima un <a href=\"#langpacks\">paquete de idioma</a> en la carpeta antes de ejecutar <code>sh install.sh</code>. Le preguntará qué idiomas guardar en su Almacenamiento Persistente.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Un Live USB de Linux: un pequeño sistema Linux en una memoria USB (4 GB o más) para casi cualquier PC de 64 bits. Arranca directamente en la aplicación de la Biblia, no tiene ninguna red y lo olvida todo cuando se apaga la computadora.",
+      "files": {
+        "live": "Imagen Live USB de Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Compruebe la suma de verificación de la imagen</a>.</li>\n  <li>Grábela en una memoria USB (esto borra la memoria) con balenaEtcher (Windows, Mac, Linux), Rufus en modo \"Imagen DD\" (Windows) o Discos de GNOME → <em>Restaurar imagen de disco</em> (Linux).</li>\n  <li>Conecte la memoria a la computadora, enciéndala y elija la memoria USB en el menú de arranque (normalmente F12, F11, F9 o Esc).</li>\n</ol>\n<p>Cierre la aplicación para ver un menú que puede copiar la memoria en otra. Pasos completos: <a href=\"tools.html#live\">USB Live</a>.</p>\n<p>Tiene todas las Biblias y todas las voces: la primera pantalla pregunta qué idiomas mostrar.</p>"
+    },
+    "langpacks": {
+      "title": "Paquetes de idioma",
+      "req": "Las Biblias y las voces de un idioma, para cualquier edición. Cada Biblia está firmada por nosotros y cada voz se comprueba con la lista propia de la aplicación: todo lo alterado se rechaza.",
+      "all": "Todos los idiomas en uno",
+      "deb": "paquete para Debian y Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: descomprima el paquete para que su carpeta <em>Language packs</em> quede junto a la aplicación (junto al instalador o a <em>Bible Speed Reader.exe</em>, al AppImage, o al <em>install.sh</em> de Tails); luego abra la aplicación y marque su idioma.</li>\n  <li>Teléfono o Mac: descomprímalo, luego <em>⚙ Settings → 📚 Library → Add from a file</em> y elija los archivos .bsr y .bsv.</li>\n  <li>Debian o Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, y luego marque el idioma en la aplicación.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Voces",
+      "req": "Para Speed Reader Lite, o para añadir una voz a cualquier edición (un paquete de idioma también trae las voces). Descargue la voz de su idioma y añádala en la aplicación: ⚙ Settings → 📚 Library → <em>Add from a file</em>. La aplicación comprueba cada archivo de voz y rechaza el que haya sido cambiado.",
+      "files": {
+        "voice-en": "Inglés (todas las voces en inglés)",
+        "voice-ar-female-arabic-1": "Árabe: voz femenina",
+        "voice-fa-male-persian-1": "Persa: voz masculina 1",
+        "voice-fa-male-persian-2": "Persa: voz masculina 2",
+        "voice-fr-female-french-1": "Francés: voz femenina",
+        "voice-grc-female-greek-1": "Griego: voz femenina",
+        "voice-he-male-hebrew-1": "Hebreo: voz masculina",
+        "voice-ko-female-korean-1": "Coreano: voz femenina"
+      },
+      "steps": "<ol>\n  <li>Descargue el archivo de voz (.bsv) en su teléfono, o cópielo allí.</li>\n  <li>En la aplicación, abra ⚙ Settings → 📚 Library → <em>Add from a file</em> y elija el archivo.</li>\n  <li>Cuando diga <em>Added</em>, elija la voz en ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Las voces también se pueden pasar de teléfono a teléfono con el botón Compartir de la aplicación.</p>",
+      "voice": "voz"
+    },
+    "source": {
+      "title": "El código fuente completo",
+      "req": "Todo lo necesario para construir cada edición de la aplicación, el paquete para Tails, la memoria USB Live y estos sitios. Licencia GPL-3.0.",
+      "files": {
+        "source": "Código fuente (.tar.gz)"
+      },
+      "summary": "Cómo construirlo",
+      "steps": "<ol>\n  <li>Descomprímalo: <code>tar -xzf {source}</code></li>\n  <li>Lea <code>README.md</code> dentro (en inglés): indica lo que necesita cada versión (Rust, Node.js y, para Android, el SDK y el NDK de Android).</li>\n  <li>Construya con <code>tools/build-release.sh</code>, por ejemplo <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Los modelos de voz y el motor de voz no son código nuestro, así que no están dentro: <code>tools/fetch-voices.sh</code> y <code>tools/fetch-onnxruntime.sh</code> los descargan y comprueban cada archivo con las sumas de verificación escritas en el código fuente.</p>"
+    },
+    "bibles": {
+      "title": "Cada Biblia por separado: arme su propia selección",
+      "req": "Cada Biblia de la aplicación es también un archivo propio, firmado como la aplicación. Elija solo lo que necesita: la aplicación para su dispositivo, y luego las Biblias y voces de sus idiomas. Descargas más pequeñas, y nada que no quiera.",
+      "steps": "<ol>\n  <li>Instale la aplicación para su dispositivo (en Android, Speed Reader Lite es la más pequeña) y <a href=\"#verify\">compruebe su suma de comprobación</a>.</li>\n  <li>Abra su idioma abajo y descargue las Biblias que quiera, y su voz si la hay.</li>\n  <li>En la aplicación: ⚙ Settings → 📚 Library → <em>Add from a file</em>, y elija todos los archivos a la vez. La aplicación comprueba cada archivo y rechaza el que haya sido cambiado.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrents",
+      "warning": "<p><strong>Antes de usar un torrent, sepa quién puede verlo.</strong> Un torrent descarga el archivo de otras personas que lo tienen, y lo comparte de vuelta mientras usted descarga. Eso significa:</p>\n<ul>\n  <li><strong>Todos los que descargan el mismo archivo pueden ver su dirección de internet.</strong> Algunos gobiernos y empresas vigilan los torrents para ver quién descarga qué. El tracker (el servidor que presenta a los que descargan entre sí) también ve su dirección.</li>\n  <li><strong>Una VPN solo traslada la confianza.</strong> Oculta su dirección a los demás del torrent, pero la empresa de la VPN puede ver lo que usted hace.</li>\n  <li><strong>Donde leer la Biblia es peligroso, no use el torrent normal.</strong> Use nuestro sitio onion con el Navegador Tor, o el torrent I2P dentro de I2P, donde su dirección real no se muestra. (No use torrents a través de Tor: puede revelar su dirección y hace más lento Tor para todos.)</li>\n  <li><strong>No siga compartiendo (seeding) desde casa en un país restringido.</strong> Cuando termine la descarga, detenga el torrent.</li>\n  <li><strong>Compruebe siempre la suma de comprobación</strong> de lo que descargó (vea <a href=\"#verify\">Compruebe su descarga</a>). El torrent revisa cada parte al llegar, pero solo la lista firmada de sumas de comprobación muestra que el archivo es nuestro.</li>\n</ul>\n<p>Donde los torrents son seguros para usted, son una buena forma de ayudar: cada persona que sigue compartiendo hace que la aplicación se consiga más rápido y sea más difícil de bloquear.</p>",
+      "req_web": "Abra un enlace magnet, o descargue el archivo .torrent, en un programa de torrents. Usan trackers públicos y la propia red de torrents, así que siguen funcionando aunque se bloqueen los trackers.",
+      "req_i2p": "Para el programa de torrents propio de I2P (I2PSnark, en la consola del router I2P): descargue el archivo .torrent y añádalo allí. Todo se queda dentro de I2P.",
+      "req_onion": "En el sitio onion no se ofrecen torrents: usar un torrent a través de Tor puede revelar su dirección. Descargue aquí directamente, o use los torrents del sitio I2P dentro de I2P.",
+      "magnet": "enlace magnet",
+      "all": "Todas las descargas en un torrent",
+      "not_yet": "Los torrents de esta versión todavía no están listos."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone y iPad (iOS) <span class=\"soon-tag\">Próximamente</span></h2>\n<p class=\"req\">Se está preparando una versión para iPhone y iPad, y será gratuita como las demás.</p>\n<p>Mientras tanto puede leer en su navegador con <a href=\"read/\">Leer en línea</a>.<!--onion--> En un iPhone, abra este sitio en <em>Onion Browser</em>, el navegador que el Proyecto Tor recomienda para iOS. También puede leer en voz alta, si decide descargar la voz en esa visita.<!--/onion--><!--i2p--> No existe un navegador I2P para iPhone: abra en su lugar nuestro sitio onion en <em>Onion Browser</em>.<!--/i2p--><!--web--> También lee en voz alta, con las voces propias de la aplicación funcionando en su navegador.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblia",
+    "language": "Idioma",
+    "voice": "Voz"
+  },
+  "bibles_menu": {
+    "label": "Las Biblias",
+    "bibles": "Biblias disponibles",
+    "authentic": "Cómo las mantenemos fieles",
+    "corrections": "Correcciones",
+    "bsb": "La BSB"
+  }
+}

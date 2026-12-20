@@ -1,0 +1,36 @@
+<!-- title: ဘာသာပြန် တောင်းဆိုရန် | nav: request | description: သမ္မာကျမ်းစာ ဘာသာပြန် သို့မဟုတ် ဘာသာစကား တောင်းဆိုရန် သို့မဟုတ် အက်ပ်အကြောင်း အကြံပြုချက် ပို့ရန်။ -->
+<h1>ဘာသာပြန် တောင်းဆိုရန် သို့မဟုတ် အကြံပြုချက် ပို့ရန်</h1>
+<p class="lead">လိုအပ်သော ဘာသာစကား သို့မဟုတ် သမ္မာကျမ်းစာကို ပြောပြပါ၊ အမှားကို အစီရင်ခံပါ သို့မဟုတ် အက်ပ်ကို ပိုကောင်းစေမည့် အရာကို ပြောပါ။ တောင်းဆိုချက်များက နောက်ထပ် ထည့်မည့် သမ္မာကျမ်းစာများကို ဆုံးဖြတ်ရာတွင် ကူညီသည်။ တစ်စုံတစ်ယောက် ရောင်းနေသော သို့မဟုတ် ကျွန်ုပ်တို့၏ဟု ဆိုနေသော အက်ပ်မိတ္တူကိုလည်း အစီရင်ခံနိုင်သည်- တွေ့ရှိသည့်နေရာကို သင့်စာထဲတွင် ဖော်ပြပါ။</p>
+
+<div class="note warn">
+  <p><strong>သင့်ကို သို့မဟုတ် အခြားသူကို ဖော်ထုတ်နိုင်သည့် မည်သည့်အရာကိုမျှ မရေးပါနှင့်-</strong> အမည်၊ အီးမေးလ်၊ ဖုန်းနံပါတ်၊ အသင်းတော် သို့မဟုတ် နေရာ မပါရပါ။ ဤနေရာတွင် စာများကို ကျွန်ုပ်တို့ မပြန်နိုင်ပါ၊ သင်ရိုက်ထည့်သည်နှင့် ရက်စွဲကိုသာ သိမ်းပါသည်။</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ဤသည်မှာ ဘာအကြောင်း နည်း။</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> သမ္မာကျမ်းစာ ဘာသာပြန် သို့မဟုတ် ဘာသာစကား</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> အက်ပ်ထဲရှိ အမှား သို့မဟုတ် ပြဿနာ</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> အက်ပ် သို့မဟုတ် ဤဆိုက်အကြောင်း အကြံပြုချက်</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> တစ်စုံတစ်ယောက် ရောင်းနေသော မိတ္တူ သို့မဟုတ် ကျွန်ုပ်တို့အမည်ကို သုံးသော ပြောင်းလဲထားသည့် မိတ္တူ</label>
+  </fieldset>
+
+  <label for="language">ဘာသာစကား <span class="muted">(ဘာသာပြန် တောင်းဆိုမှုအတွက်)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ဥပမာ ပါရှန်၊ Tigrinya၊ အာရဗီ">
+
+  <label for="translation">ဘာသာပြန်၊ သိလျှင် <span class="muted">(မဖြစ်မနေ မဟုတ်)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ဥပမာ ပါရှန် သမ္မာကျမ်းစာဟောင်း ၁၈၉၅">
+
+  <label for="message">စာ <span class="muted">(ဘာသာပြန် တောင်းဆိုမှုအတွက် မဖြစ်မနေ မဟုတ်)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">စာလုံး 1000 အထိ။ မည်သည့် ဘာသာစကားဖြင့်မဆို ရေးနိုင်သည်။ အမှားအတွက် သင်ဘာလုပ်ခဲ့သည်၊ ဘာဖြစ်ခဲ့သည်နှင့် အက်ပ်ဗားရှင်း (Settings → About) ကို ဖော်ပြပါ။</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ဤအကွက်ကို ကွက်လပ်ထားပါ</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ပို့ရန်</button>
+</form>
+
+<p class="muted small">ဘာသာပြန်တစ်ခုကို အများပိုင် သို့မဟုတ် လွတ်လပ်သော လိုင်စင်ရှိ၊ ယုံကြည်ရပြီး ယုံကြည်ရသော ရင်းမြစ်မှ ဖြစ်မှသာ ထည့်ပါသည် (<a href="bibles.html">ကျွန်ုပ်တို့ အသုံးပြုသော သမ္မာကျမ်းစာများ</a> ကို ကြည့်ပါ)။ မူပိုင်ခွင့်ရှိသော သမ္မာကျမ်းစာများအတွက် တောင်းဆိုချက်များက ထုတ်ဝေသူများထံ ခွင့်ပြုချက် တောင်းရမည့် နေရာကို သိရန် ကူညီသည်။</p>

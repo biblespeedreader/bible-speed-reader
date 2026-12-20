@@ -1,0 +1,44 @@
+<!-- title: İndir | nav: download | description: Bible Speed Reader'ı Android, Windows, Mac, Linux ve Tails için ya da bir Live USB olarak indirin. iPhone ve iPad yakında. -->
+<h1>Bible Speed Reader'ı indirin</h1>
+<p class="lead">Sürüm {{version}}. Herkes için ücretsiz. Her indirme Kutsal Kitapları ve sesleri içerir, böylece kurulumdan sonra asla internete ihtiyacınız olmaz. Tam Uluslararası ve Live USB, {{language_count}} dilde {{bible_count}} Kutsal Kitabın hepsini tüm seslerimizle içerir. İngilizce uygulama ve bilgisayar uygulamaları İngilizce, İbranice ve Grekçe Kutsal Kitapları sesleriyle içerir; bilgisayarda diğer dilleri bir dil paketiyle ekleyin. Speed Reader Lite İbranice, Grekçe ve İngilizce Kutsal Kitapları ve bölgenizinkileri, ses olmadan içerir. Android'de İngilizce uygulama, Tam Uluslararası ve Lite ayrı uygulamalardır: yan yana kurabilirsiniz ve hiçbiri diğerinin yerini almaz.</p>
+
+<div class="note warn">
+  <p><strong>Bu uygulamayı yalnızca üç sitemizden birinden indirin:</strong> normal web sitesi, onion sitesi veya I2P sitesi (bkz. <a href="access.html">Erişim</a>). Başka yerden gelen bir kopya sizi gözetlemek için değiştirilmiş olabilir. Kurmadan önce dosyanın SHA-256 sağlama toplamını burada gösterilenle karşılaştırın (bkz. <a href="#verify">İndirmenizi kontrol edin</a>).</p>
+</div>
+
+<p class="muted small">Dosyaların çoğu, içlerinde sesler olduğu için büyüktür. Speed Reader Lite küçüktür (yaklaşık 40 MB): yalnızca ihtiyacınız olan sesi ekleyin. Bilgisayarda diğer dilleri bir dil paketiyle ekleyin. <!--onion-->Tor üzerinden indirmeler zaman alabilir; durursa yeniden başlatın.<!--/onion--><!--i2p-->I2P üzerinden indirmeler çok uzun sürebilir, genellikle Tor'dan uzun; durursa yeniden başlatın.<!--/i2p--> Ayrıca güvendiğiniz birinden bir kopya alıp sağlama toplamını burada kontrol edebilirsiniz.</p>
+
+{{downloads}}
+
+<h2 id="verify">İndirmenizi kontrol edin</h2>
+<p>Sağlama toplamı bir dosyanın parmak izi gibidir. Tek bir bayt değişirse sağlama toplamı tamamen farklı olur. Sonucu, yukarıda o dosya için gösterilen sağlama toplamıyla karşılaştırın. Eşleşmezse kurmayın.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB ve ses dosyaları Linux'ta aynı şekilde kontrol edilir: <code>sha256sum {{file:live}}</code></p>
+<p>Tüm sağlama toplamları tek dosyada: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linux veya Mac'te indirdiğiniz tüm dosyaları birden kontrol edebilirsiniz: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3>Sağlama toplamlarının bizden olduğunu kontrol edin</h3>
+<p>Bu sayfayı sahte bir adrese kopyalayan biri hem dosyaları hem sağlama toplamlarını değiştirebilir. Bunu önlemek için sağlama toplamı listesini yalnızca bizde olan yayıncı anahtarımızla imzalıyoruz. <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> ve açık anahtarımız <a href="files/publisher.pem">publisher.pem</a> dosyalarını indirin, sonra çalıştırın (OpenSSL 3 veya üstü; Linux ve Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p><em>Signature Verified Successfully</em> yazmalıdır. Anahtarın parmak izi <span class="hash">{{publisher_fp}}</span>'dir; uygulamanın her gerçek Kutsal Kitap için gösterdiğiyle aynıdır. <code>publisher.pem</code>'in bir kopyasını saklayın: bir dahaki sefere size farklı bir anahtar verilirse ona güvenmeyin.</p>
+
+<h3 id="mismatch">Sağlama toplamı eşleşmezse</h3>
+<p>Farklı bir sağlama toplamı her zaman birinin dosyayı değiştirdiği anlamına gelmez. Çoğu zaman indirme erken durmuş ya da kesilmiştir; ister web sitemizden, ister onion ya da I2P sitesinden, bir torrentten veya birinin size verdiği bir kopyadan gelmiş olsun. Dosyayı silin, yeniden indirin ve yeniden denetleyin.</p>
+<p>Hâlâ eşleşmiyorsa kurmayın. Onu başka bir sitemizden ya da güvendiğiniz birinden alın ve o kopyayı denetleyin. Sorun sürerse bize ulaşın: biblespeedreader@proton.me.</p>
+
+<h3>Android: imzalama sertifikası</h3>
+<p>Android uygulaması yayın anahtarımızla imzalanmıştır. Android, uygulamanın başkası tarafından imzalanmış bir sürümle güncellenmesine izin vermez. Android SDK'lı bir bilgisayarınız varsa sertifikayı kendiniz kontrol edebilirsiniz:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Üç Android sürümü de aynı anahtarla imzalanmıştır.</p>
+<p>Sertifikanın SHA-256 özeti şu olmalıdır:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Uygulamadaki Kutsal Kitap metinleri</h2>
+<p>Uygulamadaki her Kutsal Kitap imzalıdır. Uygulama, bir Kutsal Kitabı her açtığında imzayı kontrol eder ve değiştirilmiş olanı reddeder. Çevirinin adının yanındaki ✓'ye dokunun: gerçek bir Kutsal Kitap <em>Verified</em> ve yayıncı parmak izimizi gösterir (<a href="authentic.html">nasıl çalışır</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Bir Kutsal Kitap farklı bir parmak izi ya da <em>Unverified publisher</em> gösteriyorsa bizden gelmemiştir. ⚙ Settings → 📚 Library ile eklenen Kutsal Kitaplar ve sesler de aynı şekilde kontrol edilir: uygulama değiştirilmiş her şeyi reddeder.</p>
+<p>Uygulamanın kaynak kodu <a href="source.html">Kaynak kod</a> sayfasındadır.</p>

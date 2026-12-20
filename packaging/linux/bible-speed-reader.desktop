@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Bible Speed Reader
+Comment=Read the Bible one word at a time (RSVP)
+Exec=bible-speed-reader
+Icon=bible-speed-reader
+Terminal=false
+Categories=Education;Literature;
+Keywords=Bible;Scripture;RSVP;speed reading;Hebrew;Greek;
+StartupWMClass=bible-speed-reader

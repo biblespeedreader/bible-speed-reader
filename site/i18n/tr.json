@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Türkçe: see en.json. Please have a native-speaking believer check this.",
+  "name": "Türkçe",
+  "dir": "ltr",
+  "skip": "İçeriğe geç",
+  "languages": "Diller",
+  "site_nav": "Site",
+  "nav": {
+    "index": "Ana sayfa",
+    "reading": "Nasıl okunur",
+    "download": "İndir",
+    "access": "Erişim",
+    "tools": "Araçlar",
+    "read": "Çevrimiçi oku",
+    "security": "Güvenlik",
+    "bibles": "Kutsal Kitaplar",
+    "mission": "Misyon",
+    "editions": "Hazırlanıyor",
+    "source": "Kaynak kod",
+    "request": "İstek"
+  },
+  "here": {
+    "onion": "onion sitesindesiniz",
+    "i2p": "I2P sitesindesiniz",
+    "web": "normal web sitesindesiniz"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader herkes için, sonsuza dek ücretsizdir.</strong> Ücret yok, reklam yok, hesap yok, izleme yok.",
+    "Şu an {here}. Üç sitemiz var: normal web sitesi, Tor için bir onion sitesi ve bir I2P sitesi; aynı uygulama ve aynı sağlama toplamları (bkz. <a href=\"access.html\">Erişim</a>). Uygulamayı yalnızca bunlardan birinden alın ve sağlama toplamını kontrol edin.",
+    "Bu site JavaScript, çerez veya dış kaynak kullanmaz.",
+    "Lütfen <a href=\"mission.html#pray\">bizim için dua edin</a>."
+  ],
+  "addr_tba": "adres daha sonra duyurulacak",
+  "how_to_install": "Nasıl kurulur",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 veya üstü, 64 bit telefonda (2017'den beri yapılan neredeyse her telefon). Bu iki sürümden birini seçin ya da eski veya ucuz telefonlar için aşağıdaki Speed Reader Lite'ı.",
+      "files": {
+        "android": "İngilizce sürüm: KJV, BSB, İbranice ve Grekçe metinler; İngilizce, İbranice ve Grekçe seslerle",
+        "android-intl": "Tam Uluslararası: tüm Kutsal Kitaplar ({language_count} dil) ve tüm sesler içinde. Büyük indirme"
+      },
+      "steps": "<ol>\n  <li>Dosyayı telefona indirin ya da bir bilgisayardan veya hafıza kartından kopyalayın.</li>\n  <li>Dosyayı açın. Android sorarsa, tarayıcınıza veya dosya yöneticinize <em>bilinmeyen uygulamaları yükleme</em> izni verin. Bu normaldir: uygulama bir uygulama mağazasından gelmiyor.</li>\n  <li><em>Yükle</em>'ye dokunun, sonra Bible Speed Reader'ı açın.</li>\n</ol>\n<p>İngilizce sürüm ve Tam Uluslararası, aynı anahtarla imzalanmış ayrı uygulamalardır: ikisini yan yana kurabilirsiniz. Güncellemek için aynı sürümün daha yeni dosyasını eskisinin üzerine kurun. Notlarınız ve yer imleriniz kalır.</p>\n<p><strong>Tam Uluslararası her şeyi içerir.</strong> Yalnızca ihtiyacınızı tutmak için: uygulamada <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> okumadığınız dilleri gizler (hiçbir şey silinmez). Yer açmak için <em>🪶 Slim down</em>: Android kurulu bir uygulamayı küçültemez, bu yüzden uygulama seçtiğiniz dillerin Kutsal Kitaplarını ve seslerini dosya olarak kaydeder ve adımları gösterir: Speed Reader Lite'ı kurun, o dosyaları ekleyin, sonra Tam Uluslararası'yı kaldırın.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Eski veya ucuz telefonlar için küçük bir uygulama, Android 8.0 veya üstü. Her sürümdeki altı Kutsal Kitabı (KJV, BSB, WLC, LXX, SBLGNT, BYZ) ve bir bölgenin Kutsal Kitaplarını içerir, ses yoktur: istediğiniz sesi sonra ekleyin. Telefonda adı <em>Speed Reader</em>'dır ve diğer sürümlerin yanına kurulur. Bölgenizi seçin: 2017'den beri çoğu telefon için 64 bit, daha eskiler için 32 bit.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Güney Asya",
+        "lite-east-asia": "Doğu ve Güneydoğu Asya",
+        "lite-middle-east": "Orta Doğu ve Orta Asya",
+        "lite-europe-americas": "Avrupa ve Amerika"
+      },
+      "abi": {
+        "arm64": "64 bit telefonlar",
+        "armv7": "32 bit telefonlar (eski)"
+      },
+      "steps": "<ol>\n  <li>Hangisi olduğundan emin değil misiniz? Önce 64 biti deneyin. Android uygulamanın uyumlu olmadığını söylerse 32 biti kullanın.</li>\n  <li>Diğer sürümler gibi kurun (yukarıdaki Android'e bakın).</li>\n  <li>Dinlemek için <a href=\"#voices\">Sesler</a>'den bir ses ya da bir <a href=\"#langpacks\">dil paketi</a> indirin, sonra <em>⚙ Settings → 📚 Library → Add from a file</em>. Aynı anda birden çok dosya seçebilirsiniz.</li>\n  <li>Başka bir bölgenin Kutsal Kitapları: o bölgenin dil paketi aynı şekilde eklenir.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 veya 11, 64 bit. İngilizce sürüm: KJV, BSB, İbranice ve Grekçe metinler; İngilizce, İbranice ve Grekçe seslerle. Diğer diller: bir <a href=\"#langpacks\">dil paketi</a> ekleyin.",
+      "files": {
+        "windows-setup": "Kurulum programı: sizin için kurar, yönetici parolası gerekmez",
+        "windows": "Ya da: zip içinde uygulama, kendi klasöründen çalışır"
+      },
+      "steps": "<ol>\n  <li>Kurulum dosyasını bir klasöre koyun. Başka diller için aynı klasöre bir dil paketi açın; böylece <em>Language packs</em> klasörü kurulumun yanında durur.</li>\n  <li>Kurulumu çalıştırın. Windows SmartScreen uyarırsa <em>Ek bilgi</em> → <em>Yine de çalıştır</em>'ı seçin.</li>\n  <li>Kurulum, <em>Language packs</em> klasöründeki dilleri listeler: istediklerinizi işaretleyin, sonra <em>Install</em>. Uygulama açıldığında bunlar dil listesinde zaten işaretli olur: onaylayın, uygulama onları ekler. Sonra: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Kaldırmak için: Windows'ta <em>Ayarlar → Uygulamalar → Bible Speed Reader → Kaldır</em>.</li>\n</ol>\n<p>Zip: üzerine sağ tıklayın, <em>Tümünü Ayıkla</em>'yı seçin, klasörü açın ve <em>Bible Speed Reader.exe</em>'yi çalıştırın; dil paketleri onun yanına konur. Bir hata <code>VCRUNTIME140.dll</code> veya <code>MSVCP140.dll</code> diyorsa Microsoft'un <em>Visual C++ Redistributable (x64)</em> paketini kurun ve yeniden deneyin.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel işlemcili, macOS 13 (Ventura) veya üstü bir Mac. Apple Silicon Mac'ler (M1 ve sonrası) için sürüm yakında.",
+      "files": {
+        "mac-dmg": "Disk görüntüsü (.dmg)",
+        "mac-zip": "Ya da: zip içinde uygulama"
+      },
+      "steps": "<ol>\n  <li>.dmg dosyasını açın ve <em>Bible Speed Reader</em>'ı <em>Applications</em>'a sürükleyin. (Zip ile: açın ve uygulamayı <em>Applications</em>'a taşıyın.)</li>\n  <li>İlk seferde, <em>Applications</em>'ta uygulamaya Control tuşuna basılı tutarak tıklayın, <em>Open</em>'ı seçin, sonra yine <em>Open</em>.</li>\n  <li><em>Open</em> düğmesi yoksa uygulamayı bir kez açmayı deneyin, sonra <em>System Settings</em> → <em>Privacy &amp; Security</em>'ye gidip <em>Open Anyway</em>'i seçin.</li>\n</ol>\n<p>macOS, uygulama Apple'a kayıtlı olmadığı için uyarır. Önce aşağıdaki sağlama toplamını kontrol edin.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64 bit (x86_64) bir bilgisayar. Sisteminize uygun dosyayı seçin.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Her dağıtım (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Dosyanıza uygun satırı kullanın: ilki .deb, sonra .rpm, sonra Arch, sonra AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 veya daha yenisini çalıştıran, Kalıcı Depolama'sı olan bilgisayarlar için. Yönetici parolası ve internet gerekmez. İnananların zulüm gördüğü ulusların dilleri ve büyük dünya dilleriyle gelir; hangilerini tutacağınızı siz seçersiniz.",
+      "files": {
+        "tails": "Tails paketi: uygulama ve kurulum betiği"
+      },
+      "steps": "<ol>\n  <li>Tails'te <em>Applications → Tails → Persistent Storage</em>'ı açın ve <em>Persistent Folder</em> ile <em>Dotfiles</em>'ı etkinleştirin. Tails'i yeniden başlatın ve Persistent Storage'ın kilidini açın.</li>\n  <li>Paketi indirin (veya bir USB'den kopyalayın), <a href=\"#verify\">sağlama toplamını kontrol edin</a> ve açın: bir klasöre çıkar.</li>\n  <li>Klasörü <code>Persistent</code>'e taşıyın, içinde sağ tıklayın, <em>Open in Terminal</em>'i seçin ve çalıştırın: <code>sh install.sh</code></li>\n  <li>Bible Speed Reader'ı <em>Applications → Education</em>'dan açın. Notlarınız ve yer imleriniz şifreli Persistent Storage'da kalır.</li>\n</ol>\n<p>Güncellemek için aynısını daha yeni paketle yapın. Tüm adımlar: <a href=\"tools.html#tails\">Tails bilgisayarları</a>.</p>\n<p>Diğer diller: <code>sh install.sh</code>'yi çalıştırmadan önce bir <a href=\"#langpacks\">dil paketini</a> klasöre açın. Persistent Storage'da hangi dillerin tutulacağını sorar.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Bir Live Linux USB: neredeyse her 64 bit PC için bir USB bellekte (4 GB veya daha büyük) küçük bir Linux sistemi. Doğrudan Kutsal Kitap uygulamasına başlar, hiçbir ağı yoktur ve bilgisayar kapatıldığında her şeyi unutur.",
+      "files": {
+        "live": "Live Linux USB kalıbı (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Görüntünün sağlama toplamını kontrol edin</a>.</li>\n  <li>USB belleğe yazın (bu belleği siler): balenaEtcher (Windows, Mac, Linux), \"DD Image\" kipinde Rufus (Windows) veya GNOME Disks → <em>Restore Disk Image</em> (Linux) ile.</li>\n  <li>Belleği bilgisayara takın, açın ve önyükleme menüsünden (genellikle F12, F11, F9 veya Esc) belleği seçin.</li>\n</ol>\n<p>Belleği başka bir belleğe kopyalayabilen bir menü için uygulamayı kapatın. Tüm adımlar: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Tüm Kutsal Kitapları ve tüm sesleri içerir: ilk ekran hangi dillerin gösterileceğini sorar.</p>"
+    },
+    "langpacks": {
+      "title": "Dil paketleri",
+      "req": "Bir dilin Kutsal Kitapları ve sesleri, her sürüm için. Her Kutsal Kitap bizim tarafımızdan imzalanır ve her ses uygulamanın kendi listesine göre kontrol edilir: değiştirilmiş her şey reddedilir.",
+      "all": "Tüm diller tek pakette",
+      "deb": "Debian ve Ubuntu paketi",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: paketi açın, böylece <em>Language packs</em> klasörü uygulamanın yanında olsun (kurulum programının veya <em>Bible Speed Reader.exe</em>'nin, AppImage'ın ya da Tails <em>install.sh</em>'nin yanında); sonra uygulamayı açıp dillerinizi işaretleyin.</li>\n  <li>Telefon veya Mac: açın, sonra <em>⚙ Settings → 📚 Library → Add from a file</em> ile .bsr ve .bsv dosyalarını seçin.</li>\n  <li>Debian veya Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, sonra uygulamada dilleri işaretleyin.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Sesler",
+      "req": "Speed Reader Lite için ya da herhangi bir sürüme ses eklemek için (dil paketlerinde de sesler vardır). Dilinizin sesini indirip uygulamada ekleyin: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Uygulama her ses dosyasını kontrol eder ve değiştirilmiş olanı reddeder.",
+      "files": {
+        "voice-en": "İngilizce (tüm İngilizce sesler)",
+        "voice-ar-female-arabic-1": "Arapça: kadın sesi",
+        "voice-fa-male-persian-1": "Farsça: erkek sesi 1",
+        "voice-fa-male-persian-2": "Farsça: erkek sesi 2",
+        "voice-fr-female-french-1": "Fransızca: kadın sesi",
+        "voice-grc-female-greek-1": "Grekçe: kadın sesi",
+        "voice-he-male-hebrew-1": "İbranice: erkek sesi",
+        "voice-ko-female-korean-1": "Korece: kadın sesi"
+      },
+      "steps": "<ol>\n  <li>Ses dosyasını (.bsv) telefona indirin ya da kopyalayın.</li>\n  <li>Uygulamada ⚙ Settings → 📚 Library → <em>Add from a file</em>'ı açın ve dosyayı seçin.</li>\n  <li><em>Added</em> göründüğünde sesi ⚙ Settings → 🔊 Listening'de seçin.</li>\n</ol>\n<p>Sesler, uygulamanın Paylaş düğmesiyle telefondan telefona da geçebilir.</p>",
+      "voice": "ses"
+    },
+    "source": {
+      "title": "Tam kaynak kod",
+      "req": "Uygulamanın her sürümünü, Tails paketini, Live USB'yi ve bu siteleri oluşturmak için gereken her şey. GPL-3.0 lisansı.",
+      "files": {
+        "source": "Kaynak kod (.tar.gz)"
+      },
+      "summary": "Nasıl derlenir",
+      "steps": "<ol>\n  <li>Açın: <code>tar -xzf {source}</code></li>\n  <li>İçindeki <code>README.md</code>'yi (İngilizce) okuyun: her derlemenin neye ihtiyacı olduğunu listeler (Rust, Node.js ve Android için Android SDK ve NDK).</li>\n  <li><code>tools/build-release.sh</code> ile derleyin, örneğin <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ses modelleri ve konuşma motoru bizim kodumuz değildir, bu yüzden içinde yoktur: <code>tools/fetch-voices.sh</code> ve <code>tools/fetch-onnxruntime.sh</code> onları indirir ve her dosyayı kaynakta kayıtlı sağlama toplamlarına göre kontrol eder.</p>"
+    },
+    "bibles": {
+      "title": "Her Kutsal Kitap ayrı: kendi seçiminizi yapın",
+      "req": "Uygulamadaki her Kutsal Kitap aynı zamanda kendi başına bir dosyadır ve uygulama gibi imzalıdır. Yalnızca ihtiyacınız olanı seçin: cihazınız için uygulama, sonra dilleriniz için Kutsal Kitaplar ve sesler. Daha küçük indirmeler, istemediğiniz hiçbir şey yok.",
+      "steps": "<ol>\n  <li>Cihazınız için uygulamayı kurun (Android'de en küçüğü Speed Reader Lite) ve <a href=\"#verify\">sağlama toplamını denetleyin</a>.</li>\n  <li>Aşağıda dilinizi açın ve istediğiniz Kutsal Kitapları, varsa sesiyle birlikte indirin.</li>\n  <li>Uygulamada: ⚙ Settings → 📚 Library → <em>Add from a file</em>, ve bütün dosyaları birden seçin. Uygulama her dosyayı denetler ve değiştirilmiş olanı reddeder.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrentler",
+      "warning": "<p><strong>Bir torrent kullanmadan önce sizi kimin görebileceğini bilin.</strong> Torrent dosyayı ona sahip başka insanlardan indirir ve siz indirirken onu geri paylaşır. Bu şu anlama gelir:</p>\n<ul>\n  <li><strong>Aynı dosyayı indiren herkes internet adresinizi görebilir.</strong> Bazı hükümetler ve şirketler kimin neyi indirdiğini görmek için torrentleri izler. İzleyici (tracker, indirenleri birbiriyle tanıştıran sunucu) da adresinizi görür.</li>\n  <li><strong>VPN yalnızca güveni başka yere taşır.</strong> Adresinizi torrentteki diğerlerinden gizler, ama VPN şirketi ne yaptığınızı görebilir.</li>\n  <li><strong>Kutsal Kitap okumanın tehlikeli olduğu yerde sıradan torrenti kullanmayın.</strong> Tor Browser ile onion sitemizi ya da I2P içinde I2P torrentini kullanın; orada gerçek adresiniz görünmez. (Torrentleri Tor üzerinden çalıştırmayın: adresinizi açığa çıkarabilir ve Tor'u herkes için yavaşlatır.)</li>\n  <li><strong>Kısıtlı bir ülkede evden paylaşmayı (seed) sürdürmeyin.</strong> İndirme bitince torrenti durdurun.</li>\n  <li><strong>İndirdiğiniz şeyin sağlama toplamını her zaman denetleyin</strong> (bkz. <a href=\"#verify\">İndirmenizi kontrol edin</a>). Torrent her parçayı geldikçe denetler, ama dosyanın bizim olduğunu yalnızca imzalı sağlama toplamı listesi gösterir.</li>\n</ul>\n<p>Torrentlerin sizin için güvenli olduğu yerde, yardım etmenin iyi bir yoludur: paylaşmayı sürdüren her kişi uygulamayı daha hızlı ulaşılır ve engellenmesi daha zor yapar.</p>",
+      "req_web": "Bir torrent programında bir magnet bağlantısı açın ya da .torrent dosyasını indirin. Bunlar herkese açık izleyicileri ve torrent ağının kendisini kullanır; bu yüzden izleyiciler engellense bile çalışmaya devam eder.",
+      "req_i2p": "I2P'nin kendi torrent programı için (I2P yönlendirici konsolundaki I2PSnark): .torrent dosyasını indirin ve oraya ekleyin. Her şey I2P içinde kalır.",
+      "req_onion": "Onion sitesinde torrent sunulmaz: Tor üzerinden torrent çalıştırmak adresinizi açığa çıkarabilir. Doğrudan buradan indirin ya da I2P sitesinin torrentlerini I2P içinde kullanın.",
+      "magnet": "magnet bağlantısı",
+      "all": "Bütün indirmeler tek bir torrentte",
+      "not_yet": "Bu sürümün torrentleri henüz hazır değil."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ve iPad (iOS) <span class=\"soon-tag\">Yakında</span></h2>\n<p class=\"req\">iPhone ve iPad için bir sürüm hazırlanıyor ve diğerleri gibi o da ücretsiz olacak.</p>\n<p>Bu arada tarayıcıda <a href=\"read/\">Çevrimiçi oku</a> ile okuyabilirsiniz.<!--onion--> iPhone'da bu siteyi, Tor Project'in iOS için önerdiği tarayıcı olan <em>Onion Browser</em>'da açın. O ziyarette sesi indirmeyi seçerseniz sesli de okuyabilir.<!--/onion--><!--i2p--> iPhone için I2P tarayıcısı yok: onion sitemizi <em>Onion Browser</em>'da açın.<!--/i2p--><!--web--> Uygulamanın kendi sesleriyle, tarayıcınızda çalışarak sesli de okur.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Kutsal Kitap",
+    "language": "Dil",
+    "voice": "Ses"
+  },
+  "bibles_menu": {
+    "label": "Kutsal Kitaplar",
+    "bibles": "Mevcut Kutsal Kitaplar",
+    "authentic": "Onları nasıl sadık tutuyoruz",
+    "corrections": "Düzeltmeler",
+    "bsb": "BSB"
+  }
+}

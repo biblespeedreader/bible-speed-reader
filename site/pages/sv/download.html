@@ -1,0 +1,44 @@
+<!-- title: Ladda ner | nav: download | description: Ladda ner Bible Speed Reader för Android, Windows, Mac, Linux och Tails, eller som Live USB. iPhone och iPad kommer snart. -->
+<h1>Ladda ner Bible Speed Reader</h1>
+<p class="lead">Version {{version}}. Gratis för alla. Varje nedladdning innehåller sina biblar och röster, så efter installationen behöver du aldrig internet igen. Full International och Live USB har alla {{bible_count}} biblar, på {{language_count}} språk, med alla röster vi har. Den engelska appen och datorapparna har de engelska, hebreiska och grekiska biblarna med deras röster; på en dator lägger du till andra språk med ett språkpaket. Speed Reader Lite har de hebreiska, grekiska och engelska biblarna plus sin regions, utan röster. På Android är den engelska appen, Full International och Lite separata appar: du kan installera dem sida vid sida, och ingen ersätter en annan.</p>
+
+<div class="note warn">
+  <p><strong>Ladda bara ner appen från någon av våra tre webbplatser:</strong> den vanliga webbplatsen, onion-webbplatsen eller I2P-webbplatsen (se <a href="access.html">Åtkomst</a>). En kopia från något annat ställe kan ha ändrats för att spionera på dig. Innan du installerar, jämför filens SHA-256-kontrollsumma med den som visas här (se <a href="#verify">Kontrollera din nedladdning</a>).</p>
+</div>
+
+<p class="muted small">De flesta filer är stora eftersom rösterna finns inuti dem. Speed Reader Lite är liten (cirka 40 MB): lägg bara till de röster du behöver. På en dator lägger du till andra språk med ett språkpaket. <!--onion-->Över Tor kan en nedladdning ta tid; om den stannar, starta den igen.<!--/onion--><!--i2p-->Över I2P kan en nedladdning ta lång tid, ofta längre än över Tor; om den stannar, starta den igen.<!--/i2p--> Du kan också få en kopia av någon du litar på och kontrollera dess kontrollsumma här.</p>
+
+{{downloads}}
+
+<h2 id="verify">Kontrollera din nedladdning</h2>
+<p>En kontrollsumma är som ett fingeravtryck för en fil. Om ens en byte har ändrats blir kontrollsumman helt annorlunda. Jämför resultatet med kontrollsumman som visas ovan för den filen. Om de inte stämmer, installera inte.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB och röstfilerna kontrolleras på samma sätt, på Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Alla kontrollsummor i en fil: <a href="files/SHA256SUMS">SHA256SUMS</a>. På Linux eller Mac kan du kontrollera alla filer du laddat ner på en gång: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Om kontrollsumman inte stämmer</h3>
+<p>En annan kontrollsumma betyder inte alltid att någon har ändrat filen. Oftast avbröts nedladdningen eller tog slut för tidigt, oavsett om den kom från vår webbplats, onion- eller I2P-webbplatsen, en torrent eller en kopia någon gav dig. Radera filen, ladda ner den igen och kontrollera igen.</p>
+<p>Om den fortfarande inte stämmer, installera den inte. Hämta den från en annan av våra webbplatser, eller från någon du litar på, och kontrollera den kopian. Om du fortfarande har problem, kontakta oss: biblespeedreader@proton.me.</p>
+
+<h3>Kontrollera att kontrollsummorna är våra</h3>
+<p>Den som kopierar den här webbplatsen till en falsk adress kan ändra filerna och kontrollsummorna tillsammans. För att förhindra det signerar vi kontrollsummelistan med vår utgivarnyckel, som bara vi har. Ladda ner <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> och vår publika nyckel <a href="files/publisher.pem">publisher.pem</a>, och kör sedan (OpenSSL 3 eller nyare; Linux och Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Det måste stå <em>Signature Verified Successfully</em>. Nyckelns fingeravtryck är <span class="hash">{{publisher_fp}}</span>, samma som appen visar för varje äkta bibel. Spara en kopia av <code>publisher.pem</code>: om ett senare besök erbjuder en annan nyckel, lita inte på den.</p>
+
+<h3>Android: signeringscertifikatet</h3>
+<p>Android-appen är signerad med vår releasenyckel. Android vägrar att uppdatera appen med en kopia som signerats av någon annan. Om du har en dator med Android SDK kan du själv kontrollera certifikatet:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Alla tre Android-utgåvorna är signerade med samma nyckel.</p>
+<p>Certifikatets SHA-256-sammanfattning måste vara:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Bibeltexterna i appen</h2>
+<p>Varje bibel i appen är signerad. Appen kontrollerar signaturen varje gång den öppnar en bibel och vägrar en som har ändrats. Tryck på ✓ bredvid översättningens namn: en äkta bibel visar <em>Verified</em> och vårt utgivarfingeravtryck (<a href="authentic.html">så fungerar det</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Om en bibel någon gång visar ett annat fingeravtryck, eller <em>Unverified publisher</em>, kom den inte från oss. Biblar och röster som läggs till i ⚙ Settings → 📚 Library kontrolleras på samma sätt: appen vägrar alla som har ändrats.</p>
+<p>Appens källkod finns under <a href="source.html">Källkod</a>.</p>

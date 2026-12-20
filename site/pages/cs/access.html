@@ -1,0 +1,70 @@
+<!-- title: Přístup | nav: access | description: Naše tři weby: běžný web, onion web pro Tor a web I2P, a jak se na každý bezpečně dostat. -->
+<h1>Jak se dostat na tento web</h1>
+<p class="lead">Bible Speed Reader má tři weby se stejnou aplikací, stejnými Biblemi a stejnými podepsanými kontrolními součty. Vyberte ten, který je tam, kde žijete, nejbezpečnější.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Jste na běžném webu.</strong> Pokud je tam, kde žijete, čtení Bible nebezpečné, použijte místo toho onion web nebo web I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Jste na onion webu,</strong> přes Tor. Ten doporučujeme, pokud je tam, kde žijete, čtení Bible nebezpečné.</p><!--/onion-->
+<!--i2p-->  <p><strong>Jste na webu I2P,</strong> přes síť I2P. Je stejně soukromý jako onion web, pro případ, že je Tor blokován, nebo pokud už I2P používáte.</p><!--/i2p-->
+</div>
+
+<h2>Který mám použít?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Běžný web</h3>
+    <p><strong>Pro:</strong> každého tam, kde Bible není omezována.</p>
+    <p><strong>Potřebujete:</strong> jakýkoli prohlížeč.</p>
+    <p><strong>Online čtečka:</strong> předčítá hlasy aplikace.</p>
+    <p><strong>Soukromí:</strong> váš poskytovatel internetu vidí, že web navštěvujete, ale ne co čtete.</p>
+  </div>
+  <div class="card">
+    <h3>Onion web (Tor)</h3>
+    <p><strong>Pro:</strong> každého v ohrožení. <strong>Doporučeno.</strong></p>
+    <p><strong>Potřebujete:</strong> Tor Browser, nebo Onion Browser na iPhonu.</p>
+    <p><strong>Online čtečka:</strong> nic se neukládá. Předčítání, chcete-li, s hlasem staženým při každé návštěvě.</p>
+    <p><strong>Soukromí:</strong> nikdo, kdo sleduje, nevidí, kdo web navštěvuje, a my také ne.</p>
+  </div>
+  <div class="card">
+    <h3>Web I2P</h3>
+    <p><strong>Pro:</strong> každého v ohrožení tam, kde je Tor blokován, nebo kdo už používá I2P.</p>
+    <p><strong>Potřebujete:</strong> program I2P a prohlížeč pro něj nastavený.</p>
+    <p><strong>Online čtečka:</strong> nic se neukládá. Předčítání, chcete-li, s hlasem staženým při každé návštěvě.</p>
+    <p><strong>Soukromí:</strong> nikdo, kdo sleduje, nevidí, kdo web navštěvuje, a my také ne.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Naše adresy</h2>
+<ul>
+  <li><strong>Běžný web:</strong> {{addr:web}}</li>
+  <li><strong>Onion web:</strong> {{addr:onion}}</li>
+  <li><strong>Web I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Falešné kopie webu mohou vypadat přesně jako ten náš.</strong> Zkontrolujte celou adresu, písmeno po písmenu, s adresou, kterou jste dostali od někoho, komu důvěřujete, a uložte si ji do záložek. Ať používáte kterýkoli web, ověřte kontrolní součet každého stažení: seznam stažení je podepsán naším vydavatelským klíčem, otisk <code>{{publisher_fp}}</code>, a je stejný na všech třech webech (viz <a href="download.html#verify">Ověřte své stažení</a>). Pokud se kontrolní součet neshoduje, nejprve soubor smažte a stáhněte znovu: přerušené stahování je nejčastější příčina. Pokud se stále neshoduje, neinstalujte ho (viz <a href="download.html#mismatch">Pokud se kontrolní součet neshoduje</a>).</p>
+</div>
+
+<h2 id="web">Běžný web</h2>
+<p>Otevřete adresu v jakémkoli prohlížeči. Nic dalšího není potřeba.</p>
+<p>Online čtečka stáhne své hlasy, když poprvé posloucháte (angličtina asi 100 MB, hebrejština nebo řečtina asi 65 MB), proto začněte na Wi-Fi. Vaše nastavení, poznámky a záložky ukládá jen v tomto prohlížeči.</p>
+
+<h2 id="onion">Onion web, s Torem</h2>
+<ol>
+  <li><strong>Získejte Tor Browser</strong> z <code>torproject.org</code> (Windows, Mac, Linux a Android). Na iPhonu a iPadu použijte <em>Onion Browser</em>, prohlížeč, který Tor Project doporučuje pro iOS.</li>
+  <li><strong>Pokud je web Tor Projectu blokován,</strong> požádejte o kopii službu GetTor (viz <code>gettor.torproject.org</code>), nebo ji získejte od někoho, komu důvěřujete.</li>
+  <li><strong>Otevřete Tor Browser a připojte se.</strong> Pokud je tam, kde žijete, blokován samotný Tor, použijte most: v nastavení připojení Tor Browseru zvolte vestavěný most, například <em>Snowflake</em> nebo <em>obfs4</em>.</li>
+  <li><strong>Napište onion adresu</strong> přesně a uložte si ji do záložek.</li>
+  <li><strong>Pro nejvyšší bezpečnost</strong> nastavte úroveň zabezpečení Tor Browseru na <em>Safest</em>. Naše stránky na té úrovni fungují. Online čtečka potřebuje JavaScript, takže na <em>Safest</em> nepoběží: použijte místo ní aplikaci.</li>
+</ol>
+
+<h2 id="i2p">Web I2P</h2>
+<ol>
+  <li><strong>Nainstalujte I2P</strong> z <code>geti2p.net</code>, nebo menší <em>i2pd</em> z <code>i2pd.website</code>, na Windows, Mac nebo Linux. Na Androidu použijte aplikaci I2P ze stejného webu nebo z F-Droidu. Pro iPhone aplikace I2P neexistuje; použijte místo toho onion web s Onion Browserem.</li>
+  <li><strong>Spusťte ho a počkejte.</strong> Napoprvé trvá připojení k síti několik minut. Nechte ho běžet.</li>
+  <li><strong>Použijte prohlížeč nastavený jen pro I2P,</strong> ne svůj běžný prohlížeč. Instalace I2P pro Windows ho může nastavit za vás. Jinak si vytvořte samostatný profil prohlížeče, který používá HTTP proxy <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Napište adresu I2P</strong> přesně a uložte si ji do záložek.</li>
+  <li><strong>Vypněte JavaScript</strong> pro nejvyšší bezpečnost. Naše stránky fungují i bez něj. Online čtečka potřebuje JavaScript; pokud ho necháte vypnutý, použijte místo ní aplikaci.</li>
+</ol>
+<p class="muted small">I2P je pomalejší než Tor, takže velká stahování trvají dlouho. Pokud se nějaké zastaví, spusťte ho znovu.</p>
+
+<h2 id="app">Nejbezpečnější cesta: aplikace</h2>
+<p>Po instalaci aplikace nepotřebuje vůbec žádný internet, žádný web ani síť. Lze ji předávat z člověka na člověka paměťovou kartou nebo přenosem souborů a každou kopii lze ověřit proti podepsaným kontrolním součtům. Viz <a href="download.html">Stáhnout</a> a <a href="security.html#stay-safe">Jak zůstat v bezpečí</a>.</p>

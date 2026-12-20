@@ -1,0 +1,84 @@
+{
+  "packages": [
+    {
+      "abbr": "KJV",
+      "encrypted": false,
+      "file": "kjv.bsr",
+      "id": "kjv",
+      "lang": "en",
+      "name": "King James Version"
+    },
+    {
+      "abbr": "BSB",
+      "encrypted": false,
+      "file": "bsb.bsr",
+      "id": "bsb",
+      "lang": "en",
+      "name": "Berean Standard Bible"
+    },
+    {
+      "abbr": "WLC",
+      "encrypted": false,
+      "file": "wlc.bsr",
+      "id": "wlc",
+      "lang": "he",
+      "name": "Tanakh — Westminster Leningrad Codex"
+    },
+    {
+      "abbr": "LXX",
+      "encrypted": false,
+      "file": "lxx.bsr",
+      "id": "lxx",
+      "lang": "grc",
+      "name": "Septuagint (Greek Old Testament)"
+    },
+    {
+      "abbr": "SBLGNT",
+      "encrypted": false,
+      "file": "sblgnt.bsr",
+      "id": "sblgnt",
+      "lang": "grc",
+      "name": "SBL Greek New Testament"
+    },
+    {
+      "abbr": "BYZ",
+      "encrypted": false,
+      "file": "byz.bsr",
+      "id": "byz",
+      "lang": "grc",
+      "name": "Greek NT — Majority (Byzantine) Text"
+    },
+    {
+      "abbr": "SVD",
+      "encrypted": false,
+      "file": "svd.bsr",
+      "id": "svd",
+      "lang": "ar",
+      "name": "الكتاب المقدس — ترجمة فاندايك (Arabic Van Dyck)"
+    },
+    {
+      "abbr": "OPV",
+      "encrypted": false,
+      "file": "opv.bsr",
+      "id": "opv",
+      "lang": "fa",
+      "name": "کتاب مقدس — ترجمه قدیم (Persian Old Version)"
+    },
+    {
+      "abbr": "LSG",
+      "encrypted": false,
+      "file": "lsg.bsr",
+      "id": "lsg",
+      "lang": "fr",
+      "name": "La Sainte Bible — Louis Segond 1910 (French)"
+    },
+    {
+      "abbr": "KRV",
+      "encrypted": false,
+      "file": "krv.bsr",
+      "id": "krv",
+      "lang": "ko",
+      "name": "성경전서 개역한글판 (Korean Revised Version, 1961)"
+    }
+  ]
+}

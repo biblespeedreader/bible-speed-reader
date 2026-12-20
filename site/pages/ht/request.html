@@ -1,0 +1,36 @@
+<!-- title: Mande yon tradiksyon | nav: request | description: Mande yon tradiksyon Bib oswa yon lang, oswa voye kòmantè sou aplikasyon an. -->
+<h1>Mande yon tradiksyon oswa voye kòmantè</h1>
+<p class="lead">Di nou ki lang oswa ki Bib ou bezwen, rapòte yon pwoblèm, oswa di nou sa ki ta fè aplikasyon an pi bon. Demann yo ede nou deside ki Bib pou nou ajoute apre. Ou ka rapòte nou tou yon kopi aplikasyon an y ap vann oswa y ap prezante kòm pa nou: ekri nan mesaj la kote ou te wè l.</p>
+
+<div class="note warn">
+  <p><strong>Pa ekri anyen ki ka idantifye w oswa lòt moun:</strong> pa gen non, adrès imèl, nimewo telefòn, legliz, oswa kote. Nou pa ka reponn mesaj isit la, epi nou kenbe sèlman sa ou ekri ak dat la.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Sou kisa li ye?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Tradiksyon Bib oswa lang</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Pwoblèm nan aplikasyon an</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Kòmantè sou aplikasyon an oswa sit sa a</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Yon kopi y ap vann, oswa yon kopi ki chanje k ap sèvi ak non nou</label>
+  </fieldset>
+
+  <label for="language">Lang <span class="muted">(pou yon demann tradiksyon)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="pa egzanp pèsan, tigrinya, arab">
+
+  <label for="translation">Tradiksyon, si ou konnen l <span class="muted">(pa obligatwa)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="pa egzanp Old Persian Bible 1895">
+
+  <label for="message">Mesaj <span class="muted">(pa obligatwa pou yon demann tradiksyon)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Jiska 1 000 karaktè. Ou ka ekri nan nenpòt lang. Pou yon pwoblèm, ekri sa ou t ap fè, sa ki te pase, ak vèsyon aplikasyon an (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Kite chan sa a vid</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Voye</button>
+</form>
+
+<p class="muted small">Nou ajoute yon tradiksyon sèlman si li san copyright oswa li gen yon lisans lib, li fidèl, epi li soti nan yon sous serye (gade <a href="bibles.html">Bib nou itilize yo</a>). Yon demann pou yon Bib ki gen copyright ede nou konnen ki piblikatè pou nou mande pèmisyon.</p>

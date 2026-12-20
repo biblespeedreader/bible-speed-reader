@@ -1,0 +1,36 @@
+<!-- title: 请求译本 | nav: request | description: 请求一个圣经译本或一种语言，或就应用发送反馈。 -->
+<h1>请求译本或发送反馈</h1>
+<p class="lead">告诉我们您需要哪种语言或哪部圣经，报告错误，或告诉我们怎样能让应用更好。这些请求帮助我们决定下一步添加哪些圣经。您也可以告诉我们有人在出售本应用的副本或冒充我们：请在消息中说明您在哪里看到的。</p>
+
+<div class="note warn">
+  <p><strong>不要写任何能识别您或他人身份的内容：</strong>不要写名字、电子邮件地址、电话号码、教会或地点。我们无法在这里回复消息，我们只保存您输入的内容和日期。</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>这是关于什么的？</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> 一个圣经译本或一种语言</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> 应用中的错误或问题</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> 对应用或本网站的反馈</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> 有人出售的副本，或使用我们名称的被改动副本</label>
+  </fieldset>
+
+  <label for="language">语言 <span class="muted">（用于译本请求）</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="例如：波斯语、提格利尼亚语、阿拉伯语">
+
+  <label for="translation">译本（如果您知道） <span class="muted">（可选）</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="例如：1895 年古波斯语圣经">
+
+  <label for="message">消息 <span class="muted">（译本请求可不填）</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">最多 1,000 个字符。您可以用任何语言书写。如果是错误报告，请说明您做了什么、发生了什么，以及应用版本（Settings → About）。</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">此处留空</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">发送</button>
+</form>
+
+<p class="muted small">我们只添加属于公有领域或采用自由许可证、忠实且来源可靠的译本（见<a href="bibles.html">我们使用的圣经</a>）。对有版权圣经的请求，可以帮助我们知道应该向哪些出版者请求许可。</p>

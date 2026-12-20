@@ -1,0 +1,17 @@
+[package]
+name = "bsr-webvoice"
+description = "The app's voices for the website's reader: the same text → phonemes → tokens code, built as WebAssembly (the browser runs the models)"
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+rust-version.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+bsr-espeak = { path = "../bsr-espeak" }
+bsr-kokoro = { path = "../bsr-kokoro", default-features = false }
+bsr-speechtext = { path = "../bsr-speechtext" }
+serde_json = "1"

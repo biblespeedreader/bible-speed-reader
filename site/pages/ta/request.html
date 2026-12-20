@@ -1,0 +1,36 @@
+<!-- title: மொழிபெயர்ப்பைக் கோருங்கள் | nav: request | description: வேதாகம மொழிபெயர்ப்பையோ மொழியையோ கோருங்கள், அல்லது செயலி பற்றிக் கருத்து அனுப்புங்கள். -->
+<h1>மொழிபெயர்ப்பைக் கோருங்கள் அல்லது கருத்து அனுப்புங்கள்</h1>
+<p class="lead">உங்களுக்கு எந்த மொழி அல்லது வேதாகமம் தேவை என்று சொல்லுங்கள், பிழையைத் தெரிவியுங்கள், அல்லது செயலியை எது மேம்படுத்தும் என்று சொல்லுங்கள். அடுத்து எந்த வேதாகமங்களைச் சேர்ப்பது என்று தீர்மானிக்கக் கோரிக்கைகள் உதவுகின்றன. யாரோ விற்கும் அல்லது எங்களுடையது என்று கூறும் செயலி நகலையும் தெரிவிக்கலாம்; எங்கே கண்டீர்கள் என்று செய்தியில் சொல்லுங்கள்.</p>
+
+<div class="note warn">
+  <p><strong>உங்களையோ வேறொருவரையோ அடையாளம் காட்டக்கூடிய எதையும் எழுதாதீர்கள்:</strong> பெயர்கள், மின்னஞ்சல், தொலைபேசி எண்கள், சபைகள், இடங்கள் வேண்டாம். இங்கே செய்திகளுக்கு நாங்கள் பதில் அளிக்க முடியாது; நீங்கள் தட்டச்சு செய்வதையும் தேதியையும் மட்டுமே வைத்திருக்கிறோம்.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>இது எதைப் பற்றியது?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> வேதாகம மொழிபெயர்ப்பு அல்லது மொழி</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> செயலியில் பிழை அல்லது பிரச்சினை</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> செயலி அல்லது இந்தத் தளம் பற்றிய கருத்து</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> யாரோ விற்கும் நகல், அல்லது எங்கள் பெயரைப் பயன்படுத்தும் மாற்றப்பட்ட நகல்</label>
+  </fieldset>
+
+  <label for="language">மொழி <span class="muted">(மொழிபெயர்ப்புக் கோரிக்கைகளுக்கு)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="உதா. பாரசீகம், Tigrinya, அரபு">
+
+  <label for="translation">மொழிபெயர்ப்பு, தெரிந்தால் <span class="muted">(விருப்பத்தேர்வு)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="உதா. பழைய பாரசீக வேதாகமம் 1895">
+
+  <label for="message">செய்தி <span class="muted">(மொழிபெயர்ப்புக் கோரிக்கைகளுக்கு விருப்பத்தேர்வு)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">அதிகபட்சம் 1000 எழுத்துகள். எந்த மொழியிலும் எழுதலாம். பிழைக்கு, நீங்கள் என்ன செய்தீர்கள், என்ன நடந்தது, செயலியின் பதிப்பு (Settings → About) ஆகியவற்றைச் சொல்லுங்கள்.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">இந்தப் புலத்தைக் காலியாக விடுங்கள்</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">அனுப்பு</button>
+</form>
+
+<p class="muted small">பொதுக் களத்தில் உள்ள அல்லது கட்டற்ற உரிமம் உள்ள, நம்பகமான, நம்பத்தக்க மூலத்திலிருந்து வரும் மொழிபெயர்ப்புகளை மட்டுமே சேர்க்கிறோம் (<a href="bibles.html">நாங்கள் பயன்படுத்தும் வேதாகமங்கள்</a> பார்க்கவும்). பதிப்புரிமை உள்ள வேதாகமங்களுக்கான கோரிக்கைகள், எந்த வெளியீட்டாளர்களிடம் அனுமதி கேட்பது என்று அறிய உதவுகின்றன.</p>

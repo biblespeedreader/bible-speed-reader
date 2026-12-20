@@ -1,0 +1,35 @@
+# The whole system: a kiosk that shows only the Bible app. No network software at all.
+live-boot
+live-config
+live-config-systemd
+systemd-sysv
+dbus-user-session
+sudo
+whiptail
+util-linux
+rfkill
+nftables
+console-setup
+xkb-data
+kbd
+locales
+
+# Screen: a one-app Wayland kiosk, and graphics drivers (software drawing works everywhere).
+cage
+libgl1-mesa-dri
+libegl-mesa0
+libgles2
+mesa-vulkan-drivers
+
+# Sound (ALSA, which the app uses directly).
+alsa-utils
+alsa-ucm-conf
+firmware-sof-signed
+firmware-linux-free
+firmware-amd-graphics
+
+# Fonts for every language of the app: Arabic, Persian, Hebrew, Greek, Ethiopic, Korean, emoji.
+fonts-noto-core
+fonts-noto-cjk
+fonts-noto-color-emoji
+fonts-dejavu-core

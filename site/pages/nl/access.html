@@ -1,0 +1,70 @@
+<!-- title: Hoe je ons bereikt | nav: access | description: Onze drie sites: een gewone website, een onion-site voor Tor en een I2P-site, en hoe je elke site veilig bereikt. -->
+<h1>Hoe je deze site bereikt</h1>
+<p class="lead">Bible Speed Reader heeft drie sites met dezelfde app, dezelfde Bijbels en dezelfde ondertekende controlesommen. Kies de site die het veiligst is waar jij woont.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Je bent op de gewone website.</strong> Als het lezen van de Bijbel gevaarlijk is waar je woont, gebruik dan de onion-site of de I2P-site.</p><!--/web-->
+<!--onion-->  <p><strong>Je bent op de onion-site,</strong> via Tor. Dit is de site die we aanraden als het lezen van de Bijbel gevaarlijk is waar je woont.</p><!--/onion-->
+<!--i2p-->  <p><strong>Je bent op de I2P-site,</strong> via het I2P-netwerk. Hij is net zo privé als de onion-site, voor als Tor geblokkeerd is of als je I2P al gebruikt.</p><!--/i2p-->
+</div>
+
+<h2>Welke moet ik gebruiken?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Gewone website</h3>
+    <p><strong>Voor:</strong> iedereen waar de Bijbel niet beperkt wordt.</p>
+    <p><strong>Nodig:</strong> elke browser.</p>
+    <p><strong>Online lezer:</strong> leest voor met de stemmen van de app.</p>
+    <p><strong>Privacy:</strong> je internetaanbieder ziet dat je hem bezoekt, maar niet wat je leest.</p>
+  </div>
+  <div class="card">
+    <h3>Onion-site (Tor)</h3>
+    <p><strong>Voor:</strong> iedereen die gevaar loopt. <strong>Aanbevolen.</strong></p>
+    <p><strong>Nodig:</strong> Tor Browser, of Onion Browser op de iPhone.</p>
+    <p><strong>Online lezer:</strong> er wordt niets bewaard. Voorlezen als je wilt, met een stemdownload bij elk bezoek.</p>
+    <p><strong>Privacy:</strong> niemand die meekijkt kan zien wie hem bezoekt, wij ook niet.</p>
+  </div>
+  <div class="card">
+    <h3>I2P-site</h3>
+    <p><strong>Voor:</strong> iedereen die gevaar loopt waar Tor geblokkeerd is, of die I2P al gebruikt.</p>
+    <p><strong>Nodig:</strong> het I2P-programma en een browser die ervoor is ingesteld.</p>
+    <p><strong>Online lezer:</strong> er wordt niets bewaard. Voorlezen als je wilt, met een stemdownload bij elk bezoek.</p>
+    <p><strong>Privacy:</strong> niemand die meekijkt kan zien wie hem bezoekt, wij ook niet.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Onze adressen</h2>
+<ul>
+  <li><strong>Gewone website:</strong> {{addr:web}}</li>
+  <li><strong>Onion-site:</strong> {{addr:onion}}</li>
+  <li><strong>I2P-site:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Valse kopieën van een site kunnen er precies zo uitzien als de onze.</strong> Vergelijk het hele adres, letter voor letter, met het adres dat je van iemand hebt gekregen die je vertrouwt, en zet het bij je bladwijzers. Welke site je ook gebruikt, controleer de controlesom van elk bestand: de lijst met bestanden is ondertekend met onze uitgeverssleutel met vingerafdruk <code>{{publisher_fp}}</code> en is op alle drie de sites hetzelfde (zie <a href="download.html#verify">Controleer je download</a>). Als een controlesom niet overeenkomt, verwijder het bestand dan eerst en download het opnieuw: een onderbroken download is de meest voorkomende oorzaak. Komt hij nog steeds niet overeen, installeer het dan niet (zie <a href="download.html#mismatch">Als de controlesom niet overeenkomt</a>).</p>
+</div>
+
+<h2 id="web">De gewone website</h2>
+<p>Open het adres in elke browser. Er is niets anders nodig.</p>
+<p>De online lezer downloadt zijn stemmen de eerste keer dat je luistert (Engels ongeveer 100 MB, Hebreeuws of Grieks ongeveer 65 MB), dus begin via wifi. Hij bewaart je instellingen, notities en bladwijzers alleen in die browser.</p>
+
+<h2 id="onion">De onion-site, via Tor</h2>
+<ol>
+  <li><strong>Download Tor Browser</strong> van <code>torproject.org</code> (Windows, Mac, Linux en Android). Gebruik op iPhone en iPad <em>Onion Browser</em>, de browser die het Tor Project aanraadt voor iOS.</li>
+  <li><strong>Als de site van het Tor Project geblokkeerd is,</strong> vraag dan een kopie aan bij de GetTor-dienst (zie <code>gettor.torproject.org</code>), of krijg er een van iemand die je vertrouwt.</li>
+  <li><strong>Open Tor Browser en maak verbinding.</strong> Als Tor zelf geblokkeerd is waar je woont, gebruik dan een brug: kies in de verbindingsinstellingen van Tor Browser een ingebouwde brug, zoals <em>Snowflake</em> of <em>obfs4</em>.</li>
+  <li><strong>Typ het onion-adres</strong> precies over en zet het bij je bladwijzers.</li>
+  <li><strong>Voor de meeste veiligheid</strong> zet je het beveiligingsniveau van Tor Browser op <em>Safest</em>. Onze pagina’s werken op dat niveau. De online lezer heeft JavaScript nodig en werkt dus niet op <em>Safest</em>: gebruik dan de app.</li>
+</ol>
+
+<h2 id="i2p">De I2P-site</h2>
+<ol>
+  <li><strong>Installeer I2P</strong> van <code>geti2p.net</code>, of de kleinere <em>i2pd</em> van <code>i2pd.website</code>, op Windows, Mac of Linux. Gebruik op Android de I2P-app van dezelfde site of van F-Droid. Er is geen I2P-app voor de iPhone; gebruik daar de onion-site met Onion Browser.</li>
+  <li><strong>Start het en wacht.</strong> De eerste keer duurt het een paar minuten om bij het netwerk te komen. Laat het aan staan.</li>
+  <li><strong>Gebruik een browser die alleen voor I2P is ingesteld,</strong> niet je dagelijkse browser. Het I2P-installatieprogramma voor Windows kan er een voor je instellen. Maak anders een apart browserprofiel met de HTTP-proxy <code>127.0.0.1</code>, poort <code>4444</code>.</li>
+  <li><strong>Typ het I2P-adres</strong> precies over en zet het bij je bladwijzers.</li>
+  <li><strong>Zet JavaScript uit</strong> voor de meeste veiligheid. Onze pagina’s werken zonder. De online lezer heeft JavaScript nodig; zet je het niet aan, gebruik dan de app.</li>
+</ol>
+<p class="muted small">I2P is trager dan Tor, dus grote downloads duren lang. Als een download stopt, begin dan opnieuw.</p>
+
+<h2 id="app">De veiligste weg: de app</h2>
+<p>Na de installatie heeft de app geen internet, geen site en geen netwerk meer nodig. Hij kan van hand tot hand worden doorgegeven op een geheugenkaart of via bestandsoverdracht, en elke kopie kan worden gecontroleerd met de ondertekende controlesommen. Zie <a href="download.html">Downloaden</a> en <a href="security.html#stay-safe">Veilig blijven</a>.</p>

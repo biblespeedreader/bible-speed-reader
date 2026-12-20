@@ -1,0 +1,36 @@
+<!-- title: اطلب ترجمة | nav: request | description: اطلب ترجمة للكتاب المقدس أو لغة، أو أرسل ملاحظاتك عن التطبيق. -->
+<h1>اطلب ترجمة أو أرسل ملاحظاتك</h1>
+<p class="lead">أخبرنا بأي لغة أو أي كتاب مقدس تحتاج إليه، أو أبلغ عن خلل، أو أخبرنا بما يجعل التطبيق أفضل. الطلبات تساعدنا على اختيار الكتب المقدسة التي نضيفها بعد ذلك. ويمكنك أيضًا إخبارنا عن نسخة من التطبيق تُباع أو تُقدَّم على أنها نسختنا: اذكر في الرسالة أين رأيتها.</p>
+
+<div class="note warn">
+  <p><strong>لا تكتب أي شيء يدل عليك أو على أي شخص آخر:</strong> لا أسماء، ولا عناوين بريد إلكتروني، ولا أرقام هواتف، ولا كنائس، ولا أماكن. لا يمكننا الرد على الرسائل هنا، ولا نحفظ إلا ما تكتبه والتاريخ.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ما موضوع رسالتك؟</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> ترجمة للكتاب المقدس أو لغة</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> خلل أو مشكلة في التطبيق</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ملاحظات عن التطبيق أو هذا الموقع</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> نسخة تُباع، أو نسخة معدّلة تستخدم اسمنا</label>
+  </fieldset>
+
+  <label for="language">اللغة <span class="muted">(لطلب ترجمة)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="مثلًا: الفارسية، التغرينية، العربية">
+
+  <label for="translation">الترجمة، إن كنت تعرفها <span class="muted">(اختياري)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="مثلًا: ترجمة فاندايك">
+
+  <label for="message">الرسالة <span class="muted">(اختيارية لطلب الترجمة)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">حتى 1000 حرف. يمكنك الكتابة بأي لغة. عند الإبلاغ عن خلل، اذكر ما فعلته، وما حدث، وإصدار التطبيق (الإعدادات ← حول).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">اترك هذا الحقل فارغًا</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">إرسال</button>
+</form>
+
+<p class="muted small">لا نضيف ترجمة إلا إذا كانت من الملك العام أو بترخيص حر، وأمينة، ومن مصدر موثوق (راجع <a href="bibles.html">الكتب المقدسة التي نستخدمها</a>). وطلب كتاب مقدس محمي بحقوق النشر يساعدنا على معرفة الناشرين الذين نطلب منهم الإذن.</p>

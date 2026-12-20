@@ -1,0 +1,45 @@
+[package]
+name = "bible-speed-reader"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Bible Speed Reader desktop/mobile app (Tauri)"
+
+[lib]
+name = "bsr_app"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+# Production build: serve the embedded app/ assets. `tauri build` turns this on automatically;
+# plain `cargo build --release --features custom-protocol` (as the AUR PKGBUILD does) needs it explicitly.
+custom-protocol = ["tauri/custom-protocol"]
+
+[dependencies]
+zeroize = "1.9.2"
+base64 = "0.23.1"
+bsr-core = { path = "../bsr-core" }
+bsr-net = { path = "../bsr-net" }
+bsr-espeak = { path = "../bsr-espeak" }
+bsr-kokoro = { path = "../bsr-kokoro" }
+bsr-speechtext = { path = "../bsr-speechtext" }
+cpal = "0.18.2"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.157"
+tauri = { version = "2.13.1", features = ["image-png"] }
+tauri-plugin-opener = "2.7.3"
+unicode-normalization = "0.1.26"
+tokio = { version = "1.54.1", features = ["sync", "process", "macros", "time"] }
+
+# Linux, debug builds only (selftest_snapshot): pictures of the window at phone size. Already
+# part of Tauri's own dependencies, so nothing new is linked.
+[target.'cfg(target_os = "linux")'.dependencies]
+webkit2gtk = "=3.1.0"
+cairo-rs = { version = "=0.22.11", features = ["png"] }
+gio = "=0.22.11"
+
+[dev-dependencies]
+tokio = { version = "1.54.1", features = ["rt-multi-thread"] }
+
+[build-dependencies]
+tauri-build = { version = "2.8.1", features = [] }

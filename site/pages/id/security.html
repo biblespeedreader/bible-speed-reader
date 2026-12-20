@@ -1,0 +1,67 @@
+<!-- title: Keamanan | nav: security | description: Cara Bible Speed Reader melindungi teks Alkitab dan orang-orang yang membacanya. -->
+<h1>Cara aplikasi melindungi Anda</h1>
+<p class="lead">Kami membuat aplikasi ini untuk orang-orang yang mungkin diawasi, digeledah, atau dihukum karena membaca Alkitab. Setiap bagiannya dirancang untuk melindungi dua hal: Firman Allah, dijaga persis seperti yang diberikan setiap terjemahan, dan Anda, agar Anda tidak terungkap.</p>
+
+<h2>Tidak ada terjemahan yang bisa diubah diam-diam</h2>
+<ul class="checks">
+  <li><strong>Setiap Alkitab ditandatangani.</strong> Setiap teks membawa tanda tangan digital (Ed25519). Aplikasi memeriksanya setiap kali membuka Alkitab dan menolak salinan mana pun yang diubah, walau hanya satu huruf.</li>
+  <li><strong>Anda bisa melihat siapa penerbitnya.</strong> Alkitab kami menampilkan <em>✓ Verified</em> dan sidik jari penerbit kami, <span class="hash">{{publisher_fp}}</span>. Alkitab yang ditandatangani pihak lain diberi tanda jelas <em>Unverified publisher</em>.</li>
+  <li><strong>Kata-kata setiap terjemahan tidak pernah disunting.</strong> Kami hanya membuang tanda pemformatan agar teks bisa ditampilkan kata demi kata. Setiap Alkitab mencatat asalnya dan apa yang dilakukan terhadapnya (<a href="authentic.html">selengkapnya</a>).</li>
+</ul>
+
+<h2>Tidak ada apa pun tentang Anda yang keluar dari perangkat Anda</h2>
+<ul class="checks">
+  <li><strong>Sepenuhnya luring.</strong> Alkitab dan suara ada di dalam aplikasi (Speed Reader Lite dan aplikasi komputer menyimpan yang Anda tambahkan). Setelah terpasang, aplikasi tidak pernah memerlukan internet.</li>
+  <li><strong>Tanpa izin di Android.</strong> Sejak versi 0.3.6, aplikasi Android tidak meminta izin apa pun, bahkan akses internet, jadi tidak bisa mengirim apa pun dari ponsel Anda. Anda bisa memeriksanya di pengaturan ponsel, pada izin aplikasi.</li>
+  <li><strong>Tanpa akun, tanpa pelacakan.</strong> Tanpa pendaftaran, analitik, iklan, laporan crash, tidak ada yang dikirim balik. Kami tidak tahu siapa yang memakai aplikasi ini, dan tidak ada yang bisa memaksa kami memberitahukannya.</li>
+  <li><strong>Suara tertanam.</strong> Aplikasi membacakan dengan suaranya sendiri, tidak pernah dengan layanan suara ponsel atau komputer, jadi tidak ada orang lain yang mendengar apa yang Anda baca.</li>
+  <li><strong>Hanya Tor, jika suatu saat daring.</strong> Aplikasi memiliki jaringan Tor di dalamnya. Jika suatu saat ditambahkan fitur daring, fitur itu hanya akan tersambung melalui Tor, dan akan berhenti alih-alih tersambung langsung.</li>
+  <li><strong>Tanpa cadangan awan (Android).</strong> Bacaan, catatan, dan penanda Anda tidak pernah disalin ke cadangan Google atau ke ponsel lain.</li>
+</ul>
+
+<h2>Perlindungan jika perangkat Anda diambil</h2>
+<ul class="checks">
+  <li><strong>Kunci catatan Anda.</strong> Catatan dan penanda bisa dikunci dengan frasa sandi (enkripsi AES-256). Tanpa frasa sandi, semuanya tidak bisa dibaca.</li>
+  <li><strong>Layar privasi (Android).</strong> Aktifkan untuk memblokir tangkapan layar dan menampilkan layar kosong di daftar aplikasi terbaru.</li>
+  <li><strong>Berkas Alkitab terenkripsi.</strong> Alkitab bisa dibagikan sebagai berkas terenkripsi yang hanya terbuka dengan frasa sandi, sehingga salinan di kartu memori atau ponsel tidak bisa dibaca orang lain.</li>
+</ul>
+
+<h2>Unduhan yang asli</h2>
+<ul class="checks">
+  <li><strong>Aplikasi Android bertanda tangan.</strong> Android hanya menerima pembaruan yang ditandatangani dengan kunci rilis kami (sidik jari sertifikat di <a href="download.html#verify">halaman unduh</a>).</li>
+  <li><strong>Checksum untuk setiap berkas.</strong> Anda bisa memastikan unduhan Anda persis berkas yang kami terbitkan.</li>
+  <li><strong>Tanpa jejak tersembunyi.</strong> Berkas dan gambar kami tidak membawa nama, tempat, atau detail tersembunyi lain tentang pembuatnya.</li>
+</ul>
+
+<h2>Situs ini</h2>
+<ul class="checks">
+<!--onion-->  <li>Situs ini hanya bisa dicapai sebagai layanan onion, sehingga baik kami maupun pengamat jaringan tidak bisa melihat siapa yang berkunjung.</li>
+  <li>Tidak memakai JavaScript, cookie, fon atau gambar dari luar, maupun pelacak. Berjalan dengan Tor Browser pada <em>Safest</em>.</li>
+  <li>Pembaca daring di <a href="read/">read/</a> adalah satu-satunya bagian yang memerlukan JavaScript. Jika Tor Browser Anda memblokirnya, pakai aplikasi: itu memang pilihan paling aman untuk bacaan sehari-hari.</li>
+  <li>Pembaca daring bisa membacakan dengan suara, hanya jika Anda mau. Suara diunduh melalui Tor setiap kunjungan dan hanya disimpan di memori. Ucapan dibuat di peramban Anda, jadi apa yang Anda baca tidak dikirim ke mana pun. Memerlukan WebAssembly, yang hanya diizinkan Tor Browser pada <em>Standard</em>. Aplikasi membacakan secara luring tanpa semua itu.</li><!--/onion-->
+<!--i2p-->  <li>Situs ini hanya bisa dicapai di dalam jaringan I2P, sehingga baik kami maupun pengamat jaringan tidak bisa melihat siapa yang berkunjung.</li>
+  <li>Tidak memakai JavaScript, cookie, fon atau gambar dari luar, maupun pelacak. Berjalan dengan JavaScript dimatikan.</li>
+  <li>Pembaca daring di <a href="read/">read/</a> adalah satu-satunya bagian yang memerlukan JavaScript. Jika peramban Anda memblokirnya, pakai aplikasi: itu memang pilihan paling aman untuk bacaan sehari-hari.</li>
+  <li>Pembaca daring bisa membacakan dengan suara, hanya jika Anda mau. Suara diunduh melalui I2P setiap kunjungan dan hanya disimpan di memori. Ucapan dibuat di peramban Anda, jadi apa yang Anda baca tidak dikirim ke mana pun. Memerlukan JavaScript dan WebAssembly. Aplikasi membacakan secara luring tanpa semua itu.</li>
+  <li>Pakai peramban yang diatur hanya untuk I2P, bukan peramban sehari-hari, agar situs I2P dan situs biasa tidak pernah bercampur.</li><!--/i2p-->
+<!--web-->  <li>Ini situs biasa. Penyedia internet Anda, dan siapa pun yang mengamati jaringan, bisa melihat bahwa Anda mengunjunginya, tetapi tidak apa yang Anda baca. <strong>Jika membaca Alkitab berbahaya di tempat Anda tinggal, pakai situs onion kami dengan Tor Browser, atau situs I2P kami</strong> (lihat <a href="access.html">Cara mengakses</a>).</li>
+  <li>Halaman-halamannya tidak memakai JavaScript, cookie, fon atau gambar dari luar, maupun pelacak.</li>
+  <li>Pembaca daring di <a href="read/">read/</a> memerlukan JavaScript. Ia membacakan dengan suara milik aplikasi, berjalan di peramban Anda: suara diunduh dari situs ini sekali, diperiksa, dan disimpan oleh peramban. Apa yang Anda baca tidak pernah dikirim ke mana pun.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Tetap aman di tempat yang membatasi iman</h2>
+<p>Tidak ada aplikasi yang bisa membuat Anda tak terlihat. Jika memiliki Alkitab berbahaya di tempat Anda tinggal, pikirkan juga hal-hal ini:</p>
+<ul>
+  <li><strong>Siapa pun yang bisa membuka ponsel Anda bisa melihat bahwa aplikasi ini terpasang.</strong> Pakai kode sandi yang kuat, dan pikirkan siapa yang mungkin memeriksa perangkat Anda, misalnya di perbatasan, di pos pemeriksaan, atau di rumah.</li>
+  <li><strong>Jangan tulis nama di catatan.</strong> Jangan pernah mencatat nama, tempat, atau nomor telepon orang percaya lain. Informasi yang tidak ada tidak bisa ditemukan.</li>
+  <li><strong>Pakai kunci catatan dan, di Android, layar privasi.</strong></li>
+  <li><strong>Jaga perangkat Anda terenkripsi dan diperbarui.</strong> Kebanyakan ponsel modern mengenkripsi dirinya sendiri saat ada kode sandi.</li>
+<!--onion-->  <li><strong>Kunjungi situs ini hanya dengan Tor Browser,</strong> atau situs I2P kami dengan peramban yang diatur untuk I2P, dan dapatkan aplikasi hanya dari situs kami atau dari orang yang Anda percayai, dengan memeriksa checksum.</li><!--/onion--><!--i2p-->  <li><strong>Kunjungi situs ini hanya dengan peramban yang diatur untuk I2P,</strong> atau situs onion kami dengan Tor Browser, dan dapatkan aplikasi hanya dari situs kami atau dari orang yang Anda percayai, dengan memeriksa checksum.</li><!--/i2p--><!--web-->  <li><strong>Kunjungi situs onion kami dengan Tor Browser, atau situs I2P kami,</strong> bukan situs ini, dan dapatkan aplikasi hanya dari situs kami atau dari orang yang Anda percayai, dengan memeriksa checksum (lihat <a href="access.html">Cara mengakses</a>).</li><!--/web-->
+  <li><strong>Bagikan dari tangan ke tangan.</strong> Aplikasi bisa diteruskan lewat kartu memori atau kiriman berkas, tanpa toko aplikasi dan tanpa internet. Toko aplikasi bisa menghapus aplikasi dan mencatat siapa yang memasangnya.</li>
+  <li><strong>Ketahui hukum di tempat Anda berada,</strong> dan tanyakan kepada orang percaya setempat yang Anda percayai bagaimana mereka tetap aman.</li>
+</ul>
+
+<blockquote class="verse">
+  Ingatlah orang-orang yang dipenjarakan seolah-olah kamu dipenjarakan bersama mereka, ingatlah juga orang-orang yang dianiaya sebab kamu pun berada di dalam tubuh.
+  <cite>Ibrani 13:3 (Alkitab Yang Terbuka)</cite>
+</blockquote>

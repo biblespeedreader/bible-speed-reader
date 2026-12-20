@@ -1,0 +1,20 @@
+{
+  "_comment": "Which signed Bibles each edition carries (tools/stage-edition.py). Every edition has the six base Bibles. Bibles come from app/library/ or library-reserved/ and must be signed by the publisher key. Regional Lite editions are for low-cost phones; a Bible not in a region can still be added from a file.",
+  "base": ["kjv", "bsb", "wlc", "lxx", "sblgnt", "byz"],
+  "editions": {
+    "english": ["asv", "fbv"],
+    "international": "all",
+    "lite-africa": ["neno", "yorcb", "ibocb", "haucb", "nyacb", "snacb", "lincb", "somali", "gazcb", "gamo", "gofa", "dawro", "lsg", "blivre", "porblt", "svd", "fbv"],
+    "lite-south-asia": ["hinirv", "bncv", "tamirv", "telirv", "malirv", "mal1910", "marirv", "gujirv", "panirv", "kanirv", "oryirv", "urducv", "nepcv"],
+    "lite-east-asia": ["cuvs", "cuvt", "ccbs", "ccbt", "krv", "shinkai1965", "jpnfb", "vie1923", "thakjv", "thafb", "judson", "ayt", "indags", "tglulb", "angbiblia", "cebulb"],
+    "lite-middle-east": ["svd", "opv", "ckbsv", "turobt", "urducv", "synod", "rusfb"],
+    "lite-europe-americas": ["rv1909", "nbv", "vbl", "blivre", "porblt", "lsg", "riveduta", "diodati", "itafb", "luther1912", "elb1905", "nld1917", "synod", "rusfb", "kulish", "nup", "ukrfb", "psz", "bkr", "snc", "npk", "dk1868", "nspc", "nspl", "kok", "hunnt", "karoli", "dan1871", "swe1917", "finpr", "estnt", "gdanska", "vulgate", "londona", "horner", "asv", "hat1985", "fbv"]
+  },
+  "regions": {
+    "lite-africa": "Africa",
+    "lite-south-asia": "South Asia",
+    "lite-east-asia": "East & Southeast Asia",
+    "lite-middle-east": "Middle East & Central Asia",
+    "lite-europe-americas": "Europe & the Americas"
+  }
+}

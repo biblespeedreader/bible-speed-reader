@@ -1,0 +1,46 @@
+{
+ "correction": [
+  {
+   "ref": "ISA 22:10",
+   "before": "(22:9)",
+   "source": "https://ebible.org/details.php?id=indayt",
+   "after": "",
+   "reason": "In this edition verses 22:10–11 are joined into 22:9, and 22:18 into 22:17; the publisher marks the joined verses with the number of the verse that holds their words. The marker is moved from the verse text to a footnote, so it is not read as Scripture; no words of the Bible are changed. Joined verses are shown empty, as in the app's other Bibles.",
+   "verified_from": "https://alkitab.sabda.org/bible.php?book=Yes&chapter=22&version=ayt (the publisher's text of Isaiah 22: 22:10 \"(22:9)\", 22:11 \"(22:9)\", 22:18 \"(22:17)\")",
+   "date": "2026-12-14",
+   "proposal": "ayt-ISA-22-joined",
+   "note_added": "(22:9)"
+  },
+  {
+   "ref": "ISA 22:11",
+   "before": "(22:9)",
+   "source": "https://ebible.org/details.php?id=indayt",
+   "after": "",
+   "reason": "In this edition verses 22:10–11 are joined into 22:9, and 22:18 into 22:17; the publisher marks the joined verses with the number of the verse that holds their words. The marker is moved from the verse text to a footnote, so it is not read as Scripture; no words of the Bible are changed. Joined verses are shown empty, as in the app's other Bibles.",
+   "verified_from": "https://alkitab.sabda.org/bible.php?book=Yes&chapter=22&version=ayt (the publisher's text of Isaiah 22: 22:10 \"(22:9)\", 22:11 \"(22:9)\", 22:18 \"(22:17)\")",
+   "date": "2026-12-14",
+   "proposal": "ayt-ISA-22-joined",
+   "note_added": "(22:9)"
+  },
+  {
+   "ref": "ISA 22:18",
+   "before": "(22:17)",
+   "source": "https://ebible.org/details.php?id=indayt",
+   "after": "",
+   "reason": "In this edition verses 22:10–11 are joined into 22:9, and 22:18 into 22:17; the publisher marks the joined verses with the number of the verse that holds their words. The marker is moved from the verse text to a footnote, so it is not read as Scripture; no words of the Bible are changed. Joined verses are shown empty, as in the app's other Bibles.",
+   "verified_from": "https://alkitab.sabda.org/bible.php?book=Yes&chapter=22&version=ayt (the publisher's text of Isaiah 22: 22:10 \"(22:9)\", 22:11 \"(22:9)\", 22:18 \"(22:17)\")",
+   "date": "2026-12-14",
+   "proposal": "ayt-ISA-22-joined",
+   "note_added": "(22:17)"
+  }
+ ],
+ "kept": "2026-12-14T11:24:11",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://alkitab.sabda.org/bible.php?book=Yes&chapter=22&version=ayt",
+   "sha256": "d2cf5bda215435b068c2e22ff8ea6fe65bed65f606513b50f94f0462831c9228",
+   "bytes": 49582
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<!-- title: Vraag een vertaling aan | nav: request | description: Vraag een Bijbelvertaling of taal aan, of stuur feedback over de app. -->
+<h1>Vraag een vertaling aan of stuur feedback</h1>
+<p class="lead">Vertel ons welke taal of Bijbel je nodig hebt, meld een fout, of vertel wat de app beter zou maken. Verzoeken helpen ons beslissen welke Bijbels we hierna toevoegen. Je kunt ook een kopie van de app melden die iemand verkoopt of voor de onze laat doorgaan: zeg in je bericht waar je hem zag.</p>
+
+<div class="note warn">
+  <p><strong>Schrijf niets wat jou of iemand anders identificeert:</strong> geen namen, e-mailadressen, telefoonnummers, kerken of plaatsen. We kunnen hier niet op berichten antwoorden, en we bewaren alleen wat je typt en de datum.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Waar gaat dit over?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Een Bijbelvertaling of taal</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Een fout of probleem in de app</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Feedback over de app of deze site</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Een kopie die iemand verkoopt, of een veranderde kopie die onze naam gebruikt</label>
+  </fieldset>
+
+  <label for="language">Taal <span class="muted">(voor een vertaalverzoek)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="bijv. Perzisch, Tigrinya, Arabisch">
+
+  <label for="translation">Vertaling, als je die weet <span class="muted">(optioneel)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="bijv. Oude Perzische Bijbel 1895">
+
+  <label for="message">Bericht <span class="muted">(optioneel bij een vertaalverzoek)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Tot 1000 tekens. Je mag in elke taal schrijven. Vermeld bij een fout wat je deed, wat er gebeurde en de versie van de app (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Laat dit veld leeg</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Versturen</button>
+</form>
+
+<p class="muted small">We voegen een vertaling alleen toe als ze publiek domein is of een vrije licentie heeft, trouw is en uit een betrouwbare bron komt (zie <a href="bibles.html">De Bijbels die we gebruiken</a>). Een verzoek om een auteursrechtelijk beschermde Bijbel helpt ons te weten waar we uitgevers om toestemming moeten vragen.</p>

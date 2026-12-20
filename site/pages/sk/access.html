@@ -1,0 +1,70 @@
+<!-- title: Prístup | nav: access | description: Naše tri weby: bežný web, onion web pre Tor a web I2P, a ako sa na každý bezpečne dostať. -->
+<h1>Ako sa dostať na tento web</h1>
+<p class="lead">Bible Speed Reader má tri weby s rovnakou aplikáciou, rovnakými Bibliami a rovnakými podpísanými kontrolnými súčtami. Vyberte ten, ktorý je tam, kde žijete, najbezpečnejší.</p>
+
+<div class="note good">
+<!--web-->  <p><strong>Ste na bežnom webe.</strong> Ak je tam, kde žijete, čítanie Biblie nebezpečné, použite namiesto toho onion web alebo web I2P.</p><!--/web-->
+<!--onion-->  <p><strong>Ste na onion webe,</strong> cez Tor. Ten odporúčame, ak je tam, kde žijete, čítanie Biblie nebezpečné.</p><!--/onion-->
+<!--i2p-->  <p><strong>Ste na webe I2P,</strong> cez sieť I2P. Je rovnako súkromný ako onion web, pre prípad, že je Tor blokovaný, alebo ak už I2P používate.</p><!--/i2p-->
+</div>
+
+<h2>Ktorý mám použiť?</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Bežný web</h3>
+    <p><strong>Pre:</strong> každého tam, kde Biblia nie je obmedzovaná.</p>
+    <p><strong>Potrebujete:</strong> akýkoľvek prehliadač.</p>
+    <p><strong>Online čítačka:</strong> predčítava hlasmi aplikácie.</p>
+    <p><strong>Súkromie:</strong> váš poskytovateľ internetu vidí, že web navštevujete, ale nie čo čítate.</p>
+  </div>
+  <div class="card">
+    <h3>Onion web (Tor)</h3>
+    <p><strong>Pre:</strong> každého v ohrození. <strong>Odporúčané.</strong></p>
+    <p><strong>Potrebujete:</strong> Tor Browser, alebo Onion Browser na iPhone.</p>
+    <p><strong>Online čítačka:</strong> nič sa neukladá. Predčítanie, ak chcete, s hlasom stiahnutým pri každej návšteve.</p>
+    <p><strong>Súkromie:</strong> nikto, kto sleduje, nevidí, kto web navštevuje, a my tiež nie.</p>
+  </div>
+  <div class="card">
+    <h3>Web I2P</h3>
+    <p><strong>Pre:</strong> každého v ohrození tam, kde je Tor blokovaný, alebo kto už používa I2P.</p>
+    <p><strong>Potrebujete:</strong> program I2P a prehliadač preň nastavený.</p>
+    <p><strong>Online čítačka:</strong> nič sa neukladá. Predčítanie, ak chcete, s hlasom stiahnutým pri každej návšteve.</p>
+    <p><strong>Súkromie:</strong> nikto, kto sleduje, nevidí, kto web navštevuje, a my tiež nie.</p>
+  </div>
+</div>
+
+<h2 id="addresses">Naše adresy</h2>
+<ul>
+  <li><strong>Bežný web:</strong> {{addr:web}}</li>
+  <li><strong>Onion web:</strong> {{addr:onion}}</li>
+  <li><strong>Web I2P:</strong> {{addr:i2p}}</li>
+</ul>
+<div class="note warn">
+  <p><strong>Falošné kópie webu môžu vyzerať presne ako ten náš.</strong> Skontrolujte celú adresu, písmeno po písmene, s adresou, ktorú ste dostali od niekoho, komu dôverujete, a uložte si ju do záložiek. Nech používate ktorýkoľvek web, overte kontrolný súčet každého stiahnutia: zoznam stiahnutí je podpísaný naším vydavateľským kľúčom, odtlačok <code>{{publisher_fp}}</code>, a je rovnaký na všetkých troch weboch (pozri <a href="download.html#verify">Overte svoje stiahnutie</a>). Ak sa kontrolný súčet nezhoduje, najprv súbor zmažte a stiahnite znova: prerušené sťahovanie je najčastejšia príčina. Ak sa stále nezhoduje, neinštalujte ho (pozri <a href="download.html#mismatch">Ak sa kontrolný súčet nezhoduje</a>).</p>
+</div>
+
+<h2 id="web">Bežný web</h2>
+<p>Otvorte adresu v akomkoľvek prehliadači. Nič ďalšie nie je potrebné.</p>
+<p>Online čítačka stiahne svoje hlasy, keď prvýkrát počúvate (angličtina asi 100 MB, hebrejčina alebo gréčtina asi 65 MB), preto začnite na Wi-Fi. Vaše nastavenia, poznámky a záložky ukladá len v tomto prehliadači.</p>
+
+<h2 id="onion">Onion web, s Torom</h2>
+<ol>
+  <li><strong>Získajte Tor Browser</strong> z <code>torproject.org</code> (Windows, Mac, Linux a Android). Na iPhone a iPade použite <em>Onion Browser</em>, prehliadač, ktorý Tor Project odporúča pre iOS.</li>
+  <li><strong>Ak je web Tor Projectu blokovaný,</strong> požiadajte o kópiu službu GetTor (pozri <code>gettor.torproject.org</code>), alebo ju získajte od niekoho, komu dôverujete.</li>
+  <li><strong>Otvorte Tor Browser a pripojte sa.</strong> Ak je tam, kde žijete, blokovaný samotný Tor, použite most: v nastaveniach pripojenia Tor Browsera zvoľte vstavaný most, napríklad <em>Snowflake</em> alebo <em>obfs4</em>.</li>
+  <li><strong>Napíšte onion adresu</strong> presne a uložte si ju do záložiek.</li>
+  <li><strong>Pre najvyššiu bezpečnosť</strong> nastavte úroveň zabezpečenia Tor Browsera na <em>Safest</em>. Naše stránky na tej úrovni fungujú. Online čítačka potrebuje JavaScript, takže na <em>Safest</em> nepobeží: použite namiesto nej aplikáciu.</li>
+</ol>
+
+<h2 id="i2p">Web I2P</h2>
+<ol>
+  <li><strong>Nainštalujte I2P</strong> z <code>geti2p.net</code>, alebo menší <em>i2pd</em> z <code>i2pd.website</code>, na Windows, Mac alebo Linux. Na Androide použite aplikáciu I2P z rovnakého webu alebo z F-Droidu. Pre iPhone aplikácia I2P neexistuje; použite namiesto toho onion web s Onion Browserom.</li>
+  <li><strong>Spustite ho a počkajte.</strong> Prvýkrát trvá pripojenie k sieti niekoľko minút. Nechajte ho bežať.</li>
+  <li><strong>Použite prehliadač nastavený len pre I2P,</strong> nie svoj bežný prehliadač. Inštalácia I2P pre Windows ho môže nastaviť za vás. Inak si vytvorte samostatný profil prehliadača, ktorý používa HTTP proxy <code>127.0.0.1</code>, port <code>4444</code>.</li>
+  <li><strong>Napíšte adresu I2P</strong> presne a uložte si ju do záložiek.</li>
+  <li><strong>Vypnite JavaScript</strong> pre najvyššiu bezpečnosť. Naše stránky fungujú aj bez neho. Online čítačka potrebuje JavaScript; ak ho necháte vypnutý, použite namiesto nej aplikáciu.</li>
+</ol>
+<p class="muted small">I2P je pomalší než Tor, takže veľké sťahovania trvajú dlho. Ak sa niektoré zastaví, spustite ho znova.</p>
+
+<h2 id="app">Najbezpečnejšia cesta: aplikácia</h2>
+<p>Po inštalácii aplikácia nepotrebuje vôbec žiadny internet, žiadny web ani sieť. Dá sa odovzdávať z človeka na človeka pamäťovou kartou alebo prenosom súborov a každú kópiu možno overiť voči podpísaným kontrolným súčtom. Pozri <a href="download.html">Stiahnuť</a> a <a href="security.html#stay-safe">Ako zostať v bezpečí</a>.</p>

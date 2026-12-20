@@ -1,0 +1,67 @@
+<!-- title: Seguridad | nav: security | description: Giunsa pagpanalipod sa Bible Speed Reader ang teksto sa Biblia ug kadtong nagbasa niini. -->
+<h1>Giunsa ka pagpabiling luwas sa app</h1>
+<p class="lead">Gitukod namo kini nga app alang sa mga tawo nga mahimong bantayan, susihon, o silotan tungod sa pagbasa sa Biblia. Ang matag bahin niini gihimo aron panalipdan ang duha ka butang: ang Pulong sa Dios, gitipigan eksakto sama sa paghatag sa matag hubad, ug ikaw, aron dili ka mabutyag.</p>
+
+<h2>Walay hubad nga mausab nga sekreto</h2>
+<ul class="checks">
+  <li><strong>Ang matag Biblia gipirmahan.</strong> Ang matag teksto adunay digital signature (Ed25519). Susihon kini sa app matag higayon nga moabli kini ug Biblia, ug isalikway ang bisan unsang kopya nga adunay giusab bisan usa ka letra.</li>
+  <li><strong>Makita nimo kon kinsa ang nagmantala niini.</strong> Ang among mga Biblia nagpakita og <em>✓ Verified</em> ug sa among publisher fingerprint, <span class="hash">{{publisher_fp}}</span>. Ang Biblia nga gipirmahan sa uban klaro nga gimarkahan og <em>Unverified publisher</em>.</li>
+  <li><strong>Dili gayud i-edit ang teksto sa hubad.</strong> Ang mga marka sa formatting lang ang among tangtangon, aron maipakita ang teksto nga pulong por pulong. Ang matag Biblia nagsulti kon asa kini gikan ug unsa ang gibuhat niini (<a href="authentic.html">dugang pa</a>).</li>
+</ul>
+
+<h2>Walay bisan unsa bahin kanimo nga mobiya sa imong device</h2>
+<ul class="checks">
+  <li><strong>Molihok sa hingpit bisan walay internet.</strong> Anaa sa app ang mga Biblia ug tingog (ang Speed Reader Lite ug ang mga computer app magtipig sa imong gidugang). Human ma-install, dili na gayud kinahanglan ang internet.</li>
+  <li><strong>Walay permission sa Android.</strong> Sukad sa bersyon 0.3.6, ang Android app walay gipangayo nga permission, bisan internet access, mao nga dili kini makapadala ug bisan unsa gikan sa imong telepono. Masusi nimo kini sa mga setting sa imong telepono, ilalom sa mga permission sa app.</li>
+  <li><strong>Walay account, walay pagsubay.</strong> Walay pag-sign up, walay analytics, walay ad, walay crash report, walay ipadala pauli. Wala mi kahibalo kon kinsa ang naggamit sa app, ug dili mi mapugos sa pagsulti niini.</li>
+  <li><strong>Mga tingog nga anaa na sa sulod.</strong> Mobasa og kusog ang app gamit ang kaugalingong mga tingog niini, dili gayud ang speech service sa telepono o computer, mao nga walay laing makadungog kon unsa ang imong gibasa.</li>
+  <li><strong>Tor lang, kon mokonektar man kini online.</strong> Ang app adunay Tor network sa sulod. Kon dunay online nga feature nga idugang bisan kanus-a, mokonektar lang kini pinaagi sa Tor ug mas pilion nga mohunong kaysa mokonektar direkta.</li>
+  <li><strong>Walay cloud backup (Android).</strong> Ang imong pagbasa, nota, ug bookmark dili gayud kopyahon ngadto sa mga backup sa Google o sa laing telepono.</li>
+</ul>
+
+<h2>Panalipod kon kuhaon ang imong device</h2>
+<ul class="checks">
+  <li><strong>I-lock ang imong mga nota.</strong> Ma-lock ang mga nota ug bookmark gamit ang passphrase (AES-256 encryption). Kon walay passphrase, dili kini mabasa.</li>
+  <li><strong>Privacy screen (Android).</strong> I-on kini aron i-block ang mga screenshot ug magpakita ug blangko nga screen sa listahan sa bag-ohay nga mga app.</li>
+  <li><strong>Naka-encrypt nga mga Bible file.</strong> Mapaambit ang Biblia isip naka-encrypt nga file nga maabli lang gamit ang passphrase, mao nga ang kopya sa memory card o telepono dili mabasa sa uban.</li>
+</ul>
+
+<h2>Tinuod nga mga download</h2>
+<ul class="checks">
+  <li><strong>Gipirmahang Android app.</strong> Dawaton lang sa Android ang mga update nga gipirmahan sa among release key (ang fingerprint sa certificate anaa sa <a href="download.html#verify">panid sa download</a>).</li>
+  <li><strong>Mga checksum alang sa matag file.</strong> Makumpirma nimo nga ang imong download eksakto ang file nga among gimantala.</li>
+  <li><strong>Walay tinagong timaan.</strong> Ang among mga file ug hulagway walay ngalan, lokasyon, o ubang tinagong datos bahin sa mga naghimo niini.</li>
+</ul>
+
+<h2>Kini nga site</h2>
+<ul class="checks">
+<!--onion-->  <li>Makuha lang kini isip onion service, mao nga bisan kami o bisan kinsa nga nagbantay sa network dili makakita kon kinsa ang mobisita.</li>
+  <li>Wala kini mogamit ug JavaScript, cookies, gawas nga font o hulagway, o tracker. Molihok kini sa Tor Browser nga gibutang sa <em>Safest</em>.</li>
+  <li>Ang online reader sa <a href="read/">read/</a> mao ra ang bahin nga nagkinahanglan ug JavaScript. Kon i-block kini sa imong Tor Browser, gamita hinuon ang app: mao kana ang mas luwas nga pilianan alang sa regular nga pagbasa.</li>
+  <li>Makabasa og kusog ang online reader, kon pilion lang nimo. Gi-download ang tingog pinaagi sa Tor matag pagbisita ug gitipigan lang sa memory. Gihimo ang pagsulti sa imong browser, mao nga walay bisan unsa nga imong gibasa ang ipadala bisan asa. Kinahanglan niini ang WebAssembly, nga gitugotan lang sa Tor Browser sa <em>Standard</em>. Mobasa og kusog ang app bisan walay internet, walay bisan unsa niini.</li><!--/onion-->
+<!--i2p-->  <li>Makuha lang kini sulod sa I2P network, mao nga bisan kami o bisan kinsa nga nagbantay sa network dili makakita kon kinsa ang mobisita.</li>
+  <li>Wala kini mogamit ug JavaScript, cookies, gawas nga font o hulagway, o tracker. Molihok kini nga naka-off ang JavaScript.</li>
+  <li>Ang online reader sa <a href="read/">read/</a> mao ra ang bahin nga nagkinahanglan ug JavaScript. Kon i-block kini sa imong browser, gamita hinuon ang app: mao kana ang mas luwas nga pilianan alang sa regular nga pagbasa.</li>
+  <li>Makabasa og kusog ang online reader, kon pilion lang nimo. Gi-download ang tingog pinaagi sa I2P matag pagbisita ug gitipigan lang sa memory. Gihimo ang pagsulti sa imong browser, mao nga walay bisan unsa nga imong gibasa ang ipadala bisan asa. Kinahanglan niini ang JavaScript ug WebAssembly. Mobasa og kusog ang app bisan walay internet, walay bisan unsa niini.</li>
+  <li>Gamit ug browser nga gi-set up alang lang sa I2P, dili ang imong adlaw-adlaw nga browser, aron dili gayud magsagol ang mga I2P site ug ang naandang mga site.</li><!--/i2p-->
+<!--web-->  <li>Kini ang naandang site. Makita sa imong internet provider ug sa bisan kinsa nga nagbantay sa network nga gibisita nimo kini, apan dili ang imong gibasa. <strong>Kon peligroso ang pagbasa sa Biblia diin ka nagpuyo, gamita hinuon ang among onion site uban sa Tor Browser, o ang among I2P site</strong> (tan-awa ang <a href="access.html">Pag-access</a>).</li>
+  <li>Ang mga panid niini wala mogamit ug JavaScript, cookies, gawas nga font o hulagway, o tracker.</li>
+  <li>Kinahanglan sa online reader sa <a href="read/">read/</a> ang JavaScript. Mobasa kini og kusog gamit ang kaugalingong mga tingog sa app nga nagdagan sa imong browser: kausa ra i-download ang tingog gikan niini nga site, susihon, ug tipigan sa browser. Ang imong gibasa dili gayud ipadala bisan asa.</li><!--/web-->
+</ul>
+
+<h2 id="stay-safe">Pabiling luwas diin gipugngan ang pagtuo</h2>
+<p>Walay app nga makahimo kanimo nga dili makita. Kon peligroso ang pagbaton ug Biblia diin ka nagpuyo, hunahunaa usab kini:</p>
+<ul>
+  <li><strong>Makita sa bisan kinsa nga makaabli sa imong telepono nga na-install ang app.</strong> Gamit ug lig-on nga passcode, ug hunahunaa kon kinsa ang mahimong mosusi sa imong device, pananglitan sa utlanan, checkpoint, o sa balay.</li>
+  <li><strong>Ayaw pagsulat ug mga ngalan sa mga nota.</strong> Ayaw gayud isulat ang mga ngalan, lokasyon, o numero sa telepono sa ubang mga magtutuo. Ang datos nga wala dili makit-an.</li>
+  <li><strong>Gamita ang lock sa nota ug, sa Android, ang privacy screen.</strong></li>
+  <li><strong>Ipabiling naka-encrypt ug updated ang imong device.</strong> Kadaghanan sa modernong telepono kusa nga mag-encrypt kon adunay passcode.</li>
+<!--onion-->  <li><strong>Bisitaha lang kini nga site gamit ang Tor Browser,</strong> o ang among I2P site gamit ang browser nga gi-set up alang sa I2P, ug kuhaa lang ang app gikan sa among mga site o sa tawo nga imong gisaligan, ug susiha ang checksum.</li><!--/onion--><!--i2p-->  <li><strong>Bisitaha lang kini nga site gamit ang browser nga gi-set up alang sa I2P,</strong> o ang among onion site gamit ang Tor Browser, ug kuhaa lang ang app gikan sa among mga site o sa tawo nga imong gisaligan, ug susiha ang checksum.</li><!--/i2p--><!--web-->  <li><strong>Bisitaha ang among onion site gamit ang Tor Browser, o ang among I2P site,</strong> dili kini nga site, ug kuhaa lang ang app gikan sa among mga site o sa tawo nga imong gisaligan, ug susiha ang checksum (tan-awa ang <a href="access.html">Pag-access</a>).</li><!--/web-->
+  <li><strong>Ipaambit gikan sa tawo ngadto sa tawo.</strong> Mapasa ang app gamit ang memory card o file transfer, walay app store ug walay internet. Ang mga app store makatangtang ug mga app ug makarekord kon kinsa ang nag-install niini.</li>
+  <li><strong>Hibaloa ang mga balaod diin ka anaa,</strong> ug pangutan-a ang kasaligang lokal nga mga magtutuo kon giunsa nila pagpabiling luwas.</li>
+</ul>
+
+<blockquote class="verse">
+  Hinumdomi kadtong nabilanggo, ingon nga kamo atua didto uban kanila, ug ingon nga ang inyong mga lawas gidagmalan sama kanila.
+  <cite>Hebreohanon 13:3 (Balaan nga Bibliya — Unlocked Literal Bible)</cite>
+</blockquote>

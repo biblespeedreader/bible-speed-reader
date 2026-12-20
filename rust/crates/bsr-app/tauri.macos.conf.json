@@ -1,0 +1,13 @@
+{
+  "bundle": {
+    "targets": ["app", "dmg"],
+    "resources": {
+      "voices-bundle/voices/*": "voices/",
+      "macos-native/libonnxruntime.dylib": "onnxruntime/libonnxruntime.dylib"
+    },
+    "macOS": {
+      "minimumSystemVersion": "14.0",
+      "signingIdentity": "-"
+    }
+  }
+}

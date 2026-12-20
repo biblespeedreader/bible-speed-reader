@@ -1,0 +1,36 @@
+<!-- title: 번역 요청 | nav: request | description: 성경 번역이나 언어를 요청하거나, 앱에 대한 의견을 보내십시오. -->
+<h1>번역 요청 또는 의견 보내기</h1>
+<p class="lead">어떤 언어나 어떤 성경이 필요한지 알려 주시거나, 버그를 신고하시거나, 앱을 더 좋게 만들 방법을 알려 주십시오. 요청은 다음에 어떤 성경을 추가할지 정하는 데 도움이 됩니다. 판매되거나 저희 것인 척하는 앱 사본에 대해서도 알려 주실 수 있습니다: 어디서 보셨는지 메시지에 적어 주십시오.</p>
+
+<div class="note warn">
+  <p><strong>당신이나 다른 사람을 알아볼 수 있는 내용은 쓰지 마십시오:</strong> 이름, 이메일 주소, 전화번호, 교회, 장소를 쓰지 마십시오. 여기서는 답장을 드릴 수 없으며, 입력하신 내용과 날짜만 보관합니다.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>무엇에 관한 것입니까?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> 성경 번역이나 언어</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> 앱의 버그나 문제</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> 앱이나 이 사이트에 대한 의견</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> 판매되는 사본, 또는 저희 이름을 쓰는 수정된 사본</label>
+  </fieldset>
+
+  <label for="language">언어 <span class="muted">(번역 요청의 경우)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="예: 페르시아어, 티그리냐어, 아랍어">
+
+  <label for="translation">알고 계시면 번역 이름 <span class="muted">(선택)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="예: 성경전서 1910">
+
+  <label for="message">메시지 <span class="muted">(번역 요청에는 선택)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">1,000자까지. 어떤 언어로든 쓰실 수 있습니다. 버그의 경우 무엇을 했는지, 무슨 일이 일어났는지, 앱 버전(설정 → 정보)을 적어 주십시오.</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">이 칸은 비워 두십시오</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">보내기</button>
+</form>
+
+<p class="muted small">저희는 저작권이 소멸되었거나 자유 라이선스이고, 충실하며, 믿을 만한 출처에서 온 번역만 추가합니다(<a href="bibles.html">저희가 쓰는 성경</a> 참고). 저작권이 있는 성경에 대한 요청은 어느 출판사에 허락을 구해야 할지 아는 데 도움이 됩니다.</p>

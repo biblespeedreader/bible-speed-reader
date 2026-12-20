@@ -1,0 +1,64 @@
+{
+ "correction": [
+  {
+   "ref": "LUK 17:36",
+   "before": "Zwei werden auf dem Felde sein: der eine wird angenommen, der andere wird preisgegeben werden.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Zwei werden auf dem Felde sein: der eine wird angenommen, der andere wird preisgegeben werden.",
+   "reason": "The eBible digital text of the Elberfelder 1905 has a bracketed verse number \"(17:36)\" at the start of Luke 17:37. The Greek critical text leaves the number 36 out and keeps this verse as 37, so the bracket is an error in the digital text. It is removed; the verse is unchanged. Verse 17:36 (\"Zwei werden auf dem Felde sein…\") is in the eBible source but not in a second copy of the Elberfelder 1905 (bibel-online.net); its wording is kept unchanged, and a note on the verse says so.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/lukas/17/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-LUK-marker",
+   "note_added": "Not in every copy: the Elberfelder 1905 at bibel-online.net does not have this verse. It is kept here exactly as in the eBible source (ebible.org, deuelo)."
+  },
+  {
+   "ref": "LUK 17:37",
+   "before": "(17:36) Und sie antworten und sagen zu ihm: Wo, Herr? Er aber sprach zu ihnen: Wo der Leichnam ist, da werden auch die Adler versammelt werden.",
+   "source": "https://ebible.org/details.php?id=deuelo",
+   "after": "Und sie antworten und sagen zu ihm: Wo, Herr? Er aber sprach zu ihnen: Wo der Leichnam ist, da werden auch die Adler versammelt werden.",
+   "reason": "The eBible digital text of the Elberfelder 1905 has a bracketed verse number \"(17:36)\" at the start of Luke 17:37. The Greek critical text leaves the number 36 out and keeps this verse as 37, so the bracket is an error in the digital text. It is removed; the verse is unchanged. Verse 17:36 (\"Zwei werden auf dem Felde sein…\") is in the eBible source but not in a second copy of the Elberfelder 1905 (bibel-online.net); its wording is kept unchanged, and a note on the verse says so.",
+   "verified_from": "https://www.bibel-online.net/buch/elberfelder_1905/lukas/17/ (second copy) and https://ebible.org/details.php?id=deuelo (the source) and https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905 (the same digital text, where the bracketed numbers are labelled H = Hebrew, G = Greek)",
+   "date": "2026-12-11",
+   "proposal": "elb1905-LUK-marker"
+  }
+ ],
+ "kept": "2026-12-11T23:40:07",
+ "files": [
+  {
+   "file": "01-page.html",
+   "from": "https://www.bibel-online.net/buch/elberfelder_1905/lukas/17/",
+   "sha256": "7b3aa1324ea7cd7d2bdef65f7f70c493c320a805974ef7cbfc8b0559e5e5067d",
+   "bytes": 23334
+  },
+  {
+   "file": "02-page.html",
+   "from": "https://ebible.org/details.php?id=deuelo",
+   "sha256": "bc31d04f206d8c86ceca5b8e14f67c6c3cbf1f103815a751e684503d4fa3cdf2",
+   "bytes": 5338
+  },
+  {
+   "file": "03-page.html",
+   "from": "https://crosswire.org/sword/modules/ModInfo.jsp?modName=GerElb1905",
+   "sha256": "dc8066721235c4dc0d71713a56c2fca22a82756a56ebe9a98fbfba60baaafa63",
+   "bytes": 4161
+  },
+  {
+   "file": "04-elb1905-LUK-compared.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "e804ba7bcaa2dcc0a8bc6ae9b2a5ca0e6fb1905b473deb1b717d33d517a5cdb2",
+   "bytes": 372
+  },
+  {
+   "file": "05-ebible-deuelo-usfm-source.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "bytes": 1505233
+  },
+  {
+   "file": "06-crosswire-gerelb1905-module.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6840e4d9b79de2450369b4295927169544840274feaf2e272955f9f82a2cd321",
+   "bytes": 1585058
+  }
+ ]
+}

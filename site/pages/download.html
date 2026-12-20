@@ -1,0 +1,44 @@
+<!-- title: Download | nav: download | description: Download Bible Speed Reader for Android, Windows, Mac, Linux and Tails, or as a Live USB. iPhone and iPad coming soon. -->
+<h1>Download Bible Speed Reader</h1>
+<p class="lead">Version {{version}}. Free for everyone. Every download includes its Bibles and voices, so after installing you never need the internet again. Full International and the Live USB have all {{bible_count}} Bibles, in {{language_count}} languages, with every voice we have. The English app and the computer apps have the English, Hebrew and Greek Bibles with their voices; on a computer, add other languages with a language pack. Speed Reader Lite has the Hebrew, Greek and English Bibles plus its region's, without voices. On Android, the English app, Full International and Lite are separate apps: you can install them side by side, and none replaces another.</p>
+
+<div class="note warn">
+  <p><strong>Only download this app from one of our three sites:</strong> the regular website, the onion site or the I2P site (see <a href="access.html">How to access</a>). A copy from anywhere else could have been changed to spy on you. Before you install, check the file's SHA-256 checksum against the one shown here (see <a href="#verify">Check your download</a>).</p>
+</div>
+
+<p class="muted small">Most files are large because the voices are inside them. Speed Reader Lite is small (about 40 MB): add only the voices you need. On a computer, add other languages with a language pack. <!--onion-->Over Tor a download can take a while; if it stops, start it again.<!--/onion--><!--i2p-->Over I2P a download can take a long time, often longer than over Tor; if it stops, start it again.<!--/i2p--> You can also get a copy from someone you trust and check its checksum here.</p>
+
+{{downloads}}
+
+<h2 id="verify">Check your download</h2>
+<p>A checksum is like a fingerprint for a file. If even one byte has been changed, the checksum is completely different. Compare the result with the checksum shown above for that file. If they don't match, don't install it.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, the Live USB and the voice files are checked the same way, on Linux: <code>sha256sum {{file:live}}</code></p>
+<p>All the checksums in one file: <a href="files/SHA256SUMS">SHA256SUMS</a>. On Linux or a Mac you can check every file you downloaded at once: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">If the checksum doesn't match</h3>
+<p>A different checksum doesn't always mean someone changed the file. Most often the download stopped early or was interrupted, whether it came from our website, the onion or I2P site, a torrent, or a copy someone gave you. Delete the file, download it again, and check it again.</p>
+<p>If it still doesn't match, don't install it. Get it from another of our sites, or from someone you trust, and check that copy. If you still have trouble, contact us: biblespeedreader@proton.me.</p>
+
+<h3>Check that the checksums are ours</h3>
+<p>Someone who copies this site to a fake address could change the files and the checksums together. To stop that, we sign the checksum list with our publisher key, which only we hold. Download <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> and our public key <a href="files/publisher.pem">publisher.pem</a>, then run (OpenSSL 3 or newer; Linux and Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>It must say <em>Signature Verified Successfully</em>. The key's fingerprint is <span class="hash">{{publisher_fp}}</span>, the same one the app shows for every genuine Bible. Keep a copy of <code>publisher.pem</code>: if a later visit offers a different key, don't trust it.</p>
+
+<h3>Android: the signing certificate</h3>
+<p>The Android app is signed with our release key. Android refuses to update the app with a copy signed by anyone else. If you have a computer with the Android SDK, you can check the certificate yourself:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>All three Android editions are signed with the same key.</p>
+<p>The SHA-256 certificate digest must be:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Bible texts inside the app</h2>
+<p>Each Bible inside the app is signed. The app checks the signature every time it opens a Bible and refuses one that has been changed. Tap ✓ next to the translation's name: a genuine Bible shows <em>Verified</em> and our publisher fingerprint (<a href="authentic.html">how this works</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>If a Bible ever shows a different fingerprint, or <em>Unverified publisher</em>, it did not come from us. Bibles and voices added in ⚙ Settings → 📚 Library are checked the same way: the app refuses any that have been changed.</p>
+<p>The source code of the app is on <a href="source.html">Source code</a>.</p>

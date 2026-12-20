@@ -1,0 +1,44 @@
+<!-- title: I-download | nav: download | description: I-download ang Bible Speed Reader para sa Android, Windows, Mac, Linux, at Tails, o bilang Live USB. iPhone at iPad malapit na. -->
+<h1>I-download ang Bible Speed Reader</h1>
+<p class="lead">Bersyon {{version}}. Libre para sa lahat. Bawat download ay may sariling mga Bibliya at boses, kaya pagkatapos i-install, hindi mo na kailangan ng internet kailanman. Nasa Full International at sa Live USB ang lahat ng {{bible_count}} Bibliya sa {{language_count}} wika, kasama ang lahat ng aming boses. Nasa English app at sa mga computer app ang mga Bibliyang Ingles, Hebreo, at Griyego kasama ang kanilang mga boses; sa computer, nagdadagdag ka ng ibang wika gamit ang language pack. Nasa Speed Reader Lite ang mga Bibliyang Hebreo, Griyego, at Ingles at ang mga Bibliya ng rehiyon nito, nang walang boses. Sa Android, ang English app, Full International, at Lite ay magkakahiwalay na app: maaari mong i-install ang mga ito nang magkakatabi, at walang pumapalit sa iba.</p>
+
+<div class="note warn">
+  <p><strong>I-download lang ang app na ito mula sa isa sa aming tatlong site:</strong> ang karaniwang site, ang onion site, o ang I2P site (tingnan ang <a href="access.html">Pag-access</a>). Ang kopya mula sa ibang lugar ay maaaring binago para maniktik sa iyo. Bago mag-install, ihambing ang SHA-256 checksum ng file sa ipinapakita rito (tingnan ang <a href="#verify">Suriin ang iyong download</a>).</p>
+</div>
+
+<p class="muted small">Malaki ang karamihan ng file dahil nasa loob ang mga boses. Maliit ang Speed Reader Lite (mga 40 MB): idagdag lang ang mga boses na kailangan mo. Sa computer, nagdadagdag ka ng ibang wika gamit ang language pack. <!--onion-->Sa Tor, maaaring matagalan ang download; kung huminto ito, simulan muli.<!--/onion--><!--i2p-->Sa I2P, maaaring matagal ang download, kadalasang mas matagal kaysa sa Tor; kung huminto ito, simulan muli.<!--/i2p--> Maaari ka ring kumuha ng kopya mula sa taong pinagkakatiwalaan mo at suriin dito ang checksum nito.</p>
+
+{{downloads}}
+
+<h2 id="verify">Suriin ang iyong download</h2>
+<p>Ang checksum ay parang fingerprint ng isang file. Kung magbago kahit isang byte, ganap na iba ang checksum. Ihambing ang resulta sa checksum na ipinakita sa itaas para sa file na iyon. Kung hindi magtugma, huwag i-install.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Sinusuri sa parehong paraan ang Tails, ang Live USB, at ang mga voice file, sa Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Lahat ng checksum sa isang file: <a href="files/SHA256SUMS">SHA256SUMS</a>. Sa Linux o Mac, maaari mong suriin nang sabay-sabay ang lahat ng file na na-download mo: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Kung hindi magtugma ang checksum</h3>
+<p>Ang ibang checksum ay hindi laging nangangahulugang may nagbago ng file. Kadalasan, natapos nang masyadong maaga o naputol ang download, galing man ito sa aming site, sa onion o I2P site, sa torrent, o sa kopyang ibinigay sa iyo ng isang tao. Burahin ang file, i-download itong muli, at suriin muli.</p>
+<p>Kung hindi pa rin magtugma, huwag itong i-install. Kunin ito mula sa isa pa naming site o sa taong pinagkakatiwalaan mo, at suriin ang kopyang iyon. Kung may problema ka pa rin, makipag-ugnayan sa amin: biblespeedreader@proton.me.</p>
+
+<h3>Suriin na sa amin ang mga checksum</h3>
+<p>Ang taong kumokopya ng site na ito sa isang pekeng address ay maaaring magbago ng mga file at checksum nang magkasama. Para maiwasan ito, nilalagdaan namin ang listahan ng checksum gamit ang aming publisher key, na kami lang ang may hawak. I-download ang <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a>, at ang aming public key na <a href="files/publisher.pem">publisher.pem</a>, pagkatapos ay patakbuhin (OpenSSL 3 o mas bago; Linux at Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Dapat nitong sabihin ang <em>Signature Verified Successfully</em>. Ang fingerprint ng key ay <span class="hash">{{publisher_fp}}</span>, katulad ng ipinapakita ng app para sa bawat tunay na Bibliya. Magtago ng kopya ng <code>publisher.pem</code>: kung mag-alok ng ibang key ang susunod na pagbisita, huwag itong pagkatiwalaan.</p>
+
+<h3>Android: ang signing certificate</h3>
+<p>Ang Android app ay nilagdaan ng aming release key. Tumatanggi ang Android na i-update ang app gamit ang kopyang nilagdaan ng iba. Kung may computer ka na may Android SDK, maaari mong suriin mismo ang certificate:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ang tatlong Android edition ay nilagdaan ng parehong key.</p>
+<p>Ang SHA-256 digest ng certificate ay dapat na:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Ang mga teksto ng Bibliya sa app</h2>
+<p>Bawat Bibliya sa app ay nilagdaan. Sinusuri ng app ang lagda tuwing nagbubukas ito ng Bibliya at tinatanggihan ang binago. I-tap ang ✓ sa tabi ng pangalan ng salin: ang tunay na Bibliya ay nagpapakita ng <em>Verified</em> at ng aming publisher fingerprint (<a href="authentic.html">paano ito gumagana</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Kung ang isang Bibliya ay magpakita kailanman ng ibang fingerprint, o ng <em>Unverified publisher</em>, hindi ito galing sa amin. Ang mga Bibliya at boses na idinagdag sa ⚙ Settings → 📚 Library ay sinusuri sa parehong paraan: tinatanggihan ng app ang anumang binago.</p>
+<p>Ang source code ng app ay nasa <a href="source.html">Source code</a>.</p>

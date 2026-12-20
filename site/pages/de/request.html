@@ -1,0 +1,36 @@
+<!-- title: Eine Übersetzung anfragen | nav: request | description: Fragen Sie eine Bibelübersetzung oder eine Sprache an, oder senden Sie Rückmeldungen zur App. -->
+<h1>Eine Übersetzung anfragen oder Rückmeldung senden</h1>
+<p class="lead">Sagen Sie uns, welche Sprache oder Bibel Sie brauchen, melden Sie einen Fehler, oder erzählen Sie uns, was die App besser machen würde. Anfragen helfen uns zu entscheiden, welche Bibeln als Nächstes kommen. Sie können uns auch eine Kopie der App melden, die verkauft oder als unsere ausgegeben wird: Schreiben Sie in der Nachricht, wo Sie sie gesehen haben.</p>
+
+<div class="note warn">
+  <p><strong>Schreiben Sie nichts, was Sie oder andere erkennbar macht:</strong> keine Namen, E-Mails, Telefonnummern, Gemeinden oder Orte. Wir können auf Nachrichten von hier nicht antworten, und wir speichern nur, was Sie getippt haben, und das Datum.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Worum geht es?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Eine Bibelübersetzung oder Sprache</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Ein Fehler oder Problem in der App</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Rückmeldung zur App oder zu dieser Website</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Eine verkaufte Kopie, oder eine veränderte Kopie unter unserem Namen</label>
+  </fieldset>
+
+  <label for="language">Sprache <span class="muted">(für eine Übersetzungsanfrage)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="z. B. Persisch, Tigrinya, Arabisch">
+
+  <label for="translation">Übersetzung, falls bekannt <span class="muted">(freiwillig)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="z. B. alte persische Bibel von 1895">
+
+  <label for="message">Nachricht <span class="muted">(bei einer Übersetzungsanfrage freiwillig)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Bis zu 1.000 Zeichen. Sie können in jeder Sprache schreiben. Bei einem Fehler: was Sie getan haben, was passiert ist und die Version der App (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Leer lassen</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Senden</button>
+</form>
+
+<p class="muted small">Wir fügen eine Übersetzung nur hinzu, wenn sie gemeinfrei oder frei lizenziert, treu und aus einer vertrauenswürdigen Quelle ist (siehe <a href="bibles.html">Die Bibeln, die wir verwenden</a>). Eine Anfrage nach einer urheberrechtlich geschützten Bibel hilft uns zu wissen, welche Verlage wir um Erlaubnis bitten sollen.</p>

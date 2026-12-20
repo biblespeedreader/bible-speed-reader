@@ -1,0 +1,36 @@
+<!-- title: Запросити переклад | nav: request | description: Попросіть переклад Біблії чи мову або надішліть відгук про застосунок. -->
+<h1>Запросити переклад або надіслати відгук</h1>
+<p class="lead">Скажіть нам, яка мова чи Біблія вам потрібна, повідомте про помилку або скажіть, що зробило б застосунок кращим. Запити допомагають нам вирішити, які Біблії додати наступними. Також можна повідомити про копію застосунку, яку продають або видають за нашу: напишіть у повідомленні, де ви її бачили.</p>
+
+<div class="note warn">
+  <p><strong>Не пишіть нічого, що може вказати на вас чи на когось іншого:</strong> ні імен, ні електронних адрес, ні номерів телефонів, ні церков, ні місць. Ми не можемо відповідати на повідомлення тут і зберігаємо тільки те, що ви ввели, і дату.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Про що це?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Переклад Біблії чи мова</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Помилка чи проблема в застосунку</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Відгук про застосунок чи цей сайт</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Копію продають, або змінена копія використовує нашу назву</label>
+  </fieldset>
+
+  <label for="language">Мова <span class="muted">(для запиту на переклад)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="напр. перська, тигринья, арабська">
+
+  <label for="translation">Переклад, якщо знаєте <span class="muted">(необов’язково)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="напр. Старий перський переклад 1895">
+
+  <label for="message">Повідомлення <span class="muted">(необов’язково для запиту на переклад)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">До 1000 символів. Можна писати будь-якою мовою. Про помилку напишіть, що ви робили, що сталося, і версію застосунку (Settings → About).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Залиште це поле порожнім</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Надіслати</button>
+</form>
+
+<p class="muted small">Ми додаємо переклад тільки тоді, коли він є суспільним надбанням або має вільну ліцензію, вірний і з надійного джерела (див. <a href="bibles.html">Біблії, які ми використовуємо</a>). Запит на Біблію, захищену авторським правом, допомагає нам знати, де просити дозволу у видавців.</p>

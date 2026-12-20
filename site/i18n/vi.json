@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Tiếng Việt: see en.json. Please have a native-speaking believer check this.",
+  "name": "Tiếng Việt",
+  "dir": "ltr",
+  "skip": "Đi đến nội dung",
+  "languages": "Ngôn ngữ",
+  "site_nav": "Trang web",
+  "nav": {
+    "index": "Trang chủ",
+    "reading": "Cách đọc",
+    "download": "Tải về",
+    "access": "Cách truy cập",
+    "tools": "Công cụ",
+    "read": "Đọc trực tuyến",
+    "security": "Bảo mật",
+    "bibles": "Kinh Thánh",
+    "mission": "Sứ mệnh",
+    "editions": "Đang phát triển",
+    "source": "Mã nguồn",
+    "request": "Yêu cầu"
+  },
+  "here": {
+    "onion": "trên trang onion",
+    "i2p": "trên trang I2P",
+    "web": "trên trang thường"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader miễn phí cho mọi người, mãi mãi.</strong> Không giá, không quảng cáo, không tài khoản, không theo dõi.",
+    "Bạn đang ở {here}. Chúng tôi có ba trang: trang thường, trang onion cho Tor và trang I2P, cùng một ứng dụng và cùng các mã kiểm tra (xem <a href=\"access.html\">Cách truy cập</a>). Chỉ lấy ứng dụng từ một trong các trang này, và kiểm tra mã kiểm tra của nó.",
+    "Trang này không dùng JavaScript, cookie hay tài nguyên bên ngoài.",
+    "Xin <a href=\"mission.html#pray\">cầu nguyện cho chúng tôi</a>."
+  ],
+  "addr_tba": "địa chỉ sẽ được thông báo",
+  "how_to_install": "Cách cài đặt",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 trở lên, trên điện thoại 64-bit (gần như mọi điện thoại sản xuất từ 2017). Chọn một trong hai phiên bản này, hoặc Speed Reader Lite bên dưới cho điện thoại cũ hoặc giá rẻ.",
+      "files": {
+        "android": "Phiên bản tiếng Anh: KJV, BSB, bản văn Hê-bơ-rơ và Hy Lạp, với giọng đọc tiếng Anh, Hê-bơ-rơ và Hy Lạp",
+        "android-intl": "Quốc tế Đầy đủ: mọi bản Kinh Thánh ({language_count} ngôn ngữ) và mọi giọng đọc bên trong. Tệp tải lớn"
+      },
+      "steps": "<ol>\n  <li>Tải tệp về điện thoại, hoặc chép vào từ máy tính hay thẻ nhớ.</li>\n  <li>Mở tệp. Nếu Android hỏi, hãy cho phép trình duyệt hoặc trình quản lý tệp <em>cài đặt ứng dụng không rõ nguồn gốc</em>. Điều này là bình thường: ứng dụng không đến từ cửa hàng ứng dụng.</li>\n  <li>Chạm <em>Cài đặt</em>, rồi mở Bible Speed Reader.</li>\n</ol>\n<p>Phiên bản tiếng Anh và Quốc tế Đầy đủ là hai ứng dụng riêng, ký bằng cùng một khóa: bạn có thể cài cả hai cạnh nhau. Để cập nhật, cài tệp mới hơn của cùng phiên bản đè lên tệp cũ. Ghi chú và dấu trang của bạn vẫn còn.</p>\n<p><strong>Quốc tế Đầy đủ có mọi thứ.</strong> Để chỉ giữ những gì bạn cần: trong ứng dụng, <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em> ẩn các ngôn ngữ bạn không đọc (không xóa gì). Để giải phóng dung lượng, <em>🪶 Slim down</em>: Android không thể thu nhỏ một ứng dụng đã cài, nên ứng dụng lưu Kinh Thánh và giọng đọc của các ngôn ngữ bạn chọn thành tệp rồi chỉ các bước: cài Speed Reader Lite, thêm các tệp đó vào, rồi gỡ Quốc tế Đầy đủ.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Ứng dụng nhỏ cho điện thoại cũ hoặc giá rẻ, Android 8.0 trở lên. Có sáu bản Kinh Thánh có trong mọi phiên bản (KJV, BSB, WLC, LXX, SBLGNT, BYZ) và các bản Kinh Thánh của một khu vực, không có giọng đọc: thêm giọng bạn muốn sau. Trên điện thoại tên là <em>Speed Reader</em> và được cài cạnh các phiên bản khác. Chọn khu vực của bạn: 64-bit cho hầu hết điện thoại từ 2017, 32-bit cho máy cũ hơn.",
+      "regions": {
+        "lite-africa": "Châu Phi",
+        "lite-south-asia": "Nam Á",
+        "lite-east-asia": "Đông Á và Đông Nam Á",
+        "lite-middle-east": "Trung Đông và Trung Á",
+        "lite-europe-americas": "Châu Âu và châu Mỹ"
+      },
+      "abi": {
+        "arm64": "điện thoại 64-bit",
+        "armv7": "điện thoại 32-bit (cũ)"
+      },
+      "steps": "<ol>\n  <li>Không biết chọn cái nào? Thử 64-bit trước. Nếu Android nói ứng dụng không tương thích, hãy dùng 32-bit.</li>\n  <li>Cài như các phiên bản khác (xem Android ở trên).</li>\n  <li>Để nghe, tải một giọng đọc từ <a href=\"#voices\">Giọng đọc</a> hoặc một <a href=\"#langpacks\">gói ngôn ngữ</a>, rồi <em>⚙ Settings → 📚 Library → Add from a file</em>. Bạn có thể chọn nhiều tệp cùng lúc.</li>\n  <li>Kinh Thánh của khu vực khác: gói ngôn ngữ của nó thêm vào theo cùng cách.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 hoặc 11, 64-bit. Phiên bản tiếng Anh: KJV, BSB, bản văn Hê-bơ-rơ và Hy Lạp, với giọng đọc tiếng Anh, Hê-bơ-rơ và Hy Lạp. Ngôn ngữ khác: thêm <a href=\"#langpacks\">gói ngôn ngữ</a>.",
+      "files": {
+        "windows-setup": "Trình cài đặt: cài cho bạn, không cần mật khẩu quản trị",
+        "windows": "Hoặc: ứng dụng trong tệp zip, chạy từ thư mục riêng"
+      },
+      "steps": "<ol>\n  <li>Đặt tập tin cài đặt vào một thư mục. Với ngôn ngữ khác, giải nén một gói ngôn ngữ vào cùng thư mục, để thư mục <em>Language packs</em> nằm cạnh tập tin cài đặt.</li>\n  <li>Chạy tập tin cài đặt. Nếu Windows SmartScreen cảnh báo, chọn <em>Thông tin khác</em> → <em>Vẫn chạy</em>.</li>\n  <li>Trình cài đặt liệt kê các ngôn ngữ trong thư mục <em>Language packs</em>: đánh dấu những ngôn ngữ bạn muốn, rồi chọn <em>Install</em>. Khi ứng dụng mở, chúng đã được đánh dấu sẵn trong danh sách ngôn ngữ: xác nhận, và ứng dụng sẽ thêm vào. Về sau: <em>⚙ Settings → 📚 Library → 🌐 Choose languages</em>.</li>\n  <li>Để gỡ bỏ: trong Windows, <em>Cài đặt → Ứng dụng → Bible Speed Reader → Gỡ cài đặt</em>.</li>\n</ol>\n<p>Tập tin zip: nhấp chuột phải, chọn <em>Giải nén tất cả</em>, mở thư mục và chạy <em>Bible Speed Reader.exe</em>; gói ngôn ngữ đặt bên cạnh. Nếu lỗi nhắc đến <code>VCRUNTIME140.dll</code> hoặc <code>MSVCP140.dll</code>, hãy cài <em>Visual C++ Redistributable (x64)</em> của Microsoft rồi thử lại.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Máy Mac dùng chip Intel với macOS 13 (Ventura) trở lên. Phiên bản cho Mac Apple Silicon (M1 trở lên) sắp có.",
+      "files": {
+        "mac-dmg": "Ảnh đĩa (.dmg)",
+        "mac-zip": "Hoặc: ứng dụng trong tệp zip"
+      },
+      "steps": "<ol>\n  <li>Mở tệp .dmg và kéo <em>Bible Speed Reader</em> vào <em>Applications</em>. (Với zip: mở ra rồi chuyển ứng dụng vào <em>Applications</em>.)</li>\n  <li>Lần đầu, giữ phím Control và nhấp vào ứng dụng trong <em>Applications</em>, chọn <em>Open</em>, rồi <em>Open</em> lần nữa.</li>\n  <li>Nếu không có nút <em>Open</em>, hãy thử mở ứng dụng một lần, rồi vào <em>System Settings</em> → <em>Privacy &amp; Security</em> và chọn <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS cảnh báo vì ứng dụng không đăng ký với Apple. Hãy kiểm tra mã kiểm tra bên dưới trước.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Máy tính 64-bit (x86_64). Chọn tệp cho hệ thống của bạn.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Mọi bản phân phối (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Dùng dòng cho tệp của bạn: dòng đầu cho .deb, rồi .rpm, rồi Arch, rồi AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Cho máy tính chạy Tails 7 trở lên, có Lưu trữ Bền vững (Persistent Storage). Không cần mật khẩu quản trị và không cần internet. Có sẵn các ngôn ngữ của những dân tộc nơi tín hữu bị bắt bớ và các ngôn ngữ lớn của thế giới; bạn chọn giữ những ngôn ngữ nào.",
+      "files": {
+        "tails": "Gói Tails: ứng dụng và tập lệnh cài đặt"
+      },
+      "steps": "<ol>\n  <li>Trong Tails, mở <em>Applications → Tails → Persistent Storage</em> và bật <em>Persistent Folder</em> và <em>Dotfiles</em>. Khởi động lại Tails và mở khóa Persistent Storage.</li>\n  <li>Tải gói về (hoặc chép từ USB), <a href=\"#verify\">kiểm tra mã kiểm tra</a>, và mở nó: gói giải nén thành một thư mục.</li>\n  <li>Chuyển thư mục vào <code>Persistent</code>, nhấp chuột phải bên trong, chọn <em>Open in Terminal</em> và chạy: <code>sh install.sh</code></li>\n  <li>Mở Bible Speed Reader từ <em>Applications → Education</em>. Ghi chú và dấu trang được giữ trong Persistent Storage đã mã hóa.</li>\n</ol>\n<p>Để cập nhật, làm tương tự với gói mới hơn. Các bước đầy đủ: <a href=\"tools.html#tails\">Máy tính Tails</a>.</p>\n<p>Ngôn ngữ khác: giải nén một <a href=\"#langpacks\">gói ngôn ngữ</a> vào thư mục trước khi chạy <code>sh install.sh</code>. Nó sẽ hỏi giữ những ngôn ngữ nào trong Persistent Storage.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Một Live USB Linux: một hệ thống Linux nhỏ trên USB (4 GB trở lên) cho gần như mọi máy tính 64-bit. Nó khởi động thẳng vào ứng dụng Kinh Thánh, hoàn toàn không có mạng, và quên hết mọi thứ khi tắt máy.",
+      "files": {
+        "live": "Ảnh Live USB Linux (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Kiểm tra mã kiểm tra của ảnh</a>.</li>\n  <li>Ghi nó vào USB (thao tác này xóa USB) bằng balenaEtcher (Windows, Mac, Linux), Rufus ở chế độ \"DD Image\" (Windows), hoặc GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Cắm USB vào máy tính, bật máy và chọn USB trong menu khởi động (thường là F12, F11, F9 hoặc Esc).</li>\n</ol>\n<p>Đóng ứng dụng để thấy một menu có thể chép USB sang USB khác. Các bước đầy đủ: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Có mọi bản Kinh Thánh và mọi giọng đọc: màn hình đầu tiên hỏi hiển thị những ngôn ngữ nào.</p>"
+    },
+    "langpacks": {
+      "title": "Gói ngôn ngữ",
+      "req": "Kinh Thánh và giọng đọc của một ngôn ngữ, cho mọi phiên bản. Mỗi bản Kinh Thánh được chúng tôi ký và mỗi giọng đọc được kiểm tra với danh sách riêng của ứng dụng: bất cứ thứ gì bị sửa đổi đều bị từ chối.",
+      "all": "Mọi ngôn ngữ trong một gói",
+      "deb": "gói Debian và Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: giải nén gói để thư mục <em>Language packs</em> nằm cạnh ứng dụng (cạnh trình cài đặt hoặc <em>Bible Speed Reader.exe</em>, AppImage, hoặc <em>install.sh</em> của Tails), rồi mở ứng dụng và đánh dấu ngôn ngữ của bạn.</li>\n  <li>Điện thoại hoặc Mac: giải nén, rồi <em>⚙ Settings → 📚 Library → Add from a file</em> và chọn các tệp .bsr và .bsv.</li>\n  <li>Debian hoặc Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, rồi đánh dấu ngôn ngữ trong ứng dụng.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Giọng đọc",
+      "req": "Cho Speed Reader Lite, hoặc để thêm giọng đọc vào bất kỳ phiên bản nào (gói ngôn ngữ cũng có giọng đọc). Tải giọng đọc cho ngôn ngữ của bạn rồi thêm trong ứng dụng: ⚙ Settings → 📚 Library → <em>Add from a file</em>. Ứng dụng kiểm tra mọi tệp giọng đọc và từ chối tệp đã bị sửa đổi.",
+      "files": {
+        "voice-en": "Tiếng Anh (mọi giọng tiếng Anh)",
+        "voice-ar-female-arabic-1": "Tiếng Ả Rập: giọng nữ",
+        "voice-fa-male-persian-1": "Tiếng Ba Tư: giọng nam 1",
+        "voice-fa-male-persian-2": "Tiếng Ba Tư: giọng nam 2",
+        "voice-fr-female-french-1": "Tiếng Pháp: giọng nữ",
+        "voice-grc-female-greek-1": "Tiếng Hy Lạp: giọng nữ",
+        "voice-he-male-hebrew-1": "Tiếng Hê-bơ-rơ: giọng nam",
+        "voice-ko-female-korean-1": "Tiếng Hàn: giọng nữ"
+      },
+      "steps": "<ol>\n  <li>Tải tệp giọng đọc (.bsv) về điện thoại, hoặc chép vào đó.</li>\n  <li>Trong ứng dụng, mở ⚙ Settings → 📚 Library → <em>Add from a file</em> và chọn tệp.</li>\n  <li>Khi thấy <em>Added</em>, chọn giọng trong ⚙ Settings → 🔊 Listening.</li>\n</ol>\n<p>Giọng đọc cũng có thể chuyển từ điện thoại sang điện thoại bằng nút Chia sẻ của ứng dụng.</p>",
+      "voice": "giọng đọc"
+    },
+    "source": {
+      "title": "Toàn bộ mã nguồn",
+      "req": "Mọi thứ cần để xây dựng mọi phiên bản ứng dụng, gói Tails, Live USB và các trang web này. Giấy phép GPL-3.0.",
+      "files": {
+        "source": "Mã nguồn (.tar.gz)"
+      },
+      "summary": "Cách xây dựng",
+      "steps": "<ol>\n  <li>Giải nén: <code>tar -xzf {source}</code></li>\n  <li>Đọc <code>README.md</code> bên trong (bằng tiếng Anh): nó liệt kê những gì mỗi bản dựng cần (Rust, Node.js, và với Android, Android SDK và NDK).</li>\n  <li>Xây dựng bằng <code>tools/build-release.sh</code>, ví dụ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Mô hình giọng đọc và bộ máy tổng hợp giọng nói không phải mã của chúng tôi, nên không có bên trong: <code>tools/fetch-voices.sh</code> và <code>tools/fetch-onnxruntime.sh</code> tải chúng về và kiểm tra từng tệp với các mã kiểm tra ghi trong mã nguồn.</p>"
+    },
+    "bibles": {
+      "title": "Từng bản Kinh Thánh riêng: tự chọn bộ của bạn",
+      "req": "Mỗi bản Kinh Thánh trong ứng dụng cũng là một tập tin riêng, được ký như ứng dụng. Chỉ chọn những gì bạn cần: ứng dụng cho thiết bị của bạn, rồi các bản Kinh Thánh và giọng đọc cho ngôn ngữ của bạn. Bản tải nhỏ hơn, và không có gì bạn không muốn.",
+      "steps": "<ol>\n  <li>Cài ứng dụng cho thiết bị của bạn (trên Android, Speed Reader Lite là nhỏ nhất), và <a href=\"#verify\">kiểm tra mã kiểm tra của nó</a>.</li>\n  <li>Mở ngôn ngữ của bạn bên dưới và tải các bản Kinh Thánh bạn muốn, cùng giọng đọc nếu có.</li>\n  <li>Trong ứng dụng: ⚙ Settings → 📚 Library → <em>Add from a file</em>, rồi chọn tất cả tập tin cùng lúc. Ứng dụng kiểm tra từng tập tin và từ chối tập tin đã bị thay đổi.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrent",
+      "warning": "<p><strong>Trước khi dùng torrent, hãy biết ai có thể thấy bạn.</strong> Torrent tải tập tin từ những người khác đang có nó, và chia sẻ lại trong khi bạn tải. Điều đó có nghĩa là:</p>\n<ul>\n  <li><strong>Mọi người đang tải cùng tập tin đều thấy địa chỉ internet của bạn.</strong> Một số chính quyền và công ty theo dõi torrent để xem ai tải gì. Tracker (máy chủ giới thiệu những người tải với nhau) cũng thấy địa chỉ của bạn.</li>\n  <li><strong>VPN chỉ chuyển niềm tin sang chỗ khác.</strong> Nó che địa chỉ của bạn với những người khác trong torrent, nhưng công ty VPN có thể thấy bạn làm gì.</li>\n  <li><strong>Ở nơi đọc Kinh Thánh là nguy hiểm, đừng dùng torrent thông thường.</strong> Hãy dùng trang onion của chúng tôi qua Tor Browser, hoặc torrent I2P bên trong I2P, nơi địa chỉ thật của bạn không bị lộ. (Đừng chạy torrent qua Tor: điều đó có thể làm lộ địa chỉ của bạn và làm Tor chậm đi cho mọi người.)</li>\n  <li><strong>Đừng tiếp tục chia sẻ (seed) từ nhà ở một quốc gia bị hạn chế.</strong> Khi tải xong, hãy dừng torrent.</li>\n  <li><strong>Luôn kiểm tra mã kiểm tra</strong> của những gì bạn đã tải (xem <a href=\"#verify\">Kiểm tra bản tải của bạn</a>). Torrent kiểm tra từng phần khi nó đến, nhưng chỉ danh sách mã kiểm tra đã ký mới cho thấy tập tin là của chúng tôi.</li>\n</ul>\n<p>Ở nơi torrent an toàn cho bạn, đó là một cách giúp đỡ tốt: mỗi người tiếp tục chia sẻ làm cho ứng dụng được nhận nhanh hơn và khó bị chặn hơn.</p>",
+      "req_web": "Mở một liên kết magnet, hoặc tải tập tin .torrent, trong một chương trình torrent. Chúng dùng các tracker công cộng và chính mạng torrent, nên vẫn hoạt động ngay cả khi các tracker bị chặn.",
+      "req_i2p": "Cho chương trình torrent riêng của I2P (I2PSnark, trong bảng điều khiển router I2P): tải tập tin .torrent và thêm nó vào đó. Mọi thứ đều ở bên trong I2P.",
+      "req_onion": "Trang onion không có torrent: chạy torrent qua Tor có thể làm lộ địa chỉ của bạn. Hãy tải trực tiếp ở đây, hoặc dùng các torrent của trang I2P bên trong I2P.",
+      "magnet": "liên kết magnet",
+      "all": "Mọi bản tải trong một torrent",
+      "not_yet": "Các torrent cho phiên bản này chưa sẵn sàng."
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone và iPad (iOS) <span class=\"soon-tag\">Sắp có</span></h2>\n<p class=\"req\">Phiên bản cho iPhone và iPad đang được chuẩn bị, và cũng sẽ miễn phí như các bản khác.</p>\n<p>Trong lúc chờ, bạn có thể đọc trong trình duyệt với <a href=\"read/\">Đọc trực tuyến</a>.<!--onion--> Trên iPhone, mở trang này trong <em>Onion Browser</em>, trình duyệt mà Tor Project khuyên dùng cho iOS. Nó cũng có thể đọc to nếu bạn chọn tải giọng đọc trong lần truy cập đó.<!--/onion--><!--i2p--> Không có trình duyệt I2P cho iPhone: hãy mở trang onion của chúng tôi trong <em>Onion Browser</em>.<!--/i2p--><!--web--> Nó cũng đọc to, bằng chính giọng đọc của ứng dụng chạy trong trình duyệt của bạn.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Kinh Thánh",
+    "language": "Ngôn ngữ",
+    "voice": "Giọng đọc"
+  },
+  "bibles_menu": {
+    "label": "Kinh Thánh",
+    "bibles": "Các bản Kinh Thánh hiện có",
+    "authentic": "Cách chúng tôi giữ trung thực",
+    "corrections": "Các chỉnh sửa",
+    "bsb": "Bản BSB"
+  }
+}

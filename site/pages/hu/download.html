@@ -1,0 +1,44 @@
+<!-- title: Letöltés | nav: download | description: Töltse le a Bible Speed Readert Androidra, Windowsra, Macre, Linuxra és Tailsre, vagy Live USB-ként. iPhone és iPad hamarosan. -->
+<h1>Bible Speed Reader letöltése</h1>
+<p class="lead">{{version}} verzió. Mindenkinek ingyenes. Minden letöltés tartalmazza a Bibliáit és hangjait, így telepítés után soha többé nincs szüksége internetre. A Full International és a Live USB mind a(z) {{bible_count}} Bibliát tartalmazza, {{language_count}} nyelven, minden hangunkkal. Az angol alkalmazásban és a számítógépes alkalmazásokban az angol, héber és görög Bibliák vannak a hangjaikkal; számítógépen más nyelveket nyelvi csomaggal adhat hozzá. A Speed Reader Lite-ban a héber, görög és angol Bibliák, valamint a régiója Bibliái vannak, hangok nélkül. Androidon az angol alkalmazás, a Full International és a Lite külön alkalmazás: telepítheti őket egymás mellé, és egyik sem helyettesíti a másikat.</p>
+
+<div class="note warn">
+  <p><strong>Ezt az alkalmazást csak három webhelyünk egyikéről töltse le:</strong> a hagyományos webhelyről, az onion webhelyről vagy az I2P webhelyről (lásd <a href="access.html">Elérés</a>). Egy máshonnan származó példányt módosíthattak, hogy kémkedjen Ön után. Telepítés előtt hasonlítsa össze a fájl SHA-256 ellenőrzőösszegét az itt látottal (lásd <a href="#verify">Ellenőrizze a letöltést</a>).</p>
+</div>
+
+<p class="muted small">A legtöbb fájl nagy, mert a hangok benne vannak. A Speed Reader Lite kicsi (kb. 40 MB): csak a szükséges hangokat adja hozzá. Számítógépen más nyelveket nyelvi csomaggal adhat hozzá. <!--onion-->Toron keresztül a letöltés eltarthat egy ideig; ha megáll, indítsa újra.<!--/onion--><!--i2p-->I2P-n keresztül a letöltés sokáig tarthat, gyakran tovább, mint Toron; ha megáll, indítsa újra.<!--/i2p--> Kaphat egy példányt valakitől is, akiben megbízik, és itt ellenőrizheti az ellenőrzőösszegét.</p>
+
+{{downloads}}
+
+<h2 id="verify">Ellenőrizze a letöltést</h2>
+<p>Az ellenőrzőösszeg olyan, mint egy fájl ujjlenyomata. Ha akár egyetlen bájt is megváltozik, az ellenőrzőösszeg teljesen más lesz. Hasonlítsa össze az eredményt a fent annál a fájlnál látható ellenőrzőösszeggel. Ha nem egyeznek, ne telepítse.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminál)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminál)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>A Tails, a Live USB és a hangfájlok ugyanígy ellenőrizhetők, Linuxon: <code>sha256sum {{file:live}}</code></p>
+<p>Minden ellenőrzőösszeg egy fájlban: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linuxon vagy Macen egyszerre ellenőrizheti az összes letöltött fájlt: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Ha az ellenőrzőösszeg nem egyezik</h3>
+<p>Az eltérő ellenőrzőösszeg nem mindig jelenti azt, hogy valaki módosította a fájlt. Leggyakrabban a letöltés túl korán ért véget vagy megszakadt, akár a webhelyünkről, az onion vagy az I2P webhelyről, egy torrentből vagy valakitől kapott példányból származott. Törölje a fájlt, töltse le újra, és ellenőrizze újra.</p>
+<p>Ha még mindig nem egyezik, ne telepítse. Szerezze be egy másik webhelyünkről vagy valakitől, akiben megbízik, és ellenőrizze azt a példányt. Ha továbbra is gondja van, írjon nekünk: biblespeedreader@proton.me.</p>
+
+<h3>Ellenőrizze, hogy az ellenőrzőösszegek tőlünk származnak</h3>
+<p>Aki ezt a webhelyet egy hamis címre másolja, együtt módosíthatná a fájlokat és az ellenőrzőösszegeket. Ennek megakadályozására az ellenőrzőösszeg-listát kiadói kulcsunkkal írjuk alá, amely csak nekünk van meg. Töltse le a <a href="files/SHA256SUMS">SHA256SUMS</a>, a <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> fájlt és nyilvános kulcsunkat, a <a href="files/publisher.pem">publisher.pem</a> fájlt, majd futtassa (OpenSSL 3 vagy újabb; Linux és Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Ennek kell megjelennie: <em>Signature Verified Successfully</em>. A kulcs ujjlenyomata <span class="hash">{{publisher_fp}}</span>, ugyanaz, amelyet az alkalmazás minden eredeti Bibliánál mutat. Tartson meg egy példányt a <code>publisher.pem</code> fájlból: ha egy későbbi látogatáskor más kulcsot kínálnak, ne bízzon benne.</p>
+
+<h3>Android: az aláíró tanúsítvány</h3>
+<p>Az Android-alkalmazást kiadási kulcsunkkal írtuk alá. Az Android nem frissíti az alkalmazást egy más által aláírt példánnyal. Ha van Android SDK-val rendelkező számítógépe, a tanúsítványt maga is ellenőrizheti:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Mindhárom Android-kiadás ugyanazzal a kulccsal van aláírva.</p>
+<p>A tanúsítvány SHA-256 kivonatának ennek kell lennie:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>A bibliai szövegek az alkalmazásban</h2>
+<p>Az alkalmazás minden Bibliája alá van írva. Az alkalmazás minden alkalommal ellenőrzi az aláírást, amikor megnyit egy Bibliát, és elutasítja a módosítottat. Koppintson a ✓ jelre a fordítás neve mellett: egy eredeti Biblia a <em>Verified</em> feliratot és kiadói ujjlenyomatunkat mutatja (<a href="authentic.html">hogyan működik</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Ha egy Biblia valaha más ujjlenyomatot mutat, vagy azt, hogy <em>Unverified publisher</em>, akkor nem tőlünk származik. A ⚙ Settings → 📚 Library menüben hozzáadott Bibliák és hangok ugyanígy ellenőrződnek: az alkalmazás elutasít mindent, ami módosult.</p>
+<p>Az alkalmazás forráskódja a <a href="source.html">Forráskód</a> oldalon található.</p>

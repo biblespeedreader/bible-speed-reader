@@ -1,0 +1,18 @@
+{
+  "bundle": {
+    "resources": {
+      "voices-bundle/voices/*": "voices/",
+      "linux-native/libonnxruntime.so": "onnxruntime/libonnxruntime.so"
+    },
+    "linux": {
+      "deb": {
+        "desktopTemplate": "../../../packaging/linux/tauri-alias.desktop",
+        "files": { "/usr/share/applications/bible-speed-reader.desktop": "../../../packaging/linux/bible-speed-reader.desktop" }
+      },
+      "rpm": {
+        "desktopTemplate": "../../../packaging/linux/tauri-alias.desktop",
+        "files": { "/usr/share/applications/bible-speed-reader.desktop": "../../../packaging/linux/bible-speed-reader.desktop" }
+      }
+    }
+  }
+}
