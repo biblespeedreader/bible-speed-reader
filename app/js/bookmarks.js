@@ -3,6 +3,7 @@
 // A bookmark stores the printed reference (book id + chapter + verse numbers), not positions in a
 // file, so it works in every translation that contains the verse. `pinned` ones appear on the
 // bookmarks toolbar, in list order.
+import { t } from './i18n.js';
 
 export const MAX_BOOKMARKS = 500;
 export const MAX_NAME = 40;
@@ -61,9 +62,9 @@ export class Bookmarks {
   add(book, chapter, verse, name = '') {
     const existing = this.find(book, chapter, verse);
     if (existing) return existing;
-    if (this.list.length >= MAX_BOOKMARKS) throw new Error(`You can keep up to ${MAX_BOOKMARKS} bookmarks.`);
+    if (this.list.length >= MAX_BOOKMARKS) throw new Error(t('You can keep up to {n} bookmarks.', { n: MAX_BOOKMARKS }));
     const [b] = sanitize([{ book, chapter, verse, name, pinned: true, created: Date.now(), id: newId(new Set(this.list.map((x) => x.id))) }]);
-    if (!b) throw new Error('Not a valid reference.');
+    if (!b) throw new Error(t('Not a valid reference.'));
     this.list.push(b);
     this._changed();
     return b;

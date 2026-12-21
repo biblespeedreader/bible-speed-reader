@@ -7,7 +7,8 @@
 #
 # Sources (download into models/ by hand, from the projects' own pages):
 #   models/kokoro/kokoro-v1.0.int8.onnx, models/kokoro/voices-v1.0.bin   (kokoro-onnx v1.0 release)
-#   models/piper/he_IL-saspeech-medium.onnx(.json), models/piper/el_GR-joy-medium.onnx(.json)
+#   models/piper/he_IL-saspeech-medium.onnx(.json), models/piper/el_GR-joy-medium.onnx(.json),
+#   models/piper/en_US-joe-medium.onnx(.json) (the fast English voice, 0.3.19)
 #                                                                        (huggingface rhasspy/piper-voices)
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -21,6 +22,8 @@ declare -A PIN=(
   [models/piper/he_IL-saspeech-medium.onnx.json]=8890c2f49f9deb82ec8bc8f4a4df36abeb0fc31383be638bbb0977ed96457cbe
   [models/piper/el_GR-joy-medium.onnx]=31b1d51dc72dd43a5429b67798e27599f8cdcfce8a80265bc6f50d932bf144bc
   [models/piper/el_GR-joy-medium.onnx.json]=451a8885a0ea72e4432fffe22e65a75bbd2e65f6757273d1a5a9ed8a3419852e
+  [models/piper/en_US-joe-medium.onnx]=abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2
+  [models/piper/en_US-joe-medium.onnx.json]=9b91a652090ffa8a49e36569afa9acc8ead2b3a22a950e8e6ca11914f3e85d56
 )
 for f in "${!PIN[@]}"; do
   [[ -f $f ]] || { echo "missing $f (see the top of this script)" >&2; exit 1; }
@@ -37,7 +40,8 @@ cp models/kokoro/kokoro-v1.0.int8.onnx "$OUT.new/kokoro.onnx"
 # models/kokoro/zh-g2p.txt from tools/make-zh-g2p.py). Checked against voices.json when staged.
 "$BSR" kvx voices/voices.json --section mandarin --voices models/kokoro/voices-v1.0.bin --out models/kokoro/kokoro-zh.kvx
 cp models/piper/he_IL-saspeech-medium.onnx models/piper/he_IL-saspeech-medium.onnx.json \
-   models/piper/el_GR-joy-medium.onnx models/piper/el_GR-joy-medium.onnx.json "$OUT.new/"
+   models/piper/el_GR-joy-medium.onnx models/piper/el_GR-joy-medium.onnx.json \
+   models/piper/en_US-joe-medium.onnx models/piper/en_US-joe-medium.onnx.json "$OUT.new/"
 rm -rf "$OUT"
 mv "$OUT.new" "$OUT"
 du -sh "$OUT"

@@ -1,0 +1,46 @@
+<!-- title: Ekkite | nav: download | description: Bible Speed Reader Android, Windows, Mac, Linux-sinne Tails-s, woykko Live USB histti ekkite. iPhone-nne iPad matara yaana. -->
+<h1>Bible Speed Reader ekkite</h1>
+<p class="lead">Kifile {{version}}. Ubba asaas coo mela. Issi issi ekkeththi ba Geeshsha Maxaafatanne cenggurssata oykkees, hessa gishshas gelththidaappe guye inttes intarneetey mulekka koshshenna. Full International-nne Live USB ubba {{bible_count}} Geeshsha Maxaafata, {{language_count}} qaalatan, nuus diza ubba cenggurssatara oykkeettes. Ingilize appinne kompiyutere apposti Ingilize, Ibraawenne Girike Geeshsha Maxaafata istta cenggurssatara oykkeettes; kompiyutere bolla, hara qaalata qaala pakken gujjite. Speed Reader Lite Ibraawe, Girikenne Ingilize Geeshsha Maxaafata ba dereytarakka oykkees, cenggurssi baynda. Android bolla, Ingilize appiy, Full International-nne Lite dumma dumma apposta: istta issife, issay issaa lanqqen gelththanaas dandayeeta, issaykka haraa laammenna.</p>
+
+<div class="note warn">
+  <p><strong>Ha appa nu heedzdzu saytetappe issoppe xalla ekkite:</strong> meeze web sayte, onion sayte woykko I2P sayte (<a href="access.html">Wostti gakkanaakko</a> xeellite). Hara sohoppe ekettida duuqoy inttena kaalli xeellanaas laamettidaaz gidanaas dandayees. Gelththanaappe kase, fayleza SHA-256 checksum hayssan beettizaazara gaththi xeellite (<a href="#verify">Intte ekkidaaz paacci xeellite</a> xeellite).</p>
+</div>
+
+<p class="muted small">Daro fayleti gitata, cenggurssati istta giddon diza gishshassa. Speed Reader Lite guuththa (heerakka 40 MB): inttes koshshiza cenggurssata xalla gujjite. Kompiyutere bolla, hara qaalata qaala pakken gujjite. <!--onion-->Tor baggara ekkeththi guuththa wode gam7anaas dandayees; eqqiko, zaari doommite.<!--/onion--><!--i2p-->I2P baggara ekkeththi daro wode gam7anaas dandayees, daro wode Tor-ppe aadho; eqqiko, zaari doommite.<!--/i2p--> Intte ammaniza asappekka duuqo ekkidi iza checksum hayssan paacci xeellanaas dandayeeta.</p>
+
+{{downloads}}
+
+<p data-app-lang><strong>Appiy intte qaalan haasayees.</strong> Iza iskirineti Ingilize, አማርኛ, العربية, বাংলা, Cebuano, کوردی (سۆرانی), Čeština, Dansk, Deutsch, Dawurootsuwa, Esperanto, Español, Eesti, فارسی, Suomi, Français, Gamoththo, Gofatho, ગુજરાતી, Hausa, हिन्दी, Hrvatski, Kreyòl ayisyen, Magyar, Bahasa Indonesia, Igbo, Italiano, 日本語, ಕನ್ನಡ, 한국어, Lingála, മലയാളം, मराठी, မြန်မာ, नेपाली, Nederlands, Chichewa, Afaan Oromoo, ଓଡ଼ିଆ, ਪੰਜਾਬੀ, Polski, Português, Русский, Slovenčina, chiShona, Soomaali, Српски, Svenska, Kiswahili, தமிழ், తెలుగు, ไทย, Tagalog, Türkçe, Українська, اردو, Tiếng Việt, Yorùbá, 中文 qaalan deettes (Ingilize Android appan gidenna). Intte miishsha qaala kaallees, woykko ⚙ Giigsoteththata → Bolla Mala giddon issaa dooranaas dandayeeta.</p>
+
+<h2 id="verify">Intte ekkidaaz paacci xeellite</h2>
+<p>Checksum fayles dumma malaata mala. Issi bayte xallay laamettikokka, checksum mulekka dummatees. Beettidaaz he fayles bollara beettida checksumra gaththi xeellite. Gaaggontta aggiko, gelththofte.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB-nne cenggurss fayleti hessa mala, Linux bolla paacettettes: <code>sha256sum {{file:live}}</code></p>
+<p>Ubba checksumti issi faylen: <a href="files/SHA256SUMS">SHA256SUMS</a>. Linux woykko Mac bolla intte ekkida ubba fayle issito paacci xeellanaas dandayeeta: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Checksum gaaggontta aggiko</h3>
+<p>Dumma checksum ubba wode oonikka fayleza laammides guus gidenna. Daro wode ekkeththi kasetidi eqqides woykko qanxxettides, nu web sayteppe, onion woykko I2P sayteppe, torrenteppe, woykko oonikka inttes immida duuqoppe yiikkoka. Fayleza quccite, zaari ekkite, qasseka paacci xeellite.</p>
+<p>Ha7ikka gaaggontta aggiko, gelththofte. Nu hara saytetappe, woykko intte ammaniza asappe ekkidi he duuqoza paacci xeellite. Ha7ikka metoy diikko, nuus yootite: biblespeedreader@proton.me.</p>
+
+<h3>Checksumti nuyssata gididayssa paacci xeellite</h3>
+<p>Ha sayteza wordo addrasekko duuqiza asi fayletanne checksumta issife laammanaas dandayees. Hessa teqqanaas, checksum maara nu kessizaadey qulfen nu maatamoos; he qulfe dizay nu xalla. <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> nu qoncce qulfe <a href="files/publisher.pem">publisher.pem</a> ekkite, hessafe guye hayssa oosisite (OpenSSL 3 woykko izappe oorath; Linux-nne Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Izi <em>Signature Verified Successfully</em> gaanaas bessees. Qulfeza dumma malaatay <span class="hash">{{publisher_fp}}</span>, appiy ubba tumu Geeshsha Maxaafas bessizaazara issino. <code>publisher.pem</code> duuqo woththite: guyeppe yiza gallas dumma qulfe shiiqiko, ammanopite.</p>
+
+<h3>Android: maatamiza sertifikete</h3>
+<p>Android appiy nu kessa qulfen maatamettides. Hara asi maatamida duuqon Android appa ooraxisanaas ekkenna. Android SDK diza kompiyuterey inttes diikko, sertifiketeza intterkka paacci xeellanaas dandayeeta:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Heedzdzu Android kifiletikka issi qulfen maatamettida.</p>
+<p>SHA-256 sertifikete qooday hayssa gidanaas bessees:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Appa giddon diza Geeshsha Maxaafa xaafeththati</h2>
+<p>Appa giddon diza issi issi Geeshsha Maxaafay maatamettides. Appiy Geeshsha Maxaafa dooyiza ubba wode maatameza paaccees, laamettidayssa ekki ixxees. Birsheththaa sunththa lanqqen diza ✓ bochchite: tumu Geeshsha Maxaafay <em>Verified</em> nu kessizaadey dumma malaata bessees (<a href="authentic.html">hayssi wostti ooththizaakko</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Issi Geeshsha Maxaafay hara dumma malaata, woykko <em>Unverified publisher</em> bessiko, izi nuuppe yibeenna. ⚙ Giigsoteththata → 📚 Maxaafata Minjjaso giddon gujettida Geeshsha Maxaafatinne cenggurssati hessa mala paacettettes: appiy laamettida ayyssakka ekki ixxees.</p>
+<p>Appa pultto kood dizay <a href="source.html">Pultto kood</a> bolla.</p>

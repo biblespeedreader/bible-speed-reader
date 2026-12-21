@@ -1,0 +1,46 @@
+<!-- title: Kokitisa | nav: download | description: Kitisá Bible Speed Reader mpo na Android, Windows, Mac, Linux mpe Tails, to lokola Live USB. iPhone mpe iPad ekoya kala mingi te. -->
+<h1>Kitisá Bible Speed Reader</h1>
+<p class="lead">Version {{version}}. Ya ofele mpo na moto nyonso. Eloko nyonso ya kokitisa ezali na Ba-Biblia mpe mingongo na yango, yango wana sima na kotya osengeli lisusu na internet ata mokolo moko te. Full International mpe Live USB ezali na Ba-Biblia nyonso {{bible_count}}, na minoko {{language_count}}, na mongongo nyonso oyo tozali na yango. Appli ya anglais mpe ba-appli ya ordinatɛrɛ ezali na Ba-Biblia ya anglais, ya liebre mpe ya ligreki na mingongo na yango; na ordinatɛrɛ, bakisá minoko mosusu na pakɛ ya monoko. Speed Reader Lite ezali na Ba-Biblia ya liebre, ya ligreki mpe ya anglais bakisa oyo ya etuka na yango, kozanga mingongo. Na Android, appli ya anglais, Full International mpe Lite ezali ba-appli ekeseni: okoki kotya yango moko pembeni ya mosusu, mpe moko te ezwaka esika ya mosusu.</p>
+
+<div class="note warn">
+  <p><strong>Kitisá appli oyo kaka na moko ya ba-site na biso misato:</strong> site ya momesano, site ya onion to site ya I2P (tala <a href="access.html">Ndenge ya kokóma</a>). Kopi oyo ewuti esika mosusu ekoki kobongwana mpo na konɔnga yo. Liboso otya, talá checksum SHA-256 ya fichier na oyo elakisami awa (tala <a href="#verify">Talá oyo okitisaki</a>).</p>
+</div>
+
+<p class="muted small">Ba-fichier mingi ezali minene mpo ete mingongo ezali na kati na yango. Speed Reader Lite ezali moke (pene na 40 MB): bakisá kaka mingongo oyo osengeli na yango. Na ordinatɛrɛ, bakisá minoko mosusu na pakɛ ya monoko. <!--onion-->Na nzela ya Tor, kokitisa ekoki kozwa ntango molai; soki etelemi, bandá yango lisusu.<!--/onion--><!--i2p-->Na nzela ya I2P, kokitisa ekoki kozwa ntango molai mingi, mbala mingi molai koleka na nzela ya Tor; soki etelemi, bandá yango lisusu.<!--/i2p--> Okoki mpe kozwa kopi epai ya moto oyo otyelaka motema mpe kotala checksum na yango awa.</p>
+
+{{downloads}}
+
+<p data-app-lang><strong>Appli elobaka monoko na yo.</strong> Ba-écran na yango ezali na anglais, አማርኛ, العربية, বাংলা, Cebuano, کوردی (سۆرانی), Čeština, Dansk, Deutsch, Dawurootsuwa, Esperanto, Español, Eesti, فارسی, Suomi, Français, Gamoththo, Gofatho, ગુજરાતી, Hausa, हिन्दी, Hrvatski, Kreyòl ayisyen, Magyar, Bahasa Indonesia, Igbo, Italiano, 日本語, ಕನ್ನಡ, 한국어, Lingála, മലയാളം, मराठी, မြန်မာ, नेपाली, Nederlands, Chichewa, Afaan Oromoo, ଓଡ଼ିଆ, ਪੰਜਾਬੀ, Polski, Português, Русский, Slovenčina, chiShona, Soomaali, Српски, Svenska, Kiswahili, தமிழ், తెలుగు, ไทย, Tagalog, Türkçe, Українська, اردو, Tiếng Việt, Yorùbá, 中文 (ezali te na appli ya Android ya anglais). Elandaka monoko ya esaleli na yo, to okoki kopona moko na ⚙ Mabongisi → Lolenge ya komonana.</p>
+
+<h2 id="verify">Talá oyo okitisaki</h2>
+<p>Checksum ezali lokola elembo ya mosapi mpo na fichier. Soki ata octet moko ebongwanaki, checksum ekeseni mobimba. Mekisá résultat na checksum oyo elakisami na likoló mpo na fichier wana. Soki ekokani te, kotya yango te.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB mpe ba-fichier ya mongongo etalelamaka na ndenge moko, na Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Ba-checksum nyonso na fichier moko: <a href="files/SHA256SUMS">SHA256SUMS</a>. Na Linux to na Mac okoki kotala mbala moko ba-fichier nyonso oyo okitisaki: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Soki checksum ekokani te</h3>
+<p>Checksum ekeseni elakisi ntango nyonso te ete moto moko abongolaki fichier. Mbala mingi, kokitisa etelemaki liboso ya suka to ekatamaki, ezala ewutaki na site na biso, na site ya onion to ya I2P, na torrent, to na kopi oyo moto moko apesaki yo. Longolá fichier, kitisá yango lisusu, mpe talá yango lisusu.</p>
+<p>Soki ekokani kaka te, kotya yango te. Zwá yango na site mosusu ya biso, to epai ya moto oyo otyelaka motema, mpe talá kopi wana. Soki ozali kaka na mokakatano, bengá biso: biblespeedreader@proton.me.</p>
+
+<h3>Talá ete ba-checksum ezali ya biso</h3>
+<p>Moto oyo akopii site oyo na adrɛsi ya lokuta akoki kobongola ba-fichier mpe ba-checksum elongo. Mpo na kopekisa yango, totiaka elembo na liste ya ba-checksum na fungola na biso ya mobimisi, oyo kaka biso tozali na yango. Kitisá <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> mpe fungola na biso ya bato nyonso <a href="files/publisher.pem">publisher.pem</a>, na sima salá (OpenSSL 3 to ya sika koleka; Linux mpe Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Esengeli koloba <em>Signature Verified Successfully</em>. Elembo ya mosapi ya fungola ezali <span class="hash">{{publisher_fp}}</span>, yango moko oyo appli elakisaka mpo na Biblia nyonso ya solo. Batelá kopi ya <code>publisher.pem</code>: soki na mbala mosusu fungola ekeseni epesami, kotyela yango motema te.</p>
+
+<h3>Android: certificat ya signature</h3>
+<p>Appli ya Android etiami elembo na fungola na biso ya kobimisa. Android eboyaka kobongisa appli na kopi oyo etiami elembo na moto mosusu. Soki ozali na ordinatɛrɛ oyo ezali na Android SDK, okoki kotala certificat yo moko:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Ba-édition nyonso misato ya Android etiami elembo na fungola moko.</p>
+<p>Digest SHA-256 ya certificat esengeli kozala:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Mikanda ya Biblia na kati ya appli</h2>
+<p>Biblia moko na moko na kati ya appli etiami elembo. Appli etalaka elembo mbala nyonso efungoli Biblia mpe eboyaka oyo ebongwanaki. Finá ✓ pembeni ya kombo ya bobongoli: Biblia ya solo elakisaka <em>Endimami</em> mpe elembo ya mosapi ya mobimisi na biso (<a href="authentic.html">ndenge yango esalaka</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Soki Biblia moko elakisi mokolo moko elembo ya mosapi ekeseni, to <em>Mobimisi andimami te</em>, ewutaki epai na biso te. Ba-Biblia mpe mingongo oyo ebakisami na ⚙ Mabongisi → 📚 Biblioteki etalelamaka na ndenge moko: appli eboyaka nyonso oyo ebongwanaki.</p>
+<p>Kode ya ebandeli ya appli ezali na <a href="source.html">Kode ya ebandeli</a>.</p>

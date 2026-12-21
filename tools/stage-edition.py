@@ -58,7 +58,10 @@ if bad:
 
 if os.path.isdir(OUT):
     shutil.rmtree(OUT)
-shutil.copytree("app", OUT, copy_function=os.link, ignore=shutil.ignore_patterns("library"))
+# The English edition's screens are English only (app/i18n/ left out); every other edition has all
+# the interface languages.
+skip = ["library"] + (["i18n"] if edition == "english" else [])
+shutil.copytree("app", OUT, copy_function=os.link, ignore=shutil.ignore_patterns(*skip))
 os.makedirs(os.path.join(OUT, "library"))
 for i in ids:
     d, p = entries[i]

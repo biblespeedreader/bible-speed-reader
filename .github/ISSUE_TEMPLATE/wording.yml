@@ -1,0 +1,92 @@
+name: Fix the app's wording
+description: Correct the app's screens in your language (no code needed).
+title: "Wording: "
+labels: ["wording"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping. Only do this if it is safe for you: a GitHub account can identify you.
+        Without an account, use the Requests form on our onion site instead. Don't include your name or where you live.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - አማርኛ (am)
+        - العربية (ar)
+        - বাংলা (bn)
+        - Cebuano (ceb)
+        - کوردی (سۆرانی) (ckb)
+        - Čeština (cs)
+        - Dansk (da)
+        - Deutsch (de)
+        - Dawurootsuwa (dwr)
+        - Esperanto (eo)
+        - Español (es)
+        - Eesti (et)
+        - فارسی (fa)
+        - Suomi (fi)
+        - Français (fr)
+        - Gamoththo (gmv)
+        - Gofatho (gof)
+        - ગુજરાતી (gu)
+        - Hausa (ha)
+        - हिन्दी (hi)
+        - Hrvatski (hr)
+        - Kreyòl ayisyen (ht)
+        - Magyar (hu)
+        - Bahasa Indonesia (id)
+        - Igbo (ig)
+        - Italiano (it)
+        - 日本語 (ja)
+        - ಕನ್ನಡ (kn)
+        - 한국어 (ko)
+        - Lingála (ln)
+        - മലയാളം (ml)
+        - मराठी (mr)
+        - မြန်မာ (my)
+        - नेपाली (ne)
+        - Nederlands (nl)
+        - Chichewa (ny)
+        - Afaan Oromoo (om)
+        - ଓଡ଼ିଆ (or)
+        - ਪੰਜਾਬੀ (pa)
+        - Polski (pl)
+        - Português (pt)
+        - Русский (ru)
+        - Slovenčina (sk)
+        - chiShona (sn)
+        - Soomaali (so)
+        - Српски (sr)
+        - Svenska (sv)
+        - Kiswahili (sw)
+        - தமிழ் (ta)
+        - తెలుగు (te)
+        - ไทย (th)
+        - Tagalog (tl)
+        - Türkçe (tr)
+        - Українська (uk)
+        - اردو (ur)
+        - Tiếng Việt (vi)
+        - Yorùbá (yo)
+        - 中文 (zh)
+    validations:
+      required: true
+  - type: textarea
+    id: fixes
+    attributes:
+      label: Corrections
+      description: |
+        One per line: the English text → what the app says now → what it should say. Copy the text exactly as the app shows it.
+        Keep anything in {braces} as it is.
+      placeholder: |
+        Bookmarks → Marcadores → Favoritos
+        Go to {ref} → Ir a {ref} → Ir al {ref}
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why (optional)
+      description: A few words, if it isn't obvious. For example, the word the churches in your language use.

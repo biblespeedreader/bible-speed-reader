@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Gofatho: see en.json. Please have a native-speaking believer check this.",
+  "name": "Gofatho",
+  "dir": "ltr",
+  "skip": "Giddo de7iyabaako aadhite",
+  "languages": "Doona",
+  "site_nav": "Saytiya",
+  "nav": {
+    "index": "Soo",
+    "reading": "Waati nabbabaneko",
+    "download": "Wothidi Ekkite",
+    "access": "Waati gelaneko",
+    "tools": "Ooso miisheta",
+    "read": "Intarneeten nabbabite",
+    "security": "Naagetethi",
+    "bibles": "Geeshsha Maxaafati",
+    "mission": "Nu kiitay",
+    "editions": "Giigishe de7iya",
+    "source": "Koodiya Doomethi",
+    "request": "Oyshata"
+  },
+  "here": {
+    "onion": "onion saytiya",
+    "i2p": "I2P saytiya",
+    "web": "meeze web saytiya"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ubbaas, ubba wode coo.</strong> Gatey baawa, awaajoy baawa, akawuntey baawa, kaallidi xeelloyka baawa.",
+    "Hinte {here} bolla de7eeta. Nuus heedzu sayteti de7oosona: meeze web saytiya, Tor-as gidida onion saytiyanne I2P saytiya; ubbayka issi app-anne issi checksum oykoosona (<a href=\"access.html\">Waati gelaneko</a> be7ite). App-iya entafe issuwafe xalaala ekkite, checksum-aa paacite.",
+    "Ha saytey JavaScript, cookies woyko karepe yiya miisheta go7etenna.",
+    "Hayyana <a href=\"mission.html#pray\">nuus woossite</a>."
+  ],
+  "addr_tba": "buroo odetana adiresiya",
+  "how_to_install": "Waati gelisaneko",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 woyko iyape oorathi, 64-bit silken (2017-pe doomidi oosetida silke ubbaa mela). Hayisata nam7aafe issuwa doorite, woyko gal7anne laafa gatiyan bayzetiya silketaas garsan de7iya Speed Reader Lite doorite.",
+      "files": {
+        "android": "Inglisetho kessoy: KJV, BSB, Ibraawethonne Giriketho xuufeti, Inglisetho, Ibraawethonne Giriketho qaalara",
+        "android-intl": "Full International: ubba Geeshsha Maxaafati ({language_count} doonatan) ubba qaalara giddon de7oosona. Gita wothidi eko."
+      },
+      "steps": "<ol>\n  <li>Fayliya hinte silken wothidi ekkite, woyko kompiyuterepe woyko minjiya kaardepe yaa duuqite.</li>\n  <li>Fayliya dooyite. Android oychiko, hinte birawuzeras woyko fayle naagiya miishes <em>eretonna app-ata gelisana</em> mela ero giite. Hessi naagetiyaba: app-iyay app store-pe yeenna.</li>\n  <li><em>Gelisa</em> bochite, hessafe guye Bible Speed Reader dooyite.</li>\n</ol>\n<p>Inglisetho kessoynne Full International dumma dumma app-ata; issi qulpen paramettidosona: nam7aaka issife, issuwara issuwara matan gelisanaw danda7eeta. Ooraxisanaw, issi kessuwa ooratha fayliya gal7aa bolla gelisite. Hinte qofa xuufetinne bessa malaatati gam7oosona.</p>\n<p><strong>Full International ubbabaara yees.</strong> Hintew koshshiyaba xalaala ashshanaw: app-iya giddon, <em>⚙ Giigisota → 📚 Maxaafata Keethi → 🌐 Doonata doorite</em> hinte nabbabonna doonata qosees (aybika dhaysenna). Bessaa ashshanaw, <em>🪶 Guuthisite</em>: Android gelida app-iya guuthanaw danda7enna, hessa gisho app-iyay hinte doonata Geeshsha Maxaafatanne qaalata fayleda wothidi ogeta bessees: Speed Reader Lite gelisite, he fayleta iyaw gujite, hessafe guye Full International kessite.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Gal7anne laafa gatiyan bayzetiya silketaas guutha app, Android 8.0 woyko iyape oorathi. Kesso ubban de7iya usupun Geeshsha Maxaafata (KJV, BSB, WLC, LXX, SBLGNT, BYZ) issi biitta bagga Geeshsha Maxaafatara oykees, giddon qaalati baawa: hinte koyiya qaalata guyepe gujite. Silkiyan <em>Speed Reader</em> geetetees, hara kessotara issife geles. Hinte biitta bagga doorite: 2017-pe doomidi oosetida daro silketaas 64-bit, gal7atas 32-bit.",
+      "regions": {
+        "lite-africa": "Afriika",
+        "lite-south-asia": "Dugeha Iisiya",
+        "lite-east-asia": "Dolohanne Doloha-Dugeha Iisiya",
+        "lite-middle-east": "Giddo Dolohanne Giddo Iisiya",
+        "lite-europe-americas": "Awuropanne Amerikata"
+      },
+      "abi": {
+        "arm64": "64-bit silketa",
+        "armv7": "32-bit silketa (gal7ata)"
+      },
+      "steps": "<ol>\n  <li>Awussee eribeyketii? Koyro 64-bit paacite. Android app-iyay giigenna giiko, 32-bit go7etite.</li>\n  <li>Hara kessotada gelisite (bolla de7iya Android be7ite).</li>\n  <li>Si7anaw, <a href=\"#voices\">Qaalata</a> giddofe qaala woyko <a href=\"#langpacks\">doona paketiya</a> wothidi ekkite, hessafe guye <em>⚙ Giigisota → 📚 Maxaafata Keethi → Faylepe gujite</em>. Issi tohon daro fayleta dooranaw danda7eeta.</li>\n  <li>Hara biitta bagga Geeshsha Maxaafa: iya doona paketiyay iya he ogiyadaka gujees.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 woyko 11, 64-bit. Inglisetho kessoy: KJV, BSB, Ibraawethonne Giriketho xuufeti, Inglisetho, Ibraawethonne Giriketho qaalara. Hara doonati: <a href=\"#langpacks\">doona paketeta</a> gujite.",
+      "files": {
+        "windows-setup": "Gelisiya prograamey: hintew gelisees, aysiya uraa xuura qaalay koshshenna",
+        "windows": "Woyko: app-iyay zip giddon, ba folderepe oothees"
+      },
+      "steps": "<ol>\n  <li>Gelisiya fayliya issi folderen wothite. Hara doonatas, doona paketiya he folderen zip-pe kessite, <em>Language packs</em> folderiyay gelisiya miishiya matan daana mela.</li>\n  <li>Gelisiya miishiya oythite. Windows SmartScreen hintena erisiko, <em>Hara erisota</em> → <em>Hanno oythite</em> doorite.</li>\n  <li>Gelisiya miishiya <em>Language packs</em> folderen de7iya doonata bessees: hinte koyiyisata malaatite, hessafe guye <em>Gelisa</em>. App-iyay dooyetiya wode, enti iya doonata mazgaben kasetidi malaatetidosona: minthidi ero giite, I enta gujees. Guyepe: <em>⚙ Giigisota → 📚 Maxaafata Keethi → 🌐 Doonata doorite</em>.</li>\n  <li>Kessanaw: Windows <em>Giigisota → App-ata → Bible Speed Reader → Kessa</em>.</li>\n</ol>\n<p>Zip: ushacha qulpen iya bochite, <em>Ubbaa kessa</em> doorite, folderiya dooyidi <em>Bible Speed Reader.exe</em> oythite; doona paketeti iya matan geloosona. Balay <code>VCRUNTIME140.dll</code> woyko <code>MSVCP140.dll</code> giiko, Microsoft <em>Visual C++ Redistributable (x64)</em> gelisidi zaaridi paacite.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel prooseesareynne macOS 13 (Ventura) woyko iyape oorathi de7iya Mac-ata. Apple Silicon Mac-atas (M1-nne iyape oorathatas) kessoy yishe de7ees.",
+      "files": {
+        "mac-dmg": "Disk image (.dmg)",
+        "mac-zip": "Woyko: app-iyay zip giddon"
+      },
+      "steps": "<ol>\n  <li>.dmg dooyidi <em>Bible Speed Reader</em> <em>Applications</em> giddo goochite. (Zip-pe gidiko: dooyite, hessafe guye app-iya <em>Applications</em> giddo efite.)</li>\n  <li>Koyro tohon, <em>Applications</em> giddon de7iya app-iya Control-klik oothite, <em>Dooya</em> doorite, hessafe guye zaaridi <em>Dooya</em>.</li>\n  <li><em>Dooya</em> qulpey baynaako, app-iya issi toho dooyanaw paacite, hessafe guye <em>System Settings</em> → <em>Xuuranne Naagetethi</em> bidi <em>Hanno dooya</em> doorite.</li>\n</ol>\n<p>App-iyay Apple-ra mazgabetiboonna gisho macOS erisees. Koyro garsan de7iya checksum-aa paacite.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bit PC-ta (x86_64). Hinte sistemiyas gidida fayliya doorite.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Ay qommo linux-ika (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Hinte fayliyas gidida maaraa go7etite: koyroy .deb-as, kaallidi .rpm, kaallidi Arch, kaallidi AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 woyko iyape ooratha oythiya kompiyuteretas, Persistent Storage-ra. Aysiya uraa xuura qaalaynne intarneetey koshshenna. Ammaneysati gooddetiya kawotethata doonatanne alamen eretida gita doonata oykees; awugata ashshanaako hinte dooreeta.",
+      "files": {
+        "tails": "Tails paketiya: app-iyanne iya gelisiya skriptiya"
+      },
+      "steps": "<ol>\n  <li>Tails giddon, <em>Applications → Tails → Persistent Storage</em> dooyidi <em>Persistent Folder</em>nne <em>Dotfiles</em> dooyite. Tails zaaridi doomidi hinte Persistent Storage dooyite.</li>\n  <li>Paketiya wothidi ekkite (woyko USB-pe duuqite), <a href=\"#verify\">iya checksum-aa paacite</a>, dooyite: issi folderen kessees.</li>\n  <li>Folderiya <code>Persistent</code> giddo efite, iya giddon ushacha qulpen bochidi <em>Open in Terminal</em> doorite, hessafe guye oothite: <code>sh install.sh</code></li>\n  <li>Bible Speed Reader <em>Applications → Education</em> giddofe dooyite. Hinte qofa xuufetinne bessa malaatati hinte xuuran gordetida Persistent Storage giddon naagetoosona.</li>\n</ol>\n<p>Ooraxisanaw, ooratha paketiyara hessa oothite. Kumetha ogeti: <a href=\"tools.html#tails\">Tails kompiyutereta</a>.</p>\n<p>Hara doonati: <a href=\"#langpacks\">doona paketiya</a> <code>sh install.sh</code> oothanaape sinthe folderen zip-pe kessite. Hinte Persistent Storage giddon awuga doonata ashshanaako oychees.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: daro 64-bit PC ubbaas oothiya, USB bolla de7iya guutha Linux sistema (4 GB woyko iyape dara). Geeshsha Maxaafa app-iyako suure doomese, iyaw mule intarneetey baawa, kompiyuterey to7iya wode ubbaba dogees.",
+      "files": {
+        "live": "Live Linux USB image (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Image checksum-aa paacite</a>.</li>\n  <li>USB bolla xaafite (hessi USB bolla de7iyaba dhaysees) balenaEtcher-ra (Windows, Mac, Linux), Rufus “DD image” hanotan (Windows) woyko GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>USB kompiyuteren gelsite, dooyidi doometha mazgaben USB doorite (daro wode F12, F11, F9 woyko Esc).</li>\n</ol>\n<p>USB hara USB bolla duuqanaw danda7iya mazgabe bentana mela app-iya gordite. Kumetha ogeti: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ubba Geeshsha Maxaafatanne ubba qaalata oykees: koyro ekiraaney awuga doonata bessanaako oychees.</p>"
+    },
+    "langpacks": {
+      "title": "Doona paketeta",
+      "req": "Issi doona Geeshsha Maxaafatinne qaalati, ay kessoosika. Ubba Geeshsha Maxaafati nuunara paramettidosona, ubba qaalati app-iya ba mazgabiyara paacetosona: laametidabay ubbay ixetees.",
+      "all": "Ubba doonati issife",
+      "deb": "Debian-inne Ubuntu paketiya",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: paketiya zip-pe kessite, iya <em>Language packs</em> folderiyay app-iya matan daana mela (gelisiya miishiya woyko <em>Bible Speed Reader.exe</em>, AppImage, woyko Tails <em>install.sh</em> matan), hessafe guye app-iya dooyidi hinte doona malaatite.</li>\n  <li>Silke woyko Mac: zip-pe kessite, hessafe guye <em>⚙ Giigisota → 📚 Maxaafata Keethi → Faylepe gujite</em> bidi .bsr-nne .bsv fayleta doorite.</li>\n  <li>Debian woyko Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, hessafe guye app-iya giddon doona malaatite.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrenteta",
+      "warning": "<p><strong>Torrent go7etanaape sinthe, ooni hintena be7anaw danda7iyako erite.</strong> Torrent fayliya iya oykida hara asatape wothidi ekees, hinte wothidi ekkiya wode zaaridi entaw shaakees. Hessi guussay:</p>\n<ul>\n  <li><strong>He fayliya wothidi ekkiya ubbay hinte intarneete adiresiya be7anaw danda7ees.</strong> Issi issi kawotethatinne kiita keethati torrenteta xeellidi ooni ay wothidi ekkiyako be7oosona. Tracker-ika (wothidi ekkeyisata issuwara issuwa erisiya serverey) hinte adiresiya be7ees.</li>\n  <li><strong>VPN ammanuwa hara bessi xalaala efees.</strong> Torrent giddon hinte adiresiya haratape qosees, shin VPN kiita keethay hinte oothiyaba be7anaw danda7ees.</li>\n  <li><strong>Geeshsha Maxaafa nabbaboy iita gidida bessan, meeze torrentiya go7etofite.</strong> Nu onion saytiya Tor Browser baggara go7etite, woyko I2P giddon de7iya I2P torrentiya go7etite, yan hinte tuma adiresiyay bentenna. (Torrenteta Tor baggara oothofite: hinte adiresiya qoncisanaw danda7ees, Tor ubbaas loddu oothees.)</li>\n  <li><strong>Diggetethi de7iya biittan, soope shaako (seeding) aggonashin gam7isofite.</strong> Wothidi ekoy poletiya wode, torrentiya essite.</li>\n  <li><strong>Hinte wothidi ekidaba checksum-aa ubba wode paacite</strong> (<a href=\"#verify\">Hinte wothidi ekidaba paacite</a> be7ite). Torrent issi issi kifiliya yiya wode paacees, shin paramettida checksum mazgabey xalaala fayliyay nuusa gideysa bessees.</li>\n</ul>\n<p>Torrenteti hintew saro gidida bessan, maaddanaw lo77o oge: shaako aggonay ubbay app-iya eeson demmanaadanne digganaw meto gidanaada oothees.</p>",
+      "req_web": "Magnet link dooyite, woyko .torrent fayliya torrent prograamen wothidi ekkite. Hayisati qoncen de7iya tracker-etanne torrent gita oythiya go7etoosona, hessa gisho tracker-eti diggetikoka ooso aggetenna.",
+      "req_i2p": "I2P ba torrent prograamiyas (I2PSnark, I2P router konsoolen): .torrent fayliya wothidi ekkidi yan gujite. Ubbabay I2P giddon gam7ees.",
+      "req_onion": "Onion saytiyan torrenteti immetokona: torrentiya Tor baggara oothoy hinte adiresiya qoncisanaw danda7ees. Haysan suure wothidi ekkite, woyko I2P giddon I2P saytiya torrenteta go7etite.",
+      "magnet": "magnet link",
+      "all": "Ubba wothidi ekoti issi torrenten",
+      "not_yet": "Ha kessuwa torrenteti buroo giigibookona."
+    },
+    "bibles": {
+      "title": "Issi issi Geeshsha Maxaafa barka: hinteba giigisite",
+      "req": "App-iya giddon de7iya issi issi Geeshsha Maxaafay qassi barka fayle, app-iyada parametida. Hintew koshshiyaba xalaala doorite: hinte miishiyas gidida app-iya, hessafe guye hinte doonata Geeshsha Maxaafatanne qaalata. Guutha wothidi ekoti, hinte koyonnabayka baawa.",
+      "steps": "<ol>\n  <li>Hinte miishiyas gidida app-iya gelisite (Android-an, Speed Reader Lite ubbaafe guutha), <a href=\"#verify\">iya checksum-aa paacite</a>.</li>\n  <li>Garsan hinte doona dooyidi hinte koyiya Geeshsha Maxaafata, qaala de7iko iya qaala wothidi ekkite.</li>\n  <li>App-iya giddon: ⚙ Giigisota → 📚 Maxaafata Keethi → <em>Faylepe gujite</em>, ubba fayleta issi tohon doorite. App-iyay ubba fayliya paacees, laametida fayliya ixees.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Qaalata",
+      "req": "Speed Reader Lite-as, woyko ay kessuwaka issi qaala gujanaw (doona paketiyan qaalati qassi de7oosona). Hinte doona qaala wothidi ekkite, hessafe guye app-iya giddon gujite: ⚙ Giigisota → 📚 Maxaafata Keethi → <em>Faylepe gujite</em>. App-iyay ubba qaala fayliya paacees, laametida fayliya ixees.",
+      "files": {
+        "voice-en": "Inglisetho (ubba Inglisetho qaalati)",
+        "voice-ar-female-arabic-1": "Arabetho: macca qaala",
+        "voice-fa-male-persian-1": "Farsitho: adde qaala 1",
+        "voice-fa-male-persian-2": "Farsitho: adde qaala 2",
+        "voice-fr-female-french-1": "Faransetho: macca qaala",
+        "voice-grc-female-greek-1": "Giriketho: macca qaala",
+        "voice-he-male-hebrew-1": "Ibraawetho: adde qaala",
+        "voice-ko-female-korean-1": "Koriyatho: macca qaala"
+      },
+      "steps": "<ol>\n  <li>Qaala fayliya (.bsv) hinte silken wothidi ekkite, woyko yaa duuqite.</li>\n  <li>App-iya giddon, ⚙ Giigisota → 📚 Maxaafata Keethi → <em>Faylepe gujite</em> dooyidi fayliya doorite.</li>\n  <li><em>Gujetis</em> giya wode, qaala ⚙ Giigisota → 🔊 Si7ethi giddon doorite.</li>\n</ol>\n<p>Qaalati qassi app-iya Shaako qulpiyara silkepe silkeko aadhanaw danda7oosona.</p>",
+      "voice": "qaala"
+    },
+    "source": {
+      "title": "Kumetha koodiya doomethi",
+      "req": "App-iya ubba kessota, Tails paketiya, Live USB-nne ha sayteta keexanaw koshshiyaba ubbaa. GPL-3.0 maata.",
+      "files": {
+        "source": "Koodiya doomethi (.tar.gz)"
+      },
+      "summary": "Waati keexaneko",
+      "steps": "<ol>\n  <li>Kessite: <code>tar -xzf {source}</code></li>\n  <li>Giddon de7iya <code>README.md</code> nabbabite: issi issi keexoy ay koyiyako odees (Rust, Node.js, Android-as qassi Android SDK-nne NDK).</li>\n  <li><code>tools/build-release.sh</code> go7etidi keexite, leemisos <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Qaala moodiletinne haasaya injiney nu koodiya gidokona, hessa gisho giddon de7okona: <code>tools/fetch-voices.sh</code>nne <code>tools/fetch-onnxruntime.sh</code> enta wothidi ekkidi, ubba fayliya koodiya giddon xaafetida checksum-atara paacoosona.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone-nne iPad (iOS) <span class=\"soon-tag\">Matan yees</span></h2>\n<p class=\"req\">iPhone-nne iPad-as kessoy giigishe de7ees, haratadaka coo gidana.</p>\n<p>He wode gakanaw hinte birawuzeran <a href=\"read/\">Intarneeten nabbabite</a> go7etidi nabbabanaw danda7eeta.<!--onion--> iPhone-an, ha saytiya <em>Onion Browser</em>-an dooyite; I Tor Project iOS-as zorida birawuzera. He xomoosiyan qaala wothidi ekkanaw dooriko, qassi nabbabidi si7isanaw danda7ees.<!--/onion--><!--i2p--> iPhone-as I2P birawuzerey baawa: hessa gisho nu onion saytiya <em>Onion Browser</em>-an dooyite.<!--/i2p--><!--web--> Qassi nabbabidi si7isees, app-iya ba qaalati hinte birawuzeran oothin.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Geeshsha Maxaafa",
+    "language": "Doona",
+    "voice": "Qaala"
+  },
+  "bibles_menu": {
+    "label": "Geeshsha Maxaafati",
+    "bibles": "De7iya Geeshsha Maxaafati",
+    "authentic": "Nu enta waati tuma oothidi naagiyako",
+    "corrections": "Suurisethata",
+    "bsb": "BSB"
+  }
+}

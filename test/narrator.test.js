@@ -45,22 +45,28 @@ test('passes language and voice style to the engine', async () => {
   t.n.play();
   await Promise.resolve();
   const { onWords, ...o } = t.pending[0].o;
-  assert.deepEqual(o, { lang: 'grc', rate: 1.5, pitch: 1, voice: '', next: 'B two.' });
+  assert.deepEqual(o, { lang: 'grc', rate: 1.5, pitch: 1, voice: '', next: 'B two.', ahead: ['B two.', 'C three.', 'D four.'] });
   assert.equal(typeof onWords, 'function');
   t.n.setStyle({ rate: 0.8, pitch: 0.9, voice: 'espeak:f2' }); // restarts the current verse
   await Promise.resolve();
   const { onWords: _, ...o2 } = t.pending.at(-1).o;
-  assert.deepEqual(o2, { lang: 'grc', rate: 0.8, pitch: 0.9, voice: 'espeak:f2', next: 'B two.' });
+  assert.deepEqual(o2, { lang: 'grc', rate: 0.8, pitch: 0.9, voice: 'espeak:f2', next: 'B two.', ahead: ['B two.', 'C three.', 'D four.'] });
   assert.deepEqual(t.said, ['A one.', 'A one.']);
   t.n.pause();
 });
 
-test('tells the engine the next verse of the chapter (none after the last)', async () => {
+test('tells the engine the verses that follow, into the next chapter (none after the last)', async () => {
   const t = setup();
   t.n.play();
-  for (let k = 0; k < 3; k++) await t.finish();
   await Promise.resolve();
-  assert.deepEqual(t.pending.map((p) => p.o.next), ['']); // D four. ends its chapter
+  assert.deepEqual(t.pending[0].o.ahead, ['B two.', 'C three.', 'D four.']);
+  await t.finish();
+  await t.finish();
+  await Promise.resolve();
+  assert.deepEqual(t.pending.map((p) => p.o.ahead), [['D four.']]); // C three. ends its chapter
+  await t.finish();
+  await Promise.resolve();
+  assert.deepEqual(t.pending.map((p) => [p.o.next, p.o.ahead]), [['', []]]); // D four. ends the Bible
   t.n.pause();
 });
 

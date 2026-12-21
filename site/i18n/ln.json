@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Lingála: see en.json. Please have a native-speaking believer check this.",
+  "name": "Lingála",
+  "dir": "ltr",
+  "skip": "Leka na makambo ya kati",
+  "languages": "Monoko",
+  "site_nav": "Site",
+  "nav": {
+    "index": "Ebandeli",
+    "reading": "Ndenge ya kotanga",
+    "download": "Kokitisa",
+    "access": "Ndenge ya kokóma",
+    "tools": "Bisaleli",
+    "read": "Tanga na internet",
+    "security": "Bokengi",
+    "bibles": "Ba-Biblia",
+    "mission": "Mosala na biso",
+    "editions": "Ezali kosalema",
+    "source": "Kode ya ebandeli",
+    "request": "Masengi"
+  },
+  "here": {
+    "onion": "site ya onion",
+    "i2p": "site ya I2P",
+    "web": "site ya momesano"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ezali ya ofele mpo na bato nyonso, libela.</strong> Ntalo te, bapanzi-nsango ya mombongo te, ba-konti te, bolandi te.",
+    "Ozali na {here}. Tozali na misato: site ya momesano, site ya onion mpo na Tor mpe site ya I2P, nyonso na appli moko mpe ba-checksum moko (tala <a href=\"access.html\">Ndenge ya kokóma</a>). Zwá appli kaka na moko ya yango, mpe talá checksum.",
+    "Site oyo esalelaka JavaScript te, ba-cookie te mpe biloko oyo ewutaka libanda te.",
+    "Tobondeli yo <a href=\"mission.html#pray\">bondela mpo na biso</a>."
+  ],
+  "addr_tba": "adrɛsi ekoyebisama na sima",
+  "how_to_install": "Ndenge ya kotya",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 to ya sika koleka, na telefone ya 64-bit (pene na telefone nyonso oyo esalemaki banda 2017). Poná moko kati na oyo mibale, to Speed Reader Lite awa na se mpo na ba-telefone ya kala mpe ya ntalo moke.",
+      "files": {
+        "android": "Édition ya anglais: KJV, BSB, mikanda ya liebre mpe ya ligreki, na mingongo ya anglais, ya liebre mpe ya ligreki",
+        "android-intl": "Full International: Biblia nyonso (minoko {language_count}) mpe mingongo nyonso ezali na kati. Ekokitisa monene"
+      },
+      "steps": "<ol>\n  <li>Kitisá fichier na telefone na yo, to kopiaka yango kuna uta na ordinatɛrɛ to na karte ya mémoire.</li>\n  <li>Fungolá fichier. Soki Android etuni, pesá nzela na navigatɛrɛ to na mobɔmbisi-ba-fichier na yo <em>kotya ba-appli oyo eyebani te</em>. Ezali ndenge esengeli: appli ewutaka na magazini ya ba-appli te.</li>\n  <li>Finá <em>Kotya</em>, na sima fungolá Bible Speed Reader.</li>\n</ol>\n<p>Édition ya anglais mpe Full International ezali ba-appli ekeseni, oyo etiami elembo na fungola moko: okoki kotya nyonso mibale, moko pembeni ya mosusu. Mpo na kozwa version ya sika, tyá fichier ya sika ya édition yango moko na likoló ya ya kala. Makomi na yo mpe bilembo ya esika na yo ekotikala.</p>\n<p><strong>Full International eyaka na biloko nyonso.</strong> Mpo na kobatela kaka oyo osengeli na yango: na appli, <em>⚙ Mabongisi → 📚 Biblioteki → 🌐 Poná minoko</em> ebombaka minoko oyo otangaka te (eloko moko te elongolami). Mpo na kobimisa esika, <em>🪶 Kokómisa moke</em>: Android ekoki te kokómisa moke appli oyo esili kotyama, yango wana appli ebombaka Ba-Biblia mpe mingongo ya minoko na yo lokola ba-fichier mpe elakisaka matambe: tyá Speed Reader Lite, bakisá ba-fichier wana na kati na yango, na sima longolá Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Appli ya moke mpo na ba-telefone ya kala mpe ya ntalo moke, Android 8.0 to ya sika koleka. Ezali na Ba-Biblia motoba oyo édition nyonso ezali na yango (KJV, BSB, WLC, LXX, SBLGNT, BYZ) mpe Ba-Biblia ya etuka moko, mpe mingongo te na kati: bakisá mingongo oyo olingi na sima. Na telefone, babengaka yango <em>Speed Reader</em>, mpe etyamaka pembeni ya ba-édition mosusu. Poná etuka na yo: 64-bit mpo na ba-telefone mingi oyo esalemaki banda 2017, 32-bit mpo na oyo ya kala.",
+      "regions": {
+        "lite-africa": "Afrika",
+        "lite-south-asia": "Azia ya sudi",
+        "lite-east-asia": "Azia ya ɛsti mpe ya sudi-ɛsti",
+        "lite-middle-east": "Moyen-Orient mpe Azia ya katikati",
+        "lite-europe-americas": "Erópa mpe ba-Ameriki"
+      },
+      "abi": {
+        "arm64": "Ba-telefone ya 64-bit",
+        "armv7": "Ba-telefone ya 32-bit (ya kala)"
+      },
+      "steps": "<ol>\n  <li>Oyebi te nini kopona? Meká liboso 64-bit. Soki Android elobi ete appli ekokani te, salelá 32-bit.</li>\n  <li>Tyá yango lokola ba-édition mosusu (tala Android awa na likoló).</li>\n  <li>Mpo na koyoka, kitisá mongongo na <a href=\"#voices\">Mingongo</a> to <a href=\"#langpacks\">pakɛ ya monoko</a>, na sima <em>⚙ Mabongisi → 📚 Biblioteki → Bakisá uta na fichier</em>. Okoki kopona ba-fichier mingi mbala moko.</li>\n  <li>Biblia ya etuka mosusu: pakɛ ya monoko na yango ebakisaka yango na ndenge moko.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 to 11, 64-bit. Édition ya anglais: KJV, BSB, mikanda ya liebre mpe ya ligreki, na mingongo ya anglais, ya liebre mpe ya ligreki. Minoko mosusu: bakisá <a href=\"#langpacks\">ba-pakɛ ya monoko</a>.",
+      "files": {
+        "windows-setup": "Programme ya kotya: etyelaka yo, mot de passe ya administratɛrɛ esengeli te",
+        "windows": "To: appli na kati ya zip, esalaka uta na dossier na yango"
+      },
+      "steps": "<ol>\n  <li>Tyá fichier ya kotya na dossier moko. Mpo na minoko mosusu, fungolá pakɛ ya monoko na zip na dossier yango moko, mpo ete dossier <em>Language packs</em> ezala pembeni ya programme ya kotya.</li>\n  <li>Bandá programme ya kotya. Soki Windows SmartScreen ekebisi yo, poná <em>Makambo mosusu</em> → <em>Bandá kaka</em>.</li>\n  <li>Programme ya kotya etalisaka minoko oyo ezali na dossier <em>Language packs</em>: tyá elembo na oyo olingi, na sima <em>Kotya</em>. Tango appli efungwami, minoko yango esili kotiama elembo na liste ya minoko na yango: ndimá, mpe ekobakisa yango. Na sima: <em>⚙ Mabongisi → 📚 Biblioteki → 🌐 Poná minoko</em>.</li>\n  <li>Mpo na kolongola yango: Windows <em>Mabongisi → Ba-appli → Bible Speed Reader → Longolá</em>.</li>\n</ol>\n<p>Zip: finá yango na bouton ya lobɔkɔ ya mobali, poná <em>Bimisá nyonso</em>, fungolá dossier mpe bandá <em>Bible Speed Reader.exe</em>; ba-pakɛ ya monoko etyamaka pembeni na yango. Soki libunga moko etángi <code>VCRUNTIME140.dll</code> to <code>MSVCP140.dll</code>, tyá <em>Visual C++ Redistributable (x64)</em> ya Microsoft mpe meká lisusu.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Ba-Mac oyo ezali na processeur Intel mpe macOS 13 (Ventura) to ya sika koleka. Version mpo na ba-Mac ya Apple Silicon (M1 mpe ya sika koleka) ezali koya.",
+      "files": {
+        "mac-dmg": "Image ya disque (.dmg)",
+        "mac-zip": "To: appli na kati ya zip"
+      },
+      "steps": "<ol>\n  <li>Fungolá .dmg mpe bendá <em>Bible Speed Reader</em> na kati ya <em>Applications</em>. (Uta na zip: fungolá yango, na sima memá appli na kati ya <em>Applications</em>.)</li>\n  <li>Mbala ya liboso, finá appli na <em>Applications</em> na ntango ozali kosimba touche Control, poná <em>Fungolá</em>, na sima <em>Fungolá</em> lisusu.</li>\n  <li>Soki bouton <em>Fungolá</em> ezali te, meká kofungola appli mbala moko, na sima kende na <em>Mabongisi ya système</em> → <em>Sekele mpe bokengi</em> mpe poná <em>Fungolá kaka</em>.</li>\n</ol>\n<p>macOS ekebisaka mpo ete appli ekomamaki na Apple te. Talá liboso checksum awa na se.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Ba-PC ya 64-bit (x86_64). Poná fichier ya système na yo.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Distribution nyonso (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Salelá molongo ya fichier na yo: ya liboso mpo na .deb, na sima .rpm, na sima Arch, na sima AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Mpo na ba-ordinatɛrɛ oyo esalelaka Tails 7 to ya sika koleka, na Persistent Storage. Mot de passe ya administration esengeli te mpe internet esengeli te. Eyaka na minoko ya bikólo epai wapi bandimi banyokolamaka mpe minoko minene ya mokili; yo nde oponaka nini kobatela.",
+      "files": {
+        "tails": "Pakɛ ya Tails: appli mpe script na yango ya kotya"
+      },
+      "steps": "<ol>\n  <li>Na Tails, fungolá <em>Applications → Tails → Persistent Storage</em> mpe fungolá <em>Persistent Folder</em> mpe <em>Dotfiles</em>. Bandá Tails lisusu mpe fungolá Persistent Storage na yo.</li>\n  <li>Kitisá pakɛ (to kopiaka yango uta na clé USB), <a href=\"#verify\">talá checksum na yango</a>, mpe fungolá yango: ebimaka na dossier moko.</li>\n  <li>Memá dossier na kati ya <code>Persistent</code>, finá na kati na yango na bouton ya lobɔkɔ ya mobali mpe poná <em>Fungolá na Terminal</em>, na sima salá: <code>sh install.sh</code></li>\n  <li>Fungolá Bible Speed Reader na <em>Applications → Education</em>. Makomi na yo mpe bilembo ya esika na yo ebatelamaka na Persistent Storage na yo oyo ebombami na chiffrement.</li>\n</ol>\n<p>Mpo na kozwa version ya sika, salá ndenge moko na pakɛ ya sika. Matambe nyonso: <a href=\"tools.html#tails\">Ba-ordinatɛrɛ ya Tails</a>.</p>\n<p>Minoko mosusu: fungolá <a href=\"#langpacks\">pakɛ ya monoko</a> na zip na kati ya dossier liboso ya kosala <code>sh install.sh</code>. Ekotuna yo minoko nini kobatela na Persistent Storage na yo.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: système ya moke ya Linux na clé USB (4 GB to koleka) mpo na pene na PC nyonso ya 64-bit. Ebandaka mbala moko na appli ya Biblia, ezali na réseau ata moke te, mpe ebosanaka nyonso tango bakufisi ordinatɛrɛ.",
+      "files": {
+        "live": "Image ya Live Linux USB (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Talá checksum ya image</a>.</li>\n  <li>Komá yango na clé USB (yango ekolongola nyonso oyo ezali na clé) na balenaEtcher (Windows, Mac, Linux), Rufus na mode \"DD image\" (Windows) to GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Kɔtisá clé na ordinatɛrɛ, pelisá yango mpe poná clé USB na menu ya kobanda (mingi mbala F12, F11, F9 to Esc).</li>\n</ol>\n<p>Kangá appli mpo na komona menu oyo ekoki kokopia clé na clé mosusu. Matambe nyonso: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ezali na Biblia nyonso mpe mongongo nyonso: écran ya liboso etunaka minoko nini kolakisa.</p>"
+    },
+    "langpacks": {
+      "title": "Ba-pakɛ ya monoko",
+      "req": "Ba-Biblia mpe mingongo ya monoko moko, mpo na édition nyonso. Biblia nyonso etiami elembo na biso mpe mongongo nyonso etalelami na liste ya appli moko: eloko nyonso oyo ebongwanaki eboyami.",
+      "all": "Minoko nyonso esika moko",
+      "deb": "pakɛ mpo na Debian mpe Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: fungolá pakɛ na zip mpo ete dossier na yango <em>Language packs</em> ezala pembeni ya appli (pembeni ya programme ya kotya to <em>Bible Speed Reader.exe</em>, AppImage, to <em>install.sh</em> ya Tails), na sima fungolá appli mpe tyá elembo na monoko na yo.</li>\n  <li>Telefone to Mac: fungolá yango na zip, na sima <em>⚙ Mabongisi → 📚 Biblioteki → Bakisá uta na fichier</em> mpe poná ba-fichier .bsr mpe .bsv.</li>\n  <li>Debian to Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, na sima tyá elembo na monoko na appli.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Ba-torrent",
+      "warning": "<p><strong>Liboso osalela torrent, yebá nani akoki komona yo.</strong> Torrent ekitisaka fichier uta na bato mosusu oyo bazali na yango, mpe ekabolaka yango lisusu ntango ozali kokitisa. Yango elingi koloba:</p>\n<ul>\n  <li><strong>Moto nyonso oyo azali kokitisa fichier yango moko akoki komona adrɛsi na yo ya internet.</strong> Baguvɛrnema mpe ba-compagnie mosusu batalaka ba-torrent mpo na komona nani azali kokitisa nini. Tracker (serveur oyo eyebisaka bato oyo bakitisaka bango na bango) emonaka mpe adrɛsi na yo.</li>\n  <li><strong>VPN ebongolaka kaka moto oyo otyelaka motema.</strong> Ebombaka adrɛsi na yo liboso ya bato mosusu na torrent, kasi compagnie ya VPN ekoki komona oyo ozali kosala.</li>\n  <li><strong>Epai kotanga Biblia ezali likama, salelá torrent ya momesano te.</strong> Salelá site na biso ya onion na nzela ya Tor Browser, to torrent ya I2P na kati ya I2P, epai adrɛsi na yo ya solo emonanaka te. (Salelá ba-torrent na nzela ya Tor te: yango ekoki komonisa adrɛsi na yo mpe ekitisaka mbangu ya Tor mpo na bato nyonso.)</li>\n  <li><strong>Kobatelaka kokabola (seeding) uta na ndako te na ekólo oyo Biblia epekisami.</strong> Tango kokitisa esili, telemisá torrent.</li>\n  <li><strong>Talá ntango nyonso checksum</strong> ya oyo okitisaki (tala <a href=\"#verify\">Talá oyo okitisaki</a>). Torrent etalaka eteni moko na moko tango ekómaka, kasi kaka liste ya ba-checksum oyo etiami elembo nde emonisaka ete fichier ezali ya biso.</li>\n</ul>\n<p>Epai ba-torrent ezali likama te mpo na yo, ezali ndenge malamu ya kosalisa: moto nyonso oyo akobaka kokabola asalaka ete appli ezwama nokinoki mpe epekisama na mpasi mingi.</p>",
+      "req_web": "Fungolá lien ya magnet, to kitisá fichier .torrent, na programme ya torrent. Oyo esalelaka ba-tracker ya bato nyonso mpe réseau ya torrent yango moko, yango wana ekobaka kosala ata soki ba-tracker epekisami.",
+      "req_i2p": "Mpo na programme ya torrent ya I2P moko (I2PSnark, na console ya routeur I2P): kitisá fichier .torrent mpe bakisá yango kuna. Nyonso etikala na kati ya I2P.",
+      "req_onion": "Ba-torrent epesamaka te na site ya onion: kosalela torrent na nzela ya Tor ekoki komonisa adrɛsi na yo. Kitisá awa mbala moko, to salelá ba-torrent ya site ya I2P na kati ya I2P.",
+      "magnet": "lien ya magnet",
+      "all": "Biloko nyonso ya kokitisa na torrent moko",
+      "not_yet": "Ba-torrent ya version oyo ebongisami nanu te."
+    },
+    "bibles": {
+      "title": "Biblia moko na moko yango moko: salá oyo ya yo moko",
+      "req": "Biblia nyonso na appli ezali mpe fichier na yango moko, etiami elembo lokola appli. Poná kaka oyo osengeli na yango: appli mpo na esaleli na yo, na sima Ba-Biblia mpe mingongo ya minoko na yo. Kokitisa ya moke, mpe eloko te oyo olingi te.",
+      "steps": "<ol>\n  <li>Tyá appli mpo na esaleli na yo (na Android, Speed Reader Lite ezali ya moke koleka), mpe <a href=\"#verify\">talá checksum na yango</a>.</li>\n  <li>Fungolá monoko na yo awa na se mpe kitisá Ba-Biblia oyo olingi, mpe mongongo na yango soki ezali.</li>\n  <li>Na appli: ⚙ Mabongisi → 📚 Biblioteki → <em>Bakisá uta na fichier</em>, mpe poná ba-fichier nyonso mbala moko. Appli etalaka fichier nyonso mpe eboyaka oyo ebongwanaki.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Mingongo",
+      "req": "Mpo na Speed Reader Lite, to mpo na kobakisa mongongo moko na édition nyonso (pakɛ ya monoko ezali mpe na mingongo). Kitisá mongongo ya monoko na yo, na sima bakisá yango na appli: ⚙ Mabongisi → 📚 Biblioteki → <em>Bakisá uta na fichier</em>. Appli etalaka fichier nyonso ya mongongo mpe eboyaka oyo ebongwanaki.",
+      "files": {
+        "voice-en": "Anglais (mingongo nyonso ya anglais)",
+        "voice-ar-female-arabic-1": "Arabe: mongongo ya mwasi",
+        "voice-fa-male-persian-1": "Persan: mongongo ya mobali 1",
+        "voice-fa-male-persian-2": "Persan: mongongo ya mobali 2",
+        "voice-fr-female-french-1": "Français: mongongo ya mwasi",
+        "voice-grc-female-greek-1": "Ligreki: mongongo ya mwasi",
+        "voice-he-male-hebrew-1": "Liebre: mongongo ya mobali",
+        "voice-ko-female-korean-1": "Coréen: mongongo ya mwasi"
+      },
+      "steps": "<ol>\n  <li>Kitisá fichier ya mongongo (.bsv) na telefone na yo, to kopiaka yango kuna.</li>\n  <li>Na appli, fungolá ⚙ Mabongisi → 📚 Biblioteki → <em>Bakisá uta na fichier</em>, mpe poná fichier.</li>\n  <li>Tango elobi <em>Ebakisami</em>, poná mongongo na ⚙ Mabongisi → 🔊 Boyoki.</li>\n</ol>\n<p>Mingongo ekoki mpe kotindama uta na telefone moko kino na mosusu na bouton Kokabola ya appli.</p>",
+      "voice": "mongongo"
+    },
+    "source": {
+      "title": "Kode nyonso ya ebandeli",
+      "req": "Nyonso oyo esengeli mpo na kotonga édition nyonso ya appli, pakɛ ya Tails, Live USB mpe ba-site oyo. Lizensi GPL-3.0.",
+      "files": {
+        "source": "Kode ya ebandeli (.tar.gz)"
+      },
+      "summary": "Ndenge ya kotonga yango",
+      "steps": "<ol>\n  <li>Fungolá yango: <code>tar -xzf {source}</code></li>\n  <li>Tangá <code>README.md</code> na kati: etángi oyo botongi moko na moko esengeli na yango (Rust, Node.js, mpe mpo na Android Android SDK mpe NDK).</li>\n  <li>Tongá na <code>tools/build-release.sh</code>, ndakisa <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ba-modèle ya mongongo mpe moteur ya koloba ezali kode na biso te, yango wana ezali na kati te: <code>tools/fetch-voices.sh</code> mpe <code>tools/fetch-onnxruntime.sh</code> ekitisaka yango mpe etalaka fichier nyonso na ba-checksum oyo ekomami na kode ya ebandeli.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone mpe iPad (iOS) <span class=\"soon-tag\">Ekoya kala mingi te</span></h2>\n<p class=\"req\">Version mpo na iPhone mpe iPad ezali kobongisama, mpe ekozala ya ofele lokola mosusu.</p>\n<p>Kino tango wana okoki kotanga na navigatɛrɛ na yo na <a href=\"read/\">Tanga na internet</a>.<!--onion--> Na iPhone, fungolá site oyo na <em>Onion Browser</em>, navigatɛrɛ oyo Tor Project epesaka toli mpo na iOS. Ekoki mpe kotanga na mongongo makasi, soki oponi kokitisa mongongo na mbala wana.<!--/onion--><!--i2p--> Navigatɛrɛ ya I2P mpo na iPhone ezali te: fungolá site na biso ya onion na <em>Onion Browser</em> na esika na yango.<!--/i2p--><!--web--> Etangaka mpe na mongongo makasi, na mingongo ya appli moko oyo esalaka na navigatɛrɛ na yo.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Biblia",
+    "language": "Monoko",
+    "voice": "Mongongo"
+  },
+  "bibles_menu": {
+    "label": "Ba-Biblia",
+    "bibles": "Ba-Biblia oyo ezali",
+    "authentic": "Ndenge tobatelaka yango ya solo",
+    "corrections": "Bobongisi",
+    "bsb": "BSB"
+  }
+}

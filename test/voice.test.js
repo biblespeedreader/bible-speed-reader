@@ -8,7 +8,7 @@ test('presets are within the limits and recognised', () => {
     assert.deepEqual(normalize(v), v, key);
     assert.equal(presetOf(v), key);
   }
-  assert.equal(DEFAULT_PRESET, 'calm');
+  assert.equal(DEFAULT_PRESET, 'natural');
   // Calm is slower and lower than Natural, and leaves longer pauses. There are just these two.
   const [n, c] = ['natural', 'calm'].map(presetValues);
   assert.ok(n.rate > c.rate && n.pitch > c.pitch && n.pause < c.pause);

@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Chichewa: see en.json. Please have a native-speaking believer check this.",
+  "name": "Chichewa",
+  "dir": "ltr",
+  "skip": "Pitani ku zomwe zili mmenemo",
+  "languages": "Chilankhulo",
+  "site_nav": "Tsamba",
+  "nav": {
+    "index": "Poyambira",
+    "reading": "Momwe mungawerengere",
+    "download": "Tsitsani",
+    "access": "Momwe mungafikire",
+    "tools": "Zida",
+    "read": "Werengani pa intaneti",
+    "security": "Chitetezo",
+    "bibles": "Mabaibulo",
+    "mission": "Ntchito yathu",
+    "editions": "Zomwe zikukonzekeredwa",
+    "source": "Khodi ya pulogalamu",
+    "request": "Zopempha"
+  },
+  "here": {
+    "onion": "tsamba la onion",
+    "i2p": "tsamba la I2P",
+    "web": "tsamba lowamba"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ndi yaulere kwa onse, nthawi zonse.</strong> Palibe mtengo, palibe malonda, palibe akaunti, palibe kutsatira anthu.",
+    "Muli pa {here}. Tili ndi masamba atatu: tsamba lowamba, tsamba la onion la Tor ndi tsamba la I2P, onse ali ndi pulogalamu yomweyo ndi ma checksum omwewo (onani <a href=\"access.html\">Momwe mungafikire</a>). Pezani pulogalamuyi kuchokera pa limodzi la masamba amenewa basi, ndipo onani checksum.",
+    "Tsamba ili siligwiritsa ntchito JavaScript, maakuki kapena zinthu zochokera kunja.",
+    "Chonde <a href=\"mission.html#pray\">tipempherereni</a>."
+  ],
+  "addr_tba": "adilesi idzalengezedwa",
+  "how_to_install": "Momwe mungayikitsire",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 kapena yatsopano kuposa, pa foni ya 64-bit (pafupifupi foni iliyonse yopangidwa kuyambira 2017). Sankhani imodzi mwa ziwiri izi, kapena Speed Reader Lite ili m'munsili ya mafoni akale ndi otsika mtengo.",
+      "files": {
+        "android": "Mtundu wa Chingerezi: KJV, BSB, malemba a Chihebri ndi Chigriki, okhala ndi mawu a Chingerezi, Chihebri ndi Chigriki",
+        "android-intl": "Full International: Baibulo lililonse (zinenero {language_count}) ndi mawu onse ali m'kati mwake. Ndi yolemera kwambiri kutsitsa"
+      },
+      "steps": "<ol>\n  <li>Tsitsani fayilo pa foni yanu, kapena ikopereni kumeneko kuchokera pa kompyuta kapena khadi ya kukumbukira.</li>\n  <li>Tsegulani fayilo. Ngati Android ikufunsa, lolani bulawuza yanu kapena pulogalamu yoyang'anira mafayilo <em>kuyika mapulogalamu osadziwika</em>. Izi n'zoyembekezeka: pulogalamuyi sichokera ku sitolo ya mapulogalamu.</li>\n  <li>Dinani <em>Install</em>, kenaka tsegulani Bible Speed Reader.</li>\n</ol>\n<p>Mtundu wa Chingerezi ndi Full International ndi mapulogalamu osiyana, osainidwa ndi kiyi imodzi: mutha kuyika onse awiri, mbali ndi mbali. Kuti musinthe kupita ku mtundu watsopano, ikani fayilo yatsopano ya mtundu womwewo pamwamba pa yakale. Zolemba zanu ndi zizindikiro zanu zimakhalabe.</p>\n<p><strong>Full International imabwera ndi zonse.</strong> Kuti musunge zomwe mukufuna zokha: mu pulogalamu, <em>⚙ Zokonda → 📚 Laibulale → 🌐 Sankhani zinenero</em> imabisa zinenero zomwe simuwerenga (palibe chomwe chimafufutidwa). Kuti mumasule malo, <em>🪶 Chepetsani</em>: Android singathe kuchepetsa pulogalamu yomwe yayikidwa kale, kotero pulogalamuyi imasunga Mabaibulo ndi mawu a zinenero zanu ngati mafayilo ndikuwonetsa masitepe: ikani Speed Reader Lite, onjezani mafayilo amenewo mmenemo, kenaka chotsani Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Pulogalamu yaying'ono ya mafoni akale ndi otsika mtengo, Android 8.0 kapena yatsopano kuposa. Ili ndi Mabaibulo asanu ndi limodzi omwe mtundu uliwonse uli nawo (KJV, BSB, WLC, LXX, SBLGNT, BYZ) ndi Mabaibulo a dera limodzi, ndipo ilibe mawu m'kati mwake: onjezani mawu omwe mukufuna pambuyo pake. Pa foni imatchedwa <em>Speed Reader</em>, ndipo imayikidwa pambali pa mitundu ina. Sankhani dera lanu: 64-bit kwa mafoni ambiri opangidwa kuyambira 2017, 32-bit kwa akale.",
+      "regions": {
+        "lite-africa": "Afirika",
+        "lite-south-asia": "Asia ya Kum'mwera",
+        "lite-east-asia": "Asia ya Kum'mawa ndi Kum'mawa kwa Kum'mwera",
+        "lite-middle-east": "Middle East ndi Asia ya Pakati",
+        "lite-europe-americas": "Ulaya ndi Maamerika"
+      },
+      "abi": {
+        "arm64": "mafoni a 64-bit",
+        "armv7": "mafoni a 32-bit (akale)"
+      },
+      "steps": "<ol>\n  <li>Simukudziwa kuti ndi iti? Yesani 64-bit kaye. Ngati Android ikunena kuti pulogalamuyi siyikugwirizana, gwiritsani ntchito 32-bit.</li>\n  <li>Ikani monga mitundu ina (onani Android pamwambapa).</li>\n  <li>Kuti mumvetse, tsitsani mawu kuchokera ku <a href=\"#voices\">Mawu</a> kapena <a href=\"#langpacks\">phukusi la chilankhulo</a>, kenaka <em>⚙ Zokonda → 📚 Laibulale → Onjezani kuchokera ku fayilo</em>. Mutha kusankha mafayilo angapo nthawi imodzi.</li>\n  <li>Baibulo lochokera ku dera lina: phukusi lake la chilankhulo limalionjezera m'njira yomweyo.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 kapena 11, 64-bit. Mtundu wa Chingerezi: KJV, BSB, malemba a Chihebri ndi Chigriki, okhala ndi mawu a Chingerezi, Chihebri ndi Chigriki. Zinenero zina: onjezani <a href=\"#langpacks\">maphukusi a zinenero</a>.",
+      "files": {
+        "windows-setup": "Pulogalamu yoyikitsa: imakuyikirani yokha, popanda mawu achinsinsi a oyang'anira",
+        "windows": "Kapena: pulogalamu mu zip, imagwira ntchito kuchokera mu folda yake"
+      },
+      "steps": "<ol>\n  <li>Ikani fayilo yoyikitsa mu folda. Kwa zinenero zina, tulutsani phukusi la chilankhulo mu folda yomweyo, kuti folda ya <em>Language packs</em> ikhale pambali pa pulogalamu yoyikitsa.</li>\n  <li>Yendetsani pulogalamu yoyikitsa. Ngati Windows SmartScreen ikuchenjezani, sankhani <em>More info</em> → <em>Run anyway</em>.</li>\n  <li>Pulogalamu yoyikitsa imalemba zinenero zomwe zili mu folda ya <em>Language packs</em>: chongani zomwe mukufuna, kenaka <em>Install</em>. Pulogalamu ikatseguka, zimakhala zitachongedwa kale pa mndandanda wake wa zinenero: tsimikizani, ndipo imazionjezera. Pambuyo pake: <em>⚙ Zokonda → 📚 Laibulale → 🌐 Sankhani zinenero</em>.</li>\n  <li>Kuti muichotse: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Zip: dinani batani lakumanja la mbewa, sankhani <em>Extract All</em>, tsegulani folda ndikuyendetsa <em>Bible Speed Reader.exe</em>; maphukusi a zinenero amaikidwa pambali pake. Ngati cholakwika chikutchula <code>VCRUNTIME140.dll</code> kapena <code>MSVCP140.dll</code>, ikani <em>Visual C++ Redistributable (x64)</em> ya Microsoft ndikuyesanso.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac zokhala ndi purosesa ya Intel ndi macOS 13 (Ventura) kapena yatsopano kuposa. Mtundu wa Mac za Apple Silicon (M1 ndi zatsopano kuposa) ukubwera.",
+      "files": {
+        "mac-dmg": "Chithunzi cha disiki (.dmg)",
+        "mac-zip": "Kapena: pulogalamu mu zip"
+      },
+      "steps": "<ol>\n  <li>Tsegulani .dmg ndikukoka <em>Bible Speed Reader</em> kupita mu <em>Applications</em>. (Kuchokera mu zip: itseguleni, kenaka sunthani pulogalamuyo kupita mu <em>Applications</em>.)</li>\n  <li>Nthawi yoyamba, dinani pulogalamuyo mu <em>Applications</em> mukugwira Control, sankhani <em>Open</em>, kenaka <em>Open</em> kachiwiri.</li>\n  <li>Ngati palibe batani la <em>Open</em>, yesani kutsegula pulogalamuyo kamodzi, kenaka pitani ku <em>System Settings</em> → <em>Privacy &amp; Security</em> ndikusankha <em>Open Anyway</em>.</li>\n</ol>\n<p>macOS imachenjeza chifukwa pulogalamuyi sinalembedwe ndi Apple. Onani checksum ili m'munsili kaye.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Makompyuta a 64-bit (x86_64). Sankhani fayilo ya dongosolo lanu.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Dongosolo lililonse (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Gwiritsani ntchito mzere wa fayilo yanu: woyamba wa .deb, kenaka .rpm, kenaka Arch, kenaka AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Kwa makompyuta oyendetsa Tails 7 kapena yatsopano kuposa, okhala ndi Persistent Storage. Palibe mawu achinsinsi a oyang'anira kapena intaneti yofunika. Imabwera ndi zinenero za mitundu ya anthu kumene okhulupirira amazunzidwa ndi zinenero zazikulu za dziko lapansi; inu mumasankha zomwe mungasunge.",
+      "files": {
+        "tails": "Phukusi la Tails: pulogalamu ndi script yake yoyikitsa"
+      },
+      "steps": "<ol>\n  <li>Mu Tails, tsegulani <em>Applications → Tails → Persistent Storage</em> ndikuyatsa <em>Persistent Folder</em> ndi <em>Dotfiles</em>. Yambitsaninso Tails ndikutsegula Persistent Storage yanu.</li>\n  <li>Tsitsani phukusilo (kapena likopereni kuchokera ku USB stick), <a href=\"#verify\">onani checksum yake</a>, ndikulitsegula: limatulukira mu folda.</li>\n  <li>Sunthani foldayo kupita mu <code>Persistent</code>, dinani batani lakumanja la mbewa m'kati mwake ndikusankha <em>Open in Terminal</em>, kenaka yendetsani: <code>sh install.sh</code></li>\n  <li>Tsegulani Bible Speed Reader kuchokera ku <em>Applications → Education</em>. Zolemba zanu ndi zizindikiro zanu zimasungidwa mu Persistent Storage yanu yotetezedwa ndi encryption.</li>\n</ol>\n<p>Kuti musinthe kupita ku mtundu watsopano, chitani zomwezo ndi phukusi latsopano. Masitepe onse: <a href=\"tools.html#tails\">Makompyuta a Tails</a>.</p>\n<p>Zinenero zina: tulutsani <a href=\"#langpacks\">phukusi la chilankhulo</a> mu foldayo musanayendetsa <code>sh install.sh</code>. Limafunsa zinenero zomwe mungasunge mu Persistent Storage yanu.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: dongosolo laling'ono la Linux pa USB stick (4 GB kapena kupitirira) la pafupifupi kompyuta iliyonse ya 64-bit. Limayamba molunjika mu pulogalamu ya Baibulo, lilibe netiweki konse, ndipo limayiwala chilichonse kompyuta ikazimitsidwa.",
+      "files": {
+        "live": "Chithunzi cha Live Linux USB (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Onani checksum ya chithunzicho</a>.</li>\n  <li>Lembani pa USB stick (izi zimafufuta zomwe zili pa stick) ndi balenaEtcher (Windows, Mac, Linux), Rufus mu njira ya \"DD image\" (Windows) kapena GNOME Disks → <em>Restore Disk Image</em> (Linux).</li>\n  <li>Ikani stick mu kompyuta, iyatseni ndikusankha USB stick mu menyu yoyambira (nthawi zambiri F12, F11, F9 kapena Esc).</li>\n</ol>\n<p>Tsekani pulogalamuyo kuti muwone menyu yomwe ingakopere stick kupita ku ina. Masitepe onse: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ili ndi Baibulo lililonse ndi mawu onse: chiwonetsero choyamba chimafunsa zinenero zomwe zingawonetsedwe.</p>"
+    },
+    "langpacks": {
+      "title": "Maphukusi a zinenero",
+      "req": "Mabaibulo ndi mawu a chilankhulo chimodzi, a mtundu uliwonse. Baibulo lililonse limasainidwa ndi ife ndipo mawu aliwonse amafananitsidwa ndi mndandanda wa pulogalamuyo: chilichonse chomwe chasinthidwa chimakanidwa.",
+      "all": "Zinenero zonse pamodzi",
+      "deb": "phukusi la Debian ndi Ubuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: tulutsani phukusilo kuti folda yake ya <em>Language packs</em> ikhale pambali pa pulogalamu (pambali pa pulogalamu yoyikitsa kapena <em>Bible Speed Reader.exe</em>, AppImage, kapena <em>install.sh</em> ya Tails), kenaka tsegulani pulogalamuyo ndikuchonga chilankhulo chanu.</li>\n  <li>Foni kapena Mac: litulutseni, kenaka <em>⚙ Zokonda → 📚 Laibulale → Onjezani kuchokera ku fayilo</em> ndikusankha mafayilo a .bsr ndi .bsv.</li>\n  <li>Debian kapena Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, kenaka chongani chilankhulocho mu pulogalamu.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Ma torrent",
+      "warning": "<p><strong>Musanagwiritse ntchito torrent, dziwani amene angakuoneni.</strong> Torrent imatsitsa fayilo kuchokera kwa anthu ena omwe ali nayo, ndipo imawagawiranso pamene mukutsitsa. Izi zikutanthauza kuti:</p>\n<ul>\n  <li><strong>Aliyense amene akutsitsa fayilo yomweyo angathe kuona adilesi yanu ya intaneti.</strong> Maboma ena ndi makampani amawonera ma torrent kuti aone amene akutsitsa chiyani. Tracker (seva yomwe imadziwitsa otsitsa kwa wina ndi mnzake) imaonanso adilesi yanu.</li>\n  <li><strong>VPN imangosuntha chikhulupiriro.</strong> Imabisa adilesi yanu kwa ena mu torrent, koma kampani ya VPN imatha kuona zomwe mukuchita.</li>\n  <li><strong>Kumene kuwerenga Baibulo n'koopsa, musagwiritse ntchito torrent wamba.</strong> Gwiritsani ntchito tsamba lathu la onion kudzera mu Tor Browser, kapena torrent ya I2P mkati mwa I2P, kumene adilesi yanu yeniyeni siwonetsedwa. (Musayendetse ma torrent kudzera mu Tor: zitha kuwulula adilesi yanu ndipo zimachepetsa liwiro la Tor kwa aliyense.)</li>\n  <li><strong>Musapitirize kugawira (seeding) kuchokera kunyumba m'dziko lomwe lili ndi zoletsa.</strong> Kutsitsa kukatha, imitsani torrent.</li>\n  <li><strong>Nthawi zonse onani checksum</strong> ya zomwe mwatsitsa (onani <a href=\"#verify\">Onani zomwe mwatsitsa</a>). Torrent imayang'ana chidutswa chilichonse pamene chikufika, koma mndandanda wa ma checksum osainidwa wokha ndiwo umasonyeza kuti fayilo ndi yathu.</li>\n</ul>\n<p>Kumene ma torrent ndi otetezeka kwa inu, ndi njira yabwino yothandizira: munthu aliyense amene amapitiriza kugawira amapangitsa kuti pulogalamuyo ipezeke mwachangu ndipo zikhale zovuta kuyiletsa.</p>",
+      "req_web": "Tsegulani ulalo wa magnet, kapena tsitsani fayilo ya .torrent, mu pulogalamu ya torrent. Izi zimagwiritsa ntchito ma tracker a pagulu ndi netiweki ya torrent yokha, kotero zimapitiriza kugwira ntchito ngakhale ma tracker atatsekedwa.",
+      "req_i2p": "Kwa pulogalamu ya torrent ya I2P yokha (I2PSnark, mu I2P router console): tsitsani fayilo ya .torrent ndikulionjezera kumeneko. Zonse zimakhalabe mkati mwa I2P.",
+      "req_onion": "Ma torrent saperekedwa pa tsamba la onion: kuyendetsa torrent kudzera mu Tor kungathe kuwulula adilesi yanu. Tsitsani pano mwachindunji, kapena gwiritsani ntchito ma torrent a tsamba la I2P mkati mwa I2P.",
+      "magnet": "ulalo wa magnet",
+      "all": "Zotsitsidwa zonse mu torrent imodzi",
+      "not_yet": "Ma torrent a mtundu uwu sanakonzedwe."
+    },
+    "bibles": {
+      "title": "Baibulo lililonse palokha: dzikonzereni zanu",
+      "req": "Baibulo lililonse mu pulogalamu ndi fayilo yake yokha, yosainidwa monga pulogalamuyo. Sankhani zomwe mukufuna zokha: pulogalamu ya chipangizo chanu, kenaka Mabaibulo ndi mawu a zinenero zanu. Zotsitsidwa zazing'ono, ndipo palibe zomwe simukufuna.",
+      "steps": "<ol>\n  <li>Ikani pulogalamu ya chipangizo chanu (pa Android, Speed Reader Lite ndi yaying'ono kwambiri), ndipo <a href=\"#verify\">onani checksum yake</a>.</li>\n  <li>Tsegulani chilankhulo chanu pansipa ndikutsitsa Mabaibulo omwe mukufuna, ndi mawu ake ngati alipo.</li>\n  <li>Mu pulogalamu: ⚙ Zokonda → 📚 Laibulale → <em>Onjezani kuchokera ku fayilo</em>, ndikusankha mafayilo onse nthawi imodzi. Pulogalamuyo imayang'ana fayilo iliyonse ndikukana yomwe yasinthidwa.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Mawu",
+      "req": "Kwa Speed Reader Lite, kapena kuonjezera mawu amodzi ku mtundu uliwonse (phukusi la chilankhulo lilinso ndi mawu). Tsitsani mawu a chilankhulo chanu, kenaka awonjezereni mu pulogalamu: ⚙ Zokonda → 📚 Laibulale → <em>Onjezani kuchokera ku fayilo</em>. Pulogalamuyo imayang'ana fayilo iliyonse ya mawu ndikukana yomwe yasinthidwa.",
+      "files": {
+        "voice-en": "Chingerezi (mawu onse a Chingerezi)",
+        "voice-ar-female-arabic-1": "Chiarabu: mawu a mkazi",
+        "voice-fa-male-persian-1": "Chiperesiya: mawu a mwamuna 1",
+        "voice-fa-male-persian-2": "Chiperesiya: mawu a mwamuna 2",
+        "voice-fr-female-french-1": "Chifalansa: mawu a mkazi",
+        "voice-grc-female-greek-1": "Chigriki: mawu a mkazi",
+        "voice-he-male-hebrew-1": "Chihebri: mawu a mwamuna",
+        "voice-ko-female-korean-1": "Chikorea: mawu a mkazi"
+      },
+      "steps": "<ol>\n  <li>Tsitsani fayilo ya mawu (.bsv) pa foni yanu, kapena ikopereni kumeneko.</li>\n  <li>Mu pulogalamu, tsegulani ⚙ Zokonda → 📚 Laibulale → <em>Onjezani kuchokera ku fayilo</em>, ndikusankha fayilo.</li>\n  <li>Ikati <em>Zawonjezedwa</em>, sankhani mawuwo mu ⚙ Zokonda → 🔊 Kumvetsera.</li>\n</ol>\n<p>Mawu amathanso kupatsidwa kuchokera ku foni kupita ku foni ndi batani la Gawirani la pulogalamuyo.</p>",
+      "voice": "mawu"
+    },
+    "source": {
+      "title": "Khodi yonse ya pulogalamu",
+      "req": "Zonse zofunika kupanga mtundu uliwonse wa pulogalamu, phukusi la Tails, Live USB ndi masamba awa. Chilolezo cha GPL-3.0.",
+      "files": {
+        "source": "Khodi ya pulogalamu (.tar.gz)"
+      },
+      "summary": "Momwe mungayipangire",
+      "steps": "<ol>\n  <li>Itulutseni: <code>tar -xzf {source}</code></li>\n  <li>Werengani <code>README.md</code> ili m'kati: imalemba zomwe kupanga kulikonse kumafuna (Rust, Node.js, ndipo kwa Android, Android SDK ndi NDK).</li>\n  <li>Pangani ndi <code>tools/build-release.sh</code>, mwachitsanzo <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ma model a mawu ndi injini yolankhula si khodi yathu, kotero sali m'kati: <code>tools/fetch-voices.sh</code> ndi <code>tools/fetch-onnxruntime.sh</code> zimawatsitsa ndikufananitsa fayilo iliyonse ndi ma checksum olembedwa mu khodi.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ndi iPad (iOS) <span class=\"soon-tag\">Ikubwera posachedwa</span></h2>\n<p class=\"req\">Mtundu wa iPhone ndi iPad ukukonzekeredwa, ndipo udzakhala waulere monga zina.</p>\n<p>Mpaka pamenepo mutha kuwerenga mu bulawuza yanu ndi <a href=\"read/\">Werengani pa intaneti</a>.<!--onion--> Pa iPhone, tsegulani tsamba ili mu <em>Onion Browser</em>, bulawuza yomwe Tor Project imalimbikitsa pa iOS. Imathanso kuwerenga mokweza, ngati mwasankha kutsitsa mawu pa ulendo umenewo.<!--/onion--><!--i2p--> Palibe bulawuza ya I2P ya iPhone: m'malo mwake tsegulani tsamba lathu la onion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Imawerengananso mokweza, ndi mawu a pulogalamuyo omwe amagwira ntchito mu bulawuza yanu.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Baibulo",
+    "language": "Chilankhulo",
+    "voice": "Mawu"
+  },
+  "bibles_menu": {
+    "label": "Mabaibulo",
+    "bibles": "Mabaibulo omwe alipo",
+    "authentic": "Momwe timawasungira owona",
+    "corrections": "Zowongolera",
+    "bsb": "BSB"
+  }
+}

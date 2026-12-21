@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in አማርኛ: see en.json. Please have a native-speaking believer check this.",
+  "name": "አማርኛ",
+  "dir": "ltr",
+  "skip": "ወደ ይዘቱ ዝለል",
+  "languages": "ቋንቋ",
+  "site_nav": "ጣቢያ",
+  "nav": {
+    "index": "መነሻ",
+    "reading": "እንዴት እንደሚያነቡ",
+    "download": "አውርድ",
+    "access": "እንዴት እንደሚደርሱ",
+    "tools": "መሣሪያዎች",
+    "read": "በመስመር ላይ ያንብቡ",
+    "security": "ደህንነት",
+    "bibles": "መጽሐፍ ቅዱሶች",
+    "mission": "ተልእኮ",
+    "editions": "በዝግጅት ላይ",
+    "source": "ምንጭ ኮድ",
+    "request": "ጥያቄዎች"
+  },
+  "here": {
+    "onion": "የonion ጣቢያው",
+    "i2p": "የI2P ጣቢያው",
+    "web": "መደበኛው ድረ ገጽ"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ለሁሉም፣ ሁልጊዜ ነፃ ነው።</strong> ዋጋ የለም፣ ማስታወቂያ የለም፣ መለያ የለም፣ ክትትል የለም።",
+    "እርስዎ ያሉት በ{here} ጣቢያ ላይ ነው። ሦስት ጣቢያዎች አሉን፦ መደበኛው ድረ ገጽ፣ ለTor የonion ጣቢያ እና የI2P ጣቢያ፤ ሁሉም ተመሳሳይ መተግበሪያ እና ቼክሰሞች አሏቸው (ይመልከቱ <a href=\"access.html\">እንዴት እንደሚደርሱ</a>)። መተግበሪያውን ከእነዚህ ከአንዱ ብቻ ያግኙ፣ ቼክሰሙንም ያረጋግጡ።",
+    "ይህ ጣቢያ JavaScript፣ ኩኪዎች ወይም ከውጭ የሚመጡ ግብዓቶችን አይጠቀምም።",
+    "እባክዎ <a href=\"mission.html#pray\">ይጸልዩልን</a>።"
+  ],
+  "addr_tba": "አድራሻው በኋላ ይገለጻል",
+  "how_to_install": "እንዴት እንደሚጫኑ",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 ወይም ከዚያ በላይ፣ በ64-bit ስልክ ላይ (ከ2017 ጀምሮ ከተሠሩ ስልኮች ሁሉ ማለት ይቻላል)። ከእነዚህ ሁለቱ አንዱን ይምረጡ፣ ወይም ለአሮጌና ርካሽ ስልኮች ከታች ያለውን Speed Reader Lite ይምረጡ።",
+      "files": {
+        "android": "የእንግሊዝኛ እትም፦ KJV፣ BSB፣ የዕብራይስጥና የግሪክ ጽሑፎች፣ ከእንግሊዝኛ፣ ከዕብራይስጥና ከግሪክ ድምፆች ጋር",
+        "android-intl": "Full International፦ ሁሉም መጽሐፍ ቅዱሶች ({language_count} ቋንቋዎች) እና ሁሉም ድምፆች አብረው ተገንብተዋል። ትልቅ ማውረጃ"
+      },
+      "steps": "<ol>\n  <li>ፋይሉን በስልክዎ ላይ ያውርዱ፣ ወይም ከኮምፒውተር ወይም ከማህደረ ትውስታ ካርድ ወደ ስልክዎ ይቅዱት።</li>\n  <li>ፋይሉን ይክፈቱ። Android ከጠየቀ፣ አሳሽዎ ወይም የፋይል አስተዳዳሪዎ <em>ያልታወቁ መተግበሪያዎችን እንዲጭን</em> ይፍቀዱ። ይህ የሚጠበቅ ነው፦ መተግበሪያው ከመተግበሪያ መደብር አይመጣም።</li>\n  <li><em>ጫን</em> የሚለውን ይንኩ፣ ከዚያ Bible Speed Reader ይክፈቱ።</li>\n</ol>\n<p>የእንግሊዝኛው እትም እና Full International በተመሳሳይ ቁልፍ የተፈረሙ የተለያዩ መተግበሪያዎች ናቸው፦ ሁለቱንም ጎን ለጎን መጫን ይችላሉ። ለማዘመን፣ የተመሳሳዩን እትም አዲሱን ፋይል በአሮጌው ላይ ይጫኑ። ማስታወሻዎችዎና ዕልባቶችዎ ይቀራሉ።</p>\n<p><strong>Full International ከሁሉም ነገር ጋር ይመጣል።</strong> የሚያስፈልግዎትን ብቻ ለማስቀረት፦ በመተግበሪያው ውስጥ <em>⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → 🌐 ቋንቋዎችን ይምረጡ</em> የማያነቧቸውን ቋንቋዎች ይደብቃል (ምንም አይሰረዝም)። ቦታውን ለማስለቀቅ፦ <em>🪶 አሳንስ</em>፦ Android የተጫነ መተግበሪያን ማሳነስ አይችልም፤ ስለዚህ መተግበሪያው ለቋንቋዎችዎ የሚሆኑ መጽሐፍ ቅዱሶችንና ድምፆችን እንደ ፋይል ያስቀምጣል እና ደረጃዎቹን ያሳያል፦ Speed Reader Lite ይጫኑ፣ እነዚያን ፋይሎች ወደ እሱ ይጨምሩ፣ ከዚያ Full International ያላቅቁ።</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "ለአሮጌና ርካሽ ስልኮች የሚሆን ትንሽ መተግበሪያ፣ Android 8.0 ወይም ከዚያ በላይ። እያንዳንዱ እትም ያሉትን ስድስት መጽሐፍ ቅዱሶች (KJV፣ BSB፣ WLC፣ LXX፣ SBLGNT፣ BYZ) እና የአንድ ክልል መጽሐፍ ቅዱሶችን ይይዛል፤ በውስጡ ድምፆች የሉም፦ የሚፈልጓቸውን ድምፆች በኋላ ይጨምሩ። በስልኩ ላይ <em>Speed Reader</em> ተብሎ ይጠራል፣ ከሌሎቹ እትሞች ጎንም ይጫናል። ክልልዎን ይምረጡ፦ ከ2017 ጀምሮ ለተሠሩ አብዛኞቹ ስልኮች 64-bit፣ ለአሮጌዎቹ 32-bit።",
+      "regions": {
+        "lite-africa": "አፍሪካ",
+        "lite-south-asia": "ደቡብ እስያ",
+        "lite-east-asia": "ምሥራቅ እና ደቡብ ምሥራቅ እስያ",
+        "lite-middle-east": "መካከለኛው ምሥራቅ እና መካከለኛው እስያ",
+        "lite-europe-americas": "አውሮፓ እና አሜሪካዎች"
+      },
+      "abi": {
+        "arm64": "64-bit ስልኮች",
+        "armv7": "32-bit ስልኮች (አሮጌ)"
+      },
+      "steps": "<ol>\n  <li>የትኛው እንደሆነ እርግጠኛ አይደሉም? መጀመሪያ 64-bit ይሞክሩ። Android መተግበሪያው ተኳሃኝ አይደለም ካለ፣ 32-bit ይጠቀሙ።</li>\n  <li>እንደ ሌሎቹ እትሞች ይጫኑት (ከላይ Android ይመልከቱ)።</li>\n  <li>ለማዳመጥ፣ ከ<a href=\"#voices\">ድምፆች</a> አንድ ድምፅ ወይም አንድ <a href=\"#langpacks\">የቋንቋ ጥቅል</a> ያውርዱ፣ ከዚያ <em>⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → ከፋይል ጨምር</em>። በአንድ ጊዜ ብዙ ፋይሎችን መምረጥ ይችላሉ።</li>\n  <li>ከሌላ ክልል የመጣ መጽሐፍ ቅዱስ፦ የቋንቋ ጥቅሉ በተመሳሳይ መንገድ ይጨምረዋል።</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 ወይም 11፣ 64-bit። የእንግሊዝኛ እትም፦ KJV፣ BSB፣ የዕብራይስጥና የግሪክ ጽሑፎች፣ ከእንግሊዝኛ፣ ከዕብራይስጥና ከግሪክ ድምፆች ጋር። ሌሎች ቋንቋዎች፦ <a href=\"#langpacks\">የቋንቋ ጥቅሎችን</a> ይጨምሩ።",
+      "files": {
+        "windows-setup": "የማዋቀሪያ ፕሮግራም፦ ለእርስዎ ይጭናል፣ የአስተዳዳሪ የይለፍ ቃል አያስፈልግም",
+        "windows": "ወይም፦ መተግበሪያው በzip ውስጥ፣ ከማህደሩ ይሠራል"
+      },
+      "steps": "<ol>\n  <li>የማዋቀሪያውን ፋይል በአንድ ማህደር ውስጥ ያስቀምጡ። ለሌሎች ቋንቋዎች፣ የቋንቋ ጥቅልን ወደ ተመሳሳዩ ማህደር ይፍቱ፣ የ<em>Language packs</em> ማህደር ከማዋቀሪያው ጎን እንዲቀመጥ።</li>\n  <li>ማዋቀሪያውን ያሂዱ። Windows SmartScreen ካስጠነቀቀዎት፣ <em>More info</em> → <em>Run anyway</em> ይምረጡ።</li>\n  <li>ማዋቀሪያው በ<em>Language packs</em> ማህደር ውስጥ ያሉትን ቋንቋዎች ይዘረዝራል፦ የሚፈልጓቸውን ምልክት ያድርጉ፣ ከዚያ <em>Install</em>። መተግበሪያው ሲከፈት፣ በቋንቋዎች ዝርዝሩ ውስጥ አስቀድመው ምልክት ተደርጎባቸዋል፦ ያረጋግጡ፣ እሱም ይጨምራቸዋል። በኋላ፦ <em>⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → 🌐 ቋንቋዎችን ይምረጡ</em>።</li>\n  <li>ለማስወገድ፦ Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>።</li>\n</ol>\n<p>zip፦ በቀኝ ጠቅ ያድርጉት፣ <em>Extract All</em> ይምረጡ፣ ማህደሩን ይክፈቱ እና <em>Bible Speed Reader.exe</em> ያሂዱ፤ የቋንቋ ጥቅሎች ከእሱ ጎን ይቀመጣሉ። ስህተት <code>VCRUNTIME140.dll</code> ወይም <code>MSVCP140.dll</code> ካጠቀሰ፣ የMicrosoft <em>Visual C++ Redistributable (x64)</em> ይጫኑና እንደገና ይሞክሩ።</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel ፕሮሰሰር ያላቸው የMac ኮምፒውተሮች እና macOS 13 (Ventura) ወይም ከዚያ በላይ። ለApple Silicon የMac ኮምፒውተሮች (M1 እና ከዚያ በላይ) የሚሆን ሥሪት በመምጣት ላይ ነው።",
+      "files": {
+        "mac-dmg": "የዲስክ ምስል (.dmg)",
+        "mac-zip": "ወይም፦ መተግበሪያው በzip ውስጥ"
+      },
+      "steps": "<ol>\n  <li>.dmg ይክፈቱ እና <em>Bible Speed Reader</em> ወደ <em>Applications</em> ይጎትቱ። (ከzip፦ ይክፈቱት፣ ከዚያ መተግበሪያውን ወደ <em>Applications</em> ያዛውሩ።)</li>\n  <li>ለመጀመሪያ ጊዜ፣ በ<em>Applications</em> ውስጥ መተግበሪያውን Control-click (በControl ቁልፍ ጠቅ) ያድርጉ፣ <em>Open</em> ይምረጡ፣ ከዚያ እንደገና <em>Open</em>።</li>\n  <li>የ<em>Open</em> አዝራር ከሌለ፣ መተግበሪያውን አንድ ጊዜ ለመክፈት ይሞክሩ፣ ከዚያ ወደ <em>System Settings</em> → <em>Privacy &amp; Security</em> ይሂዱ እና <em>Open Anyway</em> ይምረጡ።</li>\n</ol>\n<p>macOS የሚያስጠነቅቀው መተግበሪያው በApple ስላልተመዘገበ ነው። መጀመሪያ ከታች ያለውን ቼክሰም ያረጋግጡ።</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bit ፒሲዎች (x86_64)። ለሥርዓትዎ የሚሆነውን ፋይል ይምረጡ።",
+      "files": {
+        "deb": "Debian፣ Ubuntu፣ Mint (.deb)",
+        "rpm": "Fedora፣ openSUSE (.rpm)",
+        "arch": "Arch፣ Manjaro (.pkg.tar.zst)",
+        "appimage": "ማንኛውም ስርጭት (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>ለፋይልዎ የሚሆነውን መስመር ይጠቀሙ፦ የመጀመሪያው ለ.deb፣ ከዚያ .rpm፣ ከዚያ Arch፣ ከዚያ AppImage።</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 ወይም ከዚያ በላይ ከPersistent Storage ጋር ለሚያሄዱ ኮምፒውተሮች። የአስተዳደር የይለፍ ቃልም ሆነ ኢንተርኔት አያስፈልግም። አማኞች በሚሰደዱባቸው አገሮች ቋንቋዎች እና ዋና ዋና የዓለም ቋንቋዎች አብረውት ይመጣሉ፤ የትኞቹን እንደሚያስቀሩ እርስዎ ይመርጣሉ።",
+      "files": {
+        "tails": "የTails ጥቅል፦ መተግበሪያውና የመጫኛ ስክሪፕቱ"
+      },
+      "steps": "<ol>\n  <li>በTails ውስጥ <em>Applications → Tails → Persistent Storage</em> ይክፈቱ እና <em>Persistent Folder</em> እና <em>Dotfiles</em> ያብሩ። Tails እንደገና ያስጀምሩ እና Persistent Storageዎን ይፍቱ።</li>\n  <li>ጥቅሉን ያውርዱ (ወይም ከUSB ስቲክ ይቅዱት)፣ <a href=\"#verify\">ቼክሰሙን ያረጋግጡ</a>፣ እና ይክፈቱት፦ ወደ አንድ ማህደር ይፈታል።</li>\n  <li>ማህደሩን ወደ <code>Persistent</code> ያዛውሩ፣ በውስጡ በቀኝ ጠቅ ያድርጉ እና <em>Open in Terminal</em> ይምረጡ፣ ከዚያ ያሂዱ፦ <code>sh install.sh</code></li>\n  <li>Bible Speed Reader ከ<em>Applications → Education</em> ይክፈቱ። ማስታወሻዎችዎና ዕልባቶችዎ በተመሠጠረው Persistent Storageዎ ውስጥ ይቀመጣሉ።</li>\n</ol>\n<p>ለማዘመን፣ በአዲሱ ጥቅል ተመሳሳዩን ያድርጉ። ሙሉ ደረጃዎች፦ <a href=\"tools.html#tails\">የTails ኮምፒውተሮች</a>።</p>\n<p>ሌሎች ቋንቋዎች፦ <a href=\"#langpacks\">የቋንቋ ጥቅልን</a> <code>sh install.sh</code> ከማሄድዎ በፊት ወደ ማህደሩ ይፍቱ። በPersistent Storageዎ ውስጥ የትኞቹን ቋንቋዎች እንደሚያስቀሩ ይጠይቃል።</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB፦ በUSB ስቲክ (4 GB ወይም ከዚያ በላይ) ላይ ያለ ትንሽ የLinux ሥርዓት፣ ማለት ይቻላል ለማንኛውም 64-bit ፒሲ። በቀጥታ ወደ መጽሐፍ ቅዱስ መተግበሪያው ይከፈታል፣ ምንም አውታረ መረብ የለውም፣ ኮምፒውተሩ ሲጠፋም ሁሉንም ነገር ይረሳል።",
+      "files": {
+        "live": "የLive Linux USB ምስል (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">የምስሉን ቼክሰም ያረጋግጡ</a>።</li>\n  <li>በbalenaEtcher (Windows፣ Mac፣ Linux)፣ በ\"DD image\" ሁነታ በRufus (Windows) ወይም በGNOME Disks → <em>Restore Disk Image</em> (Linux) ወደ USB ስቲክ ይጻፉት (ይህ ስቲኩን ይሰርዛል)።</li>\n  <li>ስቲኩን ወደ ኮምፒውተሩ ያስገቡ፣ ያብሩት እና በማስጀመሪያ ምናሌው ውስጥ USB ስቲኩን ይምረጡ (ብዙውን ጊዜ F12፣ F11፣ F9 ወይም Esc)።</li>\n</ol>\n<p>ስቲኩን ወደ ሌላ ስቲክ መቅዳት የሚችል ምናሌ ለማግኘት መተግበሪያውን ይዝጉ። ሙሉ ደረጃዎች፦ <a href=\"tools.html#live\">Live USB</a>።</p>\n<p>ሁሉንም መጽሐፍ ቅዱሶችና ሁሉንም ድምፆች አለው፦ የመጀመሪያው ማያ የትኞቹን ቋንቋዎች እንደሚያሳይ ይጠይቃል።</p>"
+    },
+    "langpacks": {
+      "title": "የቋንቋ ጥቅሎች",
+      "req": "የአንድ ቋንቋ መጽሐፍ ቅዱሶችና ድምፆች፣ ለማንኛውም እትም። እያንዳንዱ መጽሐፍ ቅዱስ በእኛ ተፈርሟል፣ እያንዳንዱ ድምፅም ከመተግበሪያው የራሱ ዝርዝር ጋር ይረጋገጣል፦ የተቀየረ ማንኛውም ነገር ውድቅ ይደረጋል።",
+      "all": "ሁሉም ቋንቋዎች በአንድ",
+      "deb": "ለDebian እና Ubuntu ጥቅል",
+      "steps": "<ol>\n  <li>Windows፣ Linux፣ Tails፦ ጥቅሉን ይፍቱ፣ የ<em>Language packs</em> ማህደሩ ከመተግበሪያው ጎን እንዲቀመጥ (ከማዋቀሪያው ወይም ከ<em>Bible Speed Reader.exe</em>፣ ከAppImage፣ ወይም ከTails <em>install.sh</em> ጎን)፣ ከዚያ መተግበሪያውን ይክፈቱ እና ቋንቋዎን ምልክት ያድርጉ።</li>\n  <li>ስልክ ወይም Mac፦ ይፍቱት፣ ከዚያ <em>⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → ከፋይል ጨምር</em> እና የ.bsr እና .bsv ፋይሎችን ይምረጡ።</li>\n  <li>Debian ወይም Ubuntu፦ <code>sudo apt install ./bible-speed-reader-lang-….deb</code>፣ ከዚያ በመተግበሪያው ውስጥ ቋንቋውን ምልክት ያድርጉ።</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "ቶረንቶች",
+      "warning": "<p><strong>ቶረንት ከመጠቀምዎ በፊት፣ ማን ሊያይዎት እንደሚችል ይወቁ።</strong> ቶረንት ፋይሉን እሱ ካላቸው ሌሎች ሰዎች ያወርዳል፣ እርስዎ ሲያወርዱም መልሶ ያካፍላል። ይህ ማለት፦</p>\n<ul>\n  <li><strong>ተመሳሳዩን ፋይል የሚያወርዱ ሁሉ የኢንተርኔት አድራሻዎን ማየት ይችላሉ።</strong> አንዳንድ መንግሥታትና ኩባንያዎች ማን ምን እንደሚያወርድ ለማየት ቶረንቶችን ይከታተላሉ። ትራከሩም (አውራጆችን እርስ በርስ የሚያስተዋውቀው አገልጋይ) አድራሻዎን ያያል።</li>\n  <li><strong>VPN እምነቱን ብቻ ያዛውራል።</strong> አድራሻዎን በቶረንቱ ውስጥ ካሉ ሌሎች ይደብቃል፣ ነገር ግን የVPN ኩባንያው ምን እንደሚያደርጉ ማየት ይችላል።</li>\n  <li><strong>መጽሐፍ ቅዱስን ማንበብ አደገኛ በሆነበት ቦታ፣ መደበኛውን ቶረንት አይጠቀሙ።</strong> በTor Browser በኩል ለTor የonion ጣቢያችንን፣ ወይም በI2P ውስጥ ያለውን የI2P ቶረንት ይጠቀሙ፤ እዚያ እውነተኛ አድራሻዎ አይታይም። (ቶረንቶችን በTor በኩል አያሂዱ፦ አድራሻዎን ሊገልጥ ይችላል፣ ለሁሉም ሰውም Tor ያዘገያል።)</li>\n  <li><strong>ገደብ ባለበት አገር ከቤትዎ ማካፈልን (seeding) አይቀጥሉ።</strong> ማውረዱ ሲጠናቀቅ፣ ቶረንቱን ያቁሙ።</li>\n  <li><strong>ሁልጊዜ ቼክሰሙን ያረጋግጡ</strong> ያወረዱትን ነገር (ይመልከቱ <a href=\"#verify\">ያወረዱትን ያረጋግጡ</a>)። ቶረንቱ እያንዳንዱን ቁራጭ ሲደርስ ያረጋግጣል፣ ነገር ግን ፋይሉ የእኛ መሆኑን የሚያሳየው የተፈረመው የቼክሰም ዝርዝር ብቻ ነው።</li>\n</ul>\n<p>ቶረንቶች ለእርስዎ ደህንነታቸው በተጠበቀበት ቦታ፣ ለመርዳት ጥሩ መንገድ ናቸው፦ ማካፈልን የሚቀጥል እያንዳንዱ ሰው መተግበሪያውን ማግኘት ፈጣን፣ መዝጋትም አስቸጋሪ ያደርገዋል።</p>",
+      "req_web": "በቶረንት ፕሮግራም ውስጥ የማግኔት አገናኝ ይክፈቱ፣ ወይም የ.torrent ፋይል ያውርዱ። እነዚህ ሕዝባዊ ትራከሮችንና የቶረንት አውታረ መረቡን ራሱን ይጠቀማሉ፤ ስለዚህ ትራከሮቹ ቢዘጉም እንኳ መሥራታቸውን ይቀጥላሉ።",
+      "req_i2p": "ለI2P የራሱ ቶረንት ፕሮግራም (I2PSnark፣ በI2P ራውተር ኮንሶል ውስጥ)፦ የ.torrent ፋይሉን ያውርዱ እና እዚያ ይጨምሩት። ሁሉም ነገር በI2P ውስጥ ይቀራል።",
+      "req_onion": "በonion ጣቢያው ላይ ቶረንቶች አይቀርቡም፦ ቶረንትን በTor በኩል ማሄድ አድራሻዎን ሊገልጥ ይችላል። እዚህ በቀጥታ ያውርዱ፣ ወይም በI2P ውስጥ የI2P ጣቢያውን ቶረንቶች ይጠቀሙ።",
+      "magnet": "የማግኔት አገናኝ",
+      "all": "ሁሉም ማውረጃዎች በአንድ ቶረንት",
+      "not_yet": "የዚህ ሥሪት ቶረንቶች ገና አልተዘጋጁም።"
+    },
+    "bibles": {
+      "title": "እያንዳንዱ መጽሐፍ ቅዱስ ለብቻው፦ የራስዎን ያዘጋጁ",
+      "req": "በመተግበሪያው ውስጥ ያለ እያንዳንዱ መጽሐፍ ቅዱስ እንደ መተግበሪያው የተፈረመ የራሱ ፋይልም ነው። የሚያስፈልግዎትን ብቻ ይምረጡ፦ ለመሣሪያዎ የሚሆነውን መተግበሪያ፣ ከዚያ ለቋንቋዎችዎ የሚሆኑ መጽሐፍ ቅዱሶችንና ድምፆችን። ትንንሽ ማውረጃዎች፣ የማይፈልጉትም ምንም ነገር።",
+      "steps": "<ol>\n  <li>ለመሣሪያዎ የሚሆነውን መተግበሪያ ይጫኑ (በAndroid፣ Speed Reader Lite ትንሹ ነው)፣ እና <a href=\"#verify\">ቼክሰሙን ያረጋግጡ</a>።</li>\n  <li>ከታች ቋንቋዎን ይክፈቱ እና የሚፈልጓቸውን መጽሐፍ ቅዱሶች፣ ካለም ድምፁን ያውርዱ።</li>\n  <li>በመተግበሪያው ውስጥ፦ ⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → <em>ከፋይል ጨምር</em>፣ እና ሁሉንም ፋይሎች በአንድ ጊዜ ይምረጡ። መተግበሪያው እያንዳንዱን ፋይል ያረጋግጣል፣ የተቀየረውንም ውድቅ ያደርጋል።</li>\n</ol>"
+    },
+    "voices": {
+      "title": "ድምፆች",
+      "req": "ለSpeed Reader Lite፣ ወይም ወደ ማንኛውም እትም አንድ ድምፅ ለመጨመር (የቋንቋ ጥቅል ድምፆቹንም ይዟል)። ለቋንቋዎ የሚሆነውን ድምፅ ያውርዱ፣ ከዚያ በመተግበሪያው ውስጥ ይጨምሩት፦ ⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → <em>ከፋይል ጨምር</em>። መተግበሪያው እያንዳንዱን የድምፅ ፋይል ያረጋግጣል፣ የተቀየረውንም ውድቅ ያደርጋል።",
+      "files": {
+        "voice-en": "እንግሊዝኛ (ሁሉም የእንግሊዝኛ ድምፆች)",
+        "voice-ar-female-arabic-1": "ዓረብኛ፦ የሴት ድምፅ",
+        "voice-fa-male-persian-1": "ፋርስኛ፦ የወንድ ድምፅ 1",
+        "voice-fa-male-persian-2": "ፋርስኛ፦ የወንድ ድምፅ 2",
+        "voice-fr-female-french-1": "ፈረንሳይኛ፦ የሴት ድምፅ",
+        "voice-grc-female-greek-1": "ግሪክኛ፦ የሴት ድምፅ",
+        "voice-he-male-hebrew-1": "ዕብራይስጥ፦ የወንድ ድምፅ",
+        "voice-ko-female-korean-1": "ኮሪያኛ፦ የሴት ድምፅ"
+      },
+      "steps": "<ol>\n  <li>የድምፅ ፋይሉን (.bsv) በስልክዎ ላይ ያውርዱ፣ ወይም ወደዚያ ይቅዱት።</li>\n  <li>በመተግበሪያው ውስጥ ⚙ ቅንብሮች → 📚 ቤተ መጻሕፍት → <em>ከፋይል ጨምር</em> ይክፈቱ፣ እና ፋይሉን ይምረጡ።</li>\n  <li><em>ተጨምሯል</em> ሲል፣ በ⚙ ቅንብሮች → 🔊 ማዳመጥ ውስጥ ድምፁን ይምረጡ።</li>\n</ol>\n<p>ድምፆች በመተግበሪያው የማጋራት አዝራር ከስልክ ወደ ስልክ ሊተላለፉም ይችላሉ።</p>",
+      "voice": "ድምፅ"
+    },
+    "source": {
+      "title": "ሙሉው ምንጭ ኮድ",
+      "req": "የመተግበሪያውን እያንዳንዱን እትም፣ የTails ጥቅልን፣ Live USBን እና እነዚህን ጣቢያዎች ለመገንባት የሚያስፈልገው ሁሉ። የGPL-3.0 ፈቃድ።",
+      "files": {
+        "source": "ምንጭ ኮድ (.tar.gz)"
+      },
+      "summary": "እንዴት እንደሚገነባ",
+      "steps": "<ol>\n  <li>ይፍቱት፦ <code>tar -xzf {source}</code></li>\n  <li>በውስጡ ያለውን <code>README.md</code> ያንብቡ፦ እያንዳንዱ ግንባታ ምን እንደሚፈልግ ይዘረዝራል (Rust፣ Node.js፣ ለAndroid ደግሞ Android SDK እና NDK)።</li>\n  <li>በ<code>tools/build-release.sh</code> ይገንቡ፣ ለምሳሌ <code>tools/build-release.sh linux</code>።</li>\n</ol>\n<p>የድምፅ ሞዴሎቹና የንግግር ሞተሩ የእኛ ኮድ አይደሉም፤ ስለዚህ በውስጡ የሉም፦ <code>tools/fetch-voices.sh</code> እና <code>tools/fetch-onnxruntime.sh</code> ያወርዷቸዋል፣ እያንዳንዱን ፋይልም በምንጩ ውስጥ ከተጻፉት ቼክሰሞች ጋር ያረጋግጣሉ።</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone እና iPad (iOS) <span class=\"soon-tag\">በቅርቡ ይመጣል</span></h2>\n<p class=\"req\">ለiPhone እና iPad የሚሆን ሥሪት እየተዘጋጀ ነው፣ እንደ ሌሎቹም ነፃ ይሆናል።</p>\n<p>እስከዚያው በአሳሽዎ ውስጥ በ<a href=\"read/\">በመስመር ላይ ያንብቡ</a> ማንበብ ይችላሉ።<!--onion--> በiPhone ላይ፣ ይህን ጣቢያ በ<em>Onion Browser</em> ይክፈቱ፤ ይህ የTor ፕሮጀክት ለiOS የሚመክረው አሳሽ ነው። በዚያ ጉብኝት ድምፁን ለማውረድ ከመረጡ፣ ጮክ ብሎ ማንበብም ይችላል።<!--/onion--><!--i2p--> ለiPhone የI2P አሳሽ የለም፦ በምትኩ የonion ጣቢያችንን በ<em>Onion Browser</em> ይክፈቱ።<!--/i2p--><!--web--> ጮክ ብሎም ያነባል፤ የመተግበሪያው የራሱ ድምፆች በአሳሽዎ ውስጥ ይሠራሉ።<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "መጽሐፍ ቅዱስ",
+    "language": "ቋንቋ",
+    "voice": "ድምፅ"
+  },
+  "bibles_menu": {
+    "label": "መጽሐፍ ቅዱሶች",
+    "bibles": "ያሉ መጽሐፍ ቅዱሶች",
+    "authentic": "እውነተኛ ሆነው እንዲቆዩ እንዴት እንደምንጠብቅ",
+    "corrections": "እርማቶች",
+    "bsb": "BSB"
+  }
+}

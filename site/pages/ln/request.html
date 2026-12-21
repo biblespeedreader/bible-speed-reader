@@ -1,0 +1,37 @@
+<!-- title: Sengá bobongoli | nav: request | description: Sengá bobongoli ya Biblia to monoko, to tindá makanisi na yo na ntina na appli. -->
+<h1>Sengá bobongoli to tindá makanisi</h1>
+<p class="lead">Yebisá biso monoko to Biblia nini osengeli na yango, yebisá libunga, to yebisá biso nini ekoki kokómisa appli malamu koleka. Masengi esalisaka biso koyeba Ba-Biblia nini kobakisa na sima. Okoki mpe koyebisa biso na ntina na kopi ya appli oyo ezali kotekama to komonana lokola ya biso: lobá na mokanda esika omonaki yango.</p>
+
+<div class="note warn">
+  <p><strong>Kokoma eloko moko te oyo ekoki koyebisa nani ozali to nani moto mosusu azali:</strong> bankombo te, ba-adrɛsi ya email te, ba-nimero ya telefone te, mangomba te to bisika te. Tokoki koyanola na mikanda awa te, mpe tobatelaka kaka oyo okomi mpe mokolo.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Ezali na ntina na nini?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Bobongoli ya Biblia to monoko</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Libunga to mokakatano na appli</label>
+    <label class="choice"><input type="radio" name="kind" value="wording"> Bobongisi ya maloba ya appli</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Makanisi na ntina na appli to site oyo</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopi oyo ezali kotekama, to kopi oyo ebongwanaki mpe esalelaka kombo na biso</label>
+  </fieldset>
+
+  <label for="language">Monoko <span class="muted">(mpo na bosengi ya bobongoli)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ndakisa Persan, Tigrinya, Arabe">
+
+  <label for="translation">Bobongoli, soki oyebi yango <span class="muted">(soki olingi)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ndakisa Biblia ya kala ya Persan 1895">
+
+  <label for="message">Mokanda <span class="muted">(soki olingi mpo na bosengi ya bobongoli)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Kino bilembo 1 000. Okoki kokoma na monoko nyonso. Mpo na libunga, lobá oyo osalaki, oyo esalemaki, mpe version ya appli (Mabongisi → Na ntina na yango).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Tiká oyo mpamba</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Tindá</button>
+</form>
+
+<p class="muted small">Tobakisaka bobongoli kaka tango ezali ya domaine public to na lizensi ya ofele, ya sembo, mpe ewuti na esika ya kotyela motema (tala <a href="bibles.html">Ba-Biblia oyo tosalelaka</a>). Bosengi ya Biblia oyo ezali na droit d'auteur esalisaka biso koyeba epai ya babimisi nini kosenga ndingisa.</p>

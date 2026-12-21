@@ -1,0 +1,46 @@
+<!-- title: Tsitsani | nav: download | description: Tsitsani Bible Speed Reader ya Android, Windows, Mac, Linux ndi Tails, kapena ngati Live USB. iPhone ndi iPad zikubwera posachedwa. -->
+<h1>Tsitsani Bible Speed Reader</h1>
+<p class="lead">Mtundu {{version}}. Yaulere kwa aliyense. Chotsitsidwa chilichonse chili ndi Mabaibulo ndi mawu ake, kotero mukayika simudzafunanso intaneti. Full International ndi Live USB zili ndi Mabaibulo onse {{bible_count}}, m'zinenero {{language_count}}, ndi mawu onse omwe tili nawo. Pulogalamu ya Chingerezi ndi mapulogalamu a kompyuta zili ndi Mabaibulo a Chingerezi, Chihebri ndi Chigriki ndi mawu awo; pa kompyuta, onjezani zinenero zina ndi phukusi la chilankhulo. Speed Reader Lite ili ndi Mabaibulo a Chihebri, Chigriki ndi Chingerezi kuphatikiza a dera lake, popanda mawu. Pa Android, pulogalamu ya Chingerezi, Full International ndi Lite ndi mapulogalamu osiyana: mutha kuziyika mbali ndi mbali, ndipo palibe imodzi yomwe imalowa m'malo mwa ina.</p>
+
+<div class="note warn">
+  <p><strong>Tsitsani pulogalamu iyi kuchokera pa limodzi la masamba athu atatu lokha:</strong> tsamba lowamba, tsamba la onion kapena tsamba la I2P (onani <a href="access.html">Momwe mungafikire</a>). Kope lochokera kwina kulikonse likhoza kukhala litasinthidwa kuti likuzondeni. Musanayike, fananitsani checksum ya SHA-256 ya fayilo ndi yomwe yawonetsedwa pano (onani <a href="#verify">Onani zomwe mwatsitsa</a>).</p>
+</div>
+
+<p class="muted small">Mafayilo ambiri ndi olemera chifukwa mawu ali m'kati mwake. Speed Reader Lite ndi yaying'ono (pafupifupi 40 MB): onjezani mawu omwe mukufuna okha. Pa kompyuta, onjezani zinenero zina ndi phukusi la chilankhulo. <!--onion-->Kudzera mu Tor kutsitsa kungatenge nthawi; ngati kwayima, yambaninso.<!--/onion--><!--i2p-->Kudzera mu I2P kutsitsa kungatenge nthawi yayitali, nthawi zambiri yayitali kuposa kudzera mu Tor; ngati kwayima, yambaninso.<!--/i2p--> Mutha kupezanso kope kuchokera kwa munthu amene mumamukhulupirira ndikuyang'ana checksum yake pano.</p>
+
+{{downloads}}
+
+<p data-app-lang><strong>Pulogalamuyi imalankhula chilankhulo chanu.</strong> Zowonetsera zake zili mu English, አማርኛ, العربية, বাংলা, Cebuano, کوردی (سۆرانی), Čeština, Dansk, Deutsch, Dawurootsuwa, Esperanto, Español, Eesti, فارسی, Suomi, Français, Gamoththo, Gofatho, ગુજરાતી, Hausa, हिन्दी, Hrvatski, Kreyòl ayisyen, Magyar, Bahasa Indonesia, Igbo, Italiano, 日本語, ಕನ್ನಡ, 한국어, Lingála, മലയാളം, मराठी, မြန်မာ, नेपाली, Nederlands, Chichewa, Afaan Oromoo, ଓଡ଼ିଆ, ਪੰਜਾਬੀ, Polski, Português, Русский, Slovenčina, chiShona, Soomaali, Српски, Svenska, Kiswahili, தமிழ், తెలుగు, ไทย, Tagalog, Türkçe, Українська, اردو, Tiếng Việt, Yorùbá, 中文 (osati mu pulogalamu ya Android ya Chingerezi). Imatsatira chilankhulo cha chipangizo chanu, kapena mutha kusankha chimodzi mu ⚙ Zokonda → Maonekedwe.</p>
+
+<h2 id="verify">Onani zomwe mwatsitsa</h2>
+<p>Checksum ili ngati chidindo cha chala cha fayilo. Ngati ngakhale byte imodzi yasinthidwa, checksum imakhala yosiyana kwambiri. Fananitsani zotsatira ndi checksum yomwe yawonetsedwa pamwambapa ya fayilo imeneyo. Ngati sizikufanana, musayike.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB ndi mafayilo a mawu zimayang'anidwa m'njira yomweyo, pa Linux: <code>sha256sum {{file:live}}</code></p>
+<p>Ma checksum onse mu fayilo imodzi: <a href="files/SHA256SUMS">SHA256SUMS</a>. Pa Linux kapena Mac mutha kuyang'ana fayilo iliyonse yomwe mwatsitsa nthawi imodzi: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Ngati checksum sikufanana</h3>
+<p>Checksum yosiyana si nthawi zonse kuti wina anasintha fayilo. Nthawi zambiri kutsitsa kunayima msanga kapena kunasokonezedwa, kaya kunachokera pa tsamba lathu, tsamba la onion kapena la I2P, torrent, kapena kope lomwe wina anakupatsani. Fufutani fayilo, itsitseninso, ndikuyang'ananso.</p>
+<p>Ngati sikufananabe, musayike. Ipezeni kuchokera pa tsamba lina la masamba athu, kapena kuchokera kwa munthu amene mumamukhulupirira, ndikuyang'ana kope limenelo. Ngati mukuvutikabe, tilankhuleni: biblespeedreader@proton.me.</p>
+
+<h3>Onetsetsani kuti ma checksum ndi athu</h3>
+<p>Munthu amene akopera tsamba lino ku adilesi yabodza angathe kusintha mafayilo ndi ma checksum pamodzi. Kuti tiletse izi, timasaina mndandanda wa ma checksum ndi kiyi yathu ya wofalitsa, yomwe ili ndi ife tokha. Tsitsani <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> ndi kiyi yathu ya pagulu <a href="files/publisher.pem">publisher.pem</a>, kenaka yendetsani (OpenSSL 3 kapena yatsopano kuposa; Linux ndi Mac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Iyenera kunena <em>Signature Verified Successfully</em>. Chidindo cha chala cha kiyi ndi <span class="hash">{{publisher_fp}}</span>, chomwecho chimene pulogalamu imawonetsa pa Baibulo lililonse lenileni. Sungani kope la <code>publisher.pem</code>: ngati pa ulendo wina patsogolo pakuperekedwa kiyi yosiyana, musayikhulupirire.</p>
+
+<h3>Android: satifiketi yosainira</h3>
+<p>Pulogalamu ya Android imasainidwa ndi kiyi yathu yotulutsira. Android imakana kusintha pulogalamuyo ndi kope losainidwa ndi wina aliyense. Ngati muli ndi kompyuta yokhala ndi Android SDK, mutha kuyang'ana satifiketiyo nokha:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Mitundu yonse itatu ya Android imasainidwa ndi kiyi imodzi.</p>
+<p>Digest ya satifiketi ya SHA-256 iyenera kukhala:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Malemba a Baibulo mkati mwa pulogalamu</h2>
+<p>Baibulo lililonse mkati mwa pulogalamu limasainidwa. Pulogalamuyo imayang'ana siginecha nthawi iliyonse ikatsegula Baibulo ndikukana lomwe lasinthidwa. Dinani ✓ pambali pa dzina la Baibulo lomasuliridwa: Baibulo lenileni limasonyeza <em>Zatsimikizidwa</em> ndi chidindo cha chala cha wofalitsa wathu (<a href="authentic.html">momwe izi zimagwirira ntchito</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Ngati Baibulo lina likuwonetsa chidindo cha chala chosiyana, kapena <em>Wofalitsa wosatsimikizidwa</em>, silinachokere kwa ife. Mabaibulo ndi mawu owonjezedwa mu ⚙ Zokonda → 📚 Laibulale amayang'anidwa m'njira yomweyo: pulogalamuyo imakana lililonse lomwe lasinthidwa.</p>
+<p>Khodi ya pulogalamu ili pa <a href="source.html">Khodi ya pulogalamu</a>.</p>

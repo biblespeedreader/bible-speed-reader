@@ -368,8 +368,8 @@ async fn ensure_voice_files(app: &AppHandle, voices: &voices::Voices) -> CmdResu
 }
 
 /// Read one verse aloud; returns when it has been spoken or was stopped. `on_event` gets
-/// `{words: [[ms, word number], …]}` as each part starts, for highlighting. `next`: the
-/// following verse, prepared while this one plays.
+/// `{words: [[ms, word number], …]}` as each part starts, for highlighting. `ahead`: the
+/// following verses, prepared while this one plays (`next`: just the next one, as before 0.3.19).
 #[tauri::command]
 #[allow(clippy::too_many_arguments)]
 async fn speak(
@@ -382,16 +382,40 @@ async fn speak(
     pitch: Option<f64>,
     voice: Option<String>,
     next: Option<String>,
+    ahead: Option<Vec<String>>,
     on_event: tauri::ipc::Channel<Value>,
 ) -> CmdResult<()> {
     let style = speech::Style { rate, pitch: pitch.unwrap_or(1.0), voice: voice.unwrap_or_default() };
     speech::validate(&text, &lang, &style).map_err(|e| err("speech", e))?;
     ensure_voice_files(&app, &voices).await?;
-    let next = next.filter(|n| n.len() <= 20_000 && !n.contains('\0'));
+    // At most 20,000 characters ahead in all (a chapter's worth is far less).
+    let mut budget = 20_000usize;
+    let next: Vec<String> = ahead
+        .unwrap_or_else(|| next.into_iter().collect())
+        .into_iter()
+        .take(50)
+        .take_while(|n| !n.contains('\0') && n.len() <= budget && { budget -= n.len(); true })
+        .collect();
+    let events = on_event.clone();
     let send = move |times: Vec<(u32, u32)>| {
-        let _ = on_event.send(json!({ "words": times }));
+        let _ = events.send(json!({ "words": times }));
     };
-    voices.inner().speak(id, &text, &lang, &style, next, send).await.map_err(|e| err("speech", e))
+    let voice = style.voice.clone();
+    voices.inner().speak(id, &text, &lang, &style, next, send).await.map_err(|e| err("speech", e))?;
+    // The natural English voice can't keep up on this device: say so (the page offers the fast one).
+    if voices.too_slow(&voice, &lang) {
+        let _ = on_event.send(json!({ "slow": true }));
+    }
+    Ok(())
+}
+
+/// Get a language's voice ready in the background (loaded and run once), so Listen starts sooner.
+#[tauri::command]
+async fn speech_warm(app: AppHandle, voices: State<'_, Arc<voices::Voices>>, lang: String, voice: Option<String>) -> CmdResult<()> {
+    let style = speech::Style { voice: voice.unwrap_or_default(), ..Default::default() };
+    speech::validate("", &lang, &style).map_err(|e| err("speech", e))?;
+    ensure_voice_files(&app, &voices).await?;
+    voices.inner().warm(&lang, &style.voice).await.map_err(|e| err("speech", e))
 }
 
 /// Stop reading (only what was started at or before `up_to`).
@@ -520,11 +544,11 @@ fn load_config(app: &AppHandle) -> Config {
 
 #[cfg(debug_assertions)]
 fn handlers() -> impl Fn(tauri::ipc::Invoke) -> bool + Send + Sync + 'static {
-    tauri::generate_handler![open_library_package, open_package_bytes, daily_reading, open_external, speech_check, speech_voices, speech_setup, speak, speech_stop, system_insets, system_secure, set_app_icon, addon_begin, addon_chunk, addon_finish, addon_cancel, addon_list, addon_remove, open_addon_package, share_files, export_for_lite, bundled_packs, install_bundled, app_info, selftest_mode, selftest_log, selftest_report, selftest_snapshot]
+    tauri::generate_handler![open_library_package, open_package_bytes, daily_reading, open_external, speech_check, speech_voices, speech_setup, speak, speech_warm, speech_stop, system_insets, system_secure, set_app_icon, addon_begin, addon_chunk, addon_finish, addon_cancel, addon_list, addon_remove, open_addon_package, share_files, export_for_lite, bundled_packs, install_bundled, app_info, selftest_mode, selftest_log, selftest_report, selftest_snapshot]
 }
 #[cfg(not(debug_assertions))]
 fn handlers() -> impl Fn(tauri::ipc::Invoke) -> bool + Send + Sync + 'static {
-    tauri::generate_handler![open_library_package, open_package_bytes, daily_reading, open_external, speech_check, speech_voices, speech_setup, speak, speech_stop, system_insets, system_secure, set_app_icon, addon_begin, addon_chunk, addon_finish, addon_cancel, addon_list, addon_remove, open_addon_package, share_files, export_for_lite, bundled_packs, install_bundled, app_info]
+    tauri::generate_handler![open_library_package, open_package_bytes, daily_reading, open_external, speech_check, speech_voices, speech_setup, speak, speech_warm, speech_stop, system_insets, system_secure, set_app_icon, addon_begin, addon_chunk, addon_finish, addon_cancel, addon_list, addon_remove, open_addon_package, share_files, export_for_lite, bundled_packs, install_bundled, app_info]
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]

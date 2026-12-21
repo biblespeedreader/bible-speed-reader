@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <color name="ic_launcher_background">#000000</color>
+  <!-- Full International and Lite have their own icons (0.3.19) -->
+  <color name="ic_launcher_intl_background">#FFFFFF</color>
+  <color name="ic_launcher_lite_background">#171E26</color>
 </resources>

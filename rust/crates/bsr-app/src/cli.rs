@@ -577,8 +577,8 @@ fn load_voices(env: &Env) -> Res<Arc<crate::voices::Voices>> {
     Ok(voices)
 }
 
-/// Say one piece of text and wait until it has been heard. `next` is prepared while it plays.
-fn say(voices: &Arc<crate::voices::Voices>, text: &str, lang: &str, o: &Opts, next: Option<String>) -> Res<()> {
+/// Say one piece of text and wait until it has been heard. `next` (what follows) is prepared while it plays.
+fn say(voices: &Arc<crate::voices::Voices>, text: &str, lang: &str, o: &Opts, next: Vec<String>) -> Res<()> {
     static ID: std::sync::atomic::AtomicU64 = std::sync::atomic::AtomicU64::new(1);
     let id = ID.fetch_add(1, std::sync::atomic::Ordering::Relaxed);
     let style = crate::speech::Style { rate: o.rate, pitch: 1.0, voice: o.voice.clone().unwrap_or_default() };
@@ -597,7 +597,7 @@ fn listen(lib: &Library, env: &Env, bible: &Bible, o: &Opts, out: &mut dyn Write
     for (i, &(c, v)) in all.iter().enumerate() {
         if i > 0 && c != all[i - 1].0 { w(out, "")?; w(out, &format!("{} {}", book.name, c + 1))?; }
         w(out, &format!("{} {}", v + 1, book.chapters[c][v]))?;
-        let next = all.get(i + 1).map(|&(c2, v2)| book.chapters[c2][v2].clone());
+        let next = all.iter().skip(i + 1).take(8).map(|&(c2, v2)| book.chapters[c2][v2].clone()).collect();
         say(&voices, &book.chapters[c][v], &bible.lang, o, next)?;
     }
     credit(bible, out)
@@ -615,7 +615,7 @@ fn speak(env: &Env, o: &Opts, out: &mut dyn Write) -> Res<()> {
     // A paragraph at a time, so a long text starts quickly.
     let parts: Vec<&str> = text.split("\n\n").map(str::trim).filter(|t| !t.is_empty()).collect();
     for (i, t) in parts.iter().enumerate() {
-        say(&voices, t, lang, o, parts.get(i + 1).map(|s| s.to_string()))?;
+        say(&voices, t, lang, o, parts.iter().skip(i + 1).take(8).map(|s| s.to_string()).collect())?;
     }
     let _ = out;
     Ok(())

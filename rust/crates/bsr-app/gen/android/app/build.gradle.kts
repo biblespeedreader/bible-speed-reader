@@ -32,6 +32,12 @@ android {
         manifestPlaceholders["usesCleartextTraffic"] = "false"
         applicationId = appId
         manifestPlaceholders["appLabel"] = appLabel
+        // Each edition its own icon, so they're told apart on the phone (0.3.19).
+        manifestPlaceholders["appIcon"] = when (edition) {
+            "international" -> "@mipmap/ic_launcher_intl"
+            "lite" -> "@mipmap/ic_launcher_lite"
+            else -> "@mipmap/ic_launcher"
+        }
         minSdk = 26
         targetSdk = 37
         versionCode = tauriProperties.getProperty("tauri.android.versionCode", "1").toInt()

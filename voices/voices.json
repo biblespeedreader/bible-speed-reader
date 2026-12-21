@@ -198,6 +198,18 @@
    }
   },
   {
+   "id": "fast-male-american-1",
+   "name": "fast-male-american-1",
+   "lang": "en",
+   "model": "en_US-joe-medium.onnx",
+   "config": "en_US-joe-medium.onnx.json",
+   "lengthScale": 1.0,
+   "sha256": {
+    "en_US-joe-medium.onnx": "abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2",
+    "en_US-joe-medium.onnx.json": "9b91a652090ffa8a49e36569afa9acc8ead2b3a22a950e8e6ca11914f3e85d56"
+   }
+  },
+  {
    "id": "female-arabic-1",
    "name": "female-arabic-1",
    "lang": "ar",
@@ -639,6 +651,7 @@
   "Mandarin voices: Kokoro-82M v1.0 by hexgrad (Apache-2.0); Chinese pronunciation as Kokoro does it: misaki (Apache-2.0), jieba (MIT) and pypinyin (MIT), data made by tools/make-zh-g2p.py.",
   "Hebrew voice (male-hebrew-1): Piper voice he_IL-saspeech-medium, trained on SASPEECH by Shaul Amsterdamski / the IPBC (non-commercial use only; not endorsed by them).",
   "Greek voice (female-greek-1): Piper voice el_GR-joy-medium, speaker Chara Kaltsou (CC BY-NC 4.0).",
+  "Fast English voice (fast-male-american-1): Piper voice en_US-joe-medium, trained on the joe dataset from OHF-Voice/voice-datasets (CC0).",
   "Arabic voice (female-arabic-1): Piper voice ar_JO-clartts-medium, trained on ClArTTS, a Classical Arabic audiobook corpus (CC BY 4.0; clartts.com).",
   "Persian voice (male-persian-1): Piper voice fa_IR-amir-medium, Datacula Persian TTS data (CC0).",
   "Persian voice (male-persian-2): Piper voice fa_IR-reza_ibrahim-medium, trained on public CC0 recitation recordings (CC0).",

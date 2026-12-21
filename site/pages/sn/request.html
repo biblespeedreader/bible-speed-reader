@@ -1,0 +1,37 @@
+<!-- title: Kumbirai shanduro | nav: request | description: Kumbirai shanduro yeBhaibheri kana mutauro, kana tumirai maonero enyu pamusoro peapp. -->
+<h1>Kumbirai shanduro kana tumirai maonero</h1>
+<p class="lead">Tiudzei mutauro kana Bhaibheri ramunoda, taurai nezvechakakanganisika, kana kutiudza zvingaita kuti app inake. Zvikumbiro zvinotibatsira kusarudza kuti ndeapi maBhaibheri ekuwedzera anotevera. Munogonawo kutiudza nezvekopi yeapp iri kutengeswa kana kuratidzwa seiri yedu: taurai kwamakaiona mumashoko enyu.</p>
+
+<div class="note warn">
+  <p><strong>Musanyore chinhu chinokuzivisai imi kana mumwe munhu:</strong> hapana mazita, kero dzeemail, nhamba dzefoni, makereke kana nzvimbo. Hatigoni kupindura mameseji pano, uye tinochengeta chete zvamunonyora nezuva.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Izvi zvinei?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Shanduro yeBhaibheri kana mutauro</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Chipomerwa kana dambudziko muapp</label>
+    <label class="choice"><input type="radio" name="kind" value="wording"> Kugadziriswa kwemashoko eapp</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Maonero pamusoro peapp kana saiti ino</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kopi iri kutengeswa, kana kopi yakachinjwa ichishandisa zita redu</label>
+  </fieldset>
+
+  <label for="language">Mutauro <span class="muted">(kana muchikumbira shanduro)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="semuenzaniso chiPeshiya, chiTigrinya, chiArabu">
+
+  <label for="translation">Shanduro, kana muchiiziva <span class="muted">(hazvimanikidzwe)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="semuenzaniso Bhaibheri rekare rechiPeshiya 1895">
+
+  <label for="message">Mashoko <span class="muted">(hazvimanikidzwe pakukumbira shanduro)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Kusvika mavara 1,000. Munogona kunyora nemutauro upi zvawo. Kana chiri chakakanganisika, taurai zvamakaita, zvakaitika, neshanduro yeapp (Marongero → Nezvazvo).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Siyai izvi zvisina chinhu</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Tumirai</button>
+</form>
+
+<p class="muted small">Tinowedzera shanduro chete kana iri yepasirese isina muridzi kana ine rezinesi rakasununguka, yakatendeka, uye ichibva kunobva kwakavimbika (onai <a href="bibles.html">MaBhaibheri atinoshandisa</a>). Chikumbiro cheBhaibheri rine kodzero dzekunyora rinotibatsira kuziva kwatingakumbira mvumo kuvaburitsi.</p>

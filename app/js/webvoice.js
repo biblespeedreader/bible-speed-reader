@@ -1,12 +1,13 @@
 // The app's voices on the websites (not in the app, which has its own): the same speech
 // interface as nativeEngine (speech.js), made in a worker (webvoice-worker.js) and played with the
 // Web Audio API. It follows the app's voices.rs: a verse is spoken piece by piece, the next piece
-// is made while one plays, and the following verse's first piece is made ahead.
+// is made while one plays, and the following verses' pieces are made ahead (up to AHEAD_SECS).
 //
 // The voice files are downloaded from the website (English about 100 MB, Hebrew or Greek about
 // 65 MB each) and checked. On the regular website they're kept in the browser's cache; on the onion
 // and I2P sites (persist: false) nothing is kept, so they're downloaded again each visit. What is
 // read is never sent anywhere.
+import { t } from './i18n.js';
 
 const LANGS = [['en', 'English'], ['he', 'Hebrew'], ['grc', 'Greek'], ['ar', 'Arabic'], ['fa', 'Persian'], ['fr', 'French'], ['ko', 'Korean']];
 
@@ -19,6 +20,8 @@ export function voiceLang(lang) {
 }
 
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x));
+/** How much of the following verses to have ready while one is read (seconds of sound). */
+const AHEAD_SECS = 20;
 
 /**
  * @param {string} base  where the voices are, e.g. new URL('webvoice/', location.href).href
@@ -36,8 +39,8 @@ export function webEngine(base, hooks = {}) {
   /** The verse being read: {id, cancel(), done} */
   let current = null;
   let speakId = 0;
-  /** The next verse's first piece, made ahead: {key, spoken} */
-  let ahead = null;
+  /** Pieces of the following verses, made (or being made) ahead: key → Promise<spoken|null>. */
+  const madeAhead = new Map();
 
   function ask(msg, transfer = []) {
     const id = ++seq;
@@ -57,7 +60,7 @@ export function webEngine(base, hooks = {}) {
         waiting.delete(m.id);
         if (m.ok) w.resolve(m.result); else w.reject(new Error(m.error));
       };
-      worker.onerror = (e) => { for (const w of waiting.values()) w.reject(new Error(e.message || 'The voice engine stopped.')); waiting.clear(); };
+      worker.onerror = (e) => { for (const w of waiting.values()) w.reject(new Error(e.message || t('The voice engine stopped.'))); waiting.clear(); };
       const [man] = await Promise.all([
         fetch(new URL('voices.json', base), persist ? {} : { cache: 'no-store' }).then((r) => r.json()),
         ask({ op: 'init', base, persist }),
@@ -81,7 +84,7 @@ export function webEngine(base, hooks = {}) {
     const vl = voiceLang(lang);
     const known = list(lang).some((v) => v.id === voice);
     const id = known ? voice : manifest.defaults?.[vl];
-    if (!id) throw new Error('There\'s no voice for this language yet.');
+    if (!id) throw new Error(t('There\'s no voice for this language yet.'));
     if (vl === 'en') {
       const p = manifest.english.presets.find((x) => x.id === id);
       if (!p) throw new Error('Unknown voice.');
@@ -101,9 +104,9 @@ export function webEngine(base, hooks = {}) {
   return {
     name: 'web',
     async check(lang) {
-      try { await start(); } catch (e) { return { ok: false, reason: `Couldn't start the voices: ${e.message}` }; }
+      try { await start(); } catch (e) { return { ok: false, reason: t('Couldn\'t start the voices: {reason}', { reason: e.message }) }; }
       return list(lang).length ? { ok: true, engine: 'built-in voices', lang: voiceLang(lang) }
-        : { ok: false, reason: 'There\'s no voice for this language yet.' };
+        : { ok: false, reason: t('There\'s no voice for this language yet.') };
     },
     async voices(lang) {
       try { await start(); } catch { return []; }
@@ -118,7 +121,7 @@ export function webEngine(base, hooks = {}) {
       };
     },
     /** Read one verse aloud; resolves when it has been read (or stopped). */
-    async speak(text, { lang, rate = 1, pitch = 1, voice = '', next = '', onWords } = {}) {
+    async speak(text, { lang, rate = 1, pitch = 1, voice = '', next = '', ahead = null, onWords } = {}) {
       // Start the sound now, while this is still the tap that asked for it (browsers require it).
       const ac = audio();
       // Registered at once, so a stop() pressed while this verse is still being prepared stops it.
@@ -160,10 +163,16 @@ export function webEngine(base, hooks = {}) {
       const key = JSON.stringify([eng, p]);
       const pieces = await unlessStopped(ask({ op: 'pieces', lang: vl, text }));
       if (cancelled) return;
-      const nextFirst = next ? ask({ op: 'pieces', lang: vl, text: next }).then((ps) => ps[0]).catch(() => null) : null;
+      const following = (ahead ?? (next ? [next] : [])).slice(0, 50);
+      // Nothing made ahead for this verse (▶, a jump, other settings): what's kept is useless.
+      if (!madeAhead.has(key + (pieces[0]?.say ?? ''))) madeAhead.clear();
       const make = async (piece, isAhead = false) => {
         const k = key + piece.say;
-        if (ahead?.key === k) { const s = ahead.spoken; ahead = null; return s; }
+        if (!isAhead && madeAhead.has(k)) {
+          const s = await madeAhead.get(k);
+          madeAhead.delete(k);
+          if (s) return s;
+        }
         const r = await ask({ op: 'make', job: id, ahead: isAhead, engine: eng, piece });
         if (r.skipped) return null;
         const { samples, sampleRate } = r;
@@ -197,13 +206,23 @@ export function webEngine(base, hooks = {}) {
             at += buf.duration;
           }
         }
-        // Make the next verse's first piece while this one finishes playing.
-        if (!cancelled && nextFirst) {
-          nextFirst.then(async (pc) => {
-            if (!pc || cancelled) return;
-            const spoken = await make(pc, true);
-            if (spoken) ahead = { key: key + pc.say, spoken };
-          }).catch(() => {});
+        // Make the following verses' pieces while this one finishes playing, until there's
+        // enough ready, or the next verse (or a stop) takes over.
+        if (!cancelled && following.length) {
+          (async () => {
+            let secs = 0;
+            for (const text of following) {
+              const ps = await ask({ op: 'pieces', lang: vl, text });
+              for (const pc of ps) {
+                if (secs >= AHEAD_SECS || speakId !== id) return;
+                const k = key + pc.say;
+                if (!madeAhead.has(k)) madeAhead.set(k, make(pc, true).catch(() => null));
+                const s = await madeAhead.get(k);
+                if (!s) return; // stopped
+                secs += s.samples.length / s.playRate;
+              }
+            }
+          })().catch(() => {});
         }
         if (!cancelled) timers.push(setTimeout(() => me.cancel(), Math.max(0, (at - ac.currentTime) * 1000)));
       } catch (err) {

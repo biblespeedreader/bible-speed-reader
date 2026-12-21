@@ -11,6 +11,7 @@
 
 /** The Bibles every edition has: never exported for Lite (Lite has them already). */
 import { byPriority } from './language-priority.js';
+import { t, tn, uiLang } from './i18n.js';
 
 export const BASE = new Set(['kjv', 'bsb', 'wlc', 'lxx', 'sblgnt', 'byz']);
 /** Ask "Choose your languages" at the start when the app has Bibles in more languages than this. */
@@ -23,6 +24,8 @@ const mb = (n) => `${(n / 1e6).toFixed(n < 1e7 ? 1 : 0)} MB`;
  * left out of the translation menu; `reload()`: rebuild the menu after a change.
  */
 export function initStorage({ native, prefs, savePrefs, langName, index, reload, toast, added = async () => {} }) {
+  /** A language's name at the start of a line: capitalized (Russian and others write them in lower case). */
+  const lead = (l) => { const n = langName(l); return n.charAt(0).toLocaleUpperCase(uiLang()) + n.slice(1); };
   const $ = (id) => document.getElementById(id);
   const dialog = $('langDialog');
   const list = $('langChoices');
@@ -51,9 +54,9 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
       c.checked = ps.some((p) => p.chosen); // ticked already in the Windows setup
       const nb = ps.filter((p) => p.kind === 'bible').length;
       const nv = ps.length - nb;
-      const parts = [nb && `${nb} ${nb === 1 ? 'Bible' : 'Bibles'}`, nv && `${nv} ${nv === 1 ? 'voice' : 'voices'}`].filter(Boolean).join(', ');
+      const parts = [nb && tn(nb, '{n} Bible', '{n} Bibles'), nv && tn(nv, '{n} voice', '{n} voices')].filter(Boolean).join(', ');
       const text = document.createElement('span');
-      text.textContent = ` ${langName(l)} — ${parts} (${mb(ps.reduce((s, p) => s + p.size, 0))})`;
+      text.textContent = ` ${lead(l)} — ${parts} (${mb(ps.reduce((s, p) => s + p.size, 0))})`;
       row.append(c, text);
       return row;
     }));
@@ -67,26 +70,26 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
     const status = $('packStatus');
     status.hidden = false;
     status.className = 'hint';
-    status.textContent = `Adding ${paths.length} ${paths.length === 1 ? 'pack' : 'packs'}… voices are large, so this can take a minute.`;
+    status.textContent = tn(paths.length, 'Adding {n} pack… voices are large, so this can take a minute.', 'Adding {n} packs… voices are large, so this can take a minute.');
     let r;
     try { r = await native.invoke('install_bundled', { paths }); } catch (err) {
-      status.className = 'hint warn'; status.textContent = `Not added: ${err?.message ?? err}`; return false;
+      status.className = 'hint warn'; status.textContent = t('Not added: {list}', { list: err?.message ?? err }); return false;
     }
     await loadPacks();
     await added();
     if (r.failed.length) {
       status.className = 'hint warn';
-      status.textContent = `Added ${r.done.length}. Not added: ${r.failed.map((f) => `${f.path.split(/[\\/]/).pop()}: ${f.error}`).join(' · ')}`;
+      status.textContent = `${t('Added {n}.', { n: r.done.length })} ${t('Not added: {list}', { list: r.failed.map((f) => `${f.path.split(/[\\/]/).pop()}: ${f.error}`).join(' · ') })}`;
       return false;
     }
-    toast(`✓ Added ${r.done.map((d) => d.title).join(', ')}.`);
+    toast(`✓ ${t('Added {names}.', { names: r.done.map((d) => d.title).join(', ') })}`);
     return true;
   }
 
   function summary() {
     const s = shown();
     $('langSummary').textContent = langs.length > 1
-      ? `${s.length} of ${langs.length} languages shown: ${s.map(langName).join(', ')}`
+      ? t('{n} of {total} languages shown: {list}', { n: s.length, total: langs.length, list: s.map(langName).join(', ') })
       : '';
   }
 
@@ -99,7 +102,7 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
       c.type = 'checkbox'; c.value = l; c.checked = !prefs.hiddenLangs.includes(l);
       const text = document.createElement('span');
       const n = count(l);
-      text.textContent = ` ${langName(l)} — ${n} ${n === 1 ? 'Bible' : 'Bibles'}${size(l) ? ` (${mb(size(l))})` : ''}`;
+      text.textContent = ` ${lead(l)} — ${tn(n, '{n} Bible', '{n} Bibles')}${size(l) ? ` (${mb(size(l))})` : ''}`;
       row.append(c, text);
       return row;
     }));
@@ -112,7 +115,7 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
   $('langSave').addEventListener('click', async (e) => {
     e.preventDefault();
     const keep = [...list.querySelectorAll('input:checked')].map((c) => c.value);
-    if (!keep.length && !$('packChoices').querySelector('input:checked')) { toast('Choose at least one language.', true); return; }
+    if (!keep.length && !$('packChoices').querySelector('input:checked')) { toast(t('Choose at least one language.'), true); return; }
     $('langSave').disabled = true;
     const ok = await installTicked();
     $('langSave').disabled = false;
@@ -139,7 +142,7 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
   function openSlim() {
     const s = shown();
     const bibles = index.filter((p) => s.includes(p.lang) && !BASE.has(p.id));
-    $('slimWhat').textContent = `Languages: ${s.map(langName).join(', ')}. ${bibles.length} ${bibles.length === 1 ? 'Bible' : 'Bibles'} besides the six every edition has, and the voices for these languages.`;
+    $('slimWhat').textContent = `${t('Languages: {list}.', { list: s.map(langName).join(', ') })} ${tn(bibles.length, '{n} Bible besides the six every edition has, and the voices for these languages.', '{n} Bibles besides the six every edition has, and the voices for these languages.')}`;
     $('slimStatus').hidden = true;
     slim.showModal();
   }
@@ -152,16 +155,16 @@ export function initStorage({ native, prefs, savePrefs, langName, index, reload,
     go.disabled = true;
     status.hidden = false;
     status.className = 'hint';
-    status.textContent = 'Saving the files… voices are large, so this can take a minute.';
+    status.textContent = t('Saving the files… voices are large, so this can take a minute.');
     try {
       const r = await native.invoke('export_for_lite', { bibles, langs: s, share: true });
       status.className = 'hint ok';
       status.textContent = r.files.length
-        ? `✓ ${r.files.length} files (${mb(r.bytes)}). In the share menu, choose "Save to Files" or a folder you can find again, then follow the steps below.`
-        : 'Nothing to save: Lite already has the Bibles for these languages.';
+        ? `✓ ${tn(r.files.length, '{n} file ({size}). In the share menu, choose “Save to Files” or a folder you can find again, then follow the steps below.', '{n} files ({size}). In the share menu, choose “Save to Files” or a folder you can find again, then follow the steps below.', { size: mb(r.bytes) })}`
+        : t('Nothing to save: Lite already has the Bibles for these languages.');
     } catch (err) {
       status.className = 'hint warn';
-      status.textContent = `Not saved: ${err?.message ?? err}`;
+      status.textContent = t('Not saved: {reason}', { reason: err?.message ?? err });
     } finally {
       go.disabled = false;
     }

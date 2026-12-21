@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in chiShona: see en.json. Please have a native-speaking believer check this.",
+  "name": "chiShona",
+  "dir": "ltr",
+  "skip": "Pfuurai muende kune zviri mukati",
+  "languages": "Mutauro",
+  "site_nav": "Saiti",
+  "nav": {
+    "index": "Kumba",
+    "reading": "Maverengero",
+    "download": "Dhawunirodha",
+    "access": "Mawanikiro",
+    "tools": "Zvishandiso",
+    "read": "Verengai paIndaneti",
+    "security": "Kuchengetedzeka",
+    "bibles": "MaBhaibheri",
+    "mission": "Basa redu",
+    "editions": "Zviri kugadzirwa",
+    "source": "Kodhi yepakutanga",
+    "request": "Zvikumbiro"
+  },
+  "here": {
+    "onion": "saiti yeonion",
+    "i2p": "saiti yeI2P",
+    "web": "webhusaiti yakajairika"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ndeye mahara kuvanhu vose, nguva dzose.</strong> Hapana mutengo, hapana zviziviso, hapana maakaundi, hapana kuteverwa.",
+    "Muri pa{here}. Tine matatu: webhusaiti yakajairika, saiti yeonion yeTor, nesaiti yeI2P, ose ane app imwe chete nemachecksum akafanana (onai <a href=\"access.html\">Mawanikiro</a>). Torai app kubva pane imwe yeaya chete, uye tarisai checksum.",
+    "Saiti ino haishandisi JavaScript, makuki, kana zvinhu zvinobva kunze.",
+    "Ndapota <a href=\"mission.html#pray\">tinamatireiwo</a>."
+  ],
+  "addr_tba": "kero ichaziviswa",
+  "how_to_install": "Maitiro ekuisa",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 kana itsva, pafoni ye64-bit (inenge iri foni yose yakagadzirwa kubvira 2017). Sarudzai imwe yeaya maviri, kana Speed Reader Lite iri pazasi yemafoni ekare uye asingadhuri.",
+      "files": {
+        "android": "Edition yechiRungu: KJV, BSB, zvinyorwa zvechiHebheru nezvechiGiriki, ine mazwi echiRungu, echiHebheru neechiGiriki",
+        "android-intl": "Full International: Bhaibheri rose ({language_count} mitauro) neizwi rose zviri mukati. Kudhawunirodha kukuru"
+      },
+      "steps": "<ol>\n  <li>Dhawunirodhai faira pafoni yenyu, kana kuikopa ipapo kubva pakombuta kana pakadhi rekuchengetera.</li>\n  <li>Vhurai faira. Kana Android ikabvunza, bvumirai browser yenyu kana maneja yamafaira <em>kuisa maapp asingazivikanwi</em>. Izvi zvinotarisirwa: app iyi haibvi muchitoro chemaapp.</li>\n  <li>Dzvanyai <em>Isa</em>, mozovhura Bible Speed Reader.</li>\n</ol>\n<p>Edition yechiRungu neFull International maapp akasiyana, akasainwa nekiyi imwe chete: munogona kuisa ose ari maviri, pamwe chete. Kuti muvandudze, isai faira itsva yeedition imwe chete pamusoro peyekare. Zvinyorwa zvenyu nezviratidzo zvenyu zvinosara.</p>\n<p><strong>Full International inouya nezvose.</strong> Kuti muchengete chete zvamunoda: muapp, <em>⚙ Marongero → 📚 Raibhurari → 🌐 Sarudzai mitauro</em> inovanza mitauro yamusingaverengi (hapana chinobviswa). Kuti muwane nzvimbo, <em>🪶 Deredzai</em>: Android haigoni kuderedza app yakaiswa, saka app inochengeta maBhaibheri nemazwi emitauro yenyu semafaira uye inoratidza matanho: isai Speed Reader Lite, wedzerai mafaira iwayo mairi, mozobvisa Full International.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "App diki yemafoni ekare uye asingadhuri, Android 8.0 kana itsva. Ine maBhaibheri matanhatu ane edition imwe neimwe (KJV, BSB, WLC, LXX, SBLGNT, BYZ) nemaBhaibheri edunhu rimwe, uye haina mazwi mukati: wedzerai mazwi amunoda gare gare. Pafoni inonzi <em>Speed Reader</em>, uye inoiswa padivi peimwe maedition. Sarudzai dunhu renyu: 64-bit kumafoni mazhinji akagadzirwa kubvira 2017, 32-bit kune ekare.",
+      "regions": {
+        "lite-africa": "Africa",
+        "lite-south-asia": "Asia yekumaodzanyemba",
+        "lite-east-asia": "Asia yekumabvazuva neyekumabvazuva-maodzanyemba",
+        "lite-middle-east": "Middle East neAsia yepakati",
+        "lite-europe-americas": "Europe neAmerica"
+      },
+      "abi": {
+        "arm64": "mafoni e64-bit",
+        "armv7": "mafoni e32-bit (ekare)"
+      },
+      "steps": "<ol>\n  <li>Hamuna chokwadi kuti ndeipi? Edzai 64-bit kutanga. Kana Android ikati app haienderani, shandisai 32-bit.</li>\n  <li>Iisei semamwe maedition (onai Android pamusoro).</li>\n  <li>Kuti muteerere, dhawunirodhai izwi kubva pa<a href=\"#voices\">Mazwi</a> kana <a href=\"#langpacks\">pakeji yemutauro</a>, mozobva <em>⚙ Marongero → 📚 Raibhurari → Wedzerai kubva pafaira</em>. Munogona kusarudza mafaira akawanda panguva imwe chete.</li>\n  <li>Bhaibheri kubva kune rimwe dunhu: pakeji yaro yemutauro inoriwedzera nenzira imwe chete.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 kana 11, 64-bit. Edition yechiRungu: KJV, BSB, zvinyorwa zvechiHebheru nezvechiGiriki, ine mazwi echiRungu, echiHebheru neechiGiriki. Mimwe mitauro: wedzerai <a href=\"#langpacks\">mapakeji emitauro</a>.",
+      "files": {
+        "windows-setup": "Chirongwa chekuisa: chinokuisirai, hapana password yemutungamiri",
+        "windows": "Kana: app iri muzip, inomhanya kubva mufodha yayo"
+      },
+      "steps": "<ol>\n  <li>Isai faira yekuisa mufodha. Kune mimwe mitauro, buritsai pakeji yemutauro mufodha imwe chete, kuti fodha ye<em>Mapakeji emitauro</em> igare padivi pechirongwa chekuisa.</li>\n  <li>Mhanyisai chirongwa chekuisa. Kana Windows SmartScreen ikakuyambirai, sarudzai <em>Rumwe ruzivo</em> → <em>Mhanyisai zvakadaro</em>.</li>\n  <li>Chirongwa chekuisa chinoratidza mitauro iri mufodha ye<em>Mapakeji emitauro</em>: isai chiratidzo pane yaunoda, mozobva <em>Isa</em>. Kana app yavhurika, inenge yatoiswa chiratidzo murondedzero yayo yemitauro: simbisai, uye inoiwedzera. Gare gare: <em>⚙ Marongero → 📚 Raibhurari → 🌐 Sarudzai mitauro</em>.</li>\n  <li>Kuti muibvise: Windows <em>Marongero → Maapp → Bible Speed Reader → Bvisai</em>.</li>\n</ol>\n<p>Zip: dzvanyai nebuto rerudyi, sarudzai <em>Buritsai Zvose</em>, vhurai fodha uye mhanyisai <em>Bible Speed Reader.exe</em>; mapakeji emitauro anoenda padivi payo. Kana kukanganisa kuchitaura nezve <code>VCRUNTIME140.dll</code> kana <code>MSVCP140.dll</code>, isai <em>Visual C++ Redistributable (x64)</em> yaMicrosoft uye edzai zvakare.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Mac dzine processor yeIntel ne macOS 13 (Ventura) kana itsva. Shanduro yeMac dzeApple Silicon (M1 uye itsva) iri kuuya.",
+      "files": {
+        "mac-dmg": "Disk image (.dmg)",
+        "mac-zip": "Kana: app iri muzip"
+      },
+      "steps": "<ol>\n  <li>Vhurai .dmg uye kwevai <em>Bible Speed Reader</em> mu<em>Applications</em>. (Kubva muzip: ivhurei, mozoendesa app mu<em>Applications</em>.)</li>\n  <li>Kekutanga, Control-dzvanyai app iri mu<em>Applications</em>, sarudzai <em>Vhurai</em>, mozobva <em>Vhurai</em> zvakare.</li>\n  <li>Kana pasina bhatani re<em>Vhurai</em>, edzai kuvhura app kamwe, mozoenda ku<em>System Settings</em> → <em>Privacy &amp; Security</em> uye sarudzai <em>Vhurai Zvakadaro</em>.</li>\n</ol>\n<p>macOS inoyambira nekuti app haina kunyoreswa naApple. Tarisai checksum iri pazasi kutanga.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Makombuta e64-bit (x86_64). Sarudzai faira yesystem yenyu.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Distribution ipi zvayo (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Shandisai mutsara wefaira yenyu: wekutanga we.deb, wozotevera .rpm, wozotevera Arch, wozotevera AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Kumakombuta anoshandisa Tails 7 kana itsva, ane Persistent Storage. Hapana password yekutungamirira uye hapana internet inodiwa. Inouya nemitauro yenyika umo vatendi vanotambudzwa uye mitauro mikuru yenyika; imi munosarudza kuti ndeipi yekuchengeta.",
+      "files": {
+        "tails": "Pakeji yeTails: app nechirongwa chayo chekuisa"
+      },
+      "steps": "<ol>\n  <li>MuTails, vhurai <em>Applications → Tails → Persistent Storage</em> uye batidzai <em>Persistent Folder</em> ne<em>Dotfiles</em>. Tangai Tails zvakare uye vhurai Persistent Storage yenyu.</li>\n  <li>Dhawunirodhai pakeji (kana kuikopa kubva paUSB stick), <a href=\"#verify\">tarisai checksum yayo</a>, uye ivhurei: inobuda ichiva fodha.</li>\n  <li>Endesai fodha mu<code>Persistent</code>, dzvanyai nebuto rerudyi mukati mayo uye sarudzai <em>Vhurai muTerminal</em>, mozomhanyisa: <code>sh install.sh</code></li>\n  <li>Vhurai Bible Speed Reader kubva pa<em>Applications → Education</em>. Zvinyorwa zvenyu nezviratidzo zvenyu zvinochengetwa muPersistent Storage yenyu yakavharwa neencryption.</li>\n</ol>\n<p>Kuti muvandudze, itai zvimwe chetezvo nepakeji itsva. Matanho ose: <a href=\"tools.html#tails\">Makombuta eTails</a>.</p>\n<p>Mimwe mitauro: buritsai <a href=\"#langpacks\">pakeji yemutauro</a> mufodha musati mamhanyisa <code>sh install.sh</code>. Inobvunza kuti ndeipi mitauro yekuchengeta muPersistent Storage yenyu.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: system diki yeLinux paUSB stick (4 GB kana kupfuura) inokwana kunenge pakombuta yose ye64-bit. Inotanga ichienda zvakananga kuapp yeBhaibheri, haina network zvachose, uye inokanganwa zvose kana kombuta yadzimwa.",
+      "files": {
+        "live": "Live Linux USB image (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Tarisai checksum yeimage</a>.</li>\n  <li>Inyorei paUSB stick (izvi zvinodzima stick) nebalenaEtcher (Windows, Mac, Linux), Rufus mune \"DD image\" mode (Windows) kana GNOME Disks → <em>Dzoserai Disk Image</em> (Linux).</li>\n  <li>Isai stick mukombuta, ibatidzei uye sarudzai USB stick mune menyu yekutanga (kazhinji F12, F11, F9 kana Esc).</li>\n</ol>\n<p>Vharai app kuti muwane menyu inogona kukopa stick kune imwe. Matanho ose: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ine Bhaibheri rose neizwi rose: sikirini yekutanga inobvunza kuti ndeipi mitauro yekuratidza.</p>"
+    },
+    "langpacks": {
+      "title": "Mapakeji emitauro",
+      "req": "MaBhaibheri nemazwi emutauro mumwe, kune edition ipi zvayo. Bhaibheri rose rakasainwa nesu uye izwi rose rinotariswa zvichienzaniswa nerondedzero yeapp pachayo: chose chakachinjwa chinorambwa.",
+      "all": "Mitauro yose mune imwe",
+      "deb": "pakeji yeDebian neUbuntu",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: buritsai pakeji kuti fodha yayo ye<em>Mapakeji emitauro</em> igare padivi peapp (padivi pechirongwa chekuisa kana <em>Bible Speed Reader.exe</em>, AppImage, kana <em>install.sh</em> yeTails), mozovhura app uye muise chiratidzo pamutauro wenyu.</li>\n  <li>Foni kana Mac: iburitsei, mozobva <em>⚙ Marongero → 📚 Raibhurari → Wedzerai kubva pafaira</em> uye sarudzai mafaira e.bsr ne.bsv.</li>\n  <li>Debian kana Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, mozoisa chiratidzo pamutauro muapp.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "MaTorrent",
+      "warning": "<p><strong>Musati mashandisa torrent, zivai kuti ndiani anogona kukuonai.</strong> Torrent inodhawunirodha faira kubva kune vamwe vanhu vanayo, uye inoigovera zvakare panguva yamunodhawunirodha. Izvi zvinoreva:</p>\n<ul>\n  <li><strong>Munhu wose ari kudhawunirodha faira imwe chete anogona kuona kero yenyu yeinternet.</strong> Humwe hurumende nemakambani zvinotarisa maTorrent kuti vaone kuti ndiani anodhawunirodha chii. Tracker (server inobatanidza vanodhawunirodha kune mumwe nemumwe) inoonawo kero yenyu.</li>\n  <li><strong>VPN inongofambisa kuvimba chete.</strong> Inovanza kero yenyu kune vamwe vari mutorrent, asi kambani yeVPN inogona kuona zvamunoita.</li>\n  <li><strong>Kana kuverenga Bhaibheri kuri njodzi, musashandise torrent yakajairika.</strong> Shandisai saiti yedu yeonion kuburikidza neTor Browser, kana torrent yeI2P mukati meI2P, uko kero yenyu chaiyo isingaratidzwe. (Musamhanyise maTorrent kuburikidza neTor: zvinogona kuratidza kero yenyu uye zvinononotsa Tor kuvanhu vose.)</li>\n  <li><strong>Musaramba muchigovera (seeding) muri kumba munyika inorambidza.</strong> Kana kudhawunirodha kwapera, misai torrent.</li>\n  <li><strong>Nguva dzose tarisai checksum</strong> yezvamadhawunirodha (onai <a href=\"#verify\">Tarisai zvemadhawunirodha</a>). Torrent inotarisa chikamu chega chega pachinosvika, asi rondedzero yemachecksum yakasainwa chete ndiyo inoratidza kuti faira ndeyedu.</li>\n</ul>\n<p>Kana maTorrent akachengeteka kwamuri, inzira yakanaka yekubatsira: munhu wose anoramba achigovera anoita kuti app iwanikwe nekukurumidza uye zvive zvakaoma kuivharira.</p>",
+      "req_web": "Vhurai magnet link, kana dhawunirodhai faira ye.torrent, muchirongwa chetorrent. Izvi zvinoshandisa maTracker eruzhinji nenetwork yetorrent pachayo, saka zvinoramba zvichishanda kunyangwe maTracker akavharwa.",
+      "req_i2p": "Kuchirongwa chetorrent cheI2P pachayo (I2PSnark, iri muI2P router console): dhawunirodhai faira ye.torrent uye iwedzerei ipapo. Zvose zvinosara mukati meI2P.",
+      "req_onion": "MaTorrent haapihwe pasaiti yeonion: kumhanyisa torrent kuburikidza neTor kunogona kuratidza kero yenyu. Dhawunirodhai pano zvakananga, kana shandisai maTorrent esaiti yeI2P mukati meI2P.",
+      "magnet": "magnet link",
+      "all": "Zvese zvinodhawunirodhwa mutorrent imwe",
+      "not_yet": "MaTorrent eshanduro iyi haasati agadzirira."
+    },
+    "bibles": {
+      "title": "Bhaibheri rimwe nerimwe rega: zvigadzirirei moga",
+      "req": "Bhaibheri rose riri muapp ririwo faira yaro, rakasainwa seapp. Sarudzai chete zvamunoda: app yemudziyo wenyu, mozobva maBhaibheri nemazwi emitauro yenyu. Kudhawunirodha kudiki, uye hapana chamusingadi.",
+      "steps": "<ol>\n  <li>Isai app yemudziyo wenyu (paAndroid, Speed Reader Lite ndiyo diki kupfuura dzose), uye <a href=\"#verify\">tarisai checksum yayo</a>.</li>\n  <li>Vhurai mutauro wenyu pazasi uye dhawunirodhai maBhaibheri amunoda, neizwi rawo kana riripo.</li>\n  <li>Muapp: ⚙ Marongero → 📚 Raibhurari → <em>Wedzerai kubva pafaira</em>, uye sarudzai mafaira ose panguva imwe chete. App inotarisa faira yose uye inoramba yakachinjwa.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Mazwi",
+      "req": "YeSpeed Reader Lite, kana kuwedzera izwi rimwe kune edition ipi zvayo (pakeji yemutauro inewo mazwi). Dhawunirodhai izwi remutauro wenyu, mozoiwedzera muapp: ⚙ Marongero → 📚 Raibhurari → <em>Wedzerai kubva pafaira</em>. App inotarisa faira yose yeizwi uye inoramba yakachinjwa.",
+      "files": {
+        "voice-en": "ChiRungu (mazwi ose echiRungu)",
+        "voice-ar-female-arabic-1": "ChiArabu: izwi remukadzi",
+        "voice-fa-male-persian-1": "ChiPeshiya: izwi remurume 1",
+        "voice-fa-male-persian-2": "ChiPeshiya: izwi remurume 2",
+        "voice-fr-female-french-1": "ChiFrench: izwi remukadzi",
+        "voice-grc-female-greek-1": "ChiGiriki: izwi remukadzi",
+        "voice-he-male-hebrew-1": "ChiHebheru: izwi remurume",
+        "voice-ko-female-korean-1": "ChiKorea: izwi remukadzi"
+      },
+      "steps": "<ol>\n  <li>Dhawunirodhai faira yeizwi (.bsv) pafoni yenyu, kana kuikopa ipapo.</li>\n  <li>Muapp, vhurai ⚙ Marongero → 📚 Raibhurari → <em>Wedzerai kubva pafaira</em>, uye sarudzai faira.</li>\n  <li>Kana ichiti <em>Yawedzerwa</em>, sarudzai izwi mu ⚙ Marongero → 🔊 Kuteerera.</li>\n</ol>\n<p>Mazwi anogonawo kupfuudzwa kubva pafoni kuenda kune imwe neBhatani reKugovera reapp.</p>",
+      "voice": "izwi"
+    },
+    "source": {
+      "title": "Kodhi yepakutanga yakazara",
+      "req": "Zvose zvinodiwa kuvaka edition yose yeapp, pakeji yeTails, Live USB nesaiti idzi. Rezinesi reGPL-3.0.",
+      "files": {
+        "source": "Kodhi yepakutanga (.tar.gz)"
+      },
+      "summary": "Maitiro ekuivaka",
+      "steps": "<ol>\n  <li>Iburitsei: <code>tar -xzf {source}</code></li>\n  <li>Verengai <code>README.md</code> iri mukati: inorondedzera zvinodiwa nekuvaka kwega kwega (Rust, Node.js, uye yeAndroid, Android SDK neNDK).</li>\n  <li>Vakai ne <code>tools/build-release.sh</code>, semuenzaniso <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Mhando dzemazwi neinjini yekutaura hadzisi kodhi yedu, saka hadzisi mukati: <code>tools/fetch-voices.sh</code> ne <code>tools/fetch-onnxruntime.sh</code> zvinodhawunirodha uye zvinotarisa faira yose zvichienzanisa nemachecksum akanyorwa mukodhi yepakutanga.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ne iPad (iOS) <span class=\"soon-tag\">Zviri kuuya</span></h2>\n<p class=\"req\">Shanduro ye iPhone ne iPad iri kugadzirwa, uye ichava yemahara sedzimwe.</p>\n<p>Kusvikira ipapo munogona kuverenga mubrowser yenyu ne <a href=\"read/\">Verengai paIndaneti</a>.<!--onion--> Pa iPhone, vhurai saiti ino mu <em>Onion Browser</em>, browser inokurudzirwa neTor Project ye iOS. Inogonawo kuverenga zvinonzwika, kana mukasarudza kudhawunirodha izwi pashanya iyoyo.<!--/onion--><!--i2p--> Hapana browser yeI2P ye iPhone: panzvimbo pezvo vhurai saiti yedu yeonion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Inoverengawo zvinonzwika, nemazwi eapp pachayo anomhanya mubrowser yenyu.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Bhaibheri",
+    "language": "Mutauro",
+    "voice": "Izwi"
+  },
+  "bibles_menu": {
+    "label": "MaBhaibheri",
+    "bibles": "MaBhaibheri aripo",
+    "authentic": "Machengetero atinoita kuti arambe ari echokwadi",
+    "corrections": "Kugadziriswa",
+    "bsb": "BSB"
+  }
+}

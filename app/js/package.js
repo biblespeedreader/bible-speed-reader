@@ -8,6 +8,7 @@
 // The signature covers the metadata and SHA-256 of the *uncompressed content JSON*, so it proves
 // who published the text no matter how the file was transported or (re)encrypted. Encryption hides
 // the text from casual inspection; it is the signature that makes tampering detectable.
+import { t } from './i18n.js';
 
 const MAGIC = 'BSR1';
 const SIG_CONTEXT = 'BSR1-SIGNATURE\n';
@@ -133,12 +134,12 @@ export async function pack(meta, content, signer, opts = {}) {
 export function readHeader(bytes) {
   bytes = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
   if (bytes.length < 8 || dec.decode(bytes.subarray(0, 4)) !== MAGIC) {
-    throw new PackageError('format', 'Not a Bible Speed Reader package (.bsr).');
+    throw new PackageError('format', t('Not a Bible Speed Reader package (.bsr).'));
   }
   const len = new DataView(bytes.buffer, bytes.byteOffset).getUint32(4);
-  if (8 + len > bytes.length) throw new PackageError('format', 'Package is truncated.');
+  if (8 + len > bytes.length) throw new PackageError('format', t('Package is truncated.'));
   const header = JSON.parse(dec.decode(bytes.subarray(8, 8 + len)));
-  if (header.format !== 1) throw new PackageError('format', `Unsupported package format ${header.format}.`);
+  if (header.format !== 1) throw new PackageError('format', t('Unsupported package format {format}.', { format: header.format }));
   return { header, payload: bytes.subarray(8 + len) };
 }
 
@@ -157,7 +158,7 @@ export async function unpack(bytes, opts = {}) {
 
   if (header.encryption) {
     const e = header.encryption;
-    if (!opts.passphrase) throw new PackageError('passphrase', 'This package is encrypted. A passphrase is required.');
+    if (!opts.passphrase) throw new PackageError('passphrase', t('This package is encrypted. A passphrase is required.'));
     let key;
     try {
       key = await deriveKey(opts.passphrase, fromB64(e.salt), e.iterations, 'decrypt');
@@ -165,22 +166,22 @@ export async function unpack(bytes, opts = {}) {
       ({ meta, contentSha256, signature, publicKey } = JSON.parse(dec.decode(inner)));
       compressed = new Uint8Array(await subtle.decrypt({ name: 'AES-GCM', iv: fromB64(e.iv) }, key, payload));
     } catch {
-      throw new PackageError('passphrase', 'Wrong passphrase, or the file is damaged.');
+      throw new PackageError('passphrase', t('Wrong passphrase, or the file is damaged.'));
     }
   }
 
   let json;
-  try { json = await gunzip(compressed); } catch { throw new PackageError('tampered', 'Package content is corrupted.'); }
+  try { json = await gunzip(compressed); } catch { throw new PackageError('tampered', t('Package content is corrupted.')); }
 
   const actual = toB64(await sha256(json));
-  if (actual !== contentSha256) throw new PackageError('tampered', 'Text does not match its signature — it has been modified.');
+  if (actual !== contentSha256) throw new PackageError('tampered', t('Text does not match its signature — it has been modified.'));
 
   let ok = false;
   try {
     const pub = await subtle.importKey('raw', fromB64(publicKey), { name: 'Ed25519' }, false, ['verify']);
     ok = await subtle.verify({ name: 'Ed25519' }, pub, fromB64(signature), signedMessage(meta, contentSha256));
   } catch { ok = false; }
-  if (!ok) throw new PackageError('tampered', 'Signature is invalid — the text or its details have been modified.');
+  if (!ok) throw new PackageError('tampered', t('Signature is invalid — the text or its details have been modified.'));
 
   const trusted = (opts.trustedKeys ?? []).find((k) => k.publicKey === publicKey);
   return {

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Change the number of voice languages in the site's "21 English voices, plus voices in N more
+"""Change the number of voice languages in the site's "22 English voices (…), plus voices in N more
 languages" sentence, in every site language, in whatever digits that language writes it with.
 
     FROM=31 TO=32 python3 -I tools/site-voice-count.py FILE...
 
-Only a number written after "21" on the same line (within 250 characters) is changed, so other
+Only a number written after "22" on the same line (within 250 characters) is changed, so other
 numbers are left alone. Run it on the pages (site/pages/reading.html, site/pages/*/reading.html)
 and on the translation sources (Docs/site-translation-bundles/*-[abc].txt, segments/*.txt,
 en-source-*/), so a later re-apply of a translation doesn't put the old number back.
@@ -23,7 +23,7 @@ SCRIPTS = ["0123456789"] + ["".join(chr(z + i) for i in range(10)) for z in
 pats = []
 for d in SCRIPTS:
     say = lambda n: "".join(d[int(c)] for c in n)
-    pats.append((re.compile(rf"(?<![{d}])({say('21')}(?![{d}])[^\n]{{0,250}}?)(?<![{d}]){say(FROM)}(?![{d}])"), say(TO)))
+    pats.append((re.compile(rf"(?<![{d}])({say('22')}(?![{d}])[^\n]{{0,250}}?)(?<![{d}]){say(FROM)}(?![{d}])"), say(TO)))
 changed = 0
 for f in sys.argv[1:]:
     s = open(f, encoding="utf-8").read()

@@ -5,6 +5,18 @@
 
 export const BUILD_NOTES = [
   {
+    version: '0.3.19',
+    date: '2026-12-21',
+    notes: [
+      '🌍 The app speaks your language: its screens are now in 58 languages besides English, following your device\'s language, or choose one in ⚙ Settings → Appearance. The English Android app stays in English.',
+      '✍ See a mistake in your language? Send a correction with the Requests form on our onion site (no account needed), or on GitHub.',
+      '🔊 Smoother listening: the voice prepares the next verses while you listen, so it pauses less and starts sooner.',
+      '⚡ A fast English voice for older devices (fast-male-american-1): less natural, but it keeps up. If the natural voice keeps pausing, the app offers it.',
+      '📱 On Android, each app has its own name and icon: "English Bible Speed Reader", "Full International Bible Speed Reader", and "Lite" with its region, such as "Lite Africa Speed Reader".',
+      '🌙 New installs start with the Dark theme and the Natural voice style.',
+    ],
+  },
+  {
     version: '0.3.18',
     date: '2026-12-19',
     notes: [

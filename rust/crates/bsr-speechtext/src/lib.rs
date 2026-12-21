@@ -69,6 +69,30 @@ pub fn english_pieces(text: &str) -> Vec<Piece> {
     out
 }
 
+/// [`english_pieces`], but a long first sentence is split at its first comma, semicolon or colon,
+/// so speech can start sooner when nothing has been made ahead.
+pub fn english_pieces_quick_start(text: &str) -> Vec<Piece> {
+    let mut out = english_pieces(text);
+    let Some(first) = out.first() else { return out };
+    if first.say.len() < 60 {
+        return out;
+    }
+    let s = first.say.clone();
+    let Some(cut) = s.char_indices().find(|&(i, c)| matches!(c, ',' | ';' | ':') && i >= 20 && s.len() - i > 25).map(|(i, _)| i + 1) else {
+        return out;
+    };
+    // Word numbers by position in the verse: the sentence starts where it's found.
+    let words = numbered_words(text);
+    let start = text.find(s.as_str()).unwrap_or(0);
+    let part = |a: usize, b: usize| words.iter().filter(|w| w.0 < start + b && w.1 > start + a).map(|w| (w.2, w.3)).collect();
+    let (head, tail) = (s[..cut].to_string(), s[cut..].trim_start().to_string());
+    let tail_at = s.len() - tail.len();
+    let rest = out.remove(0);
+    out.insert(0, Piece { say: tail, words: part(tail_at, s.len()), pause: rest.pause });
+    out.insert(0, Piece { say: head, words: part(0, cut), pause: 0.1 });
+    out
+}
+
 /// Mandarin for the Kokoro voices: sentence by sentence, as phonemes (Kokoro's own Chinese
 /// pronunciation, bsr_kokoro::zh). Chinese punctuation becomes the ASCII mark the voices know, so
 /// commas and full stops still give their pauses (Kokoro's symbol list has no full-width marks).
@@ -210,6 +234,8 @@ pub fn greek_pieces(text: &str) -> Result<Vec<Piece>, String> {
 /// language used to pronounce them.
 pub fn piper_espeak_lang(lang: &str) -> Option<&'static str> {
     match lang {
+        // The fast English voice pack (0.3.19): an American voice.
+        "en" => Some("en-us"),
         "ar" => Some("ar"),
         "fa" => Some("fa"),
         "fr" => Some("fr"),
@@ -359,5 +385,21 @@ mod arabic_tests {
         assert_eq!(f("ٱلرَّبُّ"), "\u{0671}\u{0631}\u{0651}\u{064E}\u{0628}\u{0651}\u{064F}");
         // Moon letters keep it.
         assert_eq!(f("ٱلْعَالَمَ"), "ٱلْعَالَمَ");
+    }
+}
+
+#[cfg(test)]
+mod quick_start_tests {
+    use super::*;
+
+    #[test]
+    fn a_long_first_sentence_starts_with_its_first_clause() {
+        let v = "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God.";
+        let p = english_pieces_quick_start(v);
+        assert_eq!(p.iter().map(|p| p.say.as_str()).collect::<Vec<_>>(), ["In the beginning was the Word,", "and the Word was with God, and the Word was God.", "The same was in the beginning with God."]);
+        let nums = |p: &Piece| p.words.iter().map(|w| w.1).collect::<Vec<_>>();
+        assert_eq!(nums(&p[0]), [0, 1, 2, 3, 4, 5]);
+        assert_eq!(nums(&p[1]), (6..17).collect::<Vec<_>>());
+        assert_eq!(english_pieces_quick_start("Jesus wept."), english_pieces("Jesus wept."));
     }
 }

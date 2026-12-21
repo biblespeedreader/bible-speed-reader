@@ -1,0 +1,46 @@
+<!-- title: Dhawunirodha | nav: download | description: Dhawunirodhai Bible Speed Reader yeAndroid, Windows, Mac, Linux neTails, kana seLive USB. iPhone ne iPad zviri kuuya. -->
+<h1>Dhawunirodhai Bible Speed Reader</h1>
+<p class="lead">Shanduro {{version}}. Yemahara kuvanhu vose. Kudhawunirodha kwega kwega kune maBhaibheri nemazwi ako, saka mushure mekuisa hamuchazomboda internet zvakare. Full International neLive USB zvine maBhaibheri ose {{bible_count}}, mumitauro {{language_count}}, neizwi rose ratinaro. App yechiRungu nemaapp ekombuta zvine maBhaibheri echiRungu, echiHebheru neechiGiriki nemazwi awo; pakombuta, wedzerai mimwe mitauro nepakeji yemutauro. Speed Reader Lite ine maBhaibheri echiHebheru, echiGiriki neechiRungu pamwe needunhu rayo, isina mazwi. PaAndroid, app yechiRungu, Full International neLite maapp akasiyana: munogona kuaisa padivi pemumwe, uye hapana inotsiva imwe.</p>
+
+<div class="note warn">
+  <p><strong>Dhawunirodhai app iyi kubva pane imwe yesaiti dzedu nhatu chete:</strong> webhusaiti yakajairika, saiti yeonion kana saiti yeI2P (onai <a href="access.html">Mawanikiro</a>). Kopi inobva kumwe kunogona kunge yakachinjwa kuti ikusori. Musati maisa, enzanisei checksum yeSHA-256 yefaira neinotaridzwa pano (onai <a href="#verify">Tarisai zvemadhawunirodha</a>).</p>
+</div>
+
+<p class="muted small">Mafaira mazhinji makuru nokuti mazwi ari mukati mawo. Speed Reader Lite idiki (inenge 40 MB): wedzerai chete mazwi amunoda. Pakombuta, wedzerai mimwe mitauro nepakeji yemutauro. <!--onion-->Kuburikidza neTor kudhawunirodha kunogona kutora nguva; kana kukamira, kutangei zvakare.<!--/onion--><!--i2p-->Kuburikidza neI2P kudhawunirodha kunogona kutora nguva yakareba, kazhinji yakareba kupfuura neTor; kana kukamira, kutangei zvakare.<!--/i2p--> Munogonawo kuwana kopi kubva kune munhu wamunovimba naye uye motarisa checksum yayo pano.</p>
+
+{{downloads}}
+
+<p data-app-lang><strong>App inotaura mutauro wenyu.</strong> Zvikirini zvayo zviri muchiRungu, አማርኛ, العربية, বাংলা, Cebuano, کوردی (سۆرانی), Čeština, Dansk, Deutsch, Dawurootsuwa, Esperanto, Español, Eesti, فارسی, Suomi, Français, Gamoththo, Gofatho, ગુજરાતી, Hausa, हिन्दी, Hrvatski, Kreyòl ayisyen, Magyar, Bahasa Indonesia, Igbo, Italiano, 日本語, ಕನ್ನಡ, 한국어, Lingála, മലയാളം, मराठी, မြန်မာ, नेपाली, Nederlands, Chichewa, Afaan Oromoo, ଓଡ଼ିଆ, ਪੰਜਾਬੀ, Polski, Português, Русский, Slovenčina, chiShona, Soomaali, Српски, Svenska, Kiswahili, தமிழ், తెలుగు, ไทย, Tagalog, Türkçe, Українська, اردو, Tiếng Việt, Yorùbá, 中文 (kwete muapp yechiRungu yeAndroid). Inotevera mutauro wemudziyo wenyu, kana munogona kusarudza mumwe mu ⚙ Marongero → Muonekano.</p>
+
+<h2 id="verify">Tarisai zvemadhawunirodha</h2>
+<p>Checksum yakafanana nechiratidzo chemudhindi chefaira. Kana kunyange bhaiti rimwe rakachinjwa, checksum inosiyana zvachose. Enzanisai zvinobuda nechecksum inoratidzwa pamusoro pefaira iyoyo. Kana zvisingaenderane, musaiise.</p>
+<h3>Windows (PowerShell)</h3>
+<pre>Get-FileHash .\{{file:windows}}</pre>
+<h3>Mac (Terminal)</h3>
+<pre>shasum -a 256 {{file:mac-dmg}}</pre>
+<h3>Linux (terminal)</h3>
+<pre>sha256sum {{file:deb}}</pre>
+<p>Tails, Live USB nemafaira emazwi zvinotariswa nenzira imwe chete, paLinux: <code>sha256sum {{file:live}}</code></p>
+<p>Machecksum ose mufaira imwe: <a href="files/SHA256SUMS">SHA256SUMS</a>. PaLinux kana paMac munogona kutarisa faira yose yamadhawunirodha panguva imwe chete: <code>sha256sum -c --ignore-missing SHA256SUMS</code>.</p>
+
+<h3 id="mismatch">Kana checksum isingaenderane</h3>
+<p>Checksum yakasiyana hairevi nguva dzose kuti mumwe munhu akachinja faira. Kazhinji kudhawunirodha kwakamira nguva isati yakwana kana kwakagurwa, zvisinei nekuti yakabva pawebhusaiti yedu, pasaiti yeonion kana yeI2P, patorrent, kana pakopi yamakapihwa nemumwe munhu. Dzimai faira, idhawunirodhei zvakare, uye itarisei zvakare.</p>
+<p>Kana ichiri kusaenderana, musaiise. Iwanei kubva pane imwe yesaiti dzedu, kana kubva kune munhu wamunovimba naye, uye tarisai kopi iyoyo. Kana muchiri kunetseka, tibatei: biblespeedreader@proton.me.</p>
+
+<h3>Ivai nechokwadi chekuti machecksum ndeedu</h3>
+<p>Munhu anokopa saiti ino kune kero yenhema anogona kuchinja mafaira nemachecksum pamwe chete. Kuti tidzivise izvozvo, tinosaina rondedzero yemachecksum nekiyi yedu yemuburitsi, yatinayo isu chete. Dhawunirodhai <a href="files/SHA256SUMS">SHA256SUMS</a>, <a href="files/SHA256SUMS.sig">SHA256SUMS.sig</a> nekiyi yedu yeruzhinji <a href="files/publisher.pem">publisher.pem</a>, mozomhanyisa (OpenSSL 3 kana itsva; Linux neMac):</p>
+<pre>openssl pkeyutl -verify -pubin -inkey publisher.pem -rawin -in SHA256SUMS -sigfile SHA256SUMS.sig</pre>
+<p>Inofanira kuti <em>Signature Verified Successfully</em>. Chiratidzo chemudhindi chekiyi ndi <span class="hash">{{publisher_fp}}</span>, chakafanana nechinoratidzwa neapp paBhaibheri rose rechokwadi. Chengetai kopi ye <code>publisher.pem</code>: kana shanya inotevera ikapa kiyi yakasiyana, musaivimbe nayo.</p>
+
+<h3>Android: chitupa chekusaina</h3>
+<p>App yeAndroid yakasainwa nekiyi yedu yekuburitsa. Android inoramba kuvandudza app nekopi yakasainwa nemumwe munhu. Kana muine kombuta ine Android SDK, munogona kutarisa chitupa mega:</p>
+<pre>apksigner verify --print-certs {{file:android-intl}}</pre>
+<p>Maedition ose matatu eAndroid akasainwa nekiyi imwe chete.</p>
+<p>Chiratidzo cheSHA-256 chechitupa chinofanira kuva:</p>
+<p class="hash">{{apk_cert}}</p>
+
+<h2>Zvinyorwa zveBhaibheri zviri mukati meapp</h2>
+<p>Bhaibheri rimwe nerimwe riri mukati meapp rakasainwa. App inotarisa saini nguva yose painovhura Bhaibheri uye inoramba rakachinjwa. Dzvanyai ✓ padivi pezita reshanduro: Bhaibheri rechokwadi rinoratidza <em>Rakasimbiswa</em> nechiratidzo chemudhindi chemuburitsi wedu (<a href="authentic.html">mashandiro azvo</a>):</p>
+<p class="hash">{{publisher_fp}}</p>
+<p>Kana Bhaibheri rikamboratidza chiratidzo chemudhindi chakasiyana, kana <em>Muburitsi asina kusimbiswa</em>, harina kubva kwatiri. MaBhaibheri nemazwi zvinowedzerwa mu ⚙ Marongero → 📚 Raibhurari zvinotariswa nenzira imwe chete: app inoramba zvipi zvazvo zvakachinjwa.</p>
+<p>Kodhi yepakutanga yeapp iri pa <a href="source.html">Kodhi yepakutanga</a>.</p>

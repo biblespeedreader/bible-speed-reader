@@ -4,7 +4,7 @@
 #   1. set _owner below and push a signed tag v${pkgver} (see docs/SIGNING.md)
 #   2. run `updpkgsums` to pin the tarball checksum, then `makepkg --printsrcinfo > .SRCINFO`
 pkgname=bible-speed-reader
-pkgver=0.3.18
+pkgver=0.3.19
 pkgrel=1
 pkgdesc="RSVP (one word at a time) Bible reader with signed texts in English, Hebrew and Greek"
 arch=('x86_64' 'aarch64')

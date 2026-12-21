@@ -1,0 +1,37 @@
+<!-- title: ትርጉም ይጠይቁ | nav: request | description: የመጽሐፍ ቅዱስ ትርጉም ወይም ቋንቋ ይጠይቁ፣ ወይም ስለ መተግበሪያው አስተያየት ይላኩ። -->
+<h1>ትርጉም ይጠይቁ ወይም አስተያየት ይላኩ</h1>
+<p class="lead">የሚያስፈልግዎትን ቋንቋ ወይም መጽሐፍ ቅዱስ ይንገሩን፣ ስህተት (bug) ሪፖርት ያድርጉ፣ ወይም መተግበሪያውን የተሻለ የሚያደርገውን ይንገሩን። ጥያቄዎች ቀጥሎ የትኞቹን መጽሐፍ ቅዱሶች እንደምንጨምር ለመወሰን ይረዱናል። የሚሸጥ ወይም እንደ እኛ አድርጎ የሚቀርብ የመተግበሪያው ቅጂ ስለ ማየትዎም ሊነግሩን ይችላሉ፦ የት እንዳዩት በመልእክቱ ውስጥ ይግለጹ።</p>
+
+<div class="note warn">
+  <p><strong>እርስዎን ወይም ሌላ ማንኛውንም ሰው የሚለይ ምንም ነገር አይጻፉ፦</strong> ስሞች፣ የኢሜይል አድራሻዎች፣ የስልክ ቁጥሮች፣ ቤተ ክርስቲያናት ወይም ቦታዎች አይኑሩ። እዚህ ለመልእክቶች መልስ መስጠት አንችልም፣ የምናስቀምጠውም እርስዎ የሚተይቡትንና ቀኑን ብቻ ነው።</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>ይህ ስለ ምንድን ነው?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> የመጽሐፍ ቅዱስ ትርጉም ወይም ቋንቋ</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> በመተግበሪያው ውስጥ ስህተት ወይም ችግር</label>
+    <label class="choice"><input type="radio" name="kind" value="wording"> የመተግበሪያው አጻጻፍ እርማት</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> ስለ መተግበሪያው ወይም ስለዚህ ጣቢያ አስተያየት</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> የሚሸጥ ቅጂ፣ ወይም ስማችንን የሚጠቀም የተቀየረ ቅጂ</label>
+  </fieldset>
+
+  <label for="language">ቋንቋ <span class="muted">(ለትርጉም ጥያቄ)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="ለምሳሌ ፋርስኛ፣ ትግርኛ፣ ዓረብኛ">
+
+  <label for="translation">ትርጉሙ፣ ካወቁት <span class="muted">(አማራጭ)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="ለምሳሌ የድሮው የፋርስኛ መጽሐፍ ቅዱስ 1895">
+
+  <label for="message">መልእክት <span class="muted">(ለትርጉም ጥያቄ አማራጭ)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">እስከ 1,000 ፊደላት። በማንኛውም ቋንቋ መጻፍ ይችላሉ። ለስህተት፣ ምን እንዳደረጉ፣ ምን እንደተፈጠረ፣ እና የመተግበሪያውን ሥሪት (ቅንብሮች → ስለ) ይግለጹ።</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">ይህን ባዶ ይተዉት</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">ላክ</button>
+</form>
+
+<p class="muted small">አንድን ትርጉም የምንጨምረው የሕዝብ ንብረት ወይም በነፃ ፈቃድ ሥር ሲሆን፣ ታማኝ ሲሆን፣ እና ከታመነ ምንጭ ሲመጣ ብቻ ነው (ይመልከቱ <a href="bibles.html">የምንጠቀምባቸው መጽሐፍ ቅዱሶች</a>)። በቅጂ መብት የተጠበቀ መጽሐፍ ቅዱስ ጥያቄ አሳታሚዎችን ፈቃድ የት መጠየቅ እንዳለብን ለማወቅ ይረዳናል።</p>

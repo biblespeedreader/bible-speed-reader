@@ -13,7 +13,7 @@ export const PRESETS = {
   natural: { name: 'Natural', rate: 1, pitch: 1, pause: 0.3 },
   calm: { name: 'Calm', rate: 0.85, pitch: 0.92, pause: 1 },
 };
-export const DEFAULT_PRESET = 'calm';
+export const DEFAULT_PRESET = 'natural';
 
 const clamp = (v, { min, max }, fallback) => {
   if (v == null || v === '') return fallback;

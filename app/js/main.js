@@ -26,6 +26,7 @@ import { initStorage } from './storage.js';
 import { SpeedCheck } from './speedcheck.js';
 import { BUILD_NOTES, VERSION } from './build-notes.js';
 import { buildReport, errorLog, screenSize, systemName, FORM_LIMIT } from './bugreport.js';
+import { t, tn, loadLanguage, translatePage, uiLanguages, uiLang, CHECKED } from './i18n.js';
 
 /**
  * Present when running inside the Tauri app. Package verification and all networking then happen
@@ -134,12 +135,12 @@ let vaultPositions = {};
 let openedLocked = false;
 const personalLocked = () => !!vault.blob && !vault.k;
 const DEFAULTS = {
-  // Theme: the websites' reader starts dark (Tor Browser always reports a light system theme).
+  // Theme: every build starts dark (publisher, 2026-12-20); Settings → Appearance can change it.
   // 🕯 Candlelight (red light for night reading): 'off', 'on' or 'schedule' (from candleFrom to candleTo).
   candle: 'off', candleFrom: '21:00', candleTo: '06:00',
   // Go to: the books under Old/New Testament headings ('headings') or on two tabs ('tabs').
   bookPicker: 'headings',
-  wpm: 300, fontSize: 64, theme: site ? 'dark' : 'system', punctuationPauses: true, chapterPause: true, showContext: true, lastPackage: null,
+  wpm: 300, fontSize: 64, theme: 'dark', punctuationPauses: true, chapterPause: true, showContext: true, lastPackage: null,
   // mode: 'rsvp' = ⚡ Speed Read, 'page' = 📖 Book Mode (stored as 'page' for saved settings).
   mode: 'rsvp', pageSize: 20, memoTimes: 5, bookmarkBar: false,
   // Hide the bars while reading (Settings → Appearance); the Settings section last opened.
@@ -183,6 +184,8 @@ const DEFAULTS = {
   autoLock: 5,
   // Book Mode sound controls: show voice, speed and pitch under ⏮ ⏪ ▶ ⏩ ⏭ (🎚️ hides them).
   dockTuning: true,
+  // The app's own language (menus, buttons, messages): 'auto' follows the device, or a code ('fr').
+  uiLang: 'auto',
 };
 const storedPrefs = store.get('bsr.prefs', {});
 const prefs = { ...DEFAULTS, ...storedPrefs };
@@ -197,6 +200,10 @@ const canSelect = () => on('select') && (on('notes') || on('memorize'));
 if (!('voicePreset' in storedPrefs)) Object.assign(prefs, { voicePreset: DEFAULT_PRESET, ...presetValues(DEFAULT_PRESET) });
 else prefs.voicePreset = presetOf(prefs); // a style that no longer exists (Restful) shows as Custom
 const savePrefs = () => store.set('bsr.prefs', prefs);
+// The app's own language, before anything is shown (i18n.js). The websites' reader may name one
+// (read/?ui=fr, after a change in Settings), else follows its page's language (read/?lang=fr).
+await loadLanguage((site && new URLSearchParams(location.search).get('ui')) || prefs.uiLang, pageLang, navigator.languages);
+translatePage();
 
 /** @type {Bible|null} */ let bible = null;
 /** @type {Reader|null} */ let reader = null;
@@ -218,7 +225,9 @@ function showVoiceDownload(what, done, total) {
   if (!narrator?.playing && !previewing && !el.listenStatus.textContent) return;
   const mb = (n) => Math.round(n / 1e6);
   el.listenStatus.textContent = done < total
-    ? `Downloading the voice${anonNet ? '' : ' (once)'}: ${mb(done)} of ${mb(total)} MB…` : 'Loading the voice…';
+    ? (anonNet ? t('Downloading the voice: {done} of {total} MB…', { done: mb(done), total: mb(total) })
+      : t('Downloading the voice (once): {done} of {total} MB…', { done: mb(done), total: mb(total) }))
+    : t('Loading the voice…');
 }
 
 /**
@@ -236,7 +245,7 @@ function voicesOptIn(engine) {
       return agreed;
     },
     async check(lang) {
-      return agreed ? engine.check(lang) : { ok: false, reason: 'Open 🔊 Listen and tap ▶ first: you\'ll be asked before the voice is downloaded.' };
+      return agreed ? engine.check(lang) : { ok: false, reason: t('Open 🔊 Listen and tap ▶ first: you\'ll be asked before the voice is downloaded.') };
     },
     async voices(lang) { return agreed ? engine.voices(lang) : []; },
     async setup() { return agreed ? engine.setup() : { langs: [], defaults: {}, credits: [] }; },
@@ -245,11 +254,13 @@ function voicesOptIn(engine) {
 }
 /** The risks of listening on the onion and I2P sites (the first screen of askVoiceRisks). */
 const VOICE_RISKS = [
-  `It's a large download, repeated on every visit: about 110 MB for English, or 80 MB for Hebrew or Greek. On mobile data it can cost a lot, and over ${anonNet} it can take a long time.`,
-  `Anyone watching your connection can't see what you download, but they can see that a lot of data is moving through ${anonNet}.`,
-  'Listening needs JavaScript and WebAssembly, which make a browser easier to attack.' + (site === 'onion' ? ' Tor Browser\'s Safest level turns them off for that reason.' : '') + ' If you are at high risk, use the app instead: its voices are built in and need no download.',
-  'People near you can hear the voice. Use headphones.',
-  'The voice stays in this browser\'s memory until you close it. Close the browser when you have finished.',
+  t('It\'s a large download, repeated on every visit: about 110 MB for English, or 80 MB for Hebrew or Greek. On mobile data it can cost a lot, and over {net} it can take a long time.', { net: anonNet }),
+  t('Anyone watching your connection can\'t see what you download, but they can see that a lot of data is moving through {net}.', { net: anonNet }),
+  site === 'onion'
+    ? t('Listening needs JavaScript and WebAssembly, which make a browser easier to attack. Tor Browser\'s Safest level turns them off for that reason. If you are at high risk, use the app instead: its voices are built in and need no download.')
+    : t('Listening needs JavaScript and WebAssembly, which make a browser easier to attack. If you are at high risk, use the app instead: its voices are built in and need no download.'),
+  t('People near you can hear the voice. Use headphones.'),
+  t('The voice stays in this browser\'s memory until you close it. Close the browser when you have finished.'),
 ];
 
 /**
@@ -263,11 +274,11 @@ function askVoiceRisks() {
   const show = ({ title, paras, list, agree, ok, cancel }) => new Promise((resolve) => {
     el.voiceAskTitle.textContent = title;
     const body = [];
-    for (const t of paras) { const p = document.createElement('p'); p.textContent = t; body.push(p); }
+    for (const text of paras) { const p = document.createElement('p'); p.textContent = text; body.push(p); }
     if (list) {
       const ul = document.createElement('ul');
       ul.className = 'voice-ask-risks';
-      ul.append(...list.map((t) => { const li = document.createElement('li'); li.textContent = t; return li; }));
+      ul.append(...list.map((text) => { const li = document.createElement('li'); li.textContent = text; return li; }));
       body.splice(1, 0, ul);
     }
     el.voiceAskBody.replaceChildren(...body);
@@ -285,23 +296,22 @@ function askVoiceRisks() {
     d.showModal();
     el.voiceAskCancel.focus();
   });
-  const where = site === 'i2p' ? 'the I2P site' : 'the onion site';
   return show({
-    title: `Listen on ${where}?`,
+    title: site === 'i2p' ? t('Listen on the I2P site?') : t('Listen on the onion site?'),
     paras: [
-      `The app's own voices can read aloud here, in this browser. What you read is never sent anywhere. But please think about the risks first:`,
-      'The free app is the safer way to listen.',
+      t('The app\'s own voices can read aloud here, in this browser. What you read is never sent anywhere. But please think about the risks first:'),
+      t('The free app is the safer way to listen.'),
     ],
     list: VOICE_RISKS,
     agree: true,
-    ok: 'Continue',
-    cancel: 'Cancel',
+    ok: t('Continue'),
+    cancel: t('Cancel'),
   }).then((go) => go && show({
-    title: 'Are you sure?',
-    paras: [`The voice will now be downloaded over ${anonNet}. Only go ahead if it is safe for you to do so where you are.`],
+    title: t('Are you sure?'),
+    paras: [t('The voice will now be downloaded over {net}. Only go ahead if it is safe for you to do so where you are.', { net: anonNet })],
     agree: false,
-    ok: 'Yes, download the voice',
-    cancel: 'No, cancel',
+    ok: t('Yes, download the voice'),
+    cancel: t('No, cancel'),
   }));
 }
 /** Verse range picked in Book Mode for memorizing or a note: {b, c, from, to}. */
@@ -373,9 +383,9 @@ function renderContext() {
 }
 
 function showCurrent() {
-  const t = reader.current;
-  if (!t) return;
-  renderWord(t);
+  const tok = reader.current;
+  if (!tok) return;
+  renderWord(tok);
   const pos = reader.position();
   renderPosition(pos);
   rememberPosition(pos);
@@ -400,9 +410,9 @@ function renderPlayState() {
     el.play.dataset.state = on_ ? 'pause' : 'play';
     el.play.innerHTML = on_ ? ICON_PAUSE : ICON_PLAY; // fixed markup, no text from outside
   }
-  el.play.setAttribute('aria-label', on_ ? 'Pause' : 'Play');
+  el.play.setAttribute('aria-label', on_ ? t('Pause') : t('Play'));
   if (!listening) el.listenStatus.textContent = '';
-  el.status.textContent = playing ? '' : 'Paused — press Space or tap to read';
+  el.status.textContent = playing ? '' : t('Paused — press Space or tap to read');
   renderContext();
   keepAwake(playing);
   renderBackToReading();
@@ -437,9 +447,9 @@ function renderChrome() {
   // Book Mode without the sound controls (or with them put away): the page reaches the bottom.
   body.toggle('no-bottom', prefs.mode === 'page' && (!dock || (page && dockAway)));
   el.barGrip.setAttribute('aria-expanded', String(!barsAway));
-  el.barGrip.title = barsAway ? 'Show the bars (swipe down, or tap)' : 'Hide the bars (swipe up, or tap)';
+  el.barGrip.title = barsAway ? t('Show the bars (swipe down, or tap)') : t('Hide the bars (swipe up, or tap)');
   el.dockGrip.setAttribute('aria-expanded', String(!dockAway));
-  el.dockGrip.title = dockAway ? 'Show the sound controls (swipe up, or tap)' : 'Hide the sound controls (swipe down, or tap)';
+  el.dockGrip.title = dockAway ? t('Show the sound controls (swipe up, or tap)') : t('Hide the sound controls (swipe down, or tap)');
   if (!barsAway) requestAnimationFrame(fitBars);
 }
 
@@ -673,11 +683,11 @@ function chapterSection(b, c) {
     // Markers for the translation's notes on this verse; Settings hide either kind with CSS.
     const fns = bible.notes(b, c, v);
     const xref = fns.filter((n) => n.x ?? isCrossRef(n.t)).length;
-    if (fns.length > xref) span.append(noteMark('fn', '†', 'Footnote'));
-    if (xref) span.append(noteMark('xref', '⇄', 'Cross-reference'));
+    if (fns.length > xref) span.append(noteMark('fn', '†', t('Footnote')));
+    if (xref) span.append(noteMark('xref', '⇄', t('Cross-reference')));
     if (correctionsAt(b, c, v).length) {
       span.classList.add('corrected');
-      span.append(noteMark('edit', '✎', 'Corrected by the publisher: see the original source text'));
+      span.append(noteMark('edit', '✎', t('Corrected by the publisher: see the original source text')));
     }
     box.append(span, ' ');
   }
@@ -688,7 +698,7 @@ function chapterSection(b, c) {
     const z = bible.locate(note.book, note.chapter, note.to);
     if (!a || !z || a.b !== b || a.c !== c) continue;
     for (let v = a.v; v <= z.v && v < spans.length; v++) spans[v].classList.add('noted');
-    const m = noteMark('note', '📝', 'Your note');
+    const m = noteMark('note', '📝', t('Your note'));
     m.dataset.note = note.id;
     spans[Math.min(z.v, spans.length - 1)]?.append(m);
   }
@@ -1078,7 +1088,7 @@ function openNotes(pos, kind) {
     const li = document.createElement('li');
     const k = document.createElement('span');
     k.className = 'fn-kind';
-    k.textContent = n.xref ? '⇄ Cross-reference' : '† Footnote';
+    k.textContent = n.xref ? `⇄ ${t('Cross-reference')}` : `† ${t('Footnote')}`;
     li.append(k);
     for (const part of noteParts(n.t)) {
       if (!part.ref) { li.append(part.text); continue; }
@@ -1086,13 +1096,13 @@ function openNotes(pos, kind) {
       a.type = 'button';
       a.className = 'ref-link';
       a.textContent = part.text;
-      a.title = `Go to ${part.text}`;
+      a.title = t('Go to {ref}', { ref: part.text });
       a.addEventListener('click', () => followRef(part.ref, here));
       li.append(a);
     }
     return li;
   }));
-  el.fnSource.textContent = `From the ${bible.meta.abbr ?? bible.meta.name}'s official notes.`;
+  el.fnSource.textContent = t('From the official notes of the {bible}.', { bible: bible.meta.abbr ?? bible.meta.name });
   fnFrom = null;
   fnVerse = here;
   fnMoved = false;
@@ -1103,7 +1113,7 @@ function openNotes(pos, kind) {
 
 /** Show the publisher's corrections to a verse: the original source text, its source, and why. */
 function openCorrections(pos) {
-  el.fnTitle.textContent = `${bible.label(pos.b, pos.c, pos.v)} — corrected`;
+  el.fnTitle.textContent = t('{ref} — corrected', { ref: bible.label(pos.b, pos.c, pos.v) });
   el.fnList.replaceChildren(...correctionsAt(pos.b, pos.c, pos.v).map((e) => {
     const li = document.createElement('li');
     li.className = 'correction';
@@ -1116,14 +1126,16 @@ function openCorrections(pos) {
   const report = document.createElement('button');
   report.type = 'button';
   report.className = 'ref-link';
-  report.textContent = 'Report it';
+  report.textContent = t('Report it');
   const where = `${bible.label(pos.b, pos.c, pos.v)} (${bible.meta.abbr ?? bible.meta.name})`;
   report.addEventListener('click', () => {
     openBugReport();
     el.bugText.value = `Possible error in the text of ${where}: \n\n${el.bugText.value}`;
     updateBugCount();
   });
-  el.fnSource.replaceChildren('Corrected by the publisher; all corrections are in ⓘ. See an error? ', report, '.');
+  // The sentence around the button: its words before and after {button} (the reports themselves stay in English).
+  const [before, after = ''] = t('Corrected by the publisher; all corrections are in ⓘ. See an error? {button}.').split('{button}');
+  el.fnSource.replaceChildren(before, report, after);
   fnFrom = null;
   fnVerse = { b: pos.b, c: pos.c, v: pos.v };
   fnMoved = false;
@@ -1132,17 +1144,22 @@ function openCorrections(pos) {
   placeNotes();
 }
 
+/** "John 3:16 is not in the KJV." (or "… in the current translation"). */
+function notIn(ref, abbr) {
+  return abbr ? t('{ref} is not in the {bible}.', { ref, bible: abbr }) : t('{ref} is not in the current translation.', { ref });
+}
+
 /** Go to a cross-referenced verse, with a way back. */
 function followRef(ref, from) {
   const at = bible.locate(ref.bookId, ref.chapter, ref.verse);
   if (!at) {
-    toast(`${BOOK_BY_ID.get(ref.bookId)?.name ?? ref.bookId} ${ref.chapter}:${ref.verse} is not in the ${bible.meta.abbr ?? 'current translation'}.`, true);
+    toast(notIn(`${BOOK_BY_ID.get(ref.bookId)?.name ?? ref.bookId} ${ref.chapter}:${ref.verse}`, bible.meta.abbr), true);
     return;
   }
   // The window stays open, now with the way back; it moves off the verse just jumped to.
   fnFrom ??= from;
   jump(() => reader.seek(at.b, at.c, at.v));
-  el.fnBack.textContent = `← Jump back to ${bible.label(fnFrom.b, fnFrom.c, fnFrom.v)}`;
+  el.fnBack.textContent = `← ${t('Jump back to {ref}', { ref: bible.label(fnFrom.b, fnFrom.c, fnFrom.v) })}`;
   el.fnBack.hidden = false;
   fnVerse = at;
   placeNotes();
@@ -1235,7 +1252,7 @@ function renderDock() {
   el.listenTune.hidden = !open;
   el.listenBar.classList.toggle('tuning-hidden', !prefs.dockTuning);
   el.listenTune.setAttribute('aria-pressed', String(prefs.dockTuning));
-  el.listenTune.title = prefs.dockTuning ? 'Hide voice, speed and pitch' : 'Show voice, speed and pitch';
+  el.listenTune.title = prefs.dockTuning ? t('Hide voice, speed and pitch') : t('Show voice, speed and pitch');
   el.speedRsvp.hidden = page;
   el.selectBtn.hidden = !page; // ⬚ Select sits in the top bar, beside the ✓
   // Book Mode without the sound controls: no bottom bar at all, so the page has the whole screen.
@@ -1255,6 +1272,8 @@ function openListening() {
   if (!speech) { showAudioOff(); return; }
   setListenOpen(true);
   fillVoices();
+  // The app's voices: load this one now, so ▶ starts sooner (the first load takes a few seconds).
+  speech.warm?.(textLang(), chosenVoice());
 }
 
 async function toggleListening() {
@@ -1263,7 +1282,7 @@ async function toggleListening() {
   speech?.unlock?.();
   if (!(await askForVoices())) return;
   const n = narrator;
-  el.listenStatus.textContent = 'Starting…';
+  el.listenStatus.textContent = t('Starting…');
   const [ok] = await Promise.all([speechReady(), loadVoiceInfo()]);
   if (n === narrator && !n.playing) n.setStyle(voiceStyle());
   // Closed (✕), switched translation or left Book Mode while the voice was being checked: don't start.
@@ -1271,20 +1290,20 @@ async function toggleListening() {
     handScrollAt = 0; // ▶ follows the reading again
     n.play();
     // The first time, the voice takes a few seconds to load; say so until the first word is heard.
-    if (n.playing) el.listenStatus.textContent = 'Loading the voice…';
+    if (n.playing) el.listenStatus.textContent = t('Loading the voice…');
   } else el.listenStatus.textContent = '';
 }
 
 // Without the voices (a browser that blocks WebAssembly, or a page outside the app and sites) there is
 // no audio: speech never runs on, or is sent to, a server, and the browser's own speech is never used
 // (see speech.js). The app has the voices.
-const AUDIO_OFF = anonNet
-  ? '🔇 Listening needs WebAssembly, which this browser has turned off'
-    + (site === 'onion' ? ' (Tor Browser does this at its Safer and Safest security levels). ' : '. ')
-    + 'Download the free app to listen: its voices are built in and work offline.'
-  : '🔇 Audio isn\'t available here. Download the free app to listen: its voices are built in and work offline.';
+const AUDIO_OFF = !anonNet
+  ? t('🔇 Audio isn\'t available here. Download the free app to listen: its voices are built in and work offline.')
+  : site === 'onion'
+    ? t('🔇 Listening needs WebAssembly, which this browser has turned off (Tor Browser does this at its Safer and Safest security levels). Download the free app to listen: its voices are built in and work offline.')
+    : t('🔇 Listening needs WebAssembly, which this browser has turned off. Download the free app to listen: its voices are built in and work offline.');
 function showAudioOff() {
-  const download = site ? { label: 'Download', fn: () => { location.href = '../download.html'; } } : null;
+  const download = site ? { label: t('Download'), fn: () => { location.href = '../download.html'; } } : null;
   toast(AUDIO_OFF, false, download, 9000);
 }
 
@@ -1324,7 +1343,7 @@ async function speechReady(quiet = false) {
   }
   let r;
   try { r = await speech.check(lang); } catch (e) { r = { ok: false, reason: e?.message ?? String(e) }; }
-  if (!r.ok && !quiet) toast(r.reason ?? `No offline ${langName(lang)} voice is available.`, true);
+  if (!r.ok && !quiet) toast(r.reason ?? t('No offline {language} voice is available.', { language: langName(lang) }), true);
   return r.ok ? true : (quiet ? r.reason : false);
 }
 
@@ -1339,11 +1358,11 @@ function primaryToggle() {
 function renderLoop(loop, done) {
   if (loop) {
     const label = loopLabel(loop);
-    el.loopText.textContent = `🔁 ${label} · ${Math.min(loop.rep + 1, loop.times)} of ${loop.times}`;
+    el.loopText.textContent = `🔁 ${label} · ${t('{n} of {total}', { n: Math.min(loop.rep + 1, loop.times), total: loop.times })}`;
     el.loopBar.hidden = false;
   } else {
     el.loopBar.hidden = true;
-    if (done?.completed) toast(`Done: ${loopLabel(done)} × ${done.times}. Try saying it from memory.`);
+    if (done?.completed) toast(t('Done: {passage} × {times}. Try saying it from memory.', { passage: loopLabel(done), times: done.times }));
   }
   if (prefs.mode === 'page' && reader) renderPage(reader.position(), false);
 }
@@ -1382,7 +1401,7 @@ async function openMemorize() {
   if (ready !== true) {
     listenRadio.disabled = true;
     listen.value = 'rsvp';
-    el.memoVoice.textContent = speech ? `Listening isn't available: ${ready || 'no offline voice.'}` : AUDIO_OFF;
+    el.memoVoice.textContent = speech ? t('Listening isn\'t available: {reason}', { reason: ready || t('no offline voice.') }) : AUDIO_OFF;
     el.memoVoice.hidden = false;
   }
 }
@@ -1440,7 +1459,7 @@ function testamentOf(id) {
   const i = BOOKS.findIndex((b) => b.id === id);
   return i < 0 ? null : i < OT_COUNT ? 'ot' : i < OT_COUNT + NT_COUNT ? 'nt' : null;
 }
-const TESTAMENT_NAMES = { ot: 'Old Testament', nt: 'New Testament', other: 'Other books' };
+const TESTAMENT_NAMES = { ot: t('Old Testament'), nt: t('New Testament'), other: t('Other books') };
 let refTab = null;
 
 function openRefPicker() {
@@ -1456,10 +1475,10 @@ function openRefPicker() {
   el.refTabs.hidden = !tabs;
   if (tabs) {
     el.refTabs.replaceChildren(...kinds.map((k) => {
-      const t = gridButton(`${TESTAMENT_NAMES[k] ?? sectionName(bible.meta, k)} · ${parts.filter((p) => p === k).length}`, false, () => { refTab = k; openRefPicker(); });
-      t.setAttribute('role', 'tab');
-      t.setAttribute('aria-selected', String(k === refTab));
-      return t;
+      const tab = gridButton(`${TESTAMENT_NAMES[k] ?? sectionName(bible.meta, k)} · ${parts.filter((p) => p === k).length}`, false, () => { refTab = k; openRefPicker(); });
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-selected', String(k === refTab));
+      return tab;
     }));
   }
   el.refBooks.replaceChildren(...bible.books.flatMap((book, i) => {
@@ -1483,7 +1502,7 @@ function openRefPicker() {
   el.refBooks.querySelector('.current')?.scrollIntoView({ block: 'center' });
 }
 function showRefBooks() {
-  el.refTitle.textContent = 'Go to';
+  el.refTitle.textContent = t('Go to');
   el.refTabs.classList.remove('away');
   el.refBack.hidden = true;
   el.refBooks.hidden = false;
@@ -1517,7 +1536,7 @@ async function loadLibrary() {
     const res = await fetch('library/index.json', { cache: 'no-cache' });
     const index = await res.json();
     libraryIndex = index.packages ?? [];
-    const group = optgroup('Included — works offline');
+    const group = optgroup(t('Included — works offline'));
     bibleOptions = bibleOptions.filter((o) => o.added);
     const shown = siteBibleIds();
     // On the websites, the page language's Bibles first, then the Hebrew and Greek, then the rest.
@@ -1532,12 +1551,12 @@ async function loadLibrary() {
   } catch (e) {
     console.warn('No library index', e);
   }
-  const daily = optgroup('Today\'s reading — online via Tor');
-  const licensed = optgroup('Copyrighted — get a copy');
+  const daily = optgroup(t('Today\'s reading — online via Tor'));
+  const licensed = optgroup(t('Copyrighted — get a copy'));
   for (const item of LICENSED) {
     if (item.daily) {
       sources.set(`daily:${item.id}`, { kind: 'daily', item });
-      daily.append(new Option(`${item.abbr} — today's reading`, `daily:${item.id}`));
+      daily.append(new Option(`${item.abbr} — ${t('today\'s reading')}`, `daily:${item.id}`));
     }
     sources.set(`get:${item.id}`, { kind: 'licensed', item });
     licensed.append(new Option(`${item.abbr} — ${item.name}…`, `get:${item.id}`));
@@ -1545,7 +1564,7 @@ async function loadLibrary() {
   for (const g of [daily, licensed]) if (!g.children.length) g.remove();
   if (site && libraryIndex.length) {
     sources.set('add:bibles', { kind: 'add' });
-    optgroup('More').append(new Option('➕ Add translations…', 'add:bibles'));
+    optgroup(t('More')).append(new Option(t('➕ Add translations…'), 'add:bibles'));
   }
   await loadAddedBibles();
 }
@@ -1648,7 +1667,7 @@ async function loadAddedBibles() {
   if (native) try { added = (await native.invoke('addon_list')).bibles ?? []; } catch { /* none */ }
   if (!added.length) { showLanguage(); return; }
   const g = document.createElement('optgroup');
-  g.label = 'Added — works offline';
+  g.label = t('Added — works offline');
   g.dataset.added = '';
   bibleOptions = bibleOptions.filter((o) => !o.added);
   for (const p of added) {
@@ -1682,13 +1701,13 @@ async function loadDaily(item) {
   const cacheKey = `bsr.daily.${item.id}`;
   let data = store.get(cacheKey, null);
   if (data?.date !== today && native) {
-    el.status.textContent = 'Connecting to Tor… the first time can take a minute.';
+    el.status.textContent = t('Connecting to Tor… the first time can take a minute.');
     try { data = await native.invoke('daily_reading', { translation: item.id }); }
     catch (e) { throw new Error(e?.message ?? String(e)); }
     store.set(cacheKey, data);
   }
   if (data?.date !== today) {
-    el.status.textContent = 'Fetching today\'s reading through Tor…';
+    el.status.textContent = t('Fetching today\'s reading through Tor…');
     let res;
     try { res = await fetch(`relay/daily/${encodeURIComponent(item.id)}`, { cache: 'no-store' }); }
     catch { throw new Error('the local reader service is not running'); }
@@ -1724,7 +1743,7 @@ async function bytesFor(value) {
   return new Uint8Array(await res.arrayBuffer());
 }
 
-function askPassphrase(message, { title = 'Encrypted package', ok = 'Unlock', autocomplete = 'off' } = {}) {
+function askPassphrase(message, { title = t('Encrypted package'), ok = t('Unlock'), autocomplete = 'off' } = {}) {
   return new Promise((resolve) => {
     el.passTitle.textContent = title;
     el.passOk.textContent = ok;
@@ -1754,10 +1773,10 @@ async function unlockPackage(value) {
     } catch (e) {
       if (!(e instanceof PackageError) || e.code !== 'passphrase') throw e;
       passphrase = await askPassphrase(passphrase === undefined
-        ? 'This package is encrypted. Enter the passphrase you were given for it.'
-        : 'That passphrase did not work. Try again.');
+        ? t('This package is encrypted. Enter the passphrase you were given for it.')
+        : t('That passphrase did not work. Try again.'));
       if (passphrase == null) return null;
-      el.status.textContent = 'Unlocking…';
+      el.status.textContent = t('Unlocking…');
     }
   }
 }
@@ -1792,20 +1811,20 @@ async function openPackage(value, { keepPlace = false } = {}) {
   const src = sources.get(value);
   if (src?.kind === 'licensed') { showGetDialog(src.item); restoreSelection(); return; }
   if (src?.kind === 'add') { restoreSelection(); openSiteBibles(); return; }
-  el.status.textContent = 'Loading…';
+  el.status.textContent = t('Loading…');
   let result;
   try {
     result = src?.kind === 'daily' ? await loadDaily(src.item) : await unlockPackage(value);
   } catch (e) {
-    const msg = e instanceof PackageError && e.code === 'tampered' ? `Refused to open: ${e.message}`
-      : src?.kind === 'daily' ? `Could not load today's reading: ${e.message}`
-      : `Could not open package: ${e.message}`;
+    const msg = e instanceof PackageError && e.code === 'tampered' ? t('Refused to open: {reason}', { reason: e.message })
+      : src?.kind === 'daily' ? t('Could not load today\'s reading: {reason}', { reason: e.message })
+      : t('Could not open package: {reason}', { reason: e.message });
     toast(msg, true);
     el.status.textContent = bible ? '' : msg;
     restoreSelection();
     return;
   }
-  if (!result) { el.status.textContent = bible ? '' : 'No translation loaded.'; restoreSelection(); return; }
+  if (!result) { el.status.textContent = bible ? '' : t('No translation loaded.'); restoreSelection(); return; }
 
   bible = new Bible(result.meta, result.content);
   el.translation.dataset.current = value;
@@ -1819,17 +1838,19 @@ async function openPackage(value, { keepPlace = false } = {}) {
   currentInfo = { meta: result.meta, verification: v };
   el.verify.hidden = false;
   el.verify.className = `badge ${v.status}`;
-  el.verify.textContent = { trusted: '✓ Verified', untrusted: '⚠ Unverified publisher', daily: 'ⓘ Today\'s reading' }[v.status];
+  el.verify.textContent = { trusted: `✓ ${t('Verified')}`, untrusted: `⚠ ${t('Unverified publisher')}`, daily: `ⓘ ${t('Today\'s reading')}` }[v.status];
   el.verify.title = {
-    trusted: `Signed by ${v.publisher} (${v.fingerprint}). The text has not been altered.`,
-    untrusted: `Validly signed, but by a key this app does not know (${v.fingerprint}). Only trust it if you know who sent it.`,
-    daily: 'Fetched today through Tor from the publisher\'s free service. Not stored after today.',
+    trusted: t('Signed by {publisher} ({fingerprint}). The text has not been altered.', v),
+    untrusted: t('Validly signed, but by a key this app does not know ({fingerprint}). Only trust it if you know who sent it.', v),
+    daily: t('Fetched today through Tor from the publisher\'s free service. Not stored after today.'),
   }[v.status];
   renderAttribution(result.meta);
   showContextFirst(result.meta, v);
 
   el.word.dir = bible.dir;
-  document.documentElement.lang = bible.meta.lang || 'en';
+  // The Bible's language on its text (fonts, hyphenation, screen readers); the page itself keeps
+  // the app's own language (i18n.js).
+  for (const id of ['word', 'pageText', 'context']) document.getElementById(id).lang = bible.meta.lang || 'en';
   narrator?.pause();
   narrator?.setLoop(null);
   reader?.setLoop(null);
@@ -1838,7 +1859,7 @@ async function openPackage(value, { keepPlace = false } = {}) {
   reader = new Reader(bible, {
     onWord: () => showCurrent(),
     onState: () => renderPlayState(),
-    onEnd: () => toast('End of the book reached.'),
+    onEnd: () => toast(t('End of the book reached.')),
     onLoop: renderLoop,
   }, timingFromPrefs());
   narrator = speech && new Narrator(bible, speech, {
@@ -1846,8 +1867,8 @@ async function openPackage(value, { keepPlace = false } = {}) {
     seek: (b, c, v) => reader.seek(b, c, v),
     onState: () => renderPlayState(),
     onLoop: renderLoop,
-    onEnd: () => toast('End of the book reached.'),
-    onError: (e) => toast(`Audio stopped: ${e?.message ?? e}`, true),
+    onEnd: () => toast(t('End of the book reached.')),
+    onError: (e) => toast(t('Audio stopped: {reason}', { reason: e?.message ?? e }), true),
     onWords: (pos, times) => { el.listenStatus.textContent = ''; highlightWords(pos, times); },
   }, voiceStyle());
   renderBookmarks(); // labels use this translation's book names
@@ -1860,7 +1881,7 @@ async function openPackage(value, { keepPlace = false } = {}) {
   if (same) reader.seek(same.b, same.c, same.v);
   else {
     reader.seek(saved.b, saved.c, saved.v);
-    if (here) toast(`${refText(here)} is not in the ${bible.meta.abbr ?? 'new translation'}.`, true);
+    if (here) toast(notIn(refText(here), bible.meta.abbr), true);
   }
   renderPlayState();
   closeSearch();
@@ -1883,12 +1904,12 @@ function timingFromPrefs() {
 function goTo(text) {
   if (!bible) return;
   const ref = parseReference(text, bible.bookNames());
-  if (!ref) { toast(`Couldn't understand "${text}". Try e.g. "John 3:16" or "Ps 23".`, true); return; }
+  if (!ref) { toast(t('Couldn\'t understand “{text}”. Try e.g. “John 3:16” or “Ps 23”.', { text }), true); return; }
   const at = bible.locate(ref.bookId, ref.chapter, ref.verse);
   if (!at) {
     toast(bible.limited
-      ? `Only today's reading (${bible.label(0, 0, null)}) is available in the ${bible.meta.abbr}.`
-      : `${BOOK_BY_ID.get(ref.bookId)?.name ?? ref.bookId} is not in this translation.`, true);
+      ? t('Only today\'s reading ({reading}) is available in the {bible}.', { reading: bible.label(0, 0, null), bible: bible.meta.abbr })
+      : t('{book} is not in this translation.', { book: BOOK_BY_ID.get(ref.bookId)?.name ?? ref.bookId }), true);
     return;
   }
   jump(() => reader.seek(at.b, at.c, at.v));
@@ -1905,8 +1926,9 @@ function runSearch(q) {
   if (!query) return;
   const LIMIT = 500;
   const hits = bible.search(query, LIMIT);
-  el.searchSummary.textContent = hits.length === 0 ? `No results for “${query}”`
-    : `${hits.length >= LIMIT ? `First ${LIMIT}` : hits.length} result${hits.length === 1 ? '' : 's'} for “${query}”`;
+  el.searchSummary.textContent = hits.length === 0 ? t('No results for “{query}”', { query })
+    : hits.length >= LIMIT ? t('The first {n} results for “{query}”', { n: LIMIT, query })
+    : tn(hits.length, '{n} result for “{query}”', '{n} results for “{query}”', { query });
   el.results.replaceChildren(...hits.map((h) => {
     const li = document.createElement('li');
     const btn = document.createElement('button');
@@ -1940,7 +1962,7 @@ function openSearch() {
   if (!bible) return;
   reader?.pause();
   el.searchPanel.hidden = false;
-  if (!el.results.children.length) el.searchSummary.textContent = 'Type a word or phrase, then press search (Enter).';
+  if (!el.results.children.length) el.searchSummary.textContent = t('Type a word or phrase, then press search (Enter).');
   el.search.focus();
   el.search.select();
 }
@@ -1968,7 +1990,7 @@ function applyPrefs() {
   applyCandle();
   applyIcon();
   el.wpm.value = String(prefs.wpm);
-  el.wpmOut.textContent = `${prefs.wpm} wpm`;
+  el.wpmOut.textContent = t('{wpm} wpm', { wpm: prefs.wpm });
   reader?.setTiming(timingFromPrefs());
 }
 
@@ -2075,7 +2097,7 @@ function showSettingsSection(sec) {
   for (const b of el.setNav.querySelectorAll('button')) b.setAttribute('aria-current', String(b.dataset.sec === sec));
   el.setBack.hidden = list || !narrowScreen();
   const pane = settingsPanes().find((p) => p.dataset.sec === sec);
-  setIconText(el.setTitle, narrowScreen() && pane ? pane.dataset.title : 'Settings');
+  setIconText(el.setTitle, narrowScreen() && pane ? pane.dataset.title : t('Settings'));
   if (sec) { prefs.settingsSection = sec; savePrefs(); }
   el.settings.querySelector('.set-panes').scrollTop = 0;
 }
@@ -2086,7 +2108,7 @@ function filterSettings(q) {
   el.settings.classList.toggle('searching', !!query);
   if (!query) { showSettingsSection(narrowScreen() ? null : prefs.settingsSection); for (const x of el.settings.querySelectorAll('.no-match')) x.classList.remove('no-match'); return; }
   el.setBack.hidden = true;
-  el.setTitle.textContent = 'Settings';
+  el.setTitle.textContent = t('Settings');
   for (const pane of settingsPanes()) {
     let any = false;
     for (const row of pane.querySelectorAll('.row, .features .row, details')) {
@@ -2115,7 +2137,7 @@ function resetSection(sec) {
   fillSettings();
   fillVoices();
   narrator?.setStyle(voiceStyle());
-  toast('Back to the defaults.');
+  toast(t('Back to the defaults.'));
 }
 
 // ---------- listening: voice style and voice ----------
@@ -2180,18 +2202,18 @@ async function fillVoices() {
   el.listenVoice.value = el.setVoice.value;
   // Without voices, the note at the top of the pane says why (greyOutListening).
   el.voiceNote.textContent = !speech ? ''
-    : speech.agree && !speech.agreed ? `Tap ▶ to listen: you'll be asked before the voice is downloaded over ${anonNet}.`
-    : list.length ? '' : native ? `There's no ${langName(lang)} voice in the app yet. If you have one (a .bsv file), add it in Settings → 📚 Library.`
-    : `There's no ${langName(lang)} voice yet.`;
+    : speech.agree && !speech.agreed ? t('Tap ▶ to listen: you\'ll be asked before the voice is downloaded over {net}.', { net: anonNet })
+    : list.length ? '' : native ? t('There\'s no {language} voice in the app yet. If you have one (a .bsv file), add it in Settings → 📚 Library.', { language: langName(lang) })
+    : t('There\'s no {language} voice yet.', { language: langName(lang) });
   el.voiceNote.hidden = !el.voiceNote.textContent;
   // Hebrew and Greek: their own speed and the word highlight.
   const factor = langSpeed(prefs.langRate, lang);
   el.setLangRateRow.hidden = lang === 'en';
-  el.setLangRateLabel.textContent = `${langName(lang)} speed`;
+  el.setLangRateLabel.textContent = t('{language} speed', { language: langName(lang) });
   el.setLangRate.value = String(factor);
   el.setLangRateOut.textContent = `${Math.round(factor * 100)}%`;
   el.setWordHighlight.checked = wordHighlightOn();
-  el.setWordHighlightLabel.textContent = `Highlight each ${langName(lang)} word as it's read`;
+  el.setWordHighlightLabel.textContent = t('Highlight each {language} word as it\'s read', { language: langName(lang) });
   el.setListenCenter.checked = prefs.listenCenter;
   for (const r of el.setListenScroll.querySelectorAll('input')) r.checked = r.value === listenScroll();
   renderVoiceSetup(el.setVoiceSetup);
@@ -2204,7 +2226,7 @@ async function renderVoiceSetup(box) {
   const para = (text, cls) => { const p = document.createElement('p'); p.className = cls ?? 'hint'; p.textContent = text; return p; };
   if (!speech) { box.append(para(AUDIO_OFF, 'hint warn')); return; }
   let info;
-  try { info = await speech.setup(); } catch (e) { box.append(para(`Couldn't check the voices: ${e?.message ?? e}`)); return; }
+  try { info = await speech.setup(); } catch (e) { box.append(para(t('Couldn\'t check the voices: {reason}', { reason: e?.message ?? e }))); return; }
   const list = document.createElement('ul');
   list.className = 'voice-langs';
   for (const l of info.langs ?? []) {
@@ -2214,10 +2236,10 @@ async function renderVoiceSetup(box) {
     list.append(li);
   }
   box.append(list, para(native
-    ? 'The voices run on this device: built into the app, or added as voice files (Settings → 📚 Library). Nothing is downloaded, and no other app or online service hears what you read.'
+    ? t('The voices run on this device: built into the app, or added as voice files (Settings → 📚 Library). Nothing is downloaded, and no other app or online service hears what you read.')
     : anonNet
-      ? `These are the app's own voices, running in this browser. Listening is your choice here: when you first tap ▶ on each visit, you're asked before the voice for that language is downloaded over ${anonNet} (English about 100 MB, Hebrew or Greek about 65 MB). Nothing is saved: the voice is gone when you close this page. What you read is never sent anywhere.`
-      : 'These are the app\'s own voices, running in this browser. The first time you listen, the voice for that language is downloaded from this website (English about 100 MB, Hebrew or Greek about 65 MB) and kept by the browser. What you read is never sent anywhere.'));
+      ? t('These are the app\'s own voices, running in this browser. Listening is your choice here: when you first tap ▶ on each visit, you\'re asked before the voice for that language is downloaded over {net} (English about 100 MB, Hebrew or Greek about 65 MB). Nothing is saved: the voice is gone when you close this page. What you read is never sent anywhere.', { net: anonNet })
+      : t('These are the app\'s own voices, running in this browser. The first time you listen, the voice for that language is downloaded from this website (English about 100 MB, Hebrew or Greek about 65 MB) and kept by the browser. What you read is never sent anywhere.')));
   // The international languages: our apology for the voices' limitations.
   for (const n of limitsNotice(voiceLangOf(textLang()))) {
     const p = para(n.text, 'hint warn');
@@ -2228,7 +2250,7 @@ async function renderVoiceSetup(box) {
   if (credits.length) {
     const d = document.createElement('details');
     const sum = document.createElement('summary');
-    sum.textContent = 'Voice credits and licences';
+    sum.textContent = t('Voice credits and licences');
     const ul = document.createElement('ul');
     ul.className = 'credits';
     ul.append(...credits.map((c) => { const li = document.createElement('li'); li.textContent = c; return li; }));
@@ -2250,7 +2272,7 @@ function savePersonal() {
   vaultWrite = vaultWrite.then(async () => {
     vault.blob = await seal(value, k);
     store.set('bsr.vault', vault.blob);
-  }).catch((e) => toast(`Couldn't save: ${e?.message ?? e}`, true));
+  }).catch((e) => toast(t('Couldn\'t save: {reason}', { reason: e?.message ?? e }), true));
   return true;
 }
 
@@ -2314,21 +2336,21 @@ async function removeLock() {
 
 async function askUnlock() {
   for (;;) {
-    const pass = await askPassphrase('Enter the passphrase for your notes and bookmarks.', { title: '🔒 Notes and bookmarks', ok: 'Unlock' });
+    const pass = await askPassphrase(t('Enter the passphrase for your notes and bookmarks.'), { title: `🔒 ${t('Notes and bookmarks')}`, ok: t('Unlock') });
     if (pass == null) return false;
-    try { await unlockWith(pass); toast('Notes and bookmarks unlocked.'); return true; } catch (e) { toast(e?.message ?? String(e), true); }
+    try { await unlockWith(pass); toast(t('Notes and bookmarks unlocked.')); return true; } catch (e) { toast(e?.message ?? String(e), true); }
   }
 }
 
 async function askNewLock(change) {
-  const title = change ? '🔒 New passphrase' : '🔒 Lock notes and bookmarks';
-  const p1 = await askPassphrase(`Choose a passphrase of at least ${MIN_PASSPHRASE} characters. Write it down somewhere safe: if it's forgotten, the notes and bookmarks can't be recovered by anyone.`, { title, ok: 'Next', autocomplete: 'new-password' });
+  const title = change ? `🔒 ${t('New passphrase')}` : `🔒 ${t('Lock notes and bookmarks')}`;
+  const p1 = await askPassphrase(t('Choose a passphrase of at least {n} characters. Write it down somewhere safe: if it\'s forgotten, the notes and bookmarks can\'t be recovered by anyone.', { n: MIN_PASSPHRASE }), { title, ok: t('Next'), autocomplete: 'new-password' });
   if (p1 == null) return;
-  if (p1.length < MIN_PASSPHRASE) { toast(`Use at least ${MIN_PASSPHRASE} characters.`, true); return; }
-  const p2 = await askPassphrase('Type the passphrase again.', { title, ok: change ? 'Change' : 'Lock', autocomplete: 'new-password' });
+  if (p1.length < MIN_PASSPHRASE) { toast(t('Use at least {n} characters.', { n: MIN_PASSPHRASE }), true); return; }
+  const p2 = await askPassphrase(t('Type the passphrase again.'), { title, ok: change ? t('Change') : t('Lock'), autocomplete: 'new-password' });
   if (p2 == null) return;
-  if (p2 !== p1) { toast('The passphrases didn\'t match. Nothing was changed.', true); return; }
-  try { await lockWith(p1); toast(change ? 'Passphrase changed.' : 'Notes and bookmarks are now encrypted.'); } catch (e) { toast(e?.message ?? String(e), true); }
+  if (p2 !== p1) { toast(t('The passphrases didn\'t match. Nothing was changed.'), true); return; }
+  try { await lockWith(p1); toast(change ? t('Passphrase changed.') : t('Notes and bookmarks are now encrypted.')); } catch (e) { toast(e?.message ?? String(e), true); }
   renderPrivacy();
 }
 
@@ -2342,25 +2364,25 @@ function renderPrivacy() {
   const row = document.createElement('div');
   row.className = 'buttons';
   if (memoryOnly) {
-    box.replaceChildren(para('Online reader: notes, bookmarks and settings are kept in this page\'s memory only. Nothing is written to this device, and they are erased when you close or reload the page. Use the app to keep them.', 'hint ok'));
+    box.replaceChildren(para(t('Online reader: notes, bookmarks and settings are kept in this page\'s memory only. Nothing is written to this device, and they are erased when you close or reload the page. Use the app to keep them.'), 'hint ok'));
     return;
   }
   if (!vault.blob) {
-    box.replaceChildren(para('Notes, bookmarks and where you are reading are stored on this device only, unencrypted. You can lock them with a passphrase, so someone with the device can\'t read them.'), row);
-    row.append(button('🔒 Lock with a passphrase…', () => askNewLock(false)));
+    box.replaceChildren(para(t('Notes, bookmarks and where you are reading are stored on this device only, unencrypted. You can lock them with a passphrase, so someone with the device can\'t read them.')), row);
+    row.append(button(`🔒 ${t('Lock with a passphrase…')}`, () => askNewLock(false)));
   } else if (!vault.k) {
-    box.replaceChildren(para('🔒 Notes, bookmarks and reading positions are locked (encrypted). Unlock them to see or change them. While locked, nothing about your reading is saved.', 'hint ok'), row);
-    row.append(button('Unlock…', async () => { await askUnlock(); }));
+    box.replaceChildren(para(`🔒 ${t('Notes, bookmarks and reading positions are locked (encrypted). Unlock them to see or change them. While locked, nothing about your reading is saved.')}`, 'hint ok'), row);
+    row.append(button(t('Unlock…'), async () => { await askUnlock(); }));
   } else {
-    box.replaceChildren(para('🔓 Notes, bookmarks and reading positions are encrypted on this device, and unlocked until you lock them, close the app, or are away for the time chosen below.', 'hint ok'), row);
+    box.replaceChildren(para(`🔓 ${t('Notes, bookmarks and reading positions are encrypted on this device, and unlocked until you lock them, close the app, or are away for the time chosen below.')}`, 'hint ok'), row);
     row.append(
-      button('Lock now', () => lockNow().then(() => toast('Locked.'))),
-      button('Change passphrase…', () => askNewLock(true)),
-      button('Remove the lock', async () => {
-        if (!confirm('Store notes and bookmarks unencrypted again?')) return;
+      button(t('Lock now'), () => lockNow().then(() => toast(t('Locked.')))),
+      button(t('Change passphrase…'), () => askNewLock(true)),
+      button(t('Remove the lock'), async () => {
+        if (!confirm(t('Store notes and bookmarks unencrypted again?'))) return;
         await removeLock();
         renderPrivacy();
-        toast('The lock was removed.');
+        toast(t('The lock was removed.'));
       }),
     );
   }
@@ -2375,30 +2397,30 @@ function renderPrivacy() {
       savePrefs();
       await native.invoke('system_secure', { on: prefs.privacyScreen }).catch((e) => toast(e?.message ?? String(e), true));
     });
-    label.append(box2, ' Privacy screen: block screenshots and hide the page in the recent-apps view');
+    label.append(box2, ` ${t('Privacy screen: block screenshots and hide the page in the recent-apps view')}`);
     box.append(label);
   }
   if (vault.blob) {
     const label = document.createElement('label');
     label.className = 'row';
     const sel = document.createElement('select');
-    for (const [m, text] of [[1, 'after 1 minute away'], [5, 'after 5 minutes away'], [15, 'after 15 minutes away'], [60, 'after 1 hour away'], [0, 'only when I choose']]) {
+    for (const [m, text] of [[1, t('after 1 minute away')], [5, t('after 5 minutes away')], [15, t('after 15 minutes away')], [60, t('after 1 hour away')], [0, t('only when I choose')]]) {
       sel.append(new Option(text, String(m), false, prefs.autoLock === m));
     }
     sel.addEventListener('change', () => { prefs.autoLock = Number(sel.value); savePrefs(); });
-    label.append('Lock again ', sel);
+    label.append(`${t('Lock again')} `, sel);
     box.append(label);
   }
   const erase = document.createElement('div');
   erase.className = 'buttons';
-  erase.append(button('Erase everything on this device…', eraseEverything));
-  box.append(para('Erase removes all your notes, bookmarks, reading positions and settings from this device at once. The Bibles stay.'), erase);
+  erase.append(button(t('Erase everything on this device…'), eraseEverything));
+  box.append(para(t('Erase removes all your notes, bookmarks, reading positions and settings from this device at once. The Bibles stay.')), erase);
 }
 
 /** Remove every note, bookmark, position and setting this app has stored, then start fresh. */
 async function eraseEverything() {
-  if (!confirm('Erase all notes, bookmarks, reading positions and settings on this device? This can\'t be undone.')) return;
-  if (!confirm('Are you sure? Everything you saved in this app will be gone.')) return;
+  if (!confirm(t('Erase all notes, bookmarks, reading positions and settings on this device? This can\'t be undone.'))) return;
+  if (!confirm(t('Are you sure? Everything you saved in this app will be gone.'))) return;
   clearTimeout(saveTimer);
   pendingSave = null;
   await vaultWrite;
@@ -2407,12 +2429,13 @@ async function eraseEverything() {
 }
 
 function renderAbout() {
-  el.aboutVersion.textContent = `version ${VERSION}`;
+  el.aboutVersion.textContent = t('version {version}', { version: VERSION });
   el.buildNotes.replaceChildren(...BUILD_NOTES.flatMap((b) => {
     const h = document.createElement('h4');
     h.textContent = `${b.version} · ${b.date}`;
     const ul = document.createElement('ul');
-    ul.append(...b.notes.map((n) => { const li = document.createElement('li'); setIconText(li, n); return li; }));
+    // This version's notes in the app's language; older ones stay as written (English).
+    ul.append(...b.notes.map((n) => { const li = document.createElement('li'); setIconText(li, b.version === VERSION ? t(n) : n); return li; }));
     return [h, ul];
   }));
 }
@@ -2436,8 +2459,8 @@ const tour = new Tour(el, {
   web: site === 'web',
   optIn: speech?.agree ? anonNet : null,
   choices: (kind) => ({
-    bars: [{ value: 'handles', label: 'Grip handles' }, { value: 'scroll', label: 'Scroll down' },
-      { value: 'doubletap', label: 'Scroll, double-tap back' }, { value: 'off', label: 'Always show' }],
+    bars: [{ value: 'handles', label: t('Grip handles') }, { value: 'scroll', label: t('Scroll down') },
+      { value: 'doubletap', label: t('Scroll, double-tap back') }, { value: 'off', label: t('Always show') }],
     // The same choices, and names, as Settings → Appearance.
     theme: [...el.setTheme.options].map((o) => ({ value: o.value, label: o.textContent.replace(/ \(.*\)$/, '') })),
     icon: [...el.setAppIcon.options].map((o) => ({ value: o.value, label: o.textContent, img: APP_ICONS[o.value] })),
@@ -2477,14 +2500,14 @@ async function previewVoice() {
   const text = (bible && pos && bible.verseText(pos.b, pos.c, pos.v).trim()) || 'The Lord is my shepherd; I shall not want.';
   const style = voiceStyle();
   previewing = true;
-  el.voicePreview.textContent = '■ Stop';
+  el.voicePreview.textContent = `■ ${t('Stop')}`;
   try {
     await speech.speak(text, { lang: style.lang || textLang(), rate: style.rate, pitch: style.pitch, voice: style.voice });
   } catch (e) {
-    toast(`Preview failed: ${e?.message ?? e}`, true);
+    toast(t('Preview failed: {reason}', { reason: e?.message ?? e }), true);
   } finally {
     previewing = false;
-    el.voicePreview.textContent = '▶ Preview';
+    el.voicePreview.textContent = `▶ ${t('Preview')}`;
   }
 }
 
@@ -2504,7 +2527,7 @@ function setSelectMode(onOff) {
   selectMode = !!onOff && canSelect();
   el.selectBtn.setAttribute('aria-pressed', String(selectMode));
   el.pageText.classList.toggle('select-mode', selectMode);
-  if (selectMode) toast('Drag a box over the verses to select them.');
+  if (selectMode) toast(t('Drag a box over the verses to select them.'));
 }
 /** @type {null|{id:number, type:string, cx:number, cy:number, start:{x:number,y:number}, end:{x:number,y:number}, active:boolean, client:{x:number,y:number}, scroll:number}} */
 let drag = null;
@@ -2685,7 +2708,7 @@ function openNoteEditor(ref, note) {
     n.textContent = String(v);
     el.notePassage.append(n, bible.verseText(at.b, at.c, at.v), ' ');
   }
-  if (!el.notePassage.childNodes.length) el.notePassage.textContent = `(Not in the ${bible?.meta.abbr ?? 'current translation'}.)`;
+  if (!el.notePassage.childNodes.length) el.notePassage.textContent = `(${bible?.meta.abbr ? t('Not in the {bible}.', { bible: bible.meta.abbr }) : t('Not in the current translation.')})`;
   el.notePassage.dir = bible?.dir ?? 'ltr';
   el.noteText.value = note?.text ?? '';
   el.noteDelete.hidden = !note;
@@ -2701,15 +2724,15 @@ function saveNoteFromDialog() {
   if (!ed || (how !== 'save' && how !== 'delete')) return;
   if (how === 'delete' && ed.note) {
     notes.remove(ed.note.id);
-    toast(`Note deleted: ${noteRefLabel(ed.note)}`, false, { label: 'Undo', fn: () => { notes.restore(ed.note); notesChanged(); } });
+    toast(t('Note deleted: {ref}', { ref: noteRefLabel(ed.note) }), false, { label: t('Undo'), fn: () => { notes.restore(ed.note); notesChanged(); } });
   } else if (ed.note) {
     const kept = notes.update(ed.note.id, el.noteText.value);
-    toast(kept ? '📝 Note saved' : `Note deleted: ${noteRefLabel(ed.note)}`, false,
-      kept ? null : { label: 'Undo', fn: () => { notes.restore(ed.note); notesChanged(); } });
+    toast(kept ? `📝 ${t('Note saved')}` : t('Note deleted: {ref}', { ref: noteRefLabel(ed.note) }), false,
+      kept ? null : { label: t('Undo'), fn: () => { notes.restore(ed.note); notesChanged(); } });
   } else {
     try {
       const n = notes.add(ed.ref.book, ed.ref.chapter, ed.ref.from, ed.ref.to, el.noteText.value);
-      if (n) { toast(`📝 Note saved on ${noteRefLabel(n)}`); clearSelection(); }
+      if (n) { toast(`📝 ${t('Note saved on {ref}', { ref: noteRefLabel(n) })}`); clearSelection(); }
     } catch (e) { toast(e.message, true); return; }
   }
   notesChanged();
@@ -2733,10 +2756,10 @@ function renderNotesList() {
     go.type = 'button';
     go.className = 'bm-go';
     go.textContent = noteRefLabel(n);
-    go.title = `Go to ${noteRefLabel(n)}`;
+    go.title = t('Go to {ref}', { ref: noteRefLabel(n) });
     go.addEventListener('click', () => {
       const at = bible?.locate(n.book, n.chapter, n.from);
-      if (!at) { toast(`${noteRefLabel(n)} is not in the ${bible?.meta.abbr ?? 'current translation'}.`, true); return; }
+      if (!at) { toast(notIn(noteRefLabel(n), bible?.meta.abbr), true); return; }
       el.notesDialog.close();
       jump(() => reader.seek(at.b, at.c, at.v));
     });
@@ -2744,8 +2767,8 @@ function renderNotesList() {
     edit.type = 'button';
     edit.className = 'icon';
     edit.textContent = '✎';
-    edit.title = 'Edit this note';
-    edit.setAttribute('aria-label', `Edit note on ${noteRefLabel(n)}`);
+    edit.title = t('Edit this note');
+    edit.setAttribute('aria-label', t('Edit note on {ref}', { ref: noteRefLabel(n) }));
     edit.addEventListener('click', () => { el.notesDialog.close(); openNoteEditor(n, n); });
     const snip = document.createElement('div');
     snip.className = 'snippet';
@@ -2778,7 +2801,7 @@ function addCurrentBookmark() {
   const r = currentRef();
   try {
     const b = bookmarks.add(r.book, r.chapter, r.verse);
-    toast(`🔖 Bookmarked ${refText(b)}`);
+    toast(`🔖 ${t('Bookmarked {ref}', { ref: refText(b) })}`);
     renderBookmarks();
     return b;
   } catch (e) {
@@ -2796,15 +2819,15 @@ function toggleBookmark() {
   const index = bookmarks.list.indexOf(existing);
   bookmarks.remove(existing.id);
   renderBookmarks();
-  toast(`Bookmark removed: ${bmLabel(existing)}`, false, {
-    label: 'Undo', fn: () => { bookmarks.restore(existing, index); renderBookmarks(); },
+  toast(t('Bookmark removed: {name}', { name: bmLabel(existing) }), false, {
+    label: t('Undo'), fn: () => { bookmarks.restore(existing, index); renderBookmarks(); },
   });
 }
 
 function goToBookmark(x) {
   if (!bible) return;
   const at = bible.locate(x.book, x.chapter, x.verse);
-  if (!at) { toast(`${refText(x)} is not in the ${bible.meta.abbr ?? 'current translation'}.`, true); return; }
+  if (!at) { toast(notIn(refText(x), bible.meta.abbr), true); return; }
   jump(() => reader.seek(at.b, at.c, at.v));
 }
 
@@ -2838,7 +2861,7 @@ function renderBookmarks() {
   if (!pinned.length) {
     const hint = document.createElement('span');
     hint.className = 'bm-empty';
-    hint.textContent = 'No bookmarks on the toolbar: choose some with ☰ Edit.';
+    hint.textContent = t('No bookmarks on the toolbar: choose some with ☰ Edit.');
     el.bmChips.append(hint);
   }
   bmCurrentKey = '';
@@ -2856,7 +2879,7 @@ function markCurrentBookmark() {
   bmCurrentKey = key;
   const here = bookmarks.find(r.book, r.chapter, r.verse);
   el.bookmarkBtn.setAttribute('aria-pressed', String(!!here));
-  el.bookmarkBtn.title = here ? 'Remove this bookmark (B)' : 'Bookmark this verse (B)';
+  el.bookmarkBtn.title = here ? t('Remove this bookmark (B)') : t('Bookmark this verse (B)');
   for (const b of el.bmChips.querySelectorAll('button')) b.classList.toggle('current', b.dataset.id === here?.id);
 }
 
@@ -2888,30 +2911,30 @@ function renderBookmarkList(focus = null) {
     go.type = 'button';
     go.className = 'bm-go';
     go.textContent = refText(x);
-    go.title = `Go to ${refText(x)}`;
+    go.title = t('Go to {ref}', { ref: refText(x) });
     go.addEventListener('click', () => { goToBookmark(x); el.bmDialog.close(); });
     const name = document.createElement('input');
     name.type = 'text';
     name.maxLength = 40;
-    name.placeholder = 'Name (optional)';
+    name.placeholder = t('Name (optional)');
     name.value = x.name;
-    name.setAttribute('aria-label', `Name for ${refText(x)}`);
+    name.setAttribute('aria-label', t('Name for {ref}', { ref: refText(x) }));
     name.addEventListener('change', () => { bookmarks.rename(x.id, name.value); renderBookmarks(); });
     const pin = document.createElement('label');
     pin.className = 'bm-pin';
-    pin.title = 'Show on the bookmarks toolbar';
+    pin.title = t('Show on the bookmarks toolbar');
     const box = document.createElement('input');
     box.type = 'checkbox';
     box.checked = x.pinned;
     box.addEventListener('change', () => { bookmarks.setPinned(x.id, box.checked); renderBookmarks(); });
-    pin.append(box, 'Toolbar');
+    pin.append(box, t('Toolbar'));
     const moveBy = (d, which) => () => { bookmarks.move(x.id, d); renderBookmarks(); renderBookmarkList({ id: x.id, which }); };
-    const up = iconButton('↑', 'Move up', moveBy(-1, 'up'), i === 0);
-    const down = iconButton('↓', 'Move down', moveBy(1, 'down'), i === n - 1);
-    const del = iconButton('🗑', `Delete ${bmLabel(x)}`, () => {
+    const up = iconButton('↑', t('Move up'), moveBy(-1, 'up'), i === 0);
+    const down = iconButton('↓', t('Move down'), moveBy(1, 'down'), i === n - 1);
+    const del = iconButton('🗑', t('Delete {name}', { name: bmLabel(x) }), () => {
       bookmarks.remove(x.id);
       renderBookmarks();
-      toast(`Bookmark removed: ${bmLabel(x)}`, false, { label: 'Undo', fn: () => { bookmarks.restore(x, i); renderBookmarks(); } });
+      toast(t('Bookmark removed: {name}', { name: bmLabel(x) }), false, { label: t('Undo'), fn: () => { bookmarks.restore(x, i); renderBookmarks(); } });
     });
     li.dataset.id = x.id;
     up.dataset.which = 'up';
@@ -2929,7 +2952,7 @@ function renderBookmarkList(focus = null) {
 
 // ---------- translation info, attribution, "get a copy" ----------
 // Wording approved by the publisher 2026-12-17 (Docs/wording-for-approval.md).
-const LEAVE_APP_WARNING = (host) => `Open ${host} in your web browser?\n\nThis leaves the app. Unless your browser uses Tor, the website can see your internet address. If you need to stay hidden, open it in Tor Browser instead, or don't open it.`;
+const LEAVE_APP_WARNING = (host) => t('Open {host} in your web browser?\n\nThis leaves the app. Unless your browser uses Tor, the website can see your internet address. If you need to stay hidden, open it in Tor Browser instead, or don\'t open it.', { host });
 function link(href, text) {
   const a = document.createElement('a');
   a.href = href;
@@ -2952,10 +2975,10 @@ function link(href, text) {
 function attributionNodes(meta) {
   const about = document.createElement('a');
   about.href = '#';
-  about.textContent = 'About this text';
+  about.textContent = t('About this text');
   about.addEventListener('click', (e) => { e.preventDefault(); showInfo(); });
   return meta.limited
-    ? [`${meta.abbr} text © ${meta.item.publisher} — today's reading only. `, link(meta.link, new URL(meta.link).hostname.replace(/^www\./, '')), ' · ', about]
+    ? [`${t('{bible} text © {publisher} — today\'s reading only.', { bible: meta.abbr, publisher: meta.item.publisher })} `, link(meta.link, new URL(meta.link).hostname.replace(/^www\./, '')), ' · ', about]
     : [`${meta.abbr} · ${meta.license} · `, about];
 }
 function renderAttribution(meta) {
@@ -2994,21 +3017,21 @@ function correctionsAt(b, c, v) {
 }
 
 /** Where the original wording came from: the source recorded with the correction, else the Bible's. */
-const correctionSource = (meta, e) => e.source || meta.source || meta.link || 'the source of this edition';
+const correctionSource = (meta, e) => e.source || meta.source || meta.link || t('the source of this edition');
 
 /** One correction, in full. */
 function correctionText(meta, e) {
   const heading = e.kind === 'heading';
   return [
-    `✎ ${e.ref}${heading ? ' (heading)' : ''}${e.date ? ` (corrected ${e.date})` : ''}`,
-    ...(e.kind === 'renumber' && e.was ? [`Numbered in the source as: ${e.was} (the printed verse number is restored)`] : []),
-    `Original source ${heading ? 'heading' : 'text'}: ${e.before || (e.added ? '(none: this line was added)' : '(empty)')}`,
-    `Original source: ${correctionSource(meta, e)}`,
-    `Corrected ${heading ? 'heading' : 'text'}: ${e.after || (heading ? '(heading removed)' : '(empty: its words are in another verse)')}`,
-    ...(e.note_added ? [`Footnote added: ${e.note_added}`] : []),
-    `Why: ${e.reason}`,
-    `Correction verified from: ${e.verified_from}`,
-    ...(e.evidence?.id ? [`Evidence: copies can be downloaded from our website (Bibles page, "Corrections and their evidence").`] : []),
+    `✎ ${e.ref}${heading ? ` ${t('(heading)')}` : ''}${e.date ? ` ${t('(corrected {date})', { date: e.date })}` : ''}`,
+    ...(e.kind === 'renumber' && e.was ? [t('Numbered in the source as: {was} (the printed verse number is restored)', { was: e.was })] : []),
+    `${heading ? t('Original source heading:') : t('Original source text:')} ${e.before || (e.added ? t('(none: this line was added)') : t('(empty)'))}`,
+    `${t('Original source:')} ${correctionSource(meta, e)}`,
+    `${heading ? t('Corrected heading:') : t('Corrected text:')} ${e.after || (heading ? t('(heading removed)') : t('(empty: its words are in another verse)'))}`,
+    ...(e.note_added ? [`${t('Footnote added:')} ${e.note_added}`] : []),
+    `${t('Why:')} ${e.reason}`,
+    `${t('Correction verified from:')} ${e.verified_from}`,
+    ...(e.evidence?.id ? [t('Evidence: copies can be downloaded from our website (Bibles page, “Corrections and their evidence”).')] : []),
   ].join('\n');
 }
 
@@ -3031,15 +3054,15 @@ function editsOf(meta, v) {
     const e = g[0];
     const refs = g.map((x) => x.ref);
     return [
-      `✎ ${g.length} verses${e.date ? ` (corrected ${e.date})` : ''}: ${refs.slice(0, 12).join(', ')}${refs.length > 12 ? `, and ${refs.length - 12} more` : ''}`,
-      `Original source: ${correctionSource(meta, e)}`,
-      `Why: ${e.reason}`,
-      `Correction verified from: ${e.verified_from}`,
-      ...(e.evidence?.id ? [`Evidence: copies can be downloaded from our website (Bibles page, "Corrections and their evidence").`] : []),
-      `Each verse's original text and correction are shown by tapping its ✎ mark.`,
+      `✎ ${tn(g.length, '{n} verse', '{n} verses')}${e.date ? ` ${t('(corrected {date})', { date: e.date })}` : ''}: ${refs.slice(0, 12).join(', ')}${refs.length > 12 ? `, ${tn(refs.length - 12, 'and {n} more', 'and {n} more')}` : ''}`,
+      `${t('Original source:')} ${correctionSource(meta, e)}`,
+      `${t('Why:')} ${e.reason}`,
+      `${t('Correction verified from:')} ${e.verified_from}`,
+      ...(e.evidence?.id ? [t('Evidence: copies can be downloaded from our website (Bibles page, “Corrections and their evidence”).')] : []),
+      t('Each verse\'s original text and correction are shown by tapping its ✎ mark.'),
     ].join('\n');
   });
-  return `The publisher made ${meta.edits.length === 1 ? 'one correction' : `${meta.edits.length} corrections`} to the source text. Corrected verses are marked ✎.\n\n${lines.join('\n\n')}`;
+  return `${tn(meta.edits.length, 'The publisher made one correction to the source text. Corrected verses are marked ✎.', 'The publisher made {n} corrections to the source text. Corrected verses are marked ✎.')}\n\n${lines.join('\n\n')}`;
 }
 
 function showContextFirst(meta, v) {
@@ -3062,8 +3085,8 @@ el.contextDialog.addEventListener('cancel', (e) => e.preventDefault());
 const sectionName = (meta, sec) => (typeof meta.sections?.[sec]?.name === 'string' ? meta.sections[sec].name : sec);
 /** A section's context statement: signed by the publisher, like meta.context, or nothing. */
 const sectionContextOf = (meta, v, sec) => {
-  const t = meta.sections?.[sec]?.context;
-  return v?.status === 'trusted' && typeof t === 'string' ? t.trim() : '';
+  const ctx = meta.sections?.[sec]?.context;
+  return v?.status === 'trusted' && typeof ctx === 'string' ? ctx.trim() : '';
 };
 
 /**
@@ -3093,17 +3116,17 @@ function showInfo() {
   const { meta, verification: v } = currentInfo;
   el.infoTitle.textContent = meta.name;
   const rows = [
-    ['About this text', contextOf(meta, v)],
-    ['Corrections', editsOf(meta, v)],
-    ...Object.keys(meta.sections ?? {}).map((sec) => [`About: ${sectionName(meta, sec)}`, sectionContextOf(meta, v, sec)]),
-    ['Language', meta.lang],
-    ['Licence', meta.license],
-    ['Attribution', meta.attribution],
-    ['Copyright', meta.copyright],
-    ['Source', meta.source ?? meta.link],
-    ['Changes', meta.modifications],
-    ['Signature', v.status === 'trusted' ? `Verified — ${v.publisher} (${v.fingerprint})`
-      : v.status === 'untrusted' ? `Valid, unknown publisher key ${v.fingerprint}` : 'Not a package (fetched from the publisher\'s service)'],
+    [t('About this text'), contextOf(meta, v)],
+    [t('Corrections'), editsOf(meta, v)],
+    ...Object.keys(meta.sections ?? {}).map((sec) => [t('About: {section}', { section: sectionName(meta, sec) }), sectionContextOf(meta, v, sec)]),
+    [t('Language'), meta.lang],
+    [t('Licence'), meta.license],
+    [t('Attribution'), meta.attribution],
+    [t('Copyright'), meta.copyright],
+    [t('Source'), meta.source ?? meta.link],
+    [t('Changes'), meta.modifications],
+    [t('Signature'), v.status === 'trusted' ? t('Verified — {publisher} ({fingerprint})', v)
+      : v.status === 'untrusted' ? t('Valid, unknown publisher key {fingerprint}', v) : t('Not a package (fetched from the publisher\'s service)')],
   ].filter(([, val]) => val);
   el.infoList.replaceChildren(...rows.flatMap(([k, val]) => {
     const dt = document.createElement('dt'); dt.textContent = k;
@@ -3112,9 +3135,9 @@ function showInfo() {
     return [dt, dd];
   }));
   if (meta.item) {
-    const dt = document.createElement('dt'); dt.textContent = 'Full text';
+    const dt = document.createElement('dt'); dt.textContent = t('Full text');
     const dd = document.createElement('dd');
-    const b = document.createElement('a'); b.href = '#'; b.textContent = `Get the ${meta.abbr}…`;
+    const b = document.createElement('a'); b.href = '#'; b.textContent = t('Get the {bible}…', { bible: meta.abbr });
     b.addEventListener('click', (e) => { e.preventDefault(); el.infoDialog.close(); showGetDialog(meta.item); });
     dd.append(b);
     el.infoList.append(dt, dd);
@@ -3122,7 +3145,7 @@ function showInfo() {
   // The international Bibles: our apology for their limitations, and where to send corrections.
   const notice = limitsNotice(meta.lang);
   if (notice.length) {
-    const dt = document.createElement('dt'); dt.textContent = 'Please note';
+    const dt = document.createElement('dt'); dt.textContent = t('Please note');
     const dd = document.createElement('dd');
     dd.append(...notice.map((n) => { const p = document.createElement('p'); p.lang = n.lang; p.dir = n.dir; p.textContent = n.text; return p; }));
     el.infoList.append(dt, dd);
@@ -3133,17 +3156,17 @@ function showInfo() {
 function showGetDialog(item) {
   reader?.pause();
   el.getTitle.textContent = `${item.abbr} — ${item.name}`;
-  el.getWhy.textContent = `The ${item.abbr} is copyrighted by ${item.publisher}, so it can't be included here for free.`
-    + (item.daily ? ' A daily reading is offered under the publisher\'s free-use terms.' : '')
+  el.getWhy.textContent = t('The {bible} is copyrighted by {publisher}, so it can\'t be included here for free.', { bible: item.abbr, publisher: item.publisher })
+    + (item.daily ? ` ${t('A daily reading is offered under the publisher\'s free-use terms.')}` : '')
     + (item.note ? ` ${item.note}` : '');
-  const links = [link(item.buy, `Buy the ${item.abbr} from ${item.publisher}`)];
+  const links = [link(item.buy, t('Buy the {bible} from {publisher}', { bible: item.abbr, publisher: item.publisher }))];
   if (item.free) links.push(link(item.free.url, item.free.label));
   el.getLinks.replaceChildren(...links.map((a) => { const li = document.createElement('li'); li.append(a); return li; }));
   const contact = [];
   if (CONTACT.signal) contact.push(`Signal: ${CONTACT.signal}`);
-  if (CONTACT.email) contact.push(link(`mailto:${CONTACT.email}`, `Email: ${CONTACT.email}`));
-  if (CONTACT.onion) contact.push(link(CONTACT.onion, 'Contact form (Tor Browser only)'));
-  if (!contact.length) contact.push('Contact details have not been published yet.');
+  if (CONTACT.email) contact.push(link(`mailto:${CONTACT.email}`, `${t('Email:')} ${CONTACT.email}`));
+  if (CONTACT.onion) contact.push(link(CONTACT.onion, t('Contact form (Tor Browser only)')));
+  if (!contact.length) contact.push(t('Contact details have not been published yet.'));
   el.getContact.replaceChildren(...contact.map((c) => { const li = document.createElement('li'); li.append(c); return li; }));
   el.getDialog.showModal();
 }
@@ -3163,8 +3186,8 @@ function bugReportText(what = '') {
 function updateBugCount() {
   const n = el.bugText.value.length;
   el.bugCount.textContent = n > FORM_LIMIT
-    ? `${n} of ${FORM_LIMIT} characters: too long for the form. Please shorten it.`
-    : `${n} of ${FORM_LIMIT} characters.`;
+    ? t('{n} of {limit} characters: too long for the form. Please shorten it.', { n, limit: FORM_LIMIT })
+    : t('{n} of {limit} characters.', { n, limit: FORM_LIMIT });
   el.bugCount.classList.toggle('error', n > FORM_LIMIT);
 }
 function openBugReport() {
@@ -3172,11 +3195,11 @@ function openBugReport() {
   el.bugText.value = bugReportText();
   if (site) {
     const a = document.createElement('a'); a.href = '../request.html'; a.target = '_blank'; a.rel = 'noopener';
-    a.textContent = 'Open the request form';
-    el.bugWhere.replaceChildren(a, ' on this site (a new tab, so you don\'t lose your place).');
+    a.textContent = t('Open the request form');
+    el.bugWhere.replaceChildren(a, ` ${t('on this site (a new tab, so you don\'t lose your place).')}`);
   } else if (CONTACT.requests) {
     const code = document.createElement('code'); code.textContent = CONTACT.requests; code.className = 'selectable';
-    el.bugWhere.replaceChildren('Open Tor Browser and type this address exactly: ', code);
+    el.bugWhere.replaceChildren(`${t('Open Tor Browser and type this address exactly:')} `, code);
   }
   updateBugCount();
   el.bugDialog.showModal();
@@ -3189,7 +3212,7 @@ async function copyBugReport() {
     el.bugText.focus(); el.bugText.select();
     try { ok = document.execCommand('copy'); } catch { ok = false; }
   }
-  toast(ok ? 'Report copied. Now paste it into the request form.' : 'Couldn\'t copy. The report is selected: copy it yourself.', !ok);
+  toast(ok ? t('Report copied. Now paste it into the request form.') : t('Couldn\'t copy. The report is selected: copy it yourself.'), !ok);
 }
 
 // ---------- misc ----------
@@ -3224,8 +3247,8 @@ async function keepAwake(on) {
 }
 
 function isTyping(e) {
-  const t = e.target;
-  return t instanceof HTMLInputElement || t instanceof HTMLSelectElement || t instanceof HTMLTextAreaElement;
+  const tg = e.target;
+  return tg instanceof HTMLInputElement || tg instanceof HTMLSelectElement || tg instanceof HTMLTextAreaElement;
 }
 
 // ---------- events ----------
@@ -3259,6 +3282,20 @@ el.setPreset.addEventListener('change', () => setVoiceStyle(presetValues(el.setP
 el.listenPitch.addEventListener('input', () => setVoiceStyle({ pitch: el.listenPitch.value }, false));
 el.listenPitch.addEventListener('change', () => narrator?.setStyle(voiceStyle()));
 el.listenVoice.addEventListener('change', () => { chooseVoice(el.listenVoice.value); el.setVoice.value = el.listenVoice.value; });
+// The natural English voice keeps pausing on this device: offer the fast one, once.
+const FAST_VOICE = 'fast-male-american-1';
+addEventListener('bsr-voice-slow', () => {
+  if (prefs.fastVoiceOffered || chosenVoice() === FAST_VOICE) return;
+  prefs.fastVoiceOffered = true;
+  savePrefs();
+  toast(t('The voice keeps pausing because this device is slow for it. The fast English voice sounds less natural but keeps up.'), false, {
+    label: t('Use the fast voice'),
+    fn: () => {
+      chooseVoice(FAST_VOICE);
+      for (const s of [el.listenVoice, el.setVoice]) if ([...s.options].some(o => o.value === FAST_VOICE)) s.value = FAST_VOICE;
+    },
+  }, 15000);
+});
 el.listenClose.addEventListener('click', () => setListenOpen(false));
 el.listenTune.addEventListener('click', () => { prefs.dockTuning = !prefs.dockTuning; savePrefs(); renderDock(); });
 el.bookmarkBtn.addEventListener('click', toggleBookmark);
@@ -3276,7 +3313,7 @@ el.noteDelete.addEventListener('click', () => el.noteDialog.close('delete'));
 el.noteText.addEventListener('keydown', (e) => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); el.noteDialog.close('save'); } });
 el.noteDialog.addEventListener('cancel', (e) => {
   // Esc with unsaved writing: keep it open rather than lose the text.
-  if (el.noteText.value.trim() !== (editing?.note?.text ?? '')) { e.preventDefault(); toast('Unsaved note: press Save, or Cancel to discard it.'); }
+  if (el.noteText.value.trim() !== (editing?.note?.text ?? '')) { e.preventDefault(); toast(t('Unsaved note: press Save, or Cancel to discard it.')); }
 });
 el.noteDialog.addEventListener('close', saveNoteFromDialog);
 el.pageText.addEventListener('pointerdown', dragStart);
@@ -3405,6 +3442,30 @@ el.verify.addEventListener('click', showInfo);
 el.setWpm.addEventListener('change', () => setWpm(el.setWpm.value));
 el.setFont.addEventListener('input', () => { prefs.fontSize = Number(el.setFont.value); savePrefs(); applyPrefs(); });
 el.setTheme.addEventListener('change', () => { prefs.theme = el.setTheme.value; savePrefs(); applyPrefs(); });
+// Settings → Appearance → Language of the app: shown when this copy has other languages. The page
+// starts again in the new language (the websites' reader keeps it in its address: read/?ui=fr).
+{
+  const langs = uiLanguages();
+  const sel = $('setUiLang');
+  if (Object.keys(langs).length > 1) {
+    $('setUiLangRow').hidden = false;
+    sel.append(new Option(t('Automatic (this device\'s language)'), 'auto'));
+    for (const [code, name] of Object.entries(langs)) sel.append(new Option(name, code));
+    sel.value = site ? uiLang() : prefs.uiLang;
+    $('setUiLangNote').hidden = uiLang() === 'en' || CHECKED.has(uiLang());
+    sel.addEventListener('change', () => {
+      if (site) {
+        const q = new URLSearchParams(location.search);
+        if (sel.value === 'auto') q.delete('ui'); else q.set('ui', sel.value);
+        location.search = q.toString();
+        return;
+      }
+      prefs.uiLang = sel.value;
+      savePrefs();
+      location.reload();
+    });
+  }
+}
 el.setBookPicker.addEventListener('change', () => { prefs.bookPicker = el.setBookPicker.value; savePrefs(); });
 for (const r of el.setCandle.querySelectorAll('input[type=radio]')) r.addEventListener('change', () => {
   prefs.candle = r.value; savePrefs(); applyPrefs();
@@ -3450,7 +3511,7 @@ document.addEventListener('visibilitychange', () => {
   // Don't race through text in a background tab. Listening carries on (e.g. with the screen off).
   if (document.hidden) { reader?.pause(); flushPosition(); awayAt = Date.now(); }
   else if (awayAt && vault.k && prefs.autoLock > 0 && Date.now() - awayAt >= prefs.autoLock * 60_000) {
-    lockNow().then(() => toast('🔒 Locked while you were away.', false, { label: 'Unlock', fn: askUnlock }));
+    lockNow().then(() => toast(`🔒 ${t('Locked while you were away.')}`, false, { label: t('Unlock'), fn: askUnlock }));
   }
   if (!document.hidden) awayAt = 0;
 });
@@ -4030,7 +4091,7 @@ async function selfTest() {
     await openPackage('lib:kjv.bsr');
     await fillVoices();
     const enIds = [...el.setVoice.options].map((o) => o.value);
-    check('21 English voices, KJV starts with male-british-1', enIds.length === 21 && !el.setVoice.querySelector('optgroup') && el.setVoice.value === 'male-british-1' && voiceStyle().voice === 'male-british-1', `${enIds.length} ${el.setVoice.value}`);
+    check('22 English voices (21 natural, 1 fast), KJV starts with male-british-1', enIds.length === 22 && !el.setVoice.querySelector('optgroup') && el.setVoice.value === 'male-british-1' && voiceStyle().voice === 'male-british-1', `${enIds.length} ${el.setVoice.value}`);
     const en = await readVerse1('Ps 23:1');
     check('English read word by word', en.lit === en.want, `${en.lit} / ${en.want}`);
     {
@@ -4093,6 +4154,27 @@ async function selfTest() {
       check('▶ goes on from that word, not the verse\'s start', lit[0] === at && lit[1] === at + 1, `${lit.slice(0, 3)} from ${at}`);
       seen.disconnect();
       setListenOpen(false);
+    }
+    {
+      // The fast English voice reads word by word too.
+      const was = chosenVoice();
+      chooseVoice(FAST_VOICE);
+      const fast = await readVerse1('Ps 23:1');
+      check('the fast English voice reads word by word', fast.lit === fast.want, `${fast.lit} / ${fast.want}`);
+      // When the natural voice can't keep up, the fast one is offered, once, and the button switches.
+      chooseVoice(was);
+      const offered0 = prefs.fastVoiceOffered;
+      prefs.fastVoiceOffered = false;
+      dispatchEvent(new Event('bsr-voice-slow'));
+      const btn = el.toast.querySelector('button');
+      const shown = !el.toast.hidden && /fast/i.test(el.toast.textContent) && btn;
+      btn?.click();
+      const switched = chosenVoice() === FAST_VOICE && el.setVoice.value === FAST_VOICE;
+      chooseVoice(was);
+      el.setVoice.value = was;
+      dispatchEvent(new Event('bsr-voice-slow'));
+      check('too slow: the fast voice is offered once, and its button switches to it', shown && switched && el.toast.hidden, `${!!shown} ${switched} ${el.toast.hidden}`);
+      prefs.fastVoiceOffered = offered0;
     }
     chooseVoice('female-american-1');
     await openPackage('lib:bsb.bsr');
@@ -4215,7 +4297,7 @@ function goBack() {
   }
   if (Date.now() - leaveAsked < 3000) return false;
   leaveAsked = Date.now();
-  toast('Press Back again to leave.');
+  toast(t('Press Back again to leave.'));
   return true;
 }
 window.__bsrBack = goBack;
@@ -4265,13 +4347,13 @@ async function reloadMenu() {
 if (site) {
   $('siteBiblesRow').hidden = false;
   $('siteBiblesKept').textContent = memoryOnly
-    ? 'This list is forgotten when you close this page, like your other settings.'
-    : 'This list is kept and saved in your browser.';
+    ? t('This list is forgotten when you close this page, like your other settings.')
+    : t('This list is kept and saved in your browser.');
   $('setSiteBibles').addEventListener('click', () => { el.settings.close(); openSiteBibles(); });
   $('siteBiblesSave').addEventListener('click', async (e) => {
     e.preventDefault();
     const ids = [...$('siteBibleChoices').querySelectorAll('input:checked')].map((c) => c.value);
-    if (!ids.length) { toast('Choose at least one Bible.', true); return; }
+    if (!ids.length) { toast(t('Choose at least one Bible.'), true); return; }
     prefs.siteBibles = ids;
     savePrefs();
     $('siteBiblesDialog').close();
@@ -4300,7 +4382,7 @@ function siteStart() {
   return value && sources.has(value) ? value : null;
 }
 if (el.translation.options.length === 0) {
-  el.status.textContent = 'No translations installed. Use “Open file…” to load a .bsr package.';
+  el.status.textContent = t('No translations installed. Use “Open file…” to load a .bsr package.');
 } else {
   const start = siteStart() ?? (sources.has(prefs.lastPackage) ? prefs.lastPackage : el.translation.options[0].value);
   if (languageOf(start)) showLanguage(languageOf(start));
@@ -4310,5 +4392,5 @@ if (el.translation.options.length === 0) {
 if (native && await native.invoke('selftest_mode').catch(() => false)) await selfTest();
 else if (await storage.askAtStart()) $('langDialog').addEventListener('close', () => { if (!prefs.tourDone) openTour(); }, { once: true });
 else if (!prefs.tourDone) openTour();
-else if (personalLocked()) toast('🔒 Your notes and bookmarks are locked.', false, { label: 'Unlock', fn: askUnlock });
-if (memoryOnly) toast('Nothing is saved on this device: notes, bookmarks and settings are erased when you close this page.', false, { label: 'OK', fn: () => {} }, 12000);
+else if (personalLocked()) toast(`🔒 ${t('Your notes and bookmarks are locked.')}`, false, { label: t('Unlock'), fn: askUnlock });
+if (memoryOnly) toast(t('Nothing is saved on this device: notes, bookmarks and settings are erased when you close this page.'), false, { label: t('OK'), fn: () => {} }, 12000);

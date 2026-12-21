@@ -8,7 +8,7 @@
     <uses-feature android:name="android.software.leanback" android:required="false" />
 
     <application
-        android:icon="@mipmap/ic_launcher"
+        android:icon="${appIcon}"
         android:label="${appLabel}"
         android:theme="@style/Theme.bible_speed_reader"
         android:usesCleartextTraffic="${usesCleartextTraffic}"

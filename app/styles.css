@@ -867,7 +867,7 @@ body.no-audio #setVoiceSetup { display: none; }
    fonts/OFL-NotoSansCoptic.txt). Used only for scripture text while a Coptic Bible is open (the document's
    lang is the Bible's); it also has the combining overline of the abbreviated sacred names (ⲓ̅ⲥ̅). */
 @font-face { font-family: "Noto Sans Coptic"; src: url("fonts/NotoSansCoptic-Regular.ttf") format("truetype"); font-display: swap; }
-html:lang(cop) :is(.word, .context, .page-text) { font-family: "Noto Sans Coptic", "Noto Serif", serif; }
+:is(.word, .context, .page-text):lang(cop) { font-family: "Noto Sans Coptic", "Noto Serif", serif; }
 
 /* A separate section of an edition (the Apocrypha) in the book picker: its name, across the grid. */
 .ref-section { grid-column: 1 / -1; margin: .8em 0 .2em; font-weight: 600; opacity: .8; }
@@ -898,3 +898,6 @@ html:lang(cop) :is(.word, .context, .page-text) { font-family: "Noto Sans Coptic
 [data-candle] { accent-color: var(--accent); }
 [data-candle] :is(input, select, textarea) { color: var(--text); }
 [data-candle] input[type="time"]::-webkit-calendar-picker-indicator { filter: invert(30%) sepia(1) saturate(5) hue-rotate(-20deg); }
+
+/* The speed readout stays on one line in every language. */
+#wpmOut { white-space: nowrap; }

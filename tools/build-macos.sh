@@ -62,6 +62,8 @@ check 45a5fe1f4dc027fdd39d3a2ce80242580f234ae6319b6e8c67f6966e4cc4fe23 "$v/he_IL
 check 8890c2f49f9deb82ec8bc8f4a4df36abeb0fc31383be638bbb0977ed96457cbe "$v/he_IL-saspeech-medium.onnx.json"
 check 31b1d51dc72dd43a5429b67798e27599f8cdcfce8a80265bc6f50d932bf144bc "$v/el_GR-joy-medium.onnx"
 check 451a8885a0ea72e4432fffe22e65a75bbd2e65f6757273d1a5a9ed8a3419852e "$v/el_GR-joy-medium.onnx.json"
+check abf4b998e34045cbd00eaf050de2de620f81ded6eb8b85a24b022a1c2b3f08d2 "$v/en_US-joe-medium.onnx"
+check 9b91a652090ffa8a49e36569afa9acc8ead2b3a22a950e8e6ca11914f3e85d56 "$v/en_US-joe-medium.onnx.json"
 # ONNX Runtime for this Mac's processor: macos-native/<arch>/ (the first source bundle had the
 # Apple Silicon one directly in macos-native/).
 ort="$app/macos-native/$arch/libonnxruntime.dylib"

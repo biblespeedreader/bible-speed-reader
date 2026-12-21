@@ -161,9 +161,9 @@ export class Narrator {
           this._heard = { b, c, v, start: this._now(), times: t };
           this.hooks.onWords?.({ b, c, v }, t);
         };
-        // The next verse in this chapter, so voices that take a moment can prepare it meanwhile.
-        const following = v + 1 < this.bible.verseCount(b, c) ? this.bible.verseText(b, c, v + 1) : '';
-        if (text.trim()) await this.engine.speak(text, { lang: this.lang, rate: this.rate, pitch: this.pitch, voice: this.voice, next: following, onWords });
+        // What comes next, so voices that take a moment can prepare it meanwhile.
+        const ahead = this._ahead(b, c, v);
+        if (text.trim()) await this.engine.speak(text, { lang: this.lang, rate: this.rate, pitch: this.pitch, voice: this.voice, next: ahead[0] ?? '', ahead, onWords });
         if (!live()) return;
         this._heard = null; // said in full: a pause from here starts the next verse
 
@@ -204,6 +204,23 @@ export class Narrator {
   }
 
   _gap() { return Math.round(this.verseGap * 1000); }
+
+  /** The verses after b c v (into the next chapter), up to about a minute of reading. */
+  _ahead(b, c, v) {
+    const out = [];
+    let chars = 0;
+    for (let at = { b, c }, i = v + 1; out.length < 12 && chars < 1200;) {
+      if (i >= this.bible.verseCount(at.b, at.c)) {
+        at = this.bible.stepChapter(at.b, at.c, 1);
+        if (!at) break;
+        i = 0;
+        continue;
+      }
+      const t = this.bible.verseText(at.b, at.c, i++);
+      if (t.trim()) { out.push(t); chars += t.length; }
+    }
+    return out;
+  }
 
   _finish() {
     this._gen++;

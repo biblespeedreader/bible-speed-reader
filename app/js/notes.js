@@ -3,6 +3,7 @@
 // Like bookmarks, a note stores the printed reference (book id, chapter, first and last verse),
 // so it shows in every translation that has those verses.
 
+import { t } from './i18n.js';
 import { BOOKS } from './books.js';
 
 export const MAX_NOTES = 2000;
@@ -55,7 +56,7 @@ export class Notes {
 
   /** Add a note on verses from..to (printed numbers) of one chapter. Empty text adds nothing. */
   add(book, chapter, from, to, text) {
-    if (this.list.length >= MAX_NOTES) throw new Error(`You can keep up to ${MAX_NOTES} notes.`);
+    if (this.list.length >= MAX_NOTES) throw new Error(t('You can keep up to {n} notes.', { n: MAX_NOTES }));
     const now = Date.now();
     const [n] = sanitize([{ id: newId(new Set(this.list.map((x) => x.id))), book, chapter, from: Math.min(from, to), to: Math.max(from, to), text, created: now, updated: now }]);
     if (!n) return null;

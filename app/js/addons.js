@@ -3,6 +3,8 @@
 // must be one of this app's own voices, unchanged; a Bible must be signed by a trusted publisher.
 
 /** Files go to the app in pieces of this size, so a 100 MB voice never sits in memory at once. */
+import { t } from './i18n.js';
+
 const CHUNK = 4 * 1024 * 1024;
 
 const mb = (n) => `${(n / 1e6).toFixed(n < 1e7 ? 1 : 0)} MB`;
@@ -56,9 +58,9 @@ export function initAddons({ native, toast, changed, langName }) {
       name.append(size);
       const rm = document.createElement('button');
       rm.type = 'button';
-      rm.textContent = 'Remove';
+      rm.textContent = t('Remove');
       rm.addEventListener('click', async () => {
-        if (!confirm(`Remove ${r.label.slice(2)} from this device?`)) return;
+        if (!confirm(t('Remove {name} from this device?', { name: r.label.slice(2) }))) return;
         try { await native.invoke('addon_remove', { kind: r.kind, file: r.file }); } catch (e) { toast(e?.message ?? String(e), true); }
         await refresh();
         changed?.({ kind: r.kind, removed: r.file });
@@ -69,7 +71,7 @@ export function initAddons({ native, toast, changed, langName }) {
     if (!rows.length) {
       const p = document.createElement('p');
       p.className = 'hint';
-      p.textContent = 'Nothing added yet.';
+      p.textContent = t('Nothing added yet.');
       list.append(p);
     }
   }
@@ -85,10 +87,10 @@ export function initAddons({ native, toast, changed, langName }) {
     const done = [];
     const failed = [];
     for (const [i, file] of files.entries()) {
-      const of = files.length > 1 ? ` (${i + 1} of ${files.length})` : '';
-      say(`Adding ${file.name}${of}…`);
+      const of = files.length > 1 ? ` (${t('{n} of {total}', { n: i + 1, total: files.length })})` : '';
+      say(t('Adding {file}…', { file: `${file.name}${of}` }));
       try {
-        const r = await addFile(native, file, (f) => say(`Adding ${file.name}${of}… ${Math.round(f * 100)}%${f >= 1 ? ' — checking it' : ''}`));
+        const r = await addFile(native, file, (f) => say(`${t('Adding {file}…', { file: `${file.name}${of}` })} ${Math.round(f * 100)}%${f >= 1 ? ` — ${t('checking it')}` : ''}`));
         done.push(r);
         changed?.(r);
       } catch (e) {
@@ -97,9 +99,9 @@ export function initAddons({ native, toast, changed, langName }) {
     }
     await refresh();
     button.disabled = false;
-    const what = (r) => (r.kind === 'voice' ? `${r.title}. You can choose it in Listening.` : `${r.title}. It's in the translation menu.`);
-    const ok = done.length === 1 ? `✓ Added: ${what(done[0])}` : done.length ? `✓ Added ${done.length}: ${done.map((r) => r.title).join(', ')}.` : '';
-    const bad = failed.length ? `Not added: ${failed.join(' · ')}` : '';
+    const what = (r) => (r.kind === 'voice' ? t('{name}. You can choose it in Listening.', { name: r.title }) : t('{name}. It\'s in the translation menu.', { name: r.title }));
+    const ok = done.length === 1 ? `✓ ${t('Added: {what}', { what: what(done[0]) })}` : done.length ? `✓ ${t('Added {n}: {names}.', { n: done.length, names: done.map((r) => r.title).join(', ') })}` : '';
+    const bad = failed.length ? t('Not added: {list}', { list: failed.join(' · ') }) : '';
     say([ok, bad].filter(Boolean).join(' '), bad ? 'hint warn' : 'hint ok');
   });
 
@@ -117,11 +119,11 @@ export function initAddons({ native, toast, changed, langName }) {
       return l;
     };
     choices.replaceChildren(
-      item('apk', `📱 This app${{ lite: ' (Lite)', international: ' (Full International)' }[info.edition] ?? ''}, version ${info.version ?? ''}`, true),
+      item('apk', `📱 ${{ lite: t('This app (Lite), version {version}', { version: info.version ?? '' }), international: t('This app (Full International), version {version}', { version: info.version ?? '' }) }[info.edition] ?? t('This app, version {version}', { version: info.version ?? '' })}`, true),
       ...added.bibles.map((b) => item(`bible:${b.file}`, `📖 ${b.abbr ?? b.id} — ${b.name} (${mb(b.size)})`, false)),
       ...added.voices.map((v) => item(`voice:${v.file}`, `🔊 ${v.title} (${mb(v.size)})`, false)),
     );
-    $('shareCert').textContent = info.certificate ?? 'unknown';
+    $('shareCert').textContent = info.certificate ?? t('unknown');
     dialog.showModal();
   }
   $('shareGo').addEventListener('click', async (e) => {
@@ -129,7 +131,7 @@ export function initAddons({ native, toast, changed, langName }) {
     const picked = [...choices.querySelectorAll('input:checked')].map((c) => c.value);
     const apk = picked.includes('apk');
     const files = picked.filter((v) => v !== 'apk').map((v) => v.split(':'));
-    if (!apk && !files.length) { toast('Choose something to share.', true); return; }
+    if (!apk && !files.length) { toast(t('Choose something to share.'), true); return; }
     dialog.close();
     try { await native.invoke('share_files', { apk, files }); } catch (e2) { toast(e2?.message ?? String(e2), true); }
   });

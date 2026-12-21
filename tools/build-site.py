@@ -521,12 +521,10 @@ CORRECTIONS_LIST = corrections_list()
 def subs_for(lang):
     """The {{name}} values for a language's pages."""
     t = T[lang]
-    translated = [l for l in LIMITS["langs"] if l in LIMITS]  # notices written in that language
-    first = [lang] if lang in translated else []
-    order = first + [l for l in translated if l not in first]
-    limits = f'<p lang="en" dir="ltr"><strong>{e(LIMITS["en"])}</strong> <strong class="contact">{e(CORRECTIONS)}</strong></p>'
-    paras = [f'<p lang="{l}" dir="{"rtl" if l in RTL else "ltr"}"><strong>{NATIVE.get(l) or AUTONYM.get(l, l)}:</strong> {e(LIMITS[l])} <strong class="contact">{e(CORRECTIONS)}</strong></p>' for l in order]
-    out = {"limits": "\n".join(paras[:len(first)] + [limits] + paras[len(first):]), "version": e(V), "downloads": download_blocks(t), "source_download": download_blocks(t, source=True),
+    # The apology in this page's language only (English where it has none yet).
+    l = lang if lang in LIMITS and lang != "_comment" else "en"
+    limits = f'<p lang="{l}" dir="{"rtl" if l in RTL else "ltr"}"><strong>{e(LIMITS[l])}</strong> <strong class="contact">{e(CORRECTIONS)}</strong></p>'
+    out = {"limits": limits, "version": e(V), "downloads": download_blocks(t), "source_download": download_blocks(t, source=True),
            "apk_cert": APK_CERT, "publisher_fp": PUBLISHER_FP, "bible_table": bible_table(t), "corrections": CORRECTIONS_LIST}
     # How many signed Bibles and languages the Full International app and Live USB carry.
     out.update({"bible_count": str(len(ALL_BIBLES)), "language_count": str(len({p["lang"] for p in ALL_BIBLES}))})

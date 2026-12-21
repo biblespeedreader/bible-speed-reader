@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Dawurootsuwa: see en.json. Please have a native-speaking believer check this.",
+  "name": "Dawurootsuwa",
+  "dir": "ltr",
+  "skip": "Kumentsaa yewuwaakko aad'd'ite",
+  "languages": "K'aalaa",
+  "site_nav": "Sayitiyaa",
+  "nav": {
+    "index": "Soo",
+    "reading": "Wooti nabbabintto",
+    "download": "Duge akka",
+    "access": "Wooti gakkintto",
+    "tools": "Miishshatuwaa",
+    "read": "Intarneetiyaan nabbabite",
+    "security": "Naaguwaa",
+    "bibles": "Geeshsha Mas'aafatuwaa",
+    "mission": "Kiitettiyaa k'ofaa",
+    "editions": "Giigissiyaa bolla de'ee",
+    "source": "Pulttuwaa koodiyaa",
+    "request": "Ooshshatuwaa"
+  },
+  "here": {
+    "onion": "onion sayitiyaa",
+    "i2p": "I2P sayitiyaa",
+    "web": "meezetiyaa weeb sayitiyaa"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader ubbaa wodekka ubbaw c'oo.</strong> Gatii baawa, odiyaabay baawa, akawuntii baawa, kaalliyaabaykka baawa.",
+    "Hinttenttu {here} bollan de'iita. Nuw heezzu sayitetuu de'iino: meezetiyaa weeb sayitiyaa, Toraw onion sayitiyaanne I2P sayitiyaa; ubbaykka itti mala appanne checksum (be'ite <a href=\"access.html\">Wooti gakkintto</a>). Appiyaa unttunttuppe ittuwaa s'alalaappe akkite, k'ay checksum s'eellite.",
+    "Ha sayitii JavaScript, cookies woy kare bagga miishshatuwaa go'ettenna.",
+    "Hayyanaa <a href=\"mission.html#pray\">nuw woossite</a>."
+  ],
+  "addr_tba": "sintsanaw erissanaw de'iyaa adiraashshaa",
+  "how_to_install": "Wooti gelissintto",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 woy aappe ooratsa, 64-bit silkiyaan (2017ppe doommiide oosetteedda silketuwaappe daruu). Hawaanttuppe laa\"uwaappe ittuwaa doorite, woy ec'anne laafa gatiyaa silketoo hawaappe garssanna de'iyaa Speed Reader Lite doorite.",
+      "files": {
+        "android": "Inggiliizeetsuwaa kessaa: KJV, BSB, Ibraaweetsuwaanne Giriike s'aafetuwaa, Inggiliizeetsuwaa, Ibraaweetsuwaanne Giriike kooshshatuwaanna",
+        "android-intl": "Full International: ubba Geeshsha Mas'aafatuunne ({language_count} k'aalatuwaan) ubba kooshshatuu giddon de'iino. Wogga duge akkiyaawaa"
+      },
+      "steps": "<ol>\n  <li>Fayiliyaa hintte silkiyaan duge akkite, woy kompiyuutaraappe woy memoriyaa kaardiyaappe yaa duuk'k'ite.</li>\n  <li>Fayiliyaa dooyite. Android oochchooppe, hintte biraawzarii woy fayiliyaa oytsiyaawe <em>install unknown apps</em> ootsanaadan piik'aadiyaa immite. Hawe naagettiyaawaa: appii app storeppe yeenna.</li>\n  <li><em>Install</em> bochchite, hewaappe guyye Bible Speed Reader dooyite.</li>\n</ol>\n<p>Inggiliizeetsuwaa kessaynne Full International dumma dumma appatuwaa, itti k'ulppiyaan attametteeddawantta: laa\"uwaakka miyyiyaan miyyiyaan gelissanaw danddayiita. Ooratsissanaw, he kessaa ooratsa fayiliyaa ec'aa bollan gelissite. Hintte s'aafotuunne sa'aa malaatatuu de'iino.</p>\n<p><strong>Full International ubbabaanna yee.</strong> Hinttew koshshiyaawaa s'alalaa ashshanaw: appiyaa giddon, <em>⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → 🌐 K'aalatuwaa doorite</em> hintte nabbabena k'aalatuwaa k'osee (ayaynne k'uc'c'ettenna). Sa'aa la\"a kessanaw, <em>🪶 Guutsite</em>: Android gelisseedda appiyaa guutsanaw danddayenna, hewaa diraw appii hintte k'aalatoo Geeshsha Mas'aafatuwaanne kooshshatuwaa fayiliyaadan minjjiide tanggotuwaa bessee: Speed Reader Lite gelissite, he fayiletuwaa aan gujjite, hewaappe guyye Full International kessite.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Ec'anne laafa gatiyaa silketoo guutsa app, Android 8.0 woy aappe ooratsa. Ubba kessatuukka oyk'k'eedda usuppun Geeshsha Mas'aafatuwaanne (KJV, BSB, WLC, LXX, SBLGNT, BYZ) itti heeraa Geeshsha Mas'aafatuwaa oyk'k'eedda, shin giddon kooshshatuu baawa: hintte koyyiyaa kooshshatuwaa guyyeppe gujjite. Silkiyaan I <em>Speed Reader</em> geetettee, k'ay hara kessatuwaa miyyiyaan gelississee. Hintte heeraa doorite: 2017ppe doommiide oosetteedda silketuwaappe darotoo 64-bit, ec'atoo 32-bit.",
+      "regions": {
+        "lite-africa": "Afirik'aa",
+        "lite-south-asia": "Dugeha Isiyaa",
+        "lite-east-asia": "Away doliyaa bagganne away doliyaa dugeha Isiyaa",
+        "lite-middle-east": "Giddo Away doliyaanne Giddo Isiyaa",
+        "lite-europe-americas": "Awuroop'panne Amerik'atuwaa"
+      },
+      "abi": {
+        "arm64": "64-bit silketuwaa",
+        "armv7": "32-bit silketuwaa (ec'atuwaa)"
+      },
+      "steps": "<ol>\n  <li>Hak'aweentto erikkitee? Koyro 64-bit paac'c'ite. Android appii giigenna gooppe, 32-bit go'ettite.</li>\n  <li>Hara kessatuwaadan gelissite (bollan de'iyaa Android be'ite).</li>\n  <li>Sisanaw, <a href=\"#voices\">Kooshshatuwaappe</a> kooshshaa woy <a href=\"#langpacks\">k'aalaa pakkiyaa</a> duge akkite, hewaappe guyye <em>⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → Fayiliyaappe gujjite</em>. Itti gede c'ora fayiletuwaa dooranaw danddayiita.</li>\n  <li>Hara heeraappe yeedda Geeshsha Mas'aafaa: Aa k'aalaa pakkii he ogiyaan gujjee.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 woy 11, 64-bit. Inggiliizeetsuwaa kessaa: KJV, BSB, Ibraaweetsuwaanne Giriike s'aafetuwaa, Inggiliizeetsuwaa, Ibraaweetsuwaanne Giriike kooshshatuwaanna. Hara k'aalatuwaa: <a href=\"#langpacks\">k'aalaa pakketuwaa</a> gujjite.",
+      "files": {
+        "windows-setup": "Setup woraajjumay: hinttew gelissee, administireetara s'uura k'aalay koshshenna",
+        "windows": "Woy: zip giddon de'iyaa app, bare folddariyaappe ootsee"
+      },
+      "steps": "<ol>\n  <li>Setup fayiliyaa itti folddariyaan wotsite. Hara k'aalatoo, k'aalaa pakkiyaa he folddariyaan zippe kessite, <em>Language packs</em> folddarii setup miyyiyaan uttana mala.</li>\n  <li>Setup wotsite. Windows SmartScreen hinttena minisooppe, <em>More info</em> → <em>Run anyway</em> doorite.</li>\n  <li>Setup <em>Language packs</em> folddariyaan de'iyaa k'aalatuwaa paydee: hintte koyyiyaawantta malaatite, hewaappe guyye <em>Install</em>. Appii dooyettiyaa wode, unttunttu Aa k'aalatuwaa mazggobiyaan kasetiide malaatetti utteeddino: minisite, I unttuntta gujjee. Guyeppe: <em>⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → 🌐 K'aalatuwaa doorite</em>.</li>\n  <li>Kessanaw: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Zip: ushechcha bochchite, <em>Extract All</em> doorite, folddariyaa dooyiide <em>Bible Speed Reader.exe</em> wotsite; k'aalaa pakketuu Aa miyyiyaan geliino. Balay <code>VCRUNTIME140.dll</code> woy <code>MSVCP140.dll</code> gooppe, Microsoft <em>Visual C++ Redistributable (x64)</em> gelissiide zaariide paac'c'ite.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Intel piroosesaraanna de'iyaa Macinne macOS 13 (Ventura) woy aappe ooratsa. Apple Silicon Macatoo (M1nne aappe ooratsa) kessay yiyaawaa.",
+      "files": {
+        "mac-dmg": "Disk imeejiyaa (.dmg)",
+        "mac-zip": "Woy: zip giddon de'iyaa app"
+      },
+      "steps": "<ol>\n  <li>.dmg dooyiide <em>Bible Speed Reader</em> <em>Applications</em> giddo goochchite. (Zippe: dooyite, hewaappe guyye appiyaa <em>Applications</em> giddo afite.)</li>\n  <li>Koyro gede, <em>Applications</em> giddon appiyaa Control-bochchite, <em>Open</em> doorite, hewaappe guyye <em>Open</em> zaariide.</li>\n  <li><em>Open</em> k'ulfii baynnawe gidooppe, appiyaa itti gede dooyanaw paac'c'ite, hewaappe guyye <em>System Settings</em> → <em>Privacy &amp; Security</em> biide <em>Open Anyway</em> doorite.</li>\n</ol>\n<p>Appii Appleena mazggobettibeenna diraw macOS minisee. Koyro hawaappe garssanna de'iyaa checksum s'eellite.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "64-bit kompiyuutaratuwaa (x86_64). Hintte sistemaw fayiliyaa doorite.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Ay disttiribiyuushiniyaa (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Hintte fayiliyaw de'iyaa maaraa go'ettite: koyruwaa .deb, hewaappe .rpm, hewaappe Arch, hewaappe AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Tails 7 woy aappe ooratsa wotsiyaa, Persistent Storage de'iyaa kompiyuutaratoo. Administireeshine s'uura k'aalaynne intarneetii koshshenna. Ammaniyaawanttu yedesettiyaa kawutetsatuwaa k'aalatuwaananne wolk'k'aama alamiyaa k'aalatuwaana yee; hintte ashshanawaa dooriita.",
+      "files": {
+        "tails": "Tails pakkiyaa: appiyaanne Aa gelissiyaa skkiriptiyaa"
+      },
+      "steps": "<ol>\n  <li>Tails giddon, <em>Applications → Tails → Persistent Storage</em> dooyiide <em>Persistent Folder</em>nne <em>Dotfiles</em> dooyite. Tails zaariide doommiide hintte Persistent Storage dooyite.</li>\n  <li>Pakkiyaa duge akkite (woy USB s'am\"aappe duuk'k'ite), <a href=\"#verify\">Aa checksum s'eellite</a>, dooyite: I itti folddariyaan bili kesee.</li>\n  <li>Folddariyaa <code>Persistent</code> giddo afite, Aa giddon ushechcha bochchiide <em>Open in Terminal</em> doorite, hewaappe guyye wotsite: <code>sh install.sh</code></li>\n  <li>Bible Speed Reader <em>Applications → Education</em>ppe dooyite. Hintte s'aafotuunne sa'aa malaatatuu hintte k'um\"etteedda Persistent Storage giddon naagettiino.</li>\n</ol>\n<p>Ooratsissanaw, ooratsa pakkiyaan hewaa ootsite. Kumentsaa tanggotuwaa: <a href=\"tools.html#tails\">Tails kompiyuutaratuwaa</a>.</p>\n<p>Hara k'aalatuwaa: <a href=\"#langpacks\">k'aalaa pakkiyaa</a> <code>sh install.sh</code> wotsanaappe kase folddariyaan zippe kessite. Hintte Persistent Storage giddon hak'a k'aalatuwaa ashshanentto I oochchee.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: 4 GB woy aappe dariyaa USB s'am\"aa bollan de'iyaa guutsa Linux sistemay, daro 64-bit kompiyuutaraw. I Geeshsha Mas'aafaa appiyaan suure doommee, ay netwoorkkiinne baawa, k'ay kompiyuutaray to'iyaa wode ubbabaa dogee.",
+      "files": {
+        "live": "Live Linux USB imeejiyaa (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Imeejiyaa checksum s'eellite</a>.</li>\n  <li>balenaEtcher (Windows, Mac, Linux), \"DD image\" hanotaan Rufus (Windows) woy GNOME Disks → <em>Restore Disk Image</em> (Linux) go'ettiide USB s'am\"aan s'aafite (hawe s'am\"aa kumentsaa k'uc'c'ee).</li>\n  <li>S'am\"aa kompiyuutaraan gelissiide, eetsiide doomiyaa mazggobiyaan USB s'am\"aa doorite (daro wode F12, F11, F9 woy Esc).</li>\n</ol>\n<p>S'am\"aa hara s'am\"aw duuk'k'anaw danddayissiyaa mazggobiyaw appiyaa gorddite. Kumentsaa tanggotuwaa: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Ubba Geeshsha Mas'aafatuwaanne ubba kooshshatuwaa oyk'k'eedda: koyro ekkiraanii hak'a k'aalatuwaa bessanentto oochchee.</p>"
+    },
+    "langpacks": {
+      "title": "K'aalaa pakketuwaa",
+      "req": "Itti k'aalaa Geeshsha Mas'aafatuwaanne kooshshatuwaa, ay kessawukka. Ubba Geeshsha Mas'aafaykka nuunan attametteedda, ubba kooshshaykka appiyaa bare mazggobiyaanna s'eeletteedda: laametteeddabay ubbay is's'ettee.",
+      "all": "Ubba k'aalatuwaa ittippe",
+      "deb": "Debianinne Ubuntuw pakkiyaa",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: pakkiyaa zippe kessiide Aa <em>Language packs</em> folddarii appiyaa miyyiyaan (setup miyyiyaan woy <em>Bible Speed Reader.exe</em>, AppImage, woy Tails <em>install.sh</em> miyyiyaan) uttanaadan ootsite, hewaappe guyye appiyaa dooyiide hintte k'aalaa malaatite.</li>\n  <li>Silkiyaa woy Mac: zippe kessite, hewaappe guyye <em>⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → Fayiliyaappe gujjite</em> biide .bsrnne .bsv fayiletuwaa doorite.</li>\n  <li>Debian woy Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, hewaappe guyye appiyaan k'aalaa malaatite.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrentetuwaa",
+      "warning": "<p><strong>Torrent go'ettanaappe kase, hinttena ooni be'anaw danddayintto erite.</strong> Torrent fayiliyaa Aa oyk'k'eedda hara asaappe duge akkee, k'ay hintte duge akkiyaa wode guyye gishee. Hewekka hawaa guussaa:</p>\n<ul>\n  <li><strong>He itti fayiliyaa duge akkiyaa ubbay hintte intarneetiyaa adiraashshaa be'anaw danddayee.</strong> Itti itti kawutetsatuunne zal\"e keetsatuu ooni ayaa duge akkintto be'anaw torrentetuwaa s'eelliino. Tiraakkarii (duge akkiyaawantta ittuu ittuwaanna erissiyaa sarvarii) k'ay hintte adiraashshaa be'ee.</li>\n  <li><strong>VPN ammanuwaa hara sa'aa s'alalaa afiide laammee.</strong> I torrent giddon de'iyaa haratuwappe hintte adiraashshaa k'osee, shin VPN zal\"e keetsay hintte ootsiyaawaa be'anaw danddayee.</li>\n  <li><strong>Geeshsha Mas'aafaa nabbabu k'oho gidiyaa sa'aan, meeze torrent go'ettoppite.</strong> Tor Browser baggana nu onion sayitiyaa, woy I2P giddon I2P torrent go'ettite; hewaan hintte tumu adiraashshay beettenna. (Torrentetuwaa Tor baggana wotsoppite: hintte adiraashshaa k'onc'c'issanaw danddayee, k'ay ubbaw Tor loddu ootsee.)</li>\n  <li><strong>Geeshsha Mas'aafay digetteedda gadiyaan, sooppe gishiyaawaa (seeding) aggenan de'oppite.</strong> Duge akussay polettiyaa wode, torrent essite.</li>\n  <li><strong>Ubbaa wodekka hintte duge akkeeddawaa checksum s'eellite</strong> (be'ite <a href=\"#verify\">Hintte duge akkeeddawaa s'eellite</a>). Torrent gakkiyaa shaakuwaa ubbaa s'eellee, shin attametteedda checksum mazggobii s'alalay fayilii nuwaa gidiyaawaa bessee.</li>\n</ul>\n<p>Torrentetuu hinttew saro gidiyaa sa'aan, unttunttu maaddanaw lo\"o ogiyaa: gishiidde de'iyaa asay ubbay appiyaa demussaa elleellissiyaawaanne digganaw metiyaawaa ootsee.</p>",
+      "req_web": "Magnet adiraashshaa dooyite, woy torrent woraajjumiyaan .torrent fayiliyaa duge akkite. Hawaanttu k'onc'c'e tiraakkaretuwaanne torrent netwoorkkiyaa bare huup'iyaw go'ettiino, hewaa diraw tiraakkaretuu digettinttokka ootsiidde de'iino.",
+      "req_i2p": "I2P bare torrent woraajjumiyaa (I2P router konsooliyaan de'iyaa I2PSnark): .torrent fayiliyaa duge akkiide hewaan gujjite. Ubbabaykka I2P giddon attee.",
+      "req_onion": "Onion sayitiyaan torrentetuu imettikkino: torrent Tor baggana wotsussay hintte adiraashshaa k'onc'c'issanaw danddayee. Hawaan suure duge akkite, woy I2P sayitiyaa torrentetuwaa I2P giddon go'ettite.",
+      "magnet": "magnet adiraashshaa",
+      "all": "Ubba duge akkiyaawaa itti torrentaan",
+      "not_yet": "Ha kessaa torrentetuu biro giigibeykkino."
+    },
+    "bibles": {
+      "title": "Ubba Geeshsha Mas'aafay barew: hinttenttoo giigissite",
+      "req": "Appiyaan de'iyaa ubba Geeshsha Mas'aafaykka bare huup'iyaw fayiliyaa, appiyaadan attametteeddawaa. Hinttew koshshiyaawaa s'alalaa doorite: hintte miishshaw appiyaa, hewaappe guyye hintte k'aalatoo Geeshsha Mas'aafatuwaanne kooshshatuwaa. Guutsa duge akkiyaawaa, k'ay hintte koyyennabay ayaynne baawa.",
+      "steps": "<ol>\n  <li>Hintte miishshaw appiyaa gelissite (Android bollan, Speed Reader Lite ubbaappe guutsaa), k'ay <a href=\"#verify\">Aa checksum s'eellite</a>.</li>\n  <li>Hawaappe garssanna hintte k'aalaa demmiide hintte koyyiyaa Geeshsha Mas'aafatuwaa, k'ay de'ooppe Aa kooshshaa duge akkite.</li>\n  <li>Appiyaan: ⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → <em>Fayiliyaappe gujjite</em>, k'ay ubba fayiletuwaa itti gede doorite. Appii ubba fayiliyaa s'eellee, k'ay laametteeddawaa is's'ee.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Kooshshatuwaa",
+      "req": "Speed Reader Litew, woy ay kessawukka itti kooshshaa gujjanaw (k'aalaa pakkiikka kooshshatuwaa oyk'k'eedda). Hintte k'aalaw kooshshaa duge akkite, hewaappe guyye appiyaan gujjite: ⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → <em>Fayiliyaappe gujjite</em>. Appii ubba kooshshaa fayiliyaa s'eellee, k'ay laametteeddawaa is's'ee.",
+      "files": {
+        "voice-en": "Inggiliizeetsuwaa (ubba Inggiliizeetsuwaa kooshshatuwaa)",
+        "voice-ar-female-arabic-1": "Araba: mac'c'a kooshshaa",
+        "voice-fa-male-persian-1": "Paarise: attuma kooshshaa 1",
+        "voice-fa-male-persian-2": "Paarise: attuma kooshshaa 2",
+        "voice-fr-female-french-1": "Firaansee: mac'c'a kooshshaa",
+        "voice-grc-female-greek-1": "Giriike: mac'c'a kooshshaa",
+        "voice-he-male-hebrew-1": "Ibraawe: attuma kooshshaa",
+        "voice-ko-female-korean-1": "Kooriyaa: mac'c'a kooshshaa"
+      },
+      "steps": "<ol>\n  <li>Kooshshaa fayiliyaa (.bsv) hintte silkiyaan duge akkite, woy yaa duuk'k'ite.</li>\n  <li>Appiyaan, ⚙ Giigissuwaa → 📚 Mas'aafatuwaa Minjjuwaa → <em>Fayiliyaappe gujjite</em> dooyiide, fayiliyaa doorite.</li>\n  <li>I <em>Gujetteedda</em> giyaa wode, kooshshaa ⚙ Giigissuwaa → 🔊 Sisussaan doorite.</li>\n</ol>\n<p>Kooshshatuu k'ay appiyaa Gishiyaa k'ulfiyaan silkiyaappe silkiyaw aad'd'anaw danddayiino.</p>",
+      "voice": "kooshshaa"
+    },
+    "source": {
+      "title": "Kumentsaa pulttuwaa koodiyaa",
+      "req": "Appiyaa ubba kessaa, Tails pakkiyaa, Live USBnne ha sayitetuwaa kees's'anaw koshshiyaabay ubbay. GPL-3.0 piik'aadiyaa.",
+      "files": {
+        "source": "Pulttuwaa koodiyaa (.tar.gz)"
+      },
+      "summary": "Wooti kees's'intto",
+      "steps": "<ol>\n  <li>Bili kessite: <code>tar -xzf {source}</code></li>\n  <li>Giddon de'iyaa <code>README.md</code> nabbabite: ubba kees'saw koshshiyaawaa paydee (Rust, Node.js, k'ay Androidw Android SDKnne NDK).</li>\n  <li><code>tools/build-release.sh</code>n kees's'ite, leemisoo <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Kooshshaa moodelatuunne haasayaa mootterii nu koodiyaa gidikkino, hewaa diraw giddon de'ikkino: <code>tools/fetch-voices.sh</code>nne <code>tools/fetch-onnxruntime.sh</code> unttuntta duge akkiide, ubba fayiliyaakka pulttuwaan s'aafetteedda checksummaana s'eelliino.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhonenne iPad (iOS) <span class=\"soon-tag\">Eellekka yaanawaa</span></h2>\n<p class=\"req\">iPhonenne iPad kessay giigiidde de'ee, k'ay haratuwaadankka c'oo gidanawaa.</p>\n<p>Hewaa gakkanaw hintte biraawzariyaan <a href=\"read/\">Intarneetiyaan nabbabite</a> go'ettiide nabbabanaw danddayiita.<!--onion--> iPhone bollan, ha sayitiyaa <em>Onion Browser</em>n dooyite; I Tor Project iOSaw zoriyaa biraawzariyaa. He s'omoosuwaan kooshshaa duge akkanaw doorooppe, I k'aykka d'ok'k'u giide nabbabanaw danddayee.<!--/onion--><!--i2p--> iPhonew I2P biraawzarii baawa: hewaa diraa nu onion sayitiyaa <em>Onion Browser</em>n dooyite.<!--/i2p--><!--web--> I k'aykka d'ok'k'u giide nabbabee, appiyaa bare kooshshatuu hintte biraawzariyaan ootsiidde.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Geeshsha Mas'aafaa",
+    "language": "K'aalaa",
+    "voice": "Kooshshaa"
+  },
+  "bibles_menu": {
+    "label": "Geeshsha Mas'aafatuwaa",
+    "bibles": "De'iyaa Geeshsha Mas'aafatuwaa",
+    "authentic": "Nuuni unttuntta tumuwaan wooti naagintto",
+    "corrections": "Suurissuwaa",
+    "bsb": "BSB"
+  }
+}

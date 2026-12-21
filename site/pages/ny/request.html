@@ -1,0 +1,37 @@
+<!-- title: Pemphani Baibulo lomasuliridwa | nav: request | description: Pemphani Baibulo lomasuliridwa kapena chilankhulo, kapena tumizani maganizo anu za pulogalamu. -->
+<h1>Pemphani Baibulo lomasuliridwa kapena tumizani maganizo</h1>
+<p class="lead">Tiuzeni chilankhulo kapena Baibulo lomwe mukufuna, nenani za vuto mu pulogalamu, kapena tiuzeni zomwe zingapangitse pulogalamuyi kukhala yabwino. Zopempha zimatithandiza kusankha Mabaibulo omwe tionjezera kenako. Mutha kutiwuzanso za kope la pulogalamu lomwe likugulitsidwa kapena kuperekedwa ngati lathu: nenani kumene munaliwona mu uthengawo.</p>
+
+<div class="note warn">
+  <p><strong>Musalembe chilichonse chomwe chingakudziwitseni inu kapena wina aliyense:</strong> palibe mayina, ma adilesi a imelo, manambala a foni, mipingo kapena malo. Sitingathe kuyankha mauthenga pano, ndipo timasunga zomwe mwalemba ndi tsiku lokha.</p>
+</div>
+
+<form class="form" method="post" action="request" accept-charset="utf-8">
+  <fieldset>
+    <legend>Izi ndi za chiyani?</legend>
+    <label class="choice"><input type="radio" name="kind" value="translation" checked> Baibulo lomasuliridwa kapena chilankhulo</label>
+    <label class="choice"><input type="radio" name="kind" value="bug"> Vuto kapena cholakwika mu pulogalamu</label>
+    <label class="choice"><input type="radio" name="kind" value="wording"> Kuwongolera mawu a pulogalamu</label>
+    <label class="choice"><input type="radio" name="kind" value="feedback"> Maganizo za pulogalamu kapena tsamba lino</label>
+    <label class="choice"><input type="radio" name="kind" value="report"> Kope lomwe likugulitsidwa, kapena kope losinthidwa lomwe likugwiritsa ntchito dzina lathu</label>
+  </fieldset>
+
+  <label for="language">Chilankhulo <span class="muted">(kwa pempho la Baibulo lomasuliridwa)</span></label>
+  <input id="language" name="language" type="text" maxlength="80" autocomplete="off" placeholder="mwachitsanzo Chiperesiya, Chitigrinya, Chiarabu">
+
+  <label for="translation">Baibulo lomasuliridwa, ngati mulidziwa <span class="muted">(ngati mukufuna)</span></label>
+  <input id="translation" name="translation" type="text" maxlength="120" autocomplete="off" placeholder="mwachitsanzo Baibulo Lakale la Chiperesiya 1895">
+
+  <label for="message">Uthenga <span class="muted">(ngati mukufuna kwa pempho la Baibulo lomasuliridwa)</span></label>
+  <textarea id="message" name="message" rows="6" maxlength="1000" autocomplete="off"></textarea>
+  <p class="muted small">Mpaka zilembo 1,000. Mutha kulemba mu chilankhulo chilichonse. Kwa vuto, nenani zomwe munachita, zomwe zinachitika, ndi mtundu wa pulogalamu (Zokonda → Za pulogalamu).</p>
+
+  <div class="trap" aria-hidden="true">
+    <label for="website">Siyani izi zopanda kanthu</label>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <button class="btn primary" type="submit">Tumizani</button>
+</form>
+
+<p class="muted small">Timaonjezera Baibulo lomasuliridwa pokhapokha ngati lili la public domain kapena lili ndi chilolezo chaulere, lokhulupirika, ndi lochokera ku gwero lodalirika (onani <a href="bibles.html">Mabaibulo omwe timagwiritsa ntchito</a>). Pempho la Baibulo lomwe lili ndi ufulu wa kukopera limatithandiza kudziwa kumene tingapemphe chilolezo kwa ofalitsa.</p>

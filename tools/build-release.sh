@@ -182,10 +182,19 @@ android() {
   python3 -I tools/stage-edition.py "$ed"
   local voices=english id="" label="" name
   case $ed in
-    english) name="bible-speed-reader-${V}-arm64" ;;
-    international) voices=international; stage_international_voices; id=org.biblespeedreader.international; label="Bible Speed Reader International"
+    # Names on the phone say which edition each is (0.3.19); Lite still never says "Bible".
+    english) label="English Bible Speed Reader"; name="bible-speed-reader-${V}-arm64" ;;
+    international) voices=international; stage_international_voices; id=org.biblespeedreader.international; label="Full International Bible Speed Reader"
                    name="bible-speed-reader-${V}-arm64-international" ;;
-    lite-*) voices=lite; id=org.rsvpreader.lite; label="Speed Reader"
+    lite-*) voices=lite; id=org.rsvpreader.lite
+            case $ed in
+              lite-africa) label="Lite Africa Speed Reader" ;;
+              lite-south-asia) label="Lite South Asia Speed Reader" ;;
+              lite-east-asia) label="Lite East Asia Speed Reader" ;;
+              lite-middle-east) label="Lite Middle East Speed Reader" ;;
+              lite-europe-americas) label="Lite Europe and Americas Speed Reader" ;;
+              *) echo "no name for $ed" >&2; exit 1 ;;
+            esac
             name="speed-reader-${ed}-${V}-$([[ $abi == armv7 ]] && echo armv7 || echo arm64)" ;;
     *) echo "unknown Android edition $ed" >&2; exit 1 ;;
   esac

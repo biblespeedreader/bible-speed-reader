@@ -1,0 +1,167 @@
+{
+  "_comment": "Site words in Afaan Oromoo: see en.json. Please have a native-speaking believer check this.",
+  "name": "Afaan Oromoo",
+  "dir": "ltr",
+  "skip": "Gara qabiyyeetti darbaa",
+  "languages": "Afaan",
+  "site_nav": "Marsariitii",
+  "nav": {
+    "index": "Fuula jalqabaa",
+    "reading": "Akkaataa dubbisuu",
+    "download": "Buufadhu",
+    "access": "Akkaataa itti argachuu",
+    "tools": "Meeshaalee",
+    "read": "Toora interneetii irratti dubbisi",
+    "security": "Nageenya",
+    "bibles": "Macaafota Qulqulluu",
+    "mission": "Ergama",
+    "editions": "Qophii irra jira",
+    "source": "Koodii Maddaa",
+    "request": "Gaaffiiwwan"
+  },
+  "here": {
+    "onion": "marsariitii onion",
+    "i2p": "marsariitii I2P",
+    "web": "marsariitii idilee"
+  },
+  "foot": [
+    "<strong>Bible Speed Reader yeroo hundumaa nama hundaaf bilisa.</strong> Gatiin hin jiru, beeksisni hin jiru, herregni hin jiru, hordoffiin hin jiru.",
+    "Isin {here} irra jirtu. Marsariitii sadii qabna: marsariitii idilee, marsariitii onion kan Tor, fi marsariitii I2P; hundi isaanii appii fi koodii mirkaneessaa (checksum) wal fakkaataa qabu (ilaalaa <a href=\"access.html\">Akkaataa itti argachuu</a>). Appicha marsariitiiwwan kanneen keessaa tokko qofa irraa fudhadhaa, koodii mirkaneessaas mirkaneeffadhaa.",
+    "Marsariitiin kun JavaScript, kuusaa daataa (cookies) fi maddoota alaa hin fayyadamu.",
+    "Maaloo <a href=\"mission.html#pray\">nuuf kadhadhaa</a>."
+  ],
+  "addr_tba": "teessoon booda ni beeksifama",
+  "how_to_install": "Akkaataa fe'uu",
+  "platforms": {
+    "android": {
+      "title": "Android",
+      "req": "Android 8.0 yookaan isa haaraa, bilbila 64-bit irratti (bilbiloota bara 2017 booda hojjetaman keessaa gara caalu). Lamaan kanneen keessaa tokko filadhaa, yookaan bilbiloota moofaa fi gatii gad aanaa qabaniif Speed Reader Lite armaan gadii filadhaa.",
+      "files": {
+        "android": "Maxxansa Afaan Ingilizii: KJV, BSB, barreeffamoota Ibrootaa fi Giriikii, sagaleewwan Afaan Ingilizii, Ibrootaa fi Giriikii waliin",
+        "android-intl": "Full International: Macaafni Qulqulluu hundinuu (afaanota {language_count}) fi sagaleen hundinuu keessa jiru. Buufata guddaa dha"
+      },
+      "steps": "<ol>\n  <li>Faayilichaa bilbila keessan irratti buufadhaa, yookaan kompiitara yookaan kaardii kuusaa irraa gara bilbilaatti garagalchaa.</li>\n  <li>Faayilichaa banaa. Android yoo gaafate, biraawzariin yookaan bulchaan faayilii keessan <em>appiiwwan hin beekamne akka fe'u</em> hayyamaa. Kun kan eegamu dha: appiin kun mana kuusaa appii (app store) irraa hin dhufu.</li>\n  <li><em>Install</em> tuqaa, sana booda Bible Speed Reader banaa.</li>\n</ol>\n<p>Maxxansi Afaan Ingilizii fi Full International appiiwwan adda addaa ti, furtuu tokkoon kan mallatteeffaman: lamaan isaanii wal biratti fe'uu dandeessu. Haaromfachuuf, faayilii haaraa maxxansa sanaa isa duraanii irratti fe'aa. Yaadannoowwanii fi mallattoowwan bakkaa keessan ni hafu.</p>\n<p><strong>Full International waan hundumaa of keessaa qaba.</strong> Waan isin barbaachisu qofa hambisuuf: appii keessatti, <em>⚙ Qindaa'ina → 📚 Kuusaa → 🌐 Afaanota filadhu</em> afaanota isin hin dubbifne ni dhoksa (wanti haqamu hin jiru). Bakka bilisa baasuuf, <em>🪶 Xiqqeessi</em>: Android appii fe'ame xiqqeessuu hin danda'u, kanaaf appiin Macaafota Qulqulluu fi sagaleewwan afaanota keessanii akka faayiliitti kuusee tarkaanfiiwwan isinitti agarsiisa: Speed Reader Lite fe'aa, faayiloota sana itti dabalaa, sana booda Full International haqaa.</p>"
+    },
+    "lite": {
+      "title": "Speed Reader Lite (Android)",
+      "req": "Appii xiqqaa bilbiloota moofaa fi gatii gad aanaa qabaniif, Android 8.0 yookaan isa haaraa. Macaafota Qulqulluu ja'an maxxansi hundinuu qabu (KJV, BSB, WLC, LXX, SBLGNT, BYZ) fi Macaafota Qulqulluu naannoo tokkoo qaba, sagalee garuu of keessaa hin qabu: sagaleewwan barbaaddan booda dabalaa. Bilbila irratti <em>Speed Reader</em> jedhamee waamama, maxxansoota kaan birattis fe'ama. Naannoo keessan filadhaa: bilbiloota bara 2017 booda hojjetaman gara caaluuf 64-bit, kanneen moofaaf 32-bit.",
+      "regions": {
+        "lite-africa": "Afrikaa",
+        "lite-south-asia": "Eeshiyaa Kibbaa",
+        "lite-east-asia": "Eeshiyaa Bahaa fi Kibba-Baha",
+        "lite-middle-east": "Baha Giddugaleessaa fi Eeshiyaa Giddugaleessaa",
+        "lite-europe-americas": "Awurooppaa fi Ameerikaawwan"
+      },
+      "abi": {
+        "arm64": "Bilbiloota 64-bit",
+        "armv7": "Bilbiloota 32-bit (moofaa)"
+      },
+      "steps": "<ol>\n  <li>Kam akka ta'e hin beektanii? Dura 64-bit yaalaa. Android appiin kun wal hin simatu yoo jedhe, 32-bit fayyadamaa.</li>\n  <li>Akkuma maxxansoota kaanii fe'aa (Android armaan olii ilaalaa).</li>\n  <li>Dhaggeeffachuuf, sagalee <a href=\"#voices\">Sagaleewwan</a> yookaan <a href=\"#langpacks\">paakeejii afaanii</a> irraa buufadhaa, sana booda <em>⚙ Qindaa'ina → 📚 Kuusaa → Faayilii irraa dabali</em>. Faayiloota hedduu yeroo tokkotti filachuu dandeessu.</li>\n  <li>Macaafa Qulqulluu naannoo biraa irraa dhufe: paakeejiin afaanii isaa haaluma kanaan isa dabala.</li>\n</ol>"
+    },
+    "windows": {
+      "title": "Windows",
+      "req": "Windows 10 yookaan 11, 64-bit. Maxxansi Afaan Ingilizii: KJV, BSB, barreeffamoota Ibrootaa fi Giriikii, sagaleewwan Afaan Ingilizii, Ibrootaa fi Giriikii waliin. Afaanota biroof: <a href=\"#langpacks\">paakeejiiwwan afaanii</a> dabalaa.",
+      "files": {
+        "windows-setup": "Sagantaa fe'umsaa: ofumaan isiniif fe'a, jechi iccitii bulchaa hin barbaachisu",
+        "windows": "Yookaan: appiin zip keessa, foldarii isaa keessaa hojjeta"
+      },
+      "steps": "<ol>\n  <li>Faayilii fe'umsaa foldarii tokko keessa kaa'aa. Afaanota biroof, paakeejii afaanii foldarii sanuma keessatti banaa (unzip), akka foldariin <em>Language packs</em> fe'umsa bira taa'u.</li>\n  <li>Fe'umsa jalqabaa. Windows SmartScreen yoo isin akeekkachiise, <em>More info</em> → <em>Run anyway</em> filadhaa.</li>\n  <li>Fe'umsi afaanota foldarii <em>Language packs</em> keessa jiran tarreessa: kanneen barbaaddan mallatteessaa, sana booda <em>Install</em>. Appiin yommuu banamu, tarree afaanota isaa keessatti duraanuu mallatteeffamaniiru: mirkaneessaa, innis isaan dabala. Booda: <em>⚙ Qindaa'ina → 📚 Kuusaa → 🌐 Afaanota filadhu</em>.</li>\n  <li>Haqachuuf: Windows <em>Settings → Apps → Bible Speed Reader → Uninstall</em>.</li>\n</ol>\n<p>Zip: harka mirgaatiin cuqaasaa, <em>Extract All</em> filadhaa, foldaricha banaa, <em>Bible Speed Reader.exe</em> hojjechiisaa; paakeejiwwan afaanii isa bira taa'u. Dogoggorri <code>VCRUNTIME140.dll</code> yookaan <code>MSVCP140.dll</code> yoo dubbate, kan Microsoft <em>Visual C++ Redistributable (x64)</em> fe'aatii irra deebi'aa yaalaa.</p>"
+    },
+    "mac": {
+      "title": "Mac",
+      "req": "Macoota pirooseesara Intel qabanii fi macOS 13 (Ventura) yookaan isa haaraa. Maxxansi Macoota Apple Silicon (M1 fi isaa haaraa) dhufaa jira.",
+      "files": {
+        "mac-dmg": "Suuraa diskii (.dmg)",
+        "mac-zip": "Yookaan: appiin zip keessa"
+      },
+      "steps": "<ol>\n  <li>.dmg banaatii <em>Bible Speed Reader</em> gara <em>Applications</em> harkisaa. (Zip irraa: isa banaatii, appii gara <em>Applications</em> sochoosaa.)</li>\n  <li>Yeroo jalqabaa, appii <em>Applications</em> keessa jiru Control-click godhaa, <em>Open</em> filadhaa, sana booda ammas <em>Open</em>.</li>\n  <li>Qabduun <em>Open</em> yoo hin jirre, yeroo tokko appii banuuf yaalaa, sana booda gara <em>System Settings</em> → <em>Privacy &amp; Security</em> dhaqaatii <em>Open Anyway</em> filadhaa.</li>\n</ol>\n<p>macOS kan akeekkachiisu appiin kun Apple biratti waan hin galmoofneef. Dura koodii mirkaneessaa armaan gadii ilaalaa.</p>"
+    },
+    "linux": {
+      "title": "Linux",
+      "req": "Kompiitaroota 64-bit (x86_64). Faayilii sirna keessaniif ta'u filadhaa.",
+      "files": {
+        "deb": "Debian, Ubuntu, Mint (.deb)",
+        "rpm": "Fedora, openSUSE (.rpm)",
+        "arch": "Arch, Manjaro (.pkg.tar.zst)",
+        "appimage": "Raabsa kamiyyuu (AppImage)"
+      },
+      "steps": "<pre>sudo apt install ./{deb}\nsudo dnf install ./{rpm}\nsudo pacman -U {arch}\nchmod +x {appimage} &amp;&amp; ./{appimage}</pre>\n<p>Sarara faayilii keessaniif ta'u fayyadamaa: isa jalqabaa .deb'f, sana booda .rpm, sana booda Arch, sana booda AppImage.</p>"
+    },
+    "tails": {
+      "title": "Tails",
+      "req": "Kompiitaroota Tails 7 yookaan isa haaraa, Kuusaa Dhaabbataa (Persistent Storage) waliin hojjetaniif. Jechi iccitii bulchiinsaa fi interneetiin hin barbaachisu. Afaanota saboota amantoonni itti ari'atamanii fi afaanota addunyaa gurguddoo of keessaa qaba; kam akka hambiftan isintu filata.",
+      "files": {
+        "tails": "Paakeejii Tails: appii fi skiriptii fe'umsa isaa"
+      },
+      "steps": "<ol>\n  <li>Tails keessatti, <em>Applications → Tails → Persistent Storage</em> banaatii <em>Persistent Folder</em> fi <em>Dotfiles</em> banaa. Tails irra deebi'aa jalqabsiisaatii Kuusaa Dhaabbataa keessan banaa.</li>\n  <li>Paakeejicha buufadhaa (yookaan ulee USB irraa garagalchaa), <a href=\"#verify\">koodii mirkaneessaa isaa mirkaneeffadhaa</a>, sana booda banaa: foldarii tokko keessatti banama.</li>\n  <li>Foldaricha gara <code>Persistent</code> sochoosaa, keessa isaa harka mirgaatiin cuqaasaa <em>Open in Terminal</em> filadhaa, sana booda hojjechiisaa: <code>sh install.sh</code></li>\n  <li>Bible Speed Reader <em>Applications → Education</em> keessaa banaa. Yaadannoowwanii fi mallattoowwan bakkaa keessan Kuusaa Dhaabbataa keessan kan iccitii ta'e (encrypted) keessatti eegamu.</li>\n</ol>\n<p>Haaromfachuuf, paakeejii haaraa waliin wal fakkaataa hojjedhaa. Tarkaanfiiwwan guutuu: <a href=\"tools.html#tails\">Kompiitaroota Tails</a>.</p>\n<p>Afaanota biroof, <a href=\"#langpacks\">paakeejii afaanii</a> foldaricha keessatti banaa, <code>sh install.sh</code> hojjechiisuu keessan dura. Kuusaa Dhaabbataa keessan keessatti afaanota kam akka hambiftan isin gaafata.</p>"
+    },
+    "live": {
+      "title": "Bible Speed Reader Live USB (Linux)",
+      "req": "Live Linux USB: sirna Linux xiqqaa ulee USB (4 GB yookaan isaa ol) irra jiru, kompiitara 64-bit gara caalu kamiifuu. Kallattiin gara appii Macaafa Qulqulluutti bana, network gonkumaa hin qabu, kompiitarri yommuu dhaamu waan hundumaa ni dagata.",
+      "files": {
+        "live": "Suuraa Live Linux USB (.iso)"
+      },
+      "steps": "<ol>\n  <li><a href=\"#verify\">Koodii mirkaneessaa suuraa sanaa mirkaneeffadhaa</a>.</li>\n  <li>Ulee USB irratti barreessaa (kun ulee sana ni haqa): balenaEtcher (Windows, Mac, Linux), Rufus haala \"DD image\" keessatti (Windows) yookaan GNOME Disks → <em>Restore Disk Image</em> (Linux) fayyadamaa.</li>\n  <li>Ulee sana kompiitaratti galchaa, kompiitaricha banaatii tarree jalqabbii keessatti ulee USB filadhaa (yeroo baay'ee F12, F11, F9 yookaan Esc).</li>\n</ol>\n<p>Tarree ulee sana gara ulee biraatti garagalchuu danda'u argachuuf appii cufaa. Tarkaanfiiwwan guutuu: <a href=\"tools.html#live\">Live USB</a>.</p>\n<p>Macaafa Qulqulluu hundumaa fi sagalee hundumaa qaba: fuulli jalqabaa afaanota kam akka agarsiisu gaafata.</p>"
+    },
+    "langpacks": {
+      "title": "Paakeejiwwan afaanii",
+      "req": "Macaafota Qulqulluu fi sagaleewwan afaan tokkoo, maxxansa kamiifuu. Macaafni Qulqulluu hundinuu nuun mallatteeffameera, sagaleen hundinuus tarree appii mataa isaa waliin madaalamee ilaalama: wanti jijjiirame kamuu ni didama.",
+      "all": "Afaanota hunda tokko keessatti",
+      "deb": "paakeejii Debian fi Ubuntu'f",
+      "steps": "<ol>\n  <li>Windows, Linux, Tails: paakeejicha banaa akka foldariin isaa <em>Language packs</em> appii bira taa'u (fe'umsa yookaan <em>Bible Speed Reader.exe</em>, AppImage, yookaan <em>install.sh</em> kan Tails bira), sana booda appii banaatii afaan keessan mallatteessaa.</li>\n  <li>Bilbila yookaan Mac: isa banaa, sana booda <em>⚙ Qindaa'ina → 📚 Kuusaa → Faayilii irraa dabali</em> faayiloota .bsr fi .bsv filadhaa.</li>\n  <li>Debian yookaan Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, sana booda appii keessatti afaanicha mallatteessaa.</li>\n</ol>"
+    },
+    "torrents": {
+      "title": "Torrents",
+      "warning": "<p><strong>Torrent fayyadamuu keessan dura, eenyu akka isin argu beekaa.</strong> Torrent faayilichaa namoota biraa isa qaban irraa buusa, yeroo isin buufattanis deebisee isaan waliin qooda. Kun jechuun:</p>\n<ul>\n  <li><strong>Namni faayilii wal fakkaataa buufatu hundinuu teessoo interneetii keessan arguu danda'a.</strong> Mootummoonni fi dhaabbileen tokko tokko eenyu akka maal buufatu ilaaluuf torrentota hordofu. Tracker (sarvarii buufattoota walitti beeksisu) innis teessoo keessan ni arga.</li>\n  <li><strong>VPN amanamummaa qofa bakka jijjiira.</strong> Teessoo keessan namoota biraa torrent keessa jiran irraa ni dhoksa, garuu dhaabbatni VPN maal akka hojjettan arguu danda'a.</li>\n  <li><strong>Bakka Macaafa Qulqulluu dubbisuun balaa ta'etti, torrent idilee hin fayyadaminaa.</strong> Marsariitii onion keenya karaa Tor Browser, yookaan torrent I2P I2P keessatti fayyadamaa, achitti teessoon keessan dhugaan hin mul'atu. (Torrentota karaa Tor hin hojjechiisinaa: teessoo keessan mul'isuu danda'a, Tor hundumaafis ni suuta godha.)</li>\n  <li><strong>Biyya dhorka jiru keessatti mana keessan irraa qooduu (seeding) itti hin fufinaa.</strong> Buufanni yommuu xumuramu, torrent dhaabaa.</li>\n  <li><strong>Yeroo hundumaa koodii mirkaneessaa</strong> waan buufattanii ilaalaa (ilaalaa <a href=\"#verify\">Buufata keessan mirkaneeffadhaa</a>). Torrent kutaa tokkoo tokkoon yommuu dhufu ni mirkaneessa, garuu faayilichi kan keenya ta'uu kan agarsiisu tarree koodii mirkaneessaa mallatteeffame qofa.</li>\n</ul>\n<p>Bakka torrentonni isiniif nageenya qabanitti, gargaaruuf karaa gaarii dha: namni qooduu itti fufu hundinuu appii argachuu saffisiisa, dhorkuus rakkisaa godha.</p>",
+      "req_web": "Sagantaa torrent keessatti magnet link banaa, yookaan faayilii .torrent buufadhaa. Kunneen trackerota uummataa fi network torrent mataa isaa fayyadamu, kanaaf trackeronni yoo dhorkaman illee hojjechuu itti fufu.",
+      "req_i2p": "Sagantaa torrent kan I2P mataa isaatiif (I2PSnark, konsoolii router I2P keessatti): faayilii .torrent buufadhaatii achitti dabalaa. Wanti hundinuu I2P keessatti hafa.",
+      "req_onion": "Marsariitii onion irratti torrentonni hin kennaman: torrent karaa Tor hojjechiisuun teessoo keessan mul'isuu danda'a. Asumatti kallattiin buufadhaa, yookaan torrentota marsariitii I2P I2P keessatti fayyadamaa.",
+      "magnet": "magnet link",
+      "all": "Buufata hunda torrent tokko keessatti",
+      "not_yet": "Torrentonni maxxansa kanaa ammaaf hin qophoofne."
+    },
+    "bibles": {
+      "title": "Macaafa Qulqulluu tokkoo tokkoon: kan keessan ofumaaf qopheessaa",
+      "req": "Macaafni Qulqulluu appii keessa jiru hundinuu faayilii mataa isaas qaba, akkuma appii mallatteeffame. Waan isin barbaachisu qofa filadhaa: appii meeshaa keessaniif, sana booda Macaafota Qulqulluu fi sagaleewwan afaanota keessaniif. Buufata xiqqaa, waan hin barbaanne tokko illee malee.",
+      "steps": "<ol>\n  <li>Appii meeshaa keessaniif fe'aa (Android irratti, Speed Reader Lite isa hunda caalaa xiqqaa dha), <a href=\"#verify\">koodii mirkaneessaa isaas mirkaneeffadhaa</a>.</li>\n  <li>Afaan keessan armaan gadii banaatii Macaafota Qulqulluu barbaaddan buufadhaa, sagalee isaas yoo jiraate.</li>\n  <li>Appii keessatti: ⚙ Qindaa'ina → 📚 Kuusaa → <em>Faayilii irraa dabali</em>, faayiloota hundumaas yeroo tokkotti filadhaa. Appiin faayilii hundumaa ni mirkaneessa, kan jijjiirames ni dida.</li>\n</ol>"
+    },
+    "voices": {
+      "title": "Sagaleewwan",
+      "req": "Speed Reader Lite'f, yookaan sagalee tokko maxxansa kamiyyuutti dabaluuf (paakeejiin afaanii sagaleewwanis qaba). Sagalee afaan keessanii buufadhaa, sana booda appii keessatti dabalaa: ⚙ Qindaa'ina → 📚 Kuusaa → <em>Faayilii irraa dabali</em>. Appiin faayilii sagalee hundumaa ni mirkaneessa, kan jijjiirames ni dida.",
+      "files": {
+        "voice-en": "Afaan Ingilizii (sagaleewwan Afaan Ingilizii hundumaa)",
+        "voice-ar-female-arabic-1": "Afaan Arabaa: sagalee dubartii",
+        "voice-fa-male-persian-1": "Afaan Faarsi: sagalee dhiiraa 1",
+        "voice-fa-male-persian-2": "Afaan Faarsi: sagalee dhiiraa 2",
+        "voice-fr-female-french-1": "Afaan Faransaayii: sagalee dubartii",
+        "voice-grc-female-greek-1": "Afaan Giriikii: sagalee dubartii",
+        "voice-he-male-hebrew-1": "Afaan Ibrootaa: sagalee dhiiraa",
+        "voice-ko-female-korean-1": "Afaan Kooriyaa: sagalee dubartii"
+      },
+      "steps": "<ol>\n  <li>Faayilii sagalee (.bsv) bilbila keessan irratti buufadhaa, yookaan achitti garagalchaa.</li>\n  <li>Appii keessatti, ⚙ Qindaa'ina → 📚 Kuusaa → <em>Faayilii irraa dabali</em> banaatii faayilichaa filadhaa.</li>\n  <li>Yommuu <em>Dabalameera</em> jedhu, sagalee sana ⚙ Qindaa'ina → 🔊 Dhaggeeffachuu keessatti filadhaa.</li>\n</ol>\n<p>Sagaleewwan qabduu Qoodi kan appiitiin bilbila irraa gara bilbilaatti darbuu danda'u.</p>",
+      "voice": "sagalee"
+    },
+    "source": {
+      "title": "Koodii maddaa guutuu",
+      "req": "Wanti maxxansa appii hundumaa, paakeejii Tails, Live USB fi marsariitiiwwan kanneen ijaaruuf barbaachisu hundinuu. Hayyama GPL-3.0.",
+      "files": {
+        "source": "Koodii maddaa (.tar.gz)"
+      },
+      "summary": "Akkaataa ijaaruu",
+      "steps": "<ol>\n  <li>Baasaa: <code>tar -xzf {source}</code></li>\n  <li><code>README.md</code> keessa jiru dubbisaa: ijaarsi tokkoo tokkoon maal akka barbaadu tarreessa (Rust, Node.js, Android'f immoo Android SDK fi NDK).</li>\n  <li><code>tools/build-release.sh</code> tiin ijaaraa, fakkeenyaaf <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Moodeelonni sagalee fi injiniin haasaa koodii keenya miti, kanaaf keessa hin jiran: <code>tools/fetch-voices.sh</code> fi <code>tools/fetch-onnxruntime.sh</code> isaan buusanii faayilii hundumaa koodii mirkaneessaa koodii maddaa keessatti barreeffame waliin mirkaneessu.</p>"
+    }
+  },
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone fi iPad (iOS) <span class=\"soon-tag\">Dhihootti</span></h2>\n<p class=\"req\">Maxxansi iPhone fi iPad qophaa'aa jira, akkuma kanneen kaanii bilisa ta'a.</p>\n<p>Hamma sanaatti biraawzarii keessan keessatti <a href=\"read/\">Toora interneetii irratti dubbisi</a> fayyadamuun dubbisuu dandeessu.<!--onion--> iPhone irratti, marsariitii kana <em>Onion Browser</em>, biraawzarii Pirojektiin Tor iOS'f gorsu, keessatti banaa. Innis sagaleedhaan dubbisuu danda'a, yoo isin daawwannaa sana irratti sagalee buufachuu filattan.<!--/onion--><!--i2p--> iPhone'f biraawzariin I2P hin jiru: kanaa mannaa marsariitii onion keenya <em>Onion Browser</em> keessatti banaa.<!--/i2p--><!--web--> Innis sagaleedhaan dubbisa, sagaleewwan appii mataa isaa biraawzarii keessan keessatti hojjechuun.<!--/web--></p>\n</section>",
+  "bible_table": {
+    "bible": "Macaafa Qulqulluu",
+    "language": "Afaan",
+    "voice": "Sagalee"
+  },
+  "bibles_menu": {
+    "label": "Macaafota Qulqulluu",
+    "bibles": "Macaafota Qulqulluu argaman",
+    "authentic": "Akkaataa dhugaa isaanii itti eegnu",
+    "corrections": "Sirreeffamoota",
+    "bsb": "BSB"
+  }
+}

@@ -14,13 +14,13 @@ use std::collections::HashMap;
 use std::io::{Read, Seek, SeekFrom};
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicBool, Ordering};
-use std::sync::{Arc, Mutex};
+use std::sync::{Arc, Condvar, Mutex};
 
 use serde_json::{json, Value};
 
 use crate::audio;
 use crate::speech::{voice_lang, Style};
-use bsr_speechtext::{english_pieces, espeak_pieces, greek_pieces, hebrew_pieces, mandarin_pieces, word_times, Piece};
+use bsr_speechtext::{english_pieces, english_pieces_quick_start, espeak_pieces, greek_pieces, hebrew_pieces, mandarin_pieces, word_times, Piece};
 #[cfg(test)]
 use bsr_speechtext::greek_for_piper;
 
@@ -93,6 +93,12 @@ struct Spoken {
     words: Vec<(u32, u32)>,
 }
 
+impl Spoken {
+    fn secs(&self) -> f32 {
+        self.samples.len() as f32 / self.rate.max(1) as f32
+    }
+}
+
 struct KokoroLoaded {
     model: Arc<bsr_kokoro::Model>,
     voices: bsr_kokoro::Voices,
@@ -117,8 +123,30 @@ pub struct Voices {
     mandarin: Mutex<Option<Arc<MandarinLoaded>>>,
     piper: Mutex<HashMap<String, Arc<bsr_kokoro::piper::Voice>>>,
     current: Mutex<Option<Current>>,
-    /// The next verse's first piece, made ahead: (key, audio).
-    ahead: Arc<Mutex<Option<(String, Spoken)>>>,
+    /// Pieces made ahead, for the following verses.
+    ahead: Arc<(Mutex<Ahead>, Condvar)>,
+    /// Tells the last verse's worker to stop making pieces ahead.
+    making_ahead: Mutex<Option<Arc<AtomicBool>>>,
+    output: Arc<audio::Output>,
+    /// One voice loads at a time (a warm-up and the first verse may both want it).
+    loading: Mutex<()>,
+    /// How fast the natural English voices make speech here: (seconds of sound, seconds spent).
+    english_pace: Arc<Mutex<(f32, f32)>>,
+}
+
+/// The natural English voice is too slow for this device when, over this much speech, it makes
+/// less than `SLOW_PACE` seconds of sound per second: listening would keep pausing.
+const SLOW_AFTER_SECS: f32 = 20.0;
+const SLOW_PACE: f32 = 0.9;
+
+/// How much of the following verses to have ready while one is read (seconds of sound).
+const AHEAD_SECS: f32 = 20.0;
+
+/// Pieces made ahead, by key (voice settings + text), and those being made now.
+#[derive(Default)]
+struct Ahead {
+    ready: HashMap<String, Spoken>,
+    making: std::collections::HashSet<String>,
 }
 
 impl Voices {
@@ -138,6 +166,10 @@ impl Voices {
             piper: Mutex::default(),
             current: Mutex::default(),
             ahead: Arc::default(),
+            making_ahead: Mutex::default(),
+            output: Arc::default(),
+            loading: Mutex::default(),
+            english_pace: Arc::default(),
         }
     }
 
@@ -160,12 +192,21 @@ impl Voices {
     pub fn list(&self, lang: &str) -> Vec<Value> {
         let vl = voice_lang(lang);
         let entry = |p: &Value| Some(json!({ "id": p["id"].as_str()?, "name": p["name"].as_str()? }));
+        // Piper voices of this language (for English: the fast voice, after the natural ones).
+        let piper = || -> Vec<Value> {
+            self.manifest["piper"].as_array().into_iter().flatten()
+                .filter(|p| p["lang"] == vl && self.has_files(&[&p["model"], &p["config"]]))
+                .filter_map(entry).collect()
+        };
         if vl == "en" {
             let en = &self.manifest["english"];
-            if !self.has_files(&[&en["model"], &en["voices"]]) {
-                return vec![];
-            }
-            return en["presets"].as_array().into_iter().flatten().filter_map(entry).collect();
+            let mut out: Vec<Value> = if self.has_files(&[&en["model"], &en["voices"]]) {
+                en["presets"].as_array().into_iter().flatten().filter_map(entry).collect()
+            } else {
+                vec![]
+            };
+            out.extend(piper());
+            return out;
         }
         if vl == "zh" {
             let zh = &self.manifest["mandarin"];
@@ -174,9 +215,7 @@ impl Voices {
             }
             return zh["presets"].as_array().into_iter().flatten().filter_map(entry).collect();
         }
-        self.manifest["piper"].as_array().into_iter().flatten()
-            .filter(|p| p["lang"] == vl && self.has_files(&[&p["model"], &p["config"]]))
-            .filter_map(entry).collect()
+        piper()
     }
 
     /// Does this app have all these voice files (built in or added)?
@@ -306,7 +345,8 @@ impl Voices {
                 None => have.first().and_then(|v| v["id"].as_str()).ok_or("There's no voice for this language yet.")?.to_string(),
             }
         };
-        if vl == "en" {
+        let piper = self.manifest["piper"].as_array().into_iter().flatten().find(|p| p["id"] == id.as_str());
+        if vl == "en" && piper.is_none() {
             let p = self.manifest["english"]["presets"].as_array().into_iter().flatten().find(|p| p["id"] == id.as_str()).ok_or("Unknown voice.")?;
             let num = |k: &str| p[k].as_f64().unwrap_or(1.0) as f32;
             let recipe = p["recipe"].as_str().unwrap_or_default().to_string();
@@ -399,14 +439,14 @@ impl Voices {
     }
 
     /// Read one verse aloud. `on_words` is called as each piece starts, with its words' times
-    /// from then. `next` (the following verse) is prepared in advance.
+    /// from then. `next` (the following verses, in order) is made ahead, up to [`AHEAD_SECS`].
     pub async fn speak(
         self: &Arc<Self>,
         id: u64,
         text: &str,
         lang: &str,
         style: &Style,
-        next: Option<String>,
+        next: Vec<String>,
         on_words: impl Fn(Vec<(u32, u32)>) + Send + Sync + 'static,
     ) -> Result<(), String> {
         let engine = self.engine(&style.voice, lang)?;
@@ -415,9 +455,16 @@ impl Voices {
         if let Some(prev) = self.current.lock().unwrap().replace(Current { id, cancel: cancel.clone() }) {
             prev.cancel.store(true, Ordering::Relaxed);
         }
+        // The last verse's worker stops making pieces ahead (after the one it's on, which this
+        // verse may be waiting for).
+        let more = Arc::new(AtomicBool::new(true));
+        if let Some(prev) = self.making_ahead.lock().unwrap().replace(more.clone()) {
+            prev.store(false, Ordering::Relaxed);
+        }
         let (me, text, c) = (self.clone(), text.to_string(), cancel.clone());
         let (rate, user_pitch) = (style.rate as f32, style.pitch as f32);
         let result = tokio::task::spawn_blocking(move || -> Result<(), String> {
+            let loading = me.loading.lock().unwrap_or_else(|e| e.into_inner());
             // How to make one piece's sound, and the pieces of a verse.
             let (make, pieces_of): (Box<dyn Fn(&Piece) -> Result<Spoken, String> + Send + Sync>, Box<dyn Fn(&str) -> Result<Vec<Piece>, String> + Send + Sync>) = match &engine {
                 Engine::Kokoro { recipe, pitch, speed, british } => {
@@ -427,11 +474,17 @@ impl Voices {
                     // A higher pitch is played faster, so make it slower to keep the pace.
                     let speed = (rate * speed / pitch).clamp(0.5, 2.0);
                     let british = *british;
+                    let pace = me.english_pace.clone();
                     (
                         Box::new(move |p: &Piece| {
+                            let t = std::time::Instant::now();
                             let ph = bsr_kokoro::phonemize(&p.say, british).map_err(|e| e.to_string())?;
                             let audio = loaded.model.synth(&bsr_kokoro::tokenize(&ph), &style, speed).map_err(|e| e.to_string())?;
-                            Ok(finish(&audio, bsr_kokoro::SAMPLE_RATE, pitch, &p.words))
+                            let spoken = finish(&audio, bsr_kokoro::SAMPLE_RATE, pitch, &p.words);
+                            let mut pace = pace.lock().unwrap();
+                            pace.0 += spoken.secs();
+                            pace.1 += t.elapsed().as_secs_f32();
+                            Ok(spoken)
                         }),
                         Box::new(|t: &str| Ok(english_pieces(t))),
                     )
@@ -468,20 +521,41 @@ impl Voices {
                     )
                 }
             };
+            drop(loading);
             let key = format!("{engine:?}|{rate}|{user_pitch}|");
-            let pieces = pieces_of(&text)?;
-            let first_next = next.as_deref().map(&pieces_of).transpose()?.and_then(|p| p.into_iter().next());
+            let mut pieces = pieces_of(&text)?;
+            // English with nothing made ahead (▶, or a jump): start with a short piece.
+            if matches!(engine, Engine::Kokoro { .. }) {
+                let k = pieces.first().map(|p| format!("{key}{}", p.say)).unwrap_or_default();
+                let a = me.ahead.0.lock().unwrap();
+                if !a.ready.contains_key(&k) && !a.making.contains(&k) {
+                    pieces = english_pieces_quick_start(&text);
+                }
+            }
+            let mut following = Vec::new();
+            for t in &next {
+                following.extend(pieces_of(t)?);
+            }
+            // Keep only what this verse and the following ones need (another place, or other
+            // settings, make the rest useless).
+            {
+                let keep: std::collections::HashSet<String> = pieces.iter().chain(&following).map(|p| format!("{key}{}", p.say)).collect();
+                me.ahead.0.lock().unwrap().ready.retain(|k, _| keep.contains(k));
+            }
             let (tx, rx) = std::sync::mpsc::channel::<audio::Chunk>();
             let on_words = Arc::new(on_words);
             let (c2, me2) = (c.clone(), me.clone());
-            let worker = std::thread::spawn(move || -> Result<(), String> {
-                for (n, piece) in pieces.iter().enumerate() {
+            // This verse's result comes back as soon as its pieces are made; the worker then goes
+            // on making the following verses' pieces, unwaited.
+            let (made_tx, made_rx) = std::sync::mpsc::channel::<Result<(), String>>();
+            std::thread::spawn(move || {
+                let current = (|| -> Result<(), String> {
+                for piece in &pieces {
                     if c2.load(Ordering::Relaxed) {
                         return Ok(());
                     }
                     let k = format!("{key}{}", piece.say);
-                    let cached = me2.ahead.lock().unwrap().take().filter(|(kk, _)| n == 0 && *kk == k).map(|(_, s)| s);
-                    let spoken = match cached {
+                    let spoken = match ready_or_wait(&me2.ahead, &k) {
                         Some(s) => s,
                         None => make(piece)?,
                     };
@@ -500,17 +574,38 @@ impl Voices {
                         return Ok(());
                     }
                 }
-                drop(tx);
-                // Make the next verse's first piece while this one finishes playing.
-                if let Some(p) = first_next {
-                    if !c2.load(Ordering::Relaxed) {
-                        if let Ok(sp) = make(&p) {
-                            *me2.ahead.lock().unwrap() = Some((format!("{key}{}", p.say), sp));
-                        }
-                    }
-                }
                 Ok(())
+                })();
+                drop(tx);
+                let _ = made_tx.send(current);
+                // Make the following verses' pieces while this one plays, until there's enough
+                // ready, or the next verse (or a stop) takes over.
+                let mut secs = 0.0;
+                for p in &following {
+                    if secs >= AHEAD_SECS || !more.load(Ordering::Relaxed) {
+                        break;
+                    }
+                    let k = format!("{key}{}", p.say);
+                    let (lock, cv) = &*me2.ahead;
+                    {
+                        let mut a = lock.lock().unwrap();
+                        if let Some(sp) = a.ready.get(&k) {
+                            secs += sp.secs();
+                            continue;
+                        }
+                        a.making.insert(k.clone());
+                    }
+                    let made = make(p);
+                    let mut a = lock.lock().unwrap();
+                    a.making.remove(&k);
+                    if let Ok(sp) = made {
+                        secs += sp.secs();
+                        a.ready.insert(k, sp);
+                    }
+                    cv.notify_all();
+                }
             });
+            let made = move || made_rx.recv().unwrap_or_else(|_| Err("The voice stopped unexpectedly.".into()));
             #[cfg(debug_assertions)]
             if std::env::var_os("BSR_SELFTEST").is_some() {
                 // Silent in the self-test, at four times real speed, so the page's word
@@ -525,12 +620,11 @@ impl Voices {
                         std::thread::sleep(std::time::Duration::from_millis(10));
                     }
                 }
-                return worker.join().map_err(|_| "voice worker failed".to_string())?;
+                return made();
             }
-            let played = audio::play_stream(rx, &c);
+            let played = me.output.play(rx, &c);
             c.store(true, Ordering::Relaxed);
-            let made = worker.join().map_err(|_| "voice worker failed".to_string())?;
-            made.and(played)
+            made().and(played)
         })
         .await
         .map_err(|e| e.to_string())?;
@@ -541,12 +635,87 @@ impl Voices {
         result
     }
 
+    /// Load a language's voice in the background and run it once, so the first verse read
+    /// aloud starts sooner. Does nothing if it's already loaded.
+    pub async fn warm(self: &Arc<Self>, lang: &str, voice: &str) -> Result<(), String> {
+        let engine = self.engine(voice, lang)?;
+        let me = self.clone();
+        tokio::task::spawn_blocking(move || -> Result<(), String> {
+            let fresh = {
+                let _loading = me.loading.lock().unwrap_or_else(|e| e.into_inner());
+                match &engine {
+                    Engine::Kokoro { .. } => me.kokoro.lock().unwrap().is_none() && me.load_kokoro().is_ok(),
+                    Engine::Mandarin { .. } => me.mandarin.lock().unwrap().is_none() && me.load_mandarin().is_ok(),
+                    Engine::Piper { id, .. } => !me.piper.lock().unwrap().contains_key(id) && me.load_piper(id).is_ok(),
+                }
+            };
+            // The first run of a model is the slowest: do it now, on a single word.
+            if fresh {
+                match &engine {
+                    Engine::Kokoro { recipe, british, .. } => {
+                        let l = me.load_kokoro()?;
+                        let st = l.voices.blend(recipe).map_err(|e| e.to_string())?;
+                        let ph = bsr_kokoro::phonemize("Amen.", *british).map_err(|e| e.to_string())?;
+                        l.model.synth(&bsr_kokoro::tokenize(&ph), &st, 1.0).map_err(|e| e.to_string())?;
+                    }
+                    Engine::Piper { id, .. } => {
+                        let _ = me.load_piper(id)?.synth("amen", 1.0);
+                    }
+                    Engine::Mandarin { .. } => {}
+                }
+            }
+            Ok(())
+        })
+        .await
+        .map_err(|e| e.to_string())?
+    }
+
+    /// True when `voice` is a natural English voice and this device makes it too slowly to
+    /// keep up (the app then offers the fast English voice).
+    pub fn too_slow(&self, voice: &str, lang: &str) -> bool {
+        let (sound, spent) = *self.english_pace.lock().unwrap();
+        matches!(self.engine(voice, lang), Ok(Engine::Kokoro { .. })) && slow_pace(sound, spent)
+    }
+
     /// Stop the verse being read if it was started at or before `up_to`.
     pub fn stop(&self, up_to: u64) {
         let mut cur = self.current.lock().unwrap();
         if cur.as_ref().is_some_and(|c| c.id <= up_to) {
             cur.take().unwrap().cancel.store(true, Ordering::Relaxed);
         }
+    }
+}
+
+/// Too slow: enough speech made to judge, and less sound made than the time it took.
+fn slow_pace(sound: f32, spent: f32) -> bool {
+    sound >= SLOW_AFTER_SECS && sound < SLOW_PACE * spent
+}
+
+#[cfg(test)]
+mod pace_tests {
+    use super::slow_pace;
+
+    #[test]
+    fn too_slow_only_after_enough_speech_and_below_real_time() {
+        assert!(!slow_pace(10.0, 20.0), "too little speech to judge");
+        assert!(slow_pace(30.0, 45.0), "0.67x real time (this PC's natural voice)");
+        assert!(!slow_pace(30.0, 31.0), "about real time: the look-ahead covers it");
+        assert!(!slow_pace(30.0, 3.0), "fast");
+    }
+}
+
+/// A piece made ahead, or (if one is being made now) once it's ready; else None.
+fn ready_or_wait(ahead: &(Mutex<Ahead>, Condvar), key: &str) -> Option<Spoken> {
+    let (lock, cv) = ahead;
+    let mut a = lock.lock().unwrap();
+    loop {
+        if let Some(s) = a.ready.remove(key) {
+            return Some(s);
+        }
+        if !a.making.contains(key) {
+            return None;
+        }
+        a = cv.wait(a).unwrap();
     }
 }
 
@@ -613,6 +782,21 @@ mod tests {
             std::fs::write(dir.join(n), b"").unwrap();
         }
         Voices::new(std::env::temp_dir(), vec![], Some(Source::Dir(dir)))
+    }
+
+    #[test]
+    fn the_fast_english_voice_comes_after_the_natural_ones() {
+        let dir = std::env::temp_dir().join(format!("bsr-voices-fast-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        for n in ["kokoro.onnx", "kokoro.kvx", "en_US-joe-medium.onnx", "en_US-joe-medium.onnx.json"] {
+            std::fs::write(dir.join(n), b"").unwrap();
+        }
+        let v = Voices::new(std::env::temp_dir(), vec![], Some(Source::Dir(dir)));
+        let en = v.list("en");
+        assert_eq!(en.len(), 22);
+        assert_eq!(en[21]["id"], "fast-male-american-1");
+        assert_eq!(v.engine("fast-male-american-1", "en").unwrap(), Engine::Piper { id: "fast-male-american-1".into(), length_scale: 1.0 });
+        assert!(matches!(v.engine("", "en").unwrap(), Engine::Kokoro { .. }), "the natural voice stays the default");
     }
 
     #[test]
@@ -716,7 +900,7 @@ mod tests {
             let t = std::time::Instant::now();
             let words = Arc::new(Mutex::new(0usize));
             let w2 = words.clone();
-            tauri::async_runtime::block_on(v.speak(1, text, lang, &Style::default(), Some(next.into()), move |ws| *w2.lock().unwrap() += ws.len())).unwrap();
+            tauri::async_runtime::block_on(v.speak(1, text, lang, &Style::default(), vec![next.into()], move |ws| *w2.lock().unwrap() += ws.len())).unwrap();
             eprintln!("{lang}: {} words timed in {:?}", words.lock().unwrap(), t.elapsed());
         }
     }
@@ -876,5 +1060,118 @@ mod tests {
             }
             eprintln!("PACE {lang} ls={length_scale} {syl} syllables {secs:.1}s {:.3} s/syllable", secs / syl as f64);
         }
+    }
+}
+
+#[cfg(test)]
+mod measure {
+    use super::*;
+
+    /// How fast each voice makes speech here: seconds of sound per second of work (>1 = faster
+    /// than it plays). BSR_ORT_LIB=…/libonnxruntime.so BSR_VOICES_DIR=…/voices `-- --ignored`
+    #[test]
+    #[ignore]
+    fn speed_of_making_speech() {
+        let v = Voices::new(std::env::temp_dir().join("bsr-voices-real"), runtime_candidates(None), Some(Source::Dir(std::env::var_os("BSR_VOICES_DIR").unwrap().into())));
+        let en = "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.";
+        let Engine::Kokoro { recipe, .. } = v.engine("", "en").unwrap() else { panic!() };
+        let t = std::time::Instant::now();
+        let l = v.load_kokoro().unwrap();
+        eprintln!("load {:?} threads {}", t.elapsed(), Voices::threads());
+        let st = l.voices.blend(&recipe).unwrap();
+        let (mut work, mut sound) = (0.0, 0.0);
+        for (i, p) in english_pieces(en).iter().enumerate() {
+            let t = std::time::Instant::now();
+            let ph = bsr_kokoro::phonemize(&p.say, false).unwrap();
+            let a = l.model.synth(&bsr_kokoro::tokenize(&ph), &st, 1.0).unwrap();
+            let (w, s) = (t.elapsed().as_secs_f64(), a.len() as f64 / bsr_kokoro::SAMPLE_RATE as f64);
+            eprintln!("piece {i}: {} chars, {s:.2}s of sound in {w:.2}s", p.say.len());
+            if i > 0 { work += w; sound += s; }
+        }
+        eprintln!("SPEED en {:.2}x real time", sound / work);
+    }
+
+    /// Psalm 23:1-4 from each English Piper voice in BSR_PIPER_EN_DIR, as WAV files there, with
+    /// each voice's speed. BSR_ORT_LIB=… `-- --ignored`
+    #[test]
+    #[ignore]
+    fn english_piper_samples() {
+        let dir = PathBuf::from(std::env::var_os("BSR_PIPER_EN_DIR").unwrap());
+        let v = Voices::new(std::env::temp_dir().join("bsr-voices-real"), runtime_candidates(None), None);
+        bsr_espeak::init(&v.espeak_dir).unwrap();
+        let text = "The LORD is my shepherd; I shall not want. He maketh me to lie down in green pastures: he leadeth me beside the still waters. He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake. Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.";
+        let mut names: Vec<_> = std::fs::read_dir(&dir).unwrap().filter_map(|e| e.ok()).map(|e| e.path()).filter(|p| p.extension().is_some_and(|x| x == "onnx")).collect();
+        names.sort();
+        for model in names {
+            let config = bsr_kokoro::piper::Config::parse(&std::fs::read(model.with_extension("onnx.json")).unwrap()).unwrap();
+            let rate = config.sample_rate;
+            let bytes = std::fs::read(&model).unwrap();
+            let voice = v.with_runtime(|rt| bsr_kokoro::piper::Voice::load_bytes(rt, &bytes, config.clone(), Voices::threads())).unwrap();
+            let (mut all, mut work) = (Vec::new(), 0.0);
+            for p in espeak_pieces(text, "en").unwrap() {
+                let t = std::time::Instant::now();
+                let a = voice.synth(&p.say, 1.0).unwrap();
+                work += t.elapsed().as_secs_f64();
+                all.extend_from_slice(bsr_kokoro::trim(&a));
+                all.extend(std::iter::repeat_n(0.0, (rate as f32 * p.pause) as usize));
+            }
+            let secs = all.len() as f64 / rate as f64;
+            eprintln!("SAMPLE {}: {secs:.1}s of sound in {work:.1}s = {:.1}x real time", model.file_name().unwrap().to_string_lossy(), secs / work);
+            let mut wav = Vec::new();
+            let n = all.len() as u32 * 2;
+            for (tag, x) in [(&b"RIFF"[..], 36 + n), (b"WAVEfmt ", 16)] {
+                wav.extend_from_slice(tag);
+                wav.extend_from_slice(&x.to_le_bytes());
+            }
+            wav.extend_from_slice(&1u16.to_le_bytes());
+            wav.extend_from_slice(&1u16.to_le_bytes());
+            wav.extend_from_slice(&rate.to_le_bytes());
+            wav.extend_from_slice(&(rate * 2).to_le_bytes());
+            wav.extend_from_slice(&2u16.to_le_bytes());
+            wav.extend_from_slice(&16u16.to_le_bytes());
+            wav.extend_from_slice(b"data");
+            wav.extend_from_slice(&n.to_le_bytes());
+            for s in all {
+                wav.extend_from_slice(&((s.clamp(-1.0, 1.0) * 32767.0) as i16).to_le_bytes());
+            }
+            std::fs::write(model.with_extension("wav"), wav).unwrap();
+        }
+    }
+
+    /// Listening to Psalm 23 as the reader does (each verse with the following ones ahead), on a
+    /// silent device in real time: how long until the first word, and how long the listener
+    /// waits in silence for the voice. BSR_NULL_AUDIO=1 BSR_ORT_LIB=… BSR_VOICES_DIR=… `-- --ignored`
+    #[test]
+    #[ignore]
+    fn waits_while_listening() {
+        let v = Arc::new(Voices::new(std::env::temp_dir().join("bsr-voices-real"), runtime_candidates(None), Some(Source::Dir(std::env::var_os("BSR_VOICES_DIR").unwrap().into()))));
+        let verses = [
+            "The LORD is my shepherd; I shall not want.",
+            "He maketh me to lie down in green pastures: he leadeth me beside the still waters.",
+            "He restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.",
+            "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
+            "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.",
+            "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.",
+        ];
+        let warm = std::env::var_os("BSR_WARM").is_some_and(|w| !w.is_empty());
+        if warm {
+            tauri::async_runtime::block_on(v.warm("en", "")).unwrap();
+        }
+        let t0 = std::time::Instant::now();
+        let first = Arc::new(Mutex::new(None::<std::time::Duration>));
+        for (i, text) in verses.iter().enumerate() {
+            let f = first.clone();
+            let ahead = verses[i + 1..].iter().map(|s| s.to_string()).collect();
+            let t = std::time::Instant::now();
+            let style = Style { voice: std::env::var("BSR_VOICE").unwrap_or_default(), ..Style::default() };
+            tauri::async_runtime::block_on(v.speak(i as u64 + 1, text, "en", &style, ahead, move |_| {
+                f.lock().unwrap().get_or_insert(t0.elapsed());
+            }))
+            .unwrap();
+            eprintln!("verse {}: {:.1}s, waited so far {:.1}s", i + 1, t.elapsed().as_secs_f32(), v.output.waited());
+        }
+        let voice = std::env::var("BSR_VOICE").unwrap_or_default();
+        eprintln!("TOO SLOW for this device: {}", v.too_slow(&voice, "en"));
+        eprintln!("WAITS warm={warm}: first word after {:.1}s; silent waits after that {:.1}s; total {:.1}s", first.lock().unwrap().unwrap().as_secs_f32(), v.output.waited(), t0.elapsed().as_secs_f32());
     }
 }

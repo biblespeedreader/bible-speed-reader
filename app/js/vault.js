@@ -4,6 +4,7 @@
 // data = AES-256-GCM(JSON) with the key PBKDF2-SHA256(passphrase, salt). The key is derived once
 // per unlock and kept in memory (not extractable) until the app closes or is locked again; each
 // save uses a fresh IV. A forgotten passphrase can't be recovered.
+import { t } from './i18n.js';
 
 export const VAULT_ITERATIONS = 600_000;
 export const MIN_PASSPHRASE = 8;
@@ -15,7 +16,7 @@ const unb64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
 
 /** A key for a new or existing lock: {key, salt, iterations}. */
 export async function deriveVaultKey(passphrase, salt = crypto.getRandomValues(new Uint8Array(16)), iterations = VAULT_ITERATIONS) {
-  if (typeof passphrase !== 'string' || passphrase.length < MIN_PASSPHRASE) throw new Error(`Use at least ${MIN_PASSPHRASE} characters.`);
+  if (typeof passphrase !== 'string' || passphrase.length < MIN_PASSPHRASE) throw new Error(t('Use at least {n} characters.', { n: MIN_PASSPHRASE }));
   const base = await subtle.importKey('raw', new TextEncoder().encode(passphrase.normalize('NFC')), 'PBKDF2', false, ['deriveKey']);
   const key = await subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations }, base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
   return { key, salt, iterations };
@@ -37,13 +38,13 @@ export function isVault(blob) {
 
 /** Open a lock: {value, k} (k encrypts later saves), or throws "Wrong passphrase." */
 export async function unseal(blob, passphrase) {
-  if (!isVault(blob)) throw new Error('The saved notes are damaged or from a newer version.');
+  if (!isVault(blob)) throw new Error(t('The saved notes are damaged or from a newer version.'));
   let k;
-  try { k = await deriveVaultKey(passphrase, unb64(blob.salt), blob.iterations); } catch { throw new Error('Wrong passphrase.'); }
+  try { k = await deriveVaultKey(passphrase, unb64(blob.salt), blob.iterations); } catch { throw new Error(t('Wrong passphrase.')); }
   try {
     const pt = await subtle.decrypt({ name: 'AES-GCM', iv: unb64(blob.iv), additionalData: AAD }, k.key, unb64(blob.data));
     return { value: JSON.parse(new TextDecoder().decode(pt)), k };
   } catch {
-    throw new Error('Wrong passphrase.');
+    throw new Error(t('Wrong passphrase.'));
   }
 }
