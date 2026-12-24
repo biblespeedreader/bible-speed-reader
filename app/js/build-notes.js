@@ -5,6 +5,14 @@
 
 export const BUILD_NOTES = [
   {
+    version: '0.3.20',
+    date: '2026-12-22',
+    notes: [
+      '🌐 The app\'s language has its own place: ⚙ Settings → 🌐 Language, first in the list, with the globe so it\'s easy to find in any language.',
+      '🖼 App icon: a fifth choice, the Globe and cross (the Full International app\'s icon), in ⚙ Settings → Appearance.',
+    ],
+  },
+  {
     version: '0.3.19',
     date: '2026-12-21',
     notes: [

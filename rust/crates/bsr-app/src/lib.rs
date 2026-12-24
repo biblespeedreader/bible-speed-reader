@@ -448,6 +448,7 @@ fn set_app_icon(window: tauri::Window, icon: String) -> CmdResult<()> {
         let bytes: &[u8] = match icon.as_str() {
             "bible-light" => include_bytes!("../icons/alt/light-256.png"),
             "dove" => include_bytes!("../icons/alt/dove-256.png"),
+            "globe" => include_bytes!("../icons/alt/globe-256.png"),
             _ => include_bytes!("../icons/128x128@2x.png"), // "default", "bible-dark": the installed one
         };
         let image = tauri::image::Image::from_bytes(bytes).map_err(|e| err("system", e))?;

@@ -3,7 +3,7 @@ resolver = "3"
 members = ["crates/bsr-core", "crates/bsr-cli", "crates/bsr-net", "crates/bsr-espeak", "crates/bsr-kokoro", "crates/bsr-speechtext", "crates/bsr-webvoice", "crates/bsr-app", "crates/bsr-setup"]
 
 [workspace.package]
-version = "0.3.19"
+version = "0.3.20"
 edition = "2024"
 license = "GPL-3.0-or-later"
 rust-version = "1.92"

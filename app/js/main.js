@@ -2022,12 +2022,14 @@ function applyCandle() {
 /** Themes besides 'system' (Settings → Appearance); styles.css has one block for each. */
 const THEMES = ['light', 'dark', 'light-alt', 'gold-dark'];
 const theme = () => (THEMES.includes(prefs.theme) ? prefs.theme : 'system');
-/** Every icon the app has had: the bar's picture for each choice ('default' keeps today's). */
+/** Every icon the app has had: the bar's picture for each choice ('default' keeps today's). The
+ * masters are in icons/; tools/make-icons.sh makes these pictures and the window icons from them. */
 const APP_ICONS = {
   default: 'img/mark-dark.webp',
   'bible-dark': 'img/icon-bible-dark.webp',
   'bible-light': 'img/icon-bible-light.webp',
   dove: 'img/icon-dove.webp',
+  globe: 'img/icon-globe.webp',
 };
 const appIcon = () => (APP_ICONS[prefs.appIcon] ? prefs.appIcon : 'default');
 /** The icon last shown (applyPrefs runs on every slider move; the window icon needn't). */
@@ -3442,13 +3444,13 @@ el.verify.addEventListener('click', showInfo);
 el.setWpm.addEventListener('change', () => setWpm(el.setWpm.value));
 el.setFont.addEventListener('input', () => { prefs.fontSize = Number(el.setFont.value); savePrefs(); applyPrefs(); });
 el.setTheme.addEventListener('change', () => { prefs.theme = el.setTheme.value; savePrefs(); applyPrefs(); });
-// Settings → Appearance → Language of the app: shown when this copy has other languages. The page
+// Settings → 🌐 Language: offered when this copy has other languages. The page
 // starts again in the new language (the websites' reader keeps it in its address: read/?ui=fr).
 {
   const langs = uiLanguages();
   const sel = $('setUiLang');
   if (Object.keys(langs).length > 1) {
-    $('setUiLangRow').hidden = false;
+    el.setNav.querySelector('[data-sec="language"]').hidden = false;
     sel.append(new Option(t('Automatic (this device\'s language)'), 'auto'));
     for (const [code, name] of Object.entries(langs)) sel.append(new Option(name, code));
     sel.value = site ? uiLang() : prefs.uiLang;
@@ -4049,6 +4051,12 @@ async function selfTest() {
     el.setNav.querySelector('[data-sec="appearance"]').click();
     const visible = settingsPanes().filter((p) => !p.hidden).map((p) => p.dataset.sec);
     check('settings: one section at a time', visible.join() === 'appearance' && prefs.settingsSection === 'appearance', visible.join());
+    // 🌐 Language: its own section, first in the list, holding the menu of the app's languages.
+    const langNav = el.setNav.querySelector('[data-sec="language"]');
+    langNav.click();
+    check('settings: 🌐 Language section, first, with the language menu',
+      sectionOffered('language') && el.setNav.querySelector('button') === langNav && !$('setUiLang').closest('.set-pane').hidden
+      && $('setUiLang').options.length === Object.keys(uiLanguages()).length + 1, `${$('setUiLang').options.length}`);
     el.setSearch.value = 'pitch';
     filterSettings('pitch');
     const found = settingsPanes().filter((p) => !p.hidden).map((p) => p.dataset.sec);
@@ -4384,7 +4392,12 @@ function siteStart() {
 if (el.translation.options.length === 0) {
   el.status.textContent = t('No translations installed. Use “Open file…” to load a .bsr package.');
 } else {
-  const start = siteStart() ?? (sources.has(prefs.lastPackage) ? prefs.lastPackage : el.translation.options[0].value);
+  // A reader page can name the Bible a first visit opens (<meta name="bsr-start" content="bsb">: the
+  // testers' site, tools/build-testers-reader.py); otherwise the menu's first.
+  const first = native ? null : document.querySelector('meta[name="bsr-start"]')?.content;
+  const firstValue = libraryIndex.find((p) => p.id === first) && `lib:${libraryIndex.find((p) => p.id === first).file}`;
+  const start = siteStart() ?? (sources.has(prefs.lastPackage) ? prefs.lastPackage
+    : sources.has(firstValue) ? firstValue : el.translation.options[0].value);
   if (languageOf(start)) showLanguage(languageOf(start));
   el.translation.value = start;
   await openPackage(start);

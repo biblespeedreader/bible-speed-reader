@@ -163,6 +163,7 @@
     </div>
     <div class="set-body">
       <nav id="setNav" class="set-nav" aria-label="Settings sections" data-i18n-attr="aria-label">
+        <button type="button" data-sec="language" hidden data-i18n>🌐 Language</button>
         <button type="button" data-sec="reading" data-i18n>📖 Reading</button>
         <button type="button" data-sec="listening" data-i18n>🔊 Listening</button>
         <button type="button" data-sec="appearance" data-i18n>🎨 Appearance</button>
@@ -173,6 +174,14 @@
         <button type="button" data-sec="about" data-i18n>ℹ️ About</button>
       </nav>
       <div class="set-panes">
+        <!-- Its own section, first, with the blue globe: easy to find in a language you can't read
+             (publisher, 2026-12-21). Offered only in copies that have other languages. -->
+        <section class="set-pane" data-sec="language" data-title="🌐 Language" data-i18n-attr="data-title">
+          <label class="row" data-i18n-text>Language of the app
+            <select id="setUiLang"></select>
+          </label>
+          <p class="hint" id="setUiLangNote" hidden data-i18n>Not yet checked by a native speaker. To help correct it, see Source code on our website.</p>
+        </section>
         <section class="set-pane" data-sec="reading" data-title="📖 Reading" data-i18n-attr="data-title">
           <h3 data-i18n>⚡ Speed Read</h3>
           <label class="row" data-i18n-text>Speed <span data-i18n-text><input id="setWpm" type="number" min="100" max="1000" step="25"> wpm</span></label>
@@ -229,10 +238,6 @@
             <label class="row check" data-i18n-text><input type="radio" name="candle" value="schedule"> On a schedule</label>
             <div class="row candle-times" data-i18n-text>From <input type="time" id="setCandleFrom" value="21:00"> to <input type="time" id="setCandleTo" value="06:00"></div>
           </fieldset>
-          <label class="row" id="setUiLangRow" hidden data-i18n-text>Language of the app
-            <select id="setUiLang"></select>
-          </label>
-          <p class="hint" id="setUiLangNote" hidden data-i18n>Not yet checked by a native speaker. To help correct it, see Source code on our website.</p>
           <label class="row" data-i18n-text>Go to: the list of books
             <select id="setBookPicker"><option value="headings" data-i18n>Old and New Testament headings</option><option value="tabs" data-i18n>Old and New Testament tabs</option></select>
           </label>
@@ -242,6 +247,7 @@
               <option value="bible-dark" data-i18n>Bible and cross, dark</option>
               <option value="bible-light" data-i18n>Bible and cross, light</option>
               <option value="dove" data-i18n>Dove</option>
+              <option value="globe" data-i18n>Globe and cross</option>
             </select>
           </label>
           <fieldset id="setBarsStyle" class="choices">
