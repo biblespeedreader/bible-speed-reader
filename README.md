@@ -9,8 +9,10 @@ time, at a fixed point on screen, so your eyes never have to move. Only plain wo
 verse numbers, footnotes and headings never enter the RSVP stream — while a small overlay keeps
 track of where you are (`John 3:16 · KJV`).
 
-Status: **v0.3** — six signed texts in English, Hebrew and Greek. Rust core and Tauri app in
-`rust/` (see below); the browser version still runs from a local Node service.
+Status: **v0.3.21**, released. 90 Bibles in 62 languages. Downloads, checksums and signatures:
+https://biblespeedreader.org
+
+Rust core and Tauri app in `rust/` (see below); the browser version still runs from a local Node service.
 
 ## Run it
 
@@ -202,7 +204,7 @@ goes **only through Tor** and fails closed without it.
 | *Nobody hears what's read* | Only the app's own built-in voices: no system or browser text-to-speech, nothing sent anywhere. |
 | *Private notes stay private* | Optional passphrase lock on notes and bookmarks (AES-256-GCM, PBKDF2-SHA256 600k). Android: no cloud backup or device-to-device transfer of app data; optional privacy screen (no screenshots, blank in recent apps). |
 | *Nothing identifies the makers* | Images carry no metadata (a test enforces it: `tools/strip-metadata.mjs`); builds don't record where they were made (`rust/.cargo/rustc-remap.sh`, `-ffile-prefix-map` for C code). |
-| *A future website is locked down* | `packaging/web/_headers`: the app's content security policy plus frame blocking, HSTS, `nosniff`, `no-referrer`, a closed `Permissions-Policy` (a test keeps it in step with the app). |
+| *The website is locked down* | `packaging/web/_headers`: the app's content security policy plus frame blocking, HSTS, `nosniff`, `no-referrer`, a closed `Permissions-Policy` (a test keeps it in step with the app). |
 
 The signature, not the encryption, is what makes tampering detectable: anyone holding a
 passphrase could decrypt, edit and re-encrypt, but no one can forge the signature.
@@ -244,8 +246,8 @@ the script updates `tauri.conf.json`, the Cargo workspace, `package.json` and th
 It also adds an empty entry to **`app/js/build-notes.js`**: write what's new there (shown in
 Settings → About → *What's new*); `npm test` fails until the new version has notes.
 
-The project is **not distributed** anywhere yet. These commands build installable files on your
-machine. Publishing them is a separate, deliberate decision; follow [docs/SIGNING.md](docs/SIGNING.md) first.
+Released builds are on https://biblespeedreader.org. These commands build the same installable
+files on your own machine. To publish your own builds, follow [docs/SIGNING.md](docs/SIGNING.md) first.
 
 | Target | Command (from `rust/crates/bsr-app`) | Output in `rust/target/…` |
 |---|---|---|

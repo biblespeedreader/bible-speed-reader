@@ -1,6 +1,6 @@
 {
   "name": "bible-speed-reader",
-  "version": "0.3.20",
+  "version": "0.3.21",
   "description": "Open-source RSVP (rapid serial visual presentation) Bible reader with signed, optionally encrypted text packages.",
   "type": "module",
   "license": "GPL-3.0-or-later",

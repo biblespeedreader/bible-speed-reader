@@ -17,7 +17,7 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(ROOT, "dist", "site-pdf
 BASE = SITE if LANG == "en" else os.path.join(SITE, LANG)
 # The site menu's order, then the pages linked from inside it. Left out: the request form and its
 # answer pages, and the 404 page.
-PAGES = ["index", "reading", "download", "access", "tools", "security", "bibles", "corrections", "bsb",
+PAGES = ["index", "reading", "download", "access", "tools", "security", "bibles", "corrections",
          "authentic", "mission", "editions", "source"]
 
 if not os.path.isfile(os.path.join(BASE, "index.html")):

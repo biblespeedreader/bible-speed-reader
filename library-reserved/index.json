@@ -631,6 +631,14 @@
       "id": "cebulb",
       "lang": "ceb",
       "name": "Balaan nga Bibliya — Unlocked Literal Bible (Cebuano)"
+    },
+    {
+      "abbr": "WEB",
+      "encrypted": false,
+      "file": "web.bsr",
+      "id": "web",
+      "lang": "en",
+      "name": "World English Bible"
     }
   ]
 }

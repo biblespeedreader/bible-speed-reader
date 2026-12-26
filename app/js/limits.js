@@ -3,7 +3,7 @@
 // (tools/build-site.py reads the JSON below: keep it plain JSON). The translations should be
 // checked by native-speaking believers. CORRECTIONS is the contact for corrections: fill it in
 // before a release (it shows as a blank line until then).
-export const CORRECTIONS = 'biblespeedreader@proton.me';
+export const CORRECTIONS = 'contact@biblespeedreader.org';
 export const LIMITS = {
   "langs": ["ar", "fa", "fr", "ko", "es", "zh", "ru", "uk", "sr", "cs", "de", "pl", "sk", "hr", "pt", "hi", "sw", "id", "tl", "vi", "it", "bn", "yo", "ig", "ha", "ny", "sn", "ln", "so", "ta", "te", "ml", "mr", "gu", "pa", "kn", "or", "ur", "my", "nl", "ht", "ne", "ckb", "th", "tr", "hu", "da", "ja", "sv", "fi", "la", "eo", "ceb", "om", "gmv", "gof", "dwr", "et", "cop"],
   "en": "We are sorry for any mistakes. The Bibles in languages other than English, Hebrew and Greek, and their voices, were prepared with the best open tools we could find at the time. The Bible text is exactly as it was published, but the computer voices can mispronounce words, especially names, and the app's wording in these languages may not be perfect yet. If anything needs to be corrected or fixed, please contact us immediately at:",

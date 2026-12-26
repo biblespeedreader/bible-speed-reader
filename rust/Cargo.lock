@@ -506,7 +506,7 @@ checksum = "2af50177e190e07a26ab74f8b1efbfe2ef87da2116221318cb1c2e82baf7de06"
 
 [[package]]
 name = "bible-speed-reader"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "base64 0.23.1",
  "bsr-core",
@@ -667,7 +667,7 @@ dependencies = [
 
 [[package]]
 name = "bsr"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "base64 0.23.1",
  "bsr-core",
@@ -678,7 +678,7 @@ dependencies = [
 
 [[package]]
 name = "bsr-core"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -699,14 +699,14 @@ dependencies = [
 
 [[package]]
 name = "bsr-espeak"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "cc",
 ]
 
 [[package]]
 name = "bsr-kokoro"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "bsr-espeak",
  "ort",
@@ -716,7 +716,7 @@ dependencies = [
 
 [[package]]
 name = "bsr-net"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "arti-client",
  "bsr-core",
@@ -732,14 +732,14 @@ dependencies = [
 
 [[package]]
 name = "bsr-setup"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "windows",
 ]
 
 [[package]]
 name = "bsr-speechtext"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "bsr-espeak",
  "bsr-kokoro",
@@ -749,7 +749,7 @@ dependencies = [
 
 [[package]]
 name = "bsr-webvoice"
-version = "0.3.20"
+version = "0.3.21"
 dependencies = [
  "bsr-espeak",
  "bsr-kokoro",

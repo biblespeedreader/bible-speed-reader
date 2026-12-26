@@ -15,7 +15,7 @@ GROUPS = {
     "a": ["i18n", "limits", "index.html", "download.html", "access.html", "source.html", "request.html",
           "request-error.html", "thanks.html", "404.html"],
     "b": ["reading.html", "security.html", "editions.html", "mission.html"],
-    "c": ["bibles.html", "authentic.html", "corrections.html", "bsb.html", "tools.html"],
+    "c": ["bibles.html", "authentic.html", "corrections.html", "tools.html"],
 }
 BLOCK = re.compile(r'<blockquote class="verse">.*?</blockquote>', re.S)
 MUTED = re.compile(r'<p class="muted">“.*?” \(.*?\)</p>')

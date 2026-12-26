@@ -5,6 +5,14 @@
 
 export const BUILD_NOTES = [
   {
+    version: '0.3.21',
+    date: '2026-12-25',
+    notes: [
+      '📖 New Bible: the World English Bible (WEB), with its footnotes.',
+      '✉️ New contact address: contact@biblespeedreader.org',
+    ],
+  },
+  {
     version: '0.3.20',
     date: '2026-12-22',
     notes: [

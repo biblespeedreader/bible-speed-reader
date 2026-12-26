@@ -21,7 +21,7 @@ ROOT=$PWD
 V=$(sed -nE 's/^  "version": "([0-9.]+)",$/\1/p' rust/crates/bsr-app/tauri.conf.json)
 NDK=$HOME/Android/Sdk/ndk/30.0.16248370
 mkdir -p dist
-# The computer editions are the English edition (the six base Bibles, the ASV and the FBV; English, Hebrew and Greek voices).
+# The computer editions are the English edition (the six base Bibles, the ASV, the FBV and the WEB; English, Hebrew and Greek voices).
 # Other languages come as language packs (tools/make-langpacks.py) chosen in the app.
 ED='{"build":{"frontendDist":"edition-app"}}'
 english() { python3 -I tools/stage-edition.py english >/dev/null; }
@@ -169,7 +169,7 @@ PY
 
 # Android editions (tools/editions.json says which Bibles each carries; tools/stage-edition.py
 # puts them in rust/crates/bsr-app/edition-app/, and the build points Tauri at that copy):
-#   english          8 Bibles (6 + ASV, FBV); English, Hebrew and Greek voices        bible-speed-reader-V-arm64.apk
+#   english          9 Bibles (6 + ASV, FBV, WEB); English, Hebrew and Greek voices        bible-speed-reader-V-arm64.apk
 #   international    every Bible and every voice                       bible-speed-reader-V-arm64-international.apk
 #                    own app id (org.biblespeedreader.international): installs next to English, never over it
 #   lite-REGION      6 Bibles + the region's; no voices; own app id and a discreet name, side by side

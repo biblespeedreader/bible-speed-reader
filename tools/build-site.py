@@ -259,15 +259,14 @@ def download_blocks(t, source=False):
   <span class="muted small">{e(name)}</span>
   <span class="hash">SHA-256: {h}</span>
 </div>"""
-            # The regular website offers the big apps as torrents
-            # only (publisher, 2026-12-20); the onion and I2P sites keep the direct download.
+            # Every site offers the direct download (publisher, 2026-12-24: the regular site too, with a
+            # bandwidth limit in packaging/web/site.conf). The regular site adds its torrent and magnet link.
             if name in TORRENTS.get("torrents", {}):
-                tt = (t["platforms"].get("torrents") or T["en"]["platforms"]["torrents"])["title"]
-                rows.append(f"""<!--web--><div class="file">
-  <div class="row"><a class="name" href="files/{e(name)}.torrent" download>{e(file_label(pid, key, pt))}</a><span class="size">{e(mb(size))}</span></div>
-  <span class="muted small">{e(name)}.torrent · <a href="{e(TORRENTS['torrents'][name])}">{(t["platforms"].get("torrents") or T["en"]["platforms"]["torrents"])["magnet"]}</a> · <a href="#torrents">{tt}</a></span>
-  <span class="hash">SHA-256: {h}</span>
-</div><!--/web--><!--onion-->{direct}<!--/onion--><!--i2p-->{direct}<!--/i2p-->""")
+                tp = t["platforms"].get("torrents") or T["en"]["platforms"]["torrents"]
+                extra = (f'\n  <span class="muted small"><a href="files/{e(name)}.torrent" download>{e(name)}.torrent</a>'
+                         f' · <a href="{e(TORRENTS["torrents"][name])}">{tp["magnet"]}</a> · <a href="#torrents">{tp["title"]}</a></span>')
+                with_torrent = direct.replace("\n</div>", extra + "\n</div>")
+                rows.append(f"<!--web-->{with_torrent}<!--/web--><!--onion-->{direct}<!--/onion--><!--i2p-->{direct}<!--/i2p-->")
             else:
                 rows.append(direct)
         blocks.append(f"""<section class="dl" id="{pid}" aria-labelledby="h-{pid}">
@@ -358,6 +357,52 @@ def for_site(text, variant):
 
 SHARED = re.compile(r'((?:href|src)=")((?:read/|files/|img/|evidence/|site\.css|favicon\.png)[^"]*")')
 
+# Search engines may list every page except these (error and form-result pages).
+NOINDEX = {"404.html", "request-error.html", "thanks.html"}
+
+
+BUSY = """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Busy right now · Bible Speed Reader</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<main id="main"><div class="wrap">
+<h1>Busy right now</h1>
+<p>Many people are downloading at the moment. Please try again in a few minutes.</p>
+<p>You can also download the app with the torrent or magnet link on the <a href="/download.html">Download page</a>, or from our onion site in Tor Browser.</p>
+</div></main>
+</body>
+</html>
+"""
+
+
+def sitemap(pages):
+    """robots.txt and sitemap.xml for the regular website: every page in every language, each
+    linked to its other languages (hreflang) so search engines show the reader's own language."""
+    base = ADDRESSES["web"]
+    url = lambda l, fn: base + ("" if l == "en" else l + "/") + ("" if fn == "index.html" else fn)
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for fn in pages:
+        if fn in NOINDEX:
+            continue
+        alts = [f'    <xhtml:link rel="alternate" hreflang="{l}" href="{url(l, fn)}"/>' for l in LANGS]
+        alts.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{url("en", fn)}"/>')
+        for l in LANGS:
+            out += [f"  <url>\n    <loc>{url(l, fn)}</loc>", *alts, "  </url>"]
+    out.append("</urlset>")
+    robots = ("User-agent: *\nDisallow: /files/\nDisallow: /evidence/\nDisallow: /read/library/\n"
+              f"Disallow: /read/webvoice/\n\nSitemap: {base}sitemap.xml\n")
+    return robots, "\n".join(out) + "\n"
+
+
 def page(body, title, desc, current, variant, lang, fn):
     t = T[lang]
     nav = "".join(f'<a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{t["nav"][key]}</a>' for key, href in NAV)
@@ -369,6 +414,7 @@ def page(body, title, desc, current, variant, lang, fn):
     langs = f'<details class="langs"><summary><span aria-hidden="true">🌐</span> {t["name"]}</summary><div class="lang-list">{links}</div></details>'
     # Only the request page may submit a form (to request on the same site).
     form = "'self'" if current == "request" else "'none'"
+    robots = '<meta name="robots" content="noindex">\n' if fn in NOINDEX else ""
     full = "Bible Speed Reader" if title == "Bible Speed Reader" else f"{title} · Bible Speed Reader"
     foot = "\n".join(f"<p>{fill(line, {'here': t['here'][variant]})}</p>" for line in t["foot"])
     out = for_site(f"""<!doctype html>
@@ -378,8 +424,7 @@ def page(body, title, desc, current, variant, lang, fn):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action {form}">
 <meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex">
-<title>{e(full)}</title>
+{robots}<title>{e(full)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="site.css">
@@ -404,7 +449,7 @@ def page(body, title, desc, current, variant, lang, fn):
     if current == "bibles":
         bm = t["bibles_menu"]
         items = "".join(f'<a href="{p}.html"{" aria-current=\"page\"" if fn == p + ".html" else ""}>{bm[p]}</a>'
-                        for p in ("bibles", "authentic", "corrections", "bsb"))
+                        for p in ("bibles", "authentic", "corrections"))
         out = re.sub(r"(</h1>\n)", lambda m: m.group(1) + f'<nav class="subnav" aria-label="{bm["label"]}">{items}</nav>\n', out, count=1)
     # The reader opens the best Bible for the page's language (app/js/main.js START_BIBLE).
     out = re.sub(r'href="read/"', f'href="read/?lang={lang}"', out)
@@ -712,8 +757,21 @@ def build(variant, old_sig):
         open(os.path.join(out, "files/SHA256SUMS.sig"), "wb").write(old_sig)
     with open(os.path.join(out, "files/publisher.pem"), "w") as f:
         f.write(PEM)
+    # The BSB page was removed (publisher, 2026-12-25): old links go to the Bibles page. The regular
+    # site does it in nginx (packaging/web/site.conf); the onion and I2P sites get a page that moves on.
+    if variant != "web":
+        for lang in LANGS:
+            open(os.path.join(out, *([] if lang == "en" else [lang]), "bsb.html"), "w", encoding="utf-8").write(
+                '<!doctype html>\n<html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=bibles.html">'
+                '<meta name="robots" content="noindex"><title>Bible Speed Reader</title></head>'
+                '<body><p><a href="bibles.html">bibles.html</a></p></body></html>\n')
     if variant == "web":
         open(os.path.join(out, "_headers"), "w").write(HEADERS)
+        # Shown by nginx when the download limit is reached (packaging/web/site.conf). English only.
+        open(os.path.join(out, "busy.html"), "w", encoding="utf-8").write(BUSY)
+        robots, smap = sitemap(english)
+        open(os.path.join(out, "robots.txt"), "w").write(robots)
+        open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(smap)
     print(f"Built {os.path.relpath(out, ROOT)}/ ({variant}) for version {V}.")
 
 

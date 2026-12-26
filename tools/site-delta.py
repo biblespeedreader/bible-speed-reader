@@ -93,7 +93,6 @@ PIECES = {
     "mission-more-languages": ("mission.html", nth_li_like_english("mission.html", "{{language_count}}")),
     "mission-read-the-bible": ("mission.html", nth_li_like_english("mission.html", "<li><strong>Read the Bible.")),
     "mission-thanks-and-giving": ("mission.html", to_end('<h2 id="thanks">')),
-    "bsb-title": ("bsb.html", line_and_next("<!-- title:")),
     "corrections-intro": ("corrections.html", line_with("<p>")),
 }
 I18N = [("platforms", "windows", "steps"), ("platforms", "tails", "req"), ("platforms", "live", "title"),
@@ -181,7 +180,7 @@ def apply(lang, path):
             node = node.setdefault(k, {})
         node[path[-1]] = value
     open(f, "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, indent=2) + "\n")
-    subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/site-quotes.py"), lang, "mission.html", "tools.html", "bsb.html"], check=True)
+    subprocess.run([sys.executable, "-I", os.path.join(ROOT, "tools/site-quotes.py"), lang, "mission.html", "tools.html"], check=True)
     print(f"{lang}: updated")
 
 
