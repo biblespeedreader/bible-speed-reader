@@ -21,7 +21,7 @@ The download files themselves are NOT copied: put them in files/ on the server. 
 SHA-256 come from dist/ (the file, or dist/SHA256SUMS), and files/SHA256SUMS is written.
 read/ is a copy of app/ (the web version of the reader).
 """
-import base64, functools, hashlib, html, json, os, re, shutil, sys
+import base64, functools, hashlib, html, json, os, re, shutil, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE, DIST = os.path.join(ROOT, "site"), os.path.join(ROOT, "dist")
@@ -272,13 +272,14 @@ def download_blocks(t, source=False):
         blocks.append(f"""<section class="dl" id="{pid}" aria-labelledby="h-{pid}">
 <h2 id="h-{pid}">{pt["title"]}</h2>
 <p class="req">{pt["req"]}</p>
-{''.join(rows)}
+{f'<div class="file-grid">{"".join(rows)}</div>' if pid == "voices" else "".join(rows)}
 <details><summary>{pt.get("summary", t["how_to_install"])}</summary>
 {fill(pt["steps"], FILL)}
 </details>
 </section>""")
         if pid == "android":  # iPhone and iPad: no download yet.
             blocks.append(t["ios"])
+        # The voice files sit two to a line (.file-grid in site/site.css; one on narrow screens).
         if pid == "voices":
             blocks.append(each_bible_block(t))
             blocks.append(torrent_block(t))
@@ -403,13 +404,24 @@ def sitemap(pages):
     return robots, "\n".join(out) + "\n"
 
 
+# English names of the languages (the app's list, app/js/speech.js), shown after each language's own name.
+EN_NAMES = dict(re.findall(r"(\w+): '([^']+)'", re.search(r"const LANG_NAMES = \{(.*?)\};",
+                open(os.path.join(ROOT, "app", "js", "speech.js"), encoding="utf-8").read()).group(1)))
+
+
+def lang_label(l):
+    own, en = T[l]["name"], EN_NAMES.get(l)
+    plain = lambda s: "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).casefold()
+    return f"{own} ({en})" if en and plain(en) != plain(own) else own  # Yorùbá = Yoruba: once
+
+
 def page(body, title, desc, current, variant, lang, fn):
     t = T[lang]
     nav = "".join(f'<a href="{href}"{" aria-current=\"page\"" if key == current else ""}>{t["nav"][key]}</a>' for key, href in NAV)
     up = "" if lang == "en" else "../"
     # The languages: a list that opens without JavaScript (<details>), sorted by their own names.
     links = "".join(
-        f'<a href="{up}{"" if l == "en" else l + "/"}{fn}" lang="{l}" hreflang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{T[l]["name"]}</a>'
+        f'<a href="{up}{"" if l == "en" else l + "/"}{fn}" lang="{l}" hreflang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{lang_label(l)}</a>'
         for l in sorted(LANGS, key=lambda l: T[l]["name"].casefold()))
     langs = f'<details class="langs"><summary><span aria-hidden="true">🌐</span> {t["name"]}</summary><div class="lang-list">{links}</div></details>'
     # Only the request page may submit a form (to request on the same site).

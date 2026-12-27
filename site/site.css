@@ -56,7 +56,7 @@ code.addr { overflow-wrap: anywhere; }
 .langs summary::-webkit-details-marker { display: none; }
 .langs summary:hover, .langs[open] summary { color: var(--text); border-color: var(--accent); }
 .lang-list { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 10; width: min(560px, 92vw); max-height: 70vh; overflow-y: auto;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 2px 8px; padding: 10px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 2px 8px; padding: 10px;
   background: var(--bg); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
 .lang-list a { color: var(--muted); text-decoration: none; padding: 4px 8px; border-radius: 6px; }
 .lang-list a:hover { color: var(--text); background: var(--line); }
@@ -133,6 +133,12 @@ a.card .more { color: var(--link); font-size: 15px; }
 .file .name { font-weight: 600; }
 .file .size { color: var(--muted); font-size: 15px; }
 .file .hash { display: block; margin-top: 4px; font-size: 13px; }
+.file-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.file-grid .file:nth-child(2) { border-top: 0; }
+@media (max-width: 560px) {
+  .file-grid { grid-template-columns: 1fr; }
+  .file-grid .file:nth-child(2) { border-top: 1px solid var(--line); }
+}
 details { margin-top: 10px; }
 summary { cursor: pointer; color: var(--link); }
 details[open] summary { margin-bottom: 8px; }

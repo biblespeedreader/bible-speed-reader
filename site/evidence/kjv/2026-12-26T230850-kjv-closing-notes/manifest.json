@@ -1,0 +1,173 @@
+{
+ "correction": [
+  {
+   "ref": "ROM 16:27",
+   "before": "To God only wise, be glory through Jesus Christ for ever. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "To God only wise, be glory through Jesus Christ for ever. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea."
+  },
+  {
+   "ref": "1CO 16:24",
+   "before": "My love be with you all in Christ Jesus. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "My love be with you all in Christ Jesus. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The first epistle to the Corinthians was written from Philippi by Stephanas, and Fortunatus, and Achaicus, and Timotheus."
+  },
+  {
+   "ref": "2CO 13:14",
+   "before": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, be with you all. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The second epistle to the Corinthians was written from Philippi, a city of Macedonia, by Titus and Lucas."
+  },
+  {
+   "ref": "GAL 6:18",
+   "before": "Brethren, the grace of our Lord Jesus Christ be with your spirit. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "Brethren, the grace of our Lord Jesus Christ be with your spirit. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Unto the Galatians written from Rome."
+  },
+  {
+   "ref": "EPH 6:24",
+   "before": "Grace be with all them that love our Lord Jesus Christ in sincerity. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "Grace be with all them that love our Lord Jesus Christ in sincerity. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Written from Rome unto the Ephesians by Tychicus."
+  },
+  {
+   "ref": "PHP 4:23",
+   "before": "The grace of our Lord Jesus Christ be with you all. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The grace of our Lord Jesus Christ be with you all. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "It was written to the Philippians from Rome by Epaphroditus."
+  },
+  {
+   "ref": "COL 4:18",
+   "before": "The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The salutation by the hand of me Paul. Remember my bonds. Grace be with you. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Written from Rome to the Colossians by Tychicus and Onesimus."
+  },
+  {
+   "ref": "1TH 5:28",
+   "before": "The grace of our Lord Jesus Christ be with you. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The grace of our Lord Jesus Christ be with you. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The first epistle unto the Thessalonians was written from Athens."
+  },
+  {
+   "ref": "2TH 3:18",
+   "before": "The grace of our Lord Jesus Christ be with you all. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The grace of our Lord Jesus Christ be with you all. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The second epistle to the Thessalonians was written from Athens."
+  },
+  {
+   "ref": "1TI 6:21",
+   "before": "Which some professing have erred concerning the faith. Grace be with thee. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "Which some professing have erred concerning the faith. Grace be with thee. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The first to Timothy was written from Laodicea, which is the chiefest city of Phrygia Pacatiana."
+  },
+  {
+   "ref": "2TI 4:22",
+   "before": "The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The Lord Jesus Christ be with thy spirit. Grace be with you. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "The second epistle unto Timotheus, ordained the first bishop of the church of the Ephesians, was written from Rome, when Paul was brought before Nero the second time."
+  },
+  {
+   "ref": "TIT 3:15",
+   "before": "All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "All that are with me salute thee. Greet them that love us in the faith. Grace be with you all. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia."
+  },
+  {
+   "ref": "PHM 1:25",
+   "before": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "The grace of our Lord Jesus Christ be with your spirit. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Written from Rome to Philemon, by Onesimus, a servant."
+  },
+  {
+   "ref": "HEB 13:25",
+   "before": "Grace be with you all. Amen.",
+   "source": "https://ebible.org/details.php?id=eng-kjv2006",
+   "after": "Grace be with you all. Amen.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (eng-kjv2006_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kjv-closing-notes",
+   "note_added": "Written to the Hebrews from Italy by Timothy."
+  }
+ ],
+ "kept": "2026-12-26T23:08:50",
+ "files": [
+  {
+   "file": "01-eng-kjv2006_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92",
+   "bytes": 2466536
+  },
+  {
+   "file": "02-kjv-closing-notes-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "9ef666d475b80e984797173cf17579e713ebf91f0ca31852bd0e4ab9fe5e6e47",
+   "bytes": 1835
+  }
+ ]
+}

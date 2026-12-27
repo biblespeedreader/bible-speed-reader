@@ -65,6 +65,28 @@ mod tests {
 
     const SUMS: &[u8] = b"ee986026a5bda67507bfced70dc1e3d7b1252956bf05f286c8e8a60d7a2ca7d1  bible-speed-reader-0.3.5-arm64.apk\nb38c3fec1e03f8d21be0d26c6e45337cb754b1328a08dae421a96e43212d4198  bible-speed-reader-0.3.5-windows-x64.zip\n";
 
+    /// A download list or its signature, damaged at random: never a panic, and never accepted.
+    #[test]
+    fn randomly_damaged_lists_and_signatures_never_verify() {
+        let k = generate_signing_key().unwrap();
+        let pk = k.public_key_b64();
+        let sig = sign_checksum_list(&k, SUMS).unwrap();
+        let mut seed = 0x9e37_79b9_7f4a_7c15u64;
+        let mut rnd = move |n: usize| { seed ^= seed << 13; seed ^= seed >> 7; seed ^= seed << 17; (seed % n.max(1) as u64) as usize };
+        for i in 0..3000 {
+            let (mut text, mut s) = (SUMS.to_vec(), sig.to_vec());
+            let target = if rnd(2) == 0 { &mut text } else { &mut s };
+            match rnd(4) {
+                0 => { let at = rnd(target.len()); target[at] ^= 1 << rnd(8); }
+                1 => target.truncate(rnd(target.len())),
+                2 => *target = (0..rnd(512)).map(|_| rnd(256) as u8).collect(),
+                _ => target.extend((0..1 + rnd(16)).map(|_| rnd(256) as u8)),
+            }
+            let ok = std::panic::catch_unwind(|| verify_checksum_list(&text, &s, &pk)).unwrap_or_else(|_| panic!("case {i}: panicked"));
+            if ok { assert!(text == SUMS && s == sig[..], "case {i}: a changed list verified"); }
+        }
+    }
+
     #[test]
     fn signs_and_verifies_only_checksum_lists() {
         let k = generate_signing_key().unwrap();

@@ -1,0 +1,204 @@
+# Source: eBible.org, ebible.org/Scriptures/porbr2018_usfm.zip and porbr2018_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of porbr2018_usfm.zip (kept with this evidence): 806c23cea78938186e131c3b6b42e94fedc7c75c86f211dfcff4f5f58ff4f1c4
+# SHA-256 of porbr2018_vpl.zip (the verse-per-line file our copy was imported from): 1402b4acf96f9977181615a84dee030af0e06beed8cfde825a7e024cc205e0fa
+# Each row: a verse and the reference eBible.org's USFM prints inside it (\rq … \rq*), added as a cross-reference.
+verse	reference
+MAT 1:23	Isaías 7:14
+MAT 2:6	Miqueias 5:2
+MAT 2:15	Oseias 11:1
+MAT 2:18	Jeremias 31:15
+MAT 3:3	Isaías 40:3
+MAT 4:4	Deuteronômio 8:3
+MAT 4:6	Salmos 91:11,12
+MAT 4:7	Deuteronômio 6:16
+MAT 4:10	Deuteronômio 6:13
+MAT 4:16	Isaías 9:1
+MAT 5:27	Êxodo 20:14; Deuteronômio 5:18
+MAT 5:31	Deuteronômio 24:1
+MAT 5:33	Levítico 19:12; Números 30:2
+MAT 5:38	Êxodo 21:24; Levítico 24:20; Deuteronômio 19:21
+MAT 5:43	Levítico 19:18
+MAT 8:17	Isaías 53:4
+MAT 9:13	Oseias 6:6
+MAT 10:36	Miqueias 7:6
+MAT 11:10	Malaquias 3:1
+MAT 12:4	Levítico 24:5-9; Êxodo 25:30
+MAT 12:7	Oseias 6:6
+MAT 12:21	Isaías 42:1-4
+MAT 13:15	Isaías 6:9-10
+MAT 13:35	Salmos 78:2
+MAT 15:4	Êxodo 21:17, Levítico 20:9
+MAT 15:9	Isaías 29:13
+MAT 18:16	Deuteronômio 19:15
+MAT 19:5	Gênesis 2:24
+MAT 21:5	Zacarias 9:9
+MAT 21:13	Isaías 56:7; Jeremias 7:11
+MAT 21:16	Salmos 8:2
+MAT 21:42	Salmos 118:22,23
+MAT 22:24	Deuteronômio 25:5
+MAT 22:32	Êxodo 3:6
+MAT 22:37	Deuteronômio 6:5
+MAT 22:39	Levítico 19:18
+MAT 22:44	Salmos 110:1
+MAT 23:39	Salmos 118:26
+MAT 27:10	Zacarias 11:12-13; Jeremias 19:1-13; 32:6-9
+MAT 27:35	Salmos 22:18
+MRK 1:2	Malaquias 3:1
+MRK 1:3	Isaías 40:3
+MRK 2:26	Levítico 24:5-9; Êxodo 25:30
+MRK 4:12	Isaías 6:9-10
+MRK 7:7	Isaías 29:13
+MRK 7:10	Êxodo 20:12, Deuteronômio 5:16
+MRK 7:10	Êxodo 21:17, Levítico 20:9
+MRK 10:6	Gênesis 1:27
+MRK 11:17	Isaías 56:7
+MRK 12:11	Salmos 118:22-23
+MRK 12:26	Êxodo 3:6
+MRK 12:30	Deuteronômio 6:4-5
+MRK 12:31	Levítico 19:18
+MRK 12:36	Salmos 110:1
+MRK 14:27	Zacarias 13:7
+LUK 2:23	Êxodo 13:2,12
+LUK 2:24	Levítico 12:8
+LUK 4:4	Deuteronômio 8:3
+LUK 4:8	Deuteronômio 6:13
+LUK 4:10	Salmos 91:11
+LUK 4:11	Salmos 91:12
+LUK 4:12	Deuteronômio 6:16
+LUK 4:19	Isaías 61:1-2
+LUK 6:4	Levítico 24:5-9; Êxodo 25:30
+LUK 7:27	Malauias 3:1
+LUK 19:46	Isaías 56:7
+LUK 20:17	Salmos 118:22
+LUK 22:37	Isaías 53:12
+JHN 1:23	Isaías 40:3
+JHN 2:17	Salmo 69:9
+JHN 6:31	Salmos 78:24
+JHN 6:45	Isaías 54:13
+JHN 12:38	Isaías 53:1
+JHN 12:40	Isaías 6:10
+JHN 13:18	Salmos 41:9
+JHN 15:25	Salmos 35:19; 38:19; 69:4
+JHN 18:9	João 6:39; 17:12
+JHN 19:24	Salmos 22:18
+JHN 19:36	Êxodo 12:46; Números 9:12; Salmos 34:20
+JHN 19:37	Zacarias 12:10
+ACT 1:20	Salmos 109:8
+ACT 2:21	Joel 2:28-32
+ACT 2:28	Salmos 16:8-11
+ACT 2:35	Salmos 110:1
+ACT 3:25	Gênesis 22:18; 26:4
+ACT 4:11	Salmos 118:22
+ACT 4:26	Salmos 2:1-2
+ACT 7:43	Amós 5:25-27
+ACT 7:50	Isaías 66:1-2
+ROM 1:17	Habacuque 2:4
+ROM 2:24	Isaías 52:5; Ezequiel 36:22
+ROM 3:4	Salmos 51:4
+ROM 3:12	Salmos 14:1-3; 53:1-3; Eclesiastes 7:20
+ROM 3:13	Salmos 5:9
+ROM 3:13	Salmos 140:3
+ROM 3:14	Salmos 10:7
+ROM 3:17	Isaías 59:7-8
+ROM 3:18	Salmos 36:1
+ROM 4:3	Gênesis 15:6
+ROM 4:17	Gênesis 17:5
+ROM 4:18	Gênesis 15:5
+ROM 7:7	Êxodo 20:17; Deuteronômio 5:21
+ROM 8:36	Salmos 44:22
+ROM 9:7	Gênesis 21:12
+ROM 9:9	Gênesis 18:10,14
+ROM 9:12	Gênesis 25:23
+ROM 9:13	Malaquias 1:2-3
+ROM 9:15	Êxodo 33:19
+ROM 9:17	Êxodo 9:16
+ROM 9:20	Isaías 29:16; 45-9
+ROM 9:25	Oseias 2:23
+ROM 9:26	Oseias 1:10
+ROM 9:29	Isaías 1:9
+ROM 10:5	Levítico 18:5
+ROM 10:6	Deuteronômio 30:12
+ROM 10:7	Deuteronômio 30:13
+ROM 10:8	Deuteronômio 30:14
+ROM 10:11	Isaías 28:16
+ROM 10:13	Joel 2:32
+ROM 10:15	Isaías 52:7
+ROM 10:16	Isaías 53:1
+ROM 10:18	Salmos 19:4
+ROM 10:19	Deuteronômio 32:31
+ROM 10:20	Isaías 65:1
+ROM 10:21	Isaías 65:2
+ROM 11:3	1 Reis 19:10,14
+ROM 11:4	1 Reis 19:18
+ROM 11:8	Deuteronômio 29:4; Isaías 29:10
+ROM 11:27	Isaías 59:20,21; 27:9; Jeremias 31:33-34
+ROM 12:19	Deuteronômio 32:35
+ROM 13:9	Êxodo 20:13-15,17; Deuteronômio 5:17-19,21
+ROM 13:9	Levítico 19:18
+ROM 14:11	Isaías 45:23
+ROM 15:3	Salmos 69:9
+ROM 15:9	2 Samuel 22:50; Salmos 18:49
+ROM 15:10	Deuteronômio 32:43
+ROM 15:11	Salmos 117:1
+ROM 15:12	Isaías 11:10
+ROM 15:21	Isaías 52:15
+1CO 2:9	Isaías 64:4
+2CO 4:13	Salmos 116:110
+GAL 3:6	Gênesis 15:6
+GAL 3:8	Gênesis 12:3; 18:18; 22:18
+GAL 3:10	Deuteronômio 27:26
+GAL 3:11	Habacuque 2:4
+GAL 3:13	Deuteronômio 21:23
+GAL 3:16	Gênesis 12:7; 13:15; 24:7
+GAL 4:27	Isaías 54:1
+GAL 4:30	Gênesis 21:10
+GAL 5:14	Levítico 19:18
+EPH 4:8	Salmos 68:18
+EPH 6:3	Deuteronômio 5:16
+1TI 5:18	Deuteronômio 25:4
+1TI 5:18	Lucas 10:7; Levítico 19:13
+HEB 1:5	Salmos 2:7
+HEB 1:5	2 Samuel 7:14, 1 Crônicas 17:13
+HEB 1:6	Salmos 97:7
+HEB 1:7	Salmos 104:4
+HEB 1:9	Salmos 45:6-7
+HEB 1:12	Salmos 102:25-27
+HEB 1:13	Salmos 110:1
+HEB 2:8	Salmos 8:4-6
+HEB 2:12	Salmos 22:22
+HEB 2:13	Isaías 8:17
+HEB 2:13	Ref. Isaías 8:18
+HEB 3:11	Salmos 95:7-11
+HEB 4:4	Gênesis 2:2
+HEB 5:6	Salmos 110:4
+HEB 6:14	Gênesis 22:17
+HEB 8:5	Êxodo 25:40
+HEB 8:12	Jeremias 31:31-34
+HEB 9:20	Êxodo 24:8
+HEB 10:7	Salmos 40:6-8
+HEB 10:16	Jeremias 31:33
+HEB 10:17	Jeremias 31:34
+HEB 10:30	Deuteronômio 32:35,36
+HEB 10:37	Isaías 26:20, Habacuque 2:3
+HEB 10:38	Habacuque 2:4
+HEB 11:18	Gênesis 21:12
+HEB 12:6	3:11-12
+HEB 12:13	Provérbios 4:26
+HEB 12:20	Êxodo 19:12,13
+HEB 12:21	Deuteronômio 9:19
+HEB 12:26	Ageu 2:6
+HEB 12:29	Deuteronômio 4:24
+HEB 13:5	Deuteronômio 31:6
+HEB 13:6	Salmos 118:6
+JAS 2:11	Êxodo 20:14; Deuteronômio 5:18
+JAS 2:11	Êxodo 20:13; Deuteronômio 5:17
+JAS 2:23	Gênesis 15:6
+JAS 4:6	Provérbios 3:34
+1PE 1:16	Levítico 11:44-45
+1PE 1:25	Isaías 40:6,8
+1PE 2:6	Isaías 28:16
+1PE 2:7	Salmo 118:22
+1PE 2:8	Isaías 8:14
+1PE 3:12	Salmos 34:12-16
+1PE 4:18	Provérbios 11:31
+1PE 5:5	Provérbios 3:34

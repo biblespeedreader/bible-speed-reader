@@ -1,0 +1,173 @@
+{
+ "correction": [
+  {
+   "ref": "ROM 16:27",
+   "before": "єдиному премудрому Богові, через Ісуса Христа, котрому слава на віки. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "єдиному премудрому Богові, через Ісуса Христа, котрому слава на віки. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях."
+  },
+  {
+   "ref": "1CO 16:24",
+   "before": "Любов моя з усїма вами у Христї Ісусї. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Любов моя з усїма вами у Христї Ісусї. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Перве до Коринтян нисане з Филип через Стефана, та Фортуната, та Ахаїка, та Тимотея."
+  },
+  {
+   "ref": "2CO 13:13",
+   "before": "Благодать Господа Ісуса Христа і любов Божа, і причастє сьвятого Духа з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа Ісуса Христа і любов Божа, і причастє сьвятого Духа з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Друге до Коринтян писано з Филип Македонських через Тита та Луку."
+  },
+  {
+   "ref": "GAL 6:18",
+   "before": "Благодать Господа нашого Ісуса Христа з духом вашим, браттє. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа нашого Ісуса Христа з духом вашим, браттє. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Галат писано з Риму."
+  },
+  {
+   "ref": "EPH 6:24",
+   "before": "Благодать з усїма, хто любить Господа нашого Ісуса Христа в незотлїнню. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать з усїма, хто любить Господа нашого Ісуса Христа в незотлїнню. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Єфесян писано з Риму через Тихика."
+  },
+  {
+   "ref": "PHP 4:23",
+   "before": "Благодать Господа нашого Ісуса Христа з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа нашого Ісуса Христа з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Филипян писано з Риму через Єпафродита."
+  },
+  {
+   "ref": "COL 4:18",
+   "before": "Витаннє моєю рукою, Павловою. Згадуйте про мої кайдани. Благодать з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Витаннє моєю рукою, Павловою. Згадуйте про мої кайдани. Благодать з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Колосян писано з Риму через Тихика та Онисима."
+  },
+  {
+   "ref": "1TH 5:28",
+   "before": "Благодать Господа нашого Ісуса Христа з вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа нашого Ісуса Христа з вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Перве до Солунян писано з Атин."
+  },
+  {
+   "ref": "2TH 3:18",
+   "before": "Благодать Господа нашого Ісуса Христа з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа нашого Ісуса Христа з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Друге до Солунян, писане з Атин."
+  },
+  {
+   "ref": "1TI 6:21",
+   "before": "котрим деякі хвалячись, у вірі погрішили. Благодать з тобою. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "котрим деякі хвалячись, у вірі погрішили. Благодать з тобою. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Перве до Тимотея писане з Лаодикеї, що єсть столиця Фригиї Пакатиянської."
+  },
+  {
+   "ref": "2TI 4:22",
+   "before": "Господь Ісус Христос із духом твоїм. Благодать з вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Господь Ісус Христос із духом твоїм. Благодать з вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "Друге до Тимотея, Єфесийської церкви первого рукоположеного епископа, писане з Риму, як ставив ся Павел удруге перед кесаря Нерона."
+  },
+  {
+   "ref": "TIT 3:15",
+   "before": "Витають тебе усї, що зо мною. Витай тих, хто любить нас у вірі. Благодать з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Витають тебе усї, що зо мною. Витай тих, хто любить нас у вірі. Благодать з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Тита, критянської церкви первого рукоположеного епископа, писано з Никополя Македонського."
+  },
+  {
+   "ref": "PHM 1:24",
+   "before": "Благодать Господа нашого Ісуса Христа з духом вашим. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать Господа нашого Ісуса Христа з духом вашим. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Филимона писано з Риму через Онисима, слугу."
+  },
+  {
+   "ref": "HEB 13:25",
+   "before": "Благодать з усїма вами. Амінь.",
+   "source": "https://ebible.org/details.php?id=ukr1871",
+   "after": "Благодать з усїма вами. Амінь.",
+   "reason": "eBible.org's text of this Bible prints a short closing note after each of the 14 letters from Romans to Hebrews (for example \"Писане до Римлян з Коринту через Фиву, служительку церкви в Кенхреях.\"). Our import left them out. They are added as footnotes on each letter's last verse, exactly as eBible.org's text has them; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukr1871_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "kulish-closing-notes",
+   "note_added": "До Жидів писано з Італиї через Тимотея."
+  }
+ ],
+ "kept": "2026-12-26T23:08:51",
+ "files": [
+  {
+   "file": "01-ukr1871_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "d76056f0169eeaf99dc9d897454412feb87ae549bff5b59a852574775752b797",
+   "bytes": 1731386
+  },
+  {
+   "file": "02-kulish-closing-notes-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b4c9890467bdef0d325a9b9df8a911ca6cf3c6ad48da9818c2842d465b0d8399",
+   "bytes": 2182
+  }
+ ]
+}

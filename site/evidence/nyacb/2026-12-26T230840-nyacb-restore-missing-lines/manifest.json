@@ -1,0 +1,289 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "“Tsopano dzukani Inu Yehova Mulungu, ndipo bwerani ku malo anu ampumulo,",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Tsopano dzukani Inu Yehova Mulungu, ndipo bwerani ku malo anu ampumulo, Inu ndi Bokosi la Chipangano la mphamvu zanu. Inu Yehova Mulungu, ansembe anu avale chipulumutso, oyera mtima anu akondwere ndi kukhulupirika kwanu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Inu Yehova Mulungu musamukane wodzozedwa wanu.",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Inu Yehova Mulungu musamukane wodzozedwa wanu. Kumbukirani chikondi chanu chachikulu chimene munalonjeza kwa Davide mtumiki wanu.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Zizindikiro zake ndi zazikulu,",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Zizindikiro zake ndi zazikulu, zozizwitsa zake ndi zamphamvu! Ufumu wake ndi wamuyaya; ulamuliro wake ndi wa mibadomibado.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "Pomaliza pa zaka zimenezo ine, Nebukadinezara ndinakweza maso anga kumwamba, ndipo nzeru zanga zinabwereramo. Kenaka ndinatamanda Wammwambamwamba; ndinamupatsa ulemu ndi kumulemekeza Iye amene akhala nthawi zonse.",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Pomaliza pa zaka zimenezo ine, Nebukadinezara ndinakweza maso anga kumwamba, ndipo nzeru zanga zinabwereramo. Kenaka ndinatamanda Wammwambamwamba; ndinamupatsa ulemu ndi kumulemekeza Iye amene akhala nthawi zonse. Ulamuliro wake ndi ulamuliro wa nthawi zonse; ufumu wake udzakhala ku mibadomibado.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Anthu onse a dziko lapansi",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Anthu onse a dziko lapansi ali chabe pamaso pake. Pakati pa angelo akumwamba ndi anthu a dziko lapansi palibe amene akhoza kumuletsa Mulungu kuchita zimene afuna. Kapena kunena kwa Iye kuti, “Kodi mwachita chiyani?”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 5:26",
+   "before": "“Zimene mawuwa akutanthauza ndi izi:",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Zimene mawuwa akutanthauza ndi izi: Mene: Mulungu wawerenga masiku a ufumu wanu ndipo wauthetsa.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "“Ndikukhazikitsa lamulo kuti paliponse mʼdziko langa anthu ayenera kuopa ndi kuchitira ulemu Mulungu wa Danieli.",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndikukhazikitsa lamulo kuti paliponse mʼdziko langa anthu ayenera kuopa ndi kuchitira ulemu Mulungu wa Danieli. “Popeza Iye ndi Mulungu wamoyo ndi wamuyaya; ufumu wake sudzawonongeka, ulamuliro wake sudzatha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Iye amalanditsa ndipo amapulumutsa,",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Iye amalanditsa ndipo amapulumutsa, amachita zizindikiro ndi zozizwitsa kumwamba ndi pa dziko lapansi. Iye walanditsa Danieli ku mphamvu ya mikango.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:15",
+   "before": "“Ndi wotembereredwa munthu amene asema chifanizo kapena kupanga fano, ndi kuchiyika mobisa, pakuti chimenechi ndi chinthu chodetsedwa pamaso pa Yehova, ntchito za manja a anthu.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene asema chifanizo kapena kupanga fano, ndi kuchiyika mobisa, pakuti chimenechi ndi chinthu chodetsedwa pamaso pa Yehova, ntchito za manja a anthu.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:16",
+   "before": "“Ndi wotembereredwa munthu amene sachitira ulemu abambo ake kapena amayi ake.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene sachitira ulemu abambo ake kapena amayi ake.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:17",
+   "before": "“Ndi wotembereredwa munthu amene amasuntha mwala wa malire wa mnzake.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene amasuntha mwala wa malire wa mnzake.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:18",
+   "before": "“Ndi wotembereredwa munthu amene amasocheretsa munthu wosaona pa msewu.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene amasocheretsa munthu wosaona pa msewu.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:19",
+   "before": "“Ndi wotembereredwa munthu amene sachitira chilungamo mlendo, ana amasiye kapena mkazi wamasiye.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene sachitira chilungamo mlendo, ana amasiye kapena mkazi wamasiye.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:20",
+   "before": "“Ndi wotembereredwa munthu amene agonana ndi mkazi wa abambo ake pakuti iye sachitira ulemu pogona pa abambo ake.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene agonana ndi mkazi wa abambo ake pakuti iye sachitira ulemu pogona pa abambo ake.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:21",
+   "before": "“Ndi wotembereredwa munthu amene achita chigololo ndi nyama ya mtundu uli wonse.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene achita chigololo ndi nyama ya mtundu uli wonse.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:22",
+   "before": "“Ndi wotembereredwa munthu amene agonana ndi mlongo wake, mwana wamkazi wa abambo ake kapena mwana wamkazi wa amayi ake.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene agonana ndi mlongo wake, mwana wamkazi wa abambo ake kapena mwana wamkazi wa amayi ake.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:23",
+   "before": "“Ndi wotembereredwa munthu amene agonana ndi apongozi ake.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene agonana ndi apongozi ake.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:24",
+   "before": "“Ndi wotembereredwa munthu amene apha mnzake mwachinsinsi.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene apha mnzake mwachinsinsi.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:25",
+   "before": "“Ndi wotembereredwa munthu amene alandira chiphuphu kuti aphe munthu wosalakwa.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa munthu amene alandira chiphuphu kuti aphe munthu wosalakwa.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:26",
+   "before": "“Ndi wotembereredwa aliyense amene sachita kapena sasunga mawu a malamulo awa.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Ndi wotembereredwa aliyense amene sachita kapena sasunga mawu a malamulo awa.” Pamenepo anthu onse adzati, “Ameni!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "EZK 7:9",
+   "before": "Ine sindidzakumvera chisoni kapena kukuleka. Ndidzakulanga malingana ndi ntchito zako ndiponso chifukwa cha miyambo yako yonyansa pakati pako.",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Ine sindidzakumvera chisoni kapena kukuleka. Ndidzakulanga malingana ndi ntchito zako ndiponso chifukwa cha miyambo yako yonyansa pakati pako. ‘Pamenepo udzadziwa kuti Ine Yehova ndine amene ndimakantha.’",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "EZK 7:27",
+   "before": "Mfumu idzalira, kalonga adzagwidwa ndi mantha. Manja a anthu a mʼdzikomo azidzangonjenjemera ndi mantha. Ine ndidzawalanga molingana ndi machitidwe awo, ndipo ndidzawaweruza molingana ndi momwe anaweruzira anzawo.",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Mfumu idzalira, kalonga adzagwidwa ndi mantha. Manja a anthu a mʼdzikomo azidzangonjenjemera ndi mantha. Ine ndidzawalanga molingana ndi machitidwe awo, ndipo ndidzawaweruza molingana ndi momwe anaweruzira anzawo. Choncho adzadziwa kuti Ine ndine Yehova.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Kukhetsa magazi kwawo kumene Ine sindinakhululuke ndidzakhululuka.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Kukhetsa magazi kwawo kumene Ine sindinakhululuke ndidzakhululuka.” Yehova amakhala mu Ziyoni!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "“Matamando akhale kwa Yehova mpaka muyaya!”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Matamando akhale kwa Yehova mpaka muyaya!” Ameni ndi Ameni.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Onani akubwera ndi mitambo,” ndipo “Aliyense adzamuona, ndi amene anamubaya omwe.” Ndipo anthu a mitundu yonse ya pa dziko lapansi “adzalira chingʼangʼadza chifukwa cha Iye.”",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "“Onani akubwera ndi mitambo,” ndipo “Aliyense adzamuona, ndi amene anamubaya omwe.” Ndipo anthu a mitundu yonse ya pa dziko lapansi “adzalira chingʼangʼadza chifukwa cha Iye.” Zidzakhaladi momwemo, Ameni.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Chamoyo chilichonse chinali ndi mapiko asanu ndi limodzi, ndipo chinali ndi maso ponseponse ndi mʼkati mwa mapiko momwe. Usana ndi usiku zimanena mosalekeza kuti,",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Chamoyo chilichonse chinali ndi mapiko asanu ndi limodzi, ndipo chinali ndi maso ponseponse ndi mʼkati mwa mapiko momwe. Usana ndi usiku zimanena mosalekeza kuti, “Woyera, woyera, woyera ndi Ambuye Mulungu Wamphamvuzonse, amene munali, amene muli ndi amene mukubwera.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Kenaka ndinamva mawu a cholengedwa chilichonse kumwamba, pa dziko lapansi, kunsi kwa dziko lapansi, pa nyanja ndi zonse zili mʼmenemo zikuyimba kuti, “Kwa wokhala pa mpando waufumu ndi kwa Mwana Wankhosa, kukhale mayamiko, ulemu, ulemerero ndi mphamvu",
+   "source": "https://ebible.org/details.php?id=nya",
+   "after": "Kenaka ndinamva mawu a cholengedwa chilichonse kumwamba, pa dziko lapansi, kunsi kwa dziko lapansi, pa nyanja ndi zonse zili mʼmenemo zikuyimba kuti, “Kwa wokhala pa mpando waufumu ndi kwa Mwana Wankhosa, kukhale mayamiko, ulemu, ulemerero ndi mphamvu mpaka muyaya!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (nya_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nyacb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:40",
+ "files": [
+  {
+   "file": "01-nya_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b5cd6d5abd98e88dc99ae7d1b80f4b3e4f4afdfacde904fd87522cd3b9466770",
+   "bytes": 1465129
+  },
+  {
+   "file": "02-nyacb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "36065df5d88aafc7a77c85ac948be15089714d63e88fd4a02c178513ce9e1f76",
+   "bytes": 10022
+  }
+ ]
+}

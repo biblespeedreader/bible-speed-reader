@@ -275,6 +275,9 @@ fn import(a: &Args) -> Result<()> {
         tanakh_order: a.get("order") == Some("tanakh"), hebrew_names: a.get("names") == Some("he"),
     };
     let r = import_vpl(&text, &o);
+    if !r.unread.is_empty() {
+        return Err(format!("{} verse line(s) couldn't be read, nothing written:\n  {}", r.unread.len(), r.unread.iter().take(10).cloned().collect::<Vec<_>>().join("\n  ")));
+    }
     if !r.skipped_codes.is_empty() {
         eprintln!("skipped unknown book codes: {}", r.skipped_codes.iter().cloned().collect::<Vec<_>>().join(" "));
     }

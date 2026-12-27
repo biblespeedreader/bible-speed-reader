@@ -24,6 +24,7 @@
     <button id="menuBtn" type="button" class="icon" title="Menu" aria-label="Menu" aria-haspopup="dialog" data-i18n-attr="title aria-label">☰</button>
     <button id="settingsBtn" type="button" class="icon" title="Settings" aria-label="Settings" data-i18n-attr="title aria-label">⚙️</button>
     <input id="fileInput" type="file" accept=".bsr,application/octet-stream" hidden>
+    <input id="settingsFileInput" type="file" accept=".json,application/json" hidden>
     <input id="addonInput" type="file" accept=".bsr,.bsv,application/octet-stream" multiple hidden>
   </header>
 
@@ -128,6 +129,9 @@
       <button id="menuBookmarks" type="button" data-i18n><img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmarks…</button>
       <button id="memorize" type="button" title="Memorize: repeat verses (M)" data-i18n data-i18n-attr="title">🔁 Memorize…</button>
       <button id="menuInfo" type="button" data-i18n>ℹ️ About this translation</button>
+      <button id="menuTour" type="button" data-i18n>▶ Show the walkthrough</button>
+      <button id="menuSaveSettings" type="button" hidden></button>
+      <button id="menuLoadSettings" type="button" hidden></button>
       <button id="menuBug" type="button" data-i18n>🐞 Report a bug…</button>
       <button id="openFile" type="button" title="Open a .bsr package from this device" data-i18n data-i18n-attr="title">📂 Open a file…</button>
     </div>
@@ -258,7 +262,6 @@
             <label class="row check" data-i18n-text><input type="radio" name="barsStyle" value="off"> Always show them</label>
           </fieldset>
           <label class="row check" data-i18n-text><input id="setAutoHide" type="checkbox"> ⚡ Speed Read: hide the controls while the words play</label>
-          <label class="row check" id="setBmBarRow" data-i18n-text><input id="setBmBar" type="checkbox"> Show the bookmarks bar</label>
           <button type="button" class="link reset" data-reset="appearance" data-i18n>Reset appearance to defaults</button>
         </section>
 
@@ -267,6 +270,7 @@
           <div class="features">
             <label class="row check" data-i18n-text><input type="checkbox" data-feature="listen"> 🔊 Listen (read aloud)</label>
             <label class="row check" data-i18n-text><input type="checkbox" data-feature="bookmarks"> <img class="ic-bm" src="img/bookmark.svg" alt=""> Bookmarks</label>
+            <label class="row check" id="setBmBarRow" data-i18n-text><input id="setBmBar" type="checkbox"> Show the bookmarks toolbar</label>
             <label class="row check" data-i18n-text><input type="checkbox" data-feature="notes"> 📝 Personal notes</label>
             <label class="row check" data-i18n-text><input type="checkbox" data-feature="select"> ⬚ Select verses (drag a box)</label>
             <label class="row check" data-i18n-text><input type="checkbox" data-feature="memorize"> 🔁 Memorize</label>
@@ -299,7 +303,7 @@
           </div>
         </section>
 
-        <section class="set-pane" id="setPersonal" data-sec="personal" data-title="🔖 Bookmarks &amp; Notes" data-i18n-attr="data-title">
+        <section class="set-pane" id="setPersonal" data-sec="personal" data-title="{bookmark} Bookmarks &amp; Notes" data-i18n-attr="data-title">
           <div class="row" id="setBookmarksRow"><span data-i18n>Bookmarks</span><button id="setBookmarks" type="button" data-i18n><img class="ic-bm" src="img/bookmark.svg" alt=""> Manage bookmarks…</button></div>
           <div class="row" id="setNotesRow"><span data-i18n>Notes</span><button id="setNotes" type="button" data-i18n>📝 My notes…</button></div>
           <p class="hint" data-i18n>Both are kept on this device only. To lock them with a passphrase, see Privacy &amp; Security.</p>

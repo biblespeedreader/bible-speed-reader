@@ -55,3 +55,53 @@ test('the website\'s voice makes the following verses ahead, and doesn\'t make t
   assert.deepEqual(makes.map((m) => m.say), ['z1']);
   await eng.stop();
 });
+
+// Warm-up (the regular website only): never downloads, never runs where nothing may be kept.
+function fakeWarm(keptFiles) {
+  const asked = [];
+  let workers = 0;
+  globalThis.caches = { open: async () => ({ keys: async () => [...Array(keptFiles)] }) };
+  globalThis.fetch = async () => ({ json: async () => ({ english: { presets: [{ id: 'v', name: 'v', recipe: 'af_x' }] }, defaults: { en: 'v' } }) });
+  globalThis.Worker = class {
+    constructor() { workers++; }
+    postMessage(m) {
+      asked.push(m.op);
+      const result = m.op === 'kept' ? keptFiles > 1 : true;
+      setTimeout(() => this.onmessage({ data: { id: m.id, ok: true, result } }), 1);
+    }
+    terminate() {}
+  };
+  return { asked, workers: () => workers };
+}
+
+test('the website\'s voice warm-up: only a voice already kept, never on the onion or I2P sites', async () => {
+  const { webEngine } = await import('../app/js/webvoice.js');
+  let f = fakeWarm(2);
+  assert.equal(await webEngine('http://localhost/webvoice/').warm('en', 'v'), true);
+  assert.deepEqual(f.asked, ['init', 'kept', 'warm']);
+
+  f = fakeWarm(0); // nothing kept: the engine isn't even started
+  assert.equal(await webEngine('http://localhost/webvoice/').warm('en', 'v'), false);
+  assert.equal(f.workers(), 0);
+
+  f = fakeWarm(1); // another voice kept, not this one: nothing is made (no download)
+  assert.equal(await webEngine('http://localhost/webvoice/').warm('en', 'v'), false);
+  assert.ok(!f.asked.includes('warm'));
+
+  f = fakeWarm(2); // the onion and I2P sites (persist: false): nothing without the reader's agreement
+  assert.equal(await webEngine('http://localhost/webvoice/', { persist: false }).warm('en', 'v'), false);
+  assert.equal(f.workers(), 0);
+
+  f = fakeWarm(0); // ... and after it (download: true), the voice is loaded though nothing is kept
+  assert.equal(await webEngine('http://localhost/webvoice/', { persist: false }).warm('en', 'v', { download: true }), true);
+  assert.deepEqual(f.asked, ['init', 'warm']);
+});
+
+test('the onion and I2P sites warm a voice only after the reader agrees (voicesOptIn), and only the apps and the regular site remember one', async () => {
+  const { readFileSync } = await import('node:fs');
+  const main = readFileSync(new URL('../app/js/main.js', import.meta.url), 'utf8');
+  const optIn = main.slice(main.indexOf('function voicesOptIn'), main.indexOf('const VOICE_RISKS'));
+  assert.match(optIn, /async warm\(lang, voice\) \{ return agreed \? engine\.warm\(lang, voice, \{ download: true \}\) : false; \}/);
+  assert.match(main, /function rememberWarmVoice\(\) \{\n  if \(!native && site !== 'web'\) return;/);
+  assert.match(main, /function warmVoiceSoon\(\) \{\n  const w = prefs\.warmVoice;\n  if \(\(!native && site !== 'web'\)/);
+});

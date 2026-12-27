@@ -41,6 +41,8 @@ export function webEngine(base, hooks = {}) {
   let speakId = 0;
   /** Pieces of the following verses, made (or being made) ahead: key → Promise<spoken|null>. */
   const madeAhead = new Map();
+  /** Voice files from a settings file, waiting for the engine to start (the onion and I2P sites). */
+  let pendingFiles = null;
 
   function ask(msg, transfer = []) {
     const id = ++seq;
@@ -66,6 +68,7 @@ export function webEngine(base, hooks = {}) {
         ask({ op: 'init', base, persist }),
       ]);
       manifest = man;
+      if (pendingFiles) { const list = pendingFiles; pendingFiles = null; await ask({ op: 'import', list }); }
       return manifest;
     })();
     ready.catch(() => { ready = null; worker?.terminate(); worker = null; });
@@ -240,6 +243,39 @@ export function webEngine(base, hooks = {}) {
       const upTo = speakId;
       if (current && current.id <= upTo) current.cancel(true);
       else worker?.postMessage({ op: 'cancel', upTo, all: true });
+    },
+    /**
+     * Get a voice ready ahead of ▶. The regular website: only if its files are already kept in
+     * this browser, so it never starts a download. The onion and I2P sites keep nothing, so there
+     * it's only with `download` (voicesOptIn passes it once the reader has agreed). true = ready.
+     */
+    async warm(lang, voice = '', { download = false } = {}) {
+      if (!persist && !download) return false;
+      try {
+        if (!download) {
+          // Cheap check first: no voice kept at all → don't even start the engine.
+          const c = await caches.open('bsr-voices-v1');
+          if (!(await c.keys()).length) return false;
+        }
+        await start();
+        const e = engineFor(voice, lang);
+        const vl = voiceLang(lang);
+        if (!download && !(await ask({ op: 'kept', lang: vl, voice: e.voice }))) return false;
+        const eng = e.kind === 'kokoro' ? { ...e, speed: clamp(e.speed, 0.5, 2) } : e;
+        return await ask({ op: 'warm', lang: vl, engine: eng });
+      } catch { return false; }
+    },
+    /** The onion and I2P sites: the voice files got this visit, to save with the settings ([] if none). */
+    async savedVoice() {
+      if (persist || !worker) return [];
+      try { await ready; return await ask({ op: 'export' }); } catch { return []; }
+    },
+    /** The onion and I2P sites: voice files from a settings file. Kept in memory until the engine
+     *  starts (after the reader agrees), then each is checked against this website's own list. */
+    async loadVoice(list) {
+      if (persist || !Array.isArray(list) || !list.length) return;
+      if (worker && manifest) await ask({ op: 'import', list });
+      else pendingFiles = [...(pendingFiles ?? []), ...list];
     },
     /** Download and load a language's voice in advance (Settings: "Get the voices"). */
     async preload(lang, voice = '') {

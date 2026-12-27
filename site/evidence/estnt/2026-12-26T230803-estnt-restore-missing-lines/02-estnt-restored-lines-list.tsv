@@ -1,0 +1,8 @@
+# Source: eBible.org, ebible.org/Scriptures/ekk_usfm.zip and ekk_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of ekk_usfm.zip (kept with this evidence): 65feca5b8a77317b1cd60452f6c504aaf83d1f6c618ee49f9b1d191459b35769
+# SHA-256 of ekk_vpl.zip (the verse-per-line file our copy was imported from): 8c918f9e9200ec51b112187faf6326b2001dc6d9efec3fdad47b17a46b658f61
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+REV 1:7	qc	Jah, aamen.	Vaata, ta tuleb pilvedega ja iga silm saab teda näha, isegi need, kes tema on läbi torganud; ja maailma rahvad kaeblevad tema pärast.	Vaata, ta tuleb pilvedega ja iga silm saab teda näha, isegi need, kes tema on läbi torganud; ja maailma rahvad kaeblevad tema pärast. Jah, aamen.
+REV 4:8	qc qc qc	„Püha, püha, püha / on Issand Jumal, Kõigeväeline, / kes oli, kes on ja kes tuleb!“	Ja neil neljal olevusel oli igaühel kuus tiiba, väljast ja seestpoolt silmi täis. Nad ei lakanud ööl ega päeval hüüdmast:	Ja neil neljal olevusel oli igaühel kuus tiiba, väljast ja seestpoolt silmi täis. Nad ei lakanud ööl ega päeval hüüdmast: „Püha, püha, püha on Issand Jumal, Kõigeväeline, kes oli, kes on ja kes tuleb!“
+REV 5:13	qc	igavesest ajast igavesti!“	Ja kõike loodut taevas, maa peal, maa all ja meres, kõiki, kes on neis paigus, kuulsin ma hüüdvat: „Sellele, kes istub troonil, ja Tallele kuuluvad kiitus ja austus, hiilgus ja võimus	Ja kõike loodut taevas, maa peal, maa all ja meres, kõiki, kes on neis paigus, kuulsin ma hüüdvat: „Sellele, kes istub troonil, ja Tallele kuuluvad kiitus ja austus, hiilgus ja võimus igavesest ajast igavesti!“

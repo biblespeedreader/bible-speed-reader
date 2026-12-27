@@ -1,0 +1,29 @@
+{
+ "correction": [
+  {
+   "ref": "REV 4:8",
+   "before": "ପ୍ରତ୍ୟେକ ପ୍ରାଣୀର ଛଅ ଛଅ ପକ୍ଷ, ସେହି ପକ୍ଷଗୁଡ଼ିକର ବାହାର ଓ ଭିତର ଚକ୍ଷୁରେ ପରିପୂର୍ଣ୍ଣ। ସେମାନେ ଦିବାରାତ୍ର ବିଶ୍ରାମ ନ କରି କହୁଅଛନ୍ତି,",
+   "source": "https://ebible.org/details.php?id=ory",
+   "after": "ପ୍ରତ୍ୟେକ ପ୍ରାଣୀର ଛଅ ଛଅ ପକ୍ଷ, ସେହି ପକ୍ଷଗୁଡ଼ିକର ବାହାର ଓ ଭିତର ଚକ୍ଷୁରେ ପରିପୂର୍ଣ୍ଣ। ସେମାନେ ଦିବାରାତ୍ର ବିଶ୍ରାମ ନ କରି କହୁଅଛନ୍ତି, “‘ଯେ ସର୍ବଶକ୍ତିମାନ, ଯେ ଅତୀତ, ବର୍ତ୍ତମାନ ଓ ଭବିଷ୍ୟତ,’ ସେହି ପ୍ରଭୁ ଈଶ୍ବର ପବିତ୍ର, ପବିତ୍ର, ପବିତ୍ର।”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ory_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "oryirv-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:41",
+ "files": [
+  {
+   "file": "01-ory_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "e9afd4a0003a3193aed4f1ee252f184c2302edb7b05497b319662a3844b0fdfc",
+   "bytes": 2008684
+  },
+  {
+   "file": "02-oryirv-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "508c73a403c0161968be0b522289c7a0f60241c309664954594c98492ee251d6",
+   "bytes": 1698
+  }
+ ]
+}

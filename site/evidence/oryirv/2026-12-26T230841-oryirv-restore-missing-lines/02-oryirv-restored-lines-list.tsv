@@ -1,0 +1,6 @@
+# Source: eBible.org, ebible.org/Scriptures/ory_usfm.zip and ory_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of ory_usfm.zip (kept with this evidence): e9afd4a0003a3193aed4f1ee252f184c2302edb7b05497b319662a3844b0fdfc
+# SHA-256 of ory_vpl.zip (the verse-per-line file our copy was imported from): 1509d71936b5d9c7cb76e7c5d227a4b3be14b3ff219b4756fcb8907d5f41d06c
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+REV 4:8	qc	“‘ଯେ ସର୍ବଶକ୍ତିମାନ, ଯେ ଅତୀତ, ବର୍ତ୍ତମାନ ଓ ଭବିଷ୍ୟତ,’ ସେହି ପ୍ରଭୁ ଈଶ୍ବର ପବିତ୍ର, ପବିତ୍ର, ପବିତ୍ର।”	ପ୍ରତ୍ୟେକ ପ୍ରାଣୀର ଛଅ ଛଅ ପକ୍ଷ, ସେହି ପକ୍ଷଗୁଡ଼ିକର ବାହାର ଓ ଭିତର ଚକ୍ଷୁରେ ପରିପୂର୍ଣ୍ଣ। ସେମାନେ ଦିବାରାତ୍ର ବିଶ୍ରାମ ନ କରି କହୁଅଛନ୍ତି,	ପ୍ରତ୍ୟେକ ପ୍ରାଣୀର ଛଅ ଛଅ ପକ୍ଷ, ସେହି ପକ୍ଷଗୁଡ଼ିକର ବାହାର ଓ ଭିତର ଚକ୍ଷୁରେ ପରିପୂର୍ଣ୍ଣ। ସେମାନେ ଦିବାରାତ୍ର ବିଶ୍ରାମ ନ କରି କହୁଅଛନ୍ତି, “‘ଯେ ସର୍ବଶକ୍ତିମାନ, ଯେ ଅତୀତ, ବର୍ତ୍ତମାନ ଓ ଭବିଷ୍ୟତ,’ ସେହି ପ୍ରଭୁ ଈଶ୍ବର ପବିତ୍ର, ପବିତ୍ର, ପବିତ୍ର।”

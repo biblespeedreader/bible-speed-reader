@@ -1,0 +1,7 @@
+# Source: eBible.org, ebible.org/Scriptures/ceslb_usfm.zip and ceslb_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of ceslb_usfm.zip (kept with this evidence): a1a5f6f14b3ac756cae302cd6eebb1d8547efbe47e978c49ba500f035e9ec68a
+# SHA-256 of ceslb_vpl.zip (the verse-per-line file our copy was imported from): a6571a3a28aa1bd5cd7d4f3ef60c9586ef37d162d78df6570f16fe8fde336d38
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+REV 1:7	qc	Tak to bude.	On přijde a ujme se vlády nad celou zemí, takže ho všichni uvidí a zděsí se, dokonce i ti, kteří ho zabili.	On přijde a ujme se vlády nad celou zemí, takže ho všichni uvidí a zděsí se, dokonce i ti, kteří ho zabili. Tak to bude.
+REV 4:8	qc qc qc	„Svatý, svatý, / svatý je všemohoucí Bůh. / On byl, je a bude!“	Každá měla tři páry křídel. Bez ustání, ve dne i v noci, vzdávaly slávu, čest a díky tomu, který seděl na trůnu, živému od věků na věky:	Každá měla tři páry křídel. Bez ustání, ve dne i v noci, vzdávaly slávu, čest a díky tomu, který seděl na trůnu, živému od věků na věky: „Svatý, svatý, svatý je všemohoucí Bůh. On byl, je a bude!“

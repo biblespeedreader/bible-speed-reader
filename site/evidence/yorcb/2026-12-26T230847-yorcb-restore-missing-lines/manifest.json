@@ -1,0 +1,159 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "“Ǹjẹ́ nísinsin yìí dìde, Olúwa Ọlọ́run mi, sí ibi ìsinmi rẹ,",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "“Ǹjẹ́ nísinsin yìí dìde, Olúwa Ọlọ́run mi, sí ibi ìsinmi rẹ, ìwọ àti àpótí ẹ̀rí agbára rẹ. Jẹ́ kí àwọn àlùfáà, Olúwa Ọlọ́run mi, kí o wọ̀ wọ́n láṣọ pẹ̀lú ìgbàlà, jẹ́ kí àwọn àyànfẹ́ kí inú wọn kí ó dùn nínú ilé rẹ.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Olúwa Ọlọ́run mi, má ṣe kọ̀ ẹni àmì òróró rẹ.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Olúwa Ọlọ́run mi, má ṣe kọ̀ ẹni àmì òróró rẹ. Rántí ìfẹ́ ńlá tí ó ṣe ìlérí fún Dafidi ìránṣẹ́ rẹ.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Báwo ni àmì rẹ̀ ti tóbi tó,",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Báwo ni àmì rẹ̀ ti tóbi tó, báwo ni ìyanu rẹ̀ ṣe pọ̀ tó! Ìjọba rẹ̀, ìjọba títí ayé ni; ilẹ̀ ọba rẹ̀ láti ìran dé ìran ni.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "Ní òpin ìgbà náà, èmi, Nebukadnessari gbé ojú mi sókè sí ọ̀run, iyè mi sì sọjí. Mo fi ọpẹ́ fún Ọ̀gá-ògo; mo fi ọlá àti ògo fún ẹni tí ó wà láéláé.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Ní òpin ìgbà náà, èmi, Nebukadnessari gbé ojú mi sókè sí ọ̀run, iyè mi sì sọjí. Mo fi ọpẹ́ fún Ọ̀gá-ògo; mo fi ọlá àti ògo fún ẹni tí ó wà láéláé. Ìjọba rẹ̀ ìjọba títí ayé ni ìjọba rẹ̀ wà láti ìran dé ìran.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Gbogbo àwọn ènìyàn ayé",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Gbogbo àwọn ènìyàn ayé ni a kà sí asán. Ó ń ṣe bí ó ti wù ú, pẹ̀lú àwọn ogun ọ̀run, àti gbogbo àwọn ènìyàn ayé tí kò sì ṣí ẹnìkankan tí ó lè dí i lọ́wọ́ tàbí sọ fún un wí pé: “Kí ni ìwọ ń ṣe?”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "“Mo gbé àṣẹ kan jáde wí pé, ní gbogbo agbègbè ìjọba mi, gbogbo ènìyàn gbọdọ̀ bẹ̀rù, kí wọn kí ó sì bọ̀wọ̀ fún Ọlọ́run Daniẹli.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "“Mo gbé àṣẹ kan jáde wí pé, ní gbogbo agbègbè ìjọba mi, gbogbo ènìyàn gbọdọ̀ bẹ̀rù, kí wọn kí ó sì bọ̀wọ̀ fún Ọlọ́run Daniẹli. “Nítorí òun ni Ọlọ́run alààyè. Ó sì wà títí ayé; ìjọba rẹ̀ kò le è parun, ìjọba rẹ̀ kò ní ìpẹ̀kun.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Ó ń yọ ni, ó sì ń gbani là;",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Ó ń yọ ni, ó sì ń gbani là; ó ń ṣe iṣẹ́ àmì àti ìyanu ní ọ̀run àti ní ayé. Òun ló gba Daniẹli là kúrò lọ́wọ́ agbára kìnnìún.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Nítorí èmi yóò wẹ ẹ̀bi ẹ̀jẹ̀ wọn nù, tí èmi kò tí ì wẹ̀nù.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Nítorí èmi yóò wẹ ẹ̀bi ẹ̀jẹ̀ wọn nù, tí èmi kò tí ì wẹ̀nù. Nítorí Olúwa ń gbé Sioni.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "Olùbùkún ni Olúwa, Ọlọ́run Israẹli, láé àti láéláé.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Olùbùkún ni Olúwa, Ọlọ́run Israẹli, láé àti láéláé. Àmín àti Àmín.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "Olùbùkún ni orúkọ rẹ̀ tí ó lógo títí láé; kí gbogbo ayé kún fún ògo rẹ̀.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Olùbùkún ni orúkọ rẹ̀ tí ó lógo títí láé; kí gbogbo ayé kún fún ògo rẹ̀. Àmín àti Àmín.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "Olùbùkún ní Olúwa títí láé.",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Olùbùkún ní Olúwa títí láé. Àmín àti Àmín.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Kíyèsi i, o ń bọ̀ nínú àwọsánmọ̀, gbogbo ojú ni yóò sì rí i, àti àwọn tí ó gún un ní ọ̀kọ̀ pẹ̀lú”; àti gbogbo orílẹ̀-èdè ayé ni “yóò sì máa pohùnréré ẹkún nítorí rẹ̀.”",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "“Kíyèsi i, o ń bọ̀ nínú àwọsánmọ̀, gbogbo ojú ni yóò sì rí i, àti àwọn tí ó gún un ní ọ̀kọ̀ pẹ̀lú”; àti gbogbo orílẹ̀-èdè ayé ni “yóò sì máa pohùnréré ẹkún nítorí rẹ̀.” Bẹ́ẹ̀ náà ni! Àmín.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Àwọn ẹ̀dá alààyè mẹ́rin náà, tí olúkúlùkù wọn ni ìyẹ́ mẹ́fà, kún fún ojú yíká ara àti nínú; wọn kò sì sinmi lọ́sàn àti lóru, láti wí pé:",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Àwọn ẹ̀dá alààyè mẹ́rin náà, tí olúkúlùkù wọn ni ìyẹ́ mẹ́fà, kún fún ojú yíká ara àti nínú; wọn kò sì sinmi lọ́sàn àti lóru, láti wí pé: “ ‘Mímọ́, mímọ́, mímọ́, Olúwa Ọlọ́run Olódùmarè,’ tí ó ti wà, tí ó sì ń bẹ, tí ó sì ń bọ̀ wá!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Gbogbo ẹ̀dá tí o sì ń bẹ ni ọ̀run, àti lórí ilẹ̀ ayé, àti nísàlẹ̀ ilẹ̀ àti irú àwọn tí ń bẹ nínú Òkun, àti gbogbo àwọn tí ń bẹ nínú wọn, ni mo gbọ́ tí ń wí pé, “Kí a fi ìbùkún àti ọlá, àti ògo, àti agbára, fún Ẹni tí ó jókòó lórí ìtẹ́ àti fún Ọ̀dọ́-àgùntàn",
+   "source": "https://ebible.org/details.php?id=yor",
+   "after": "Gbogbo ẹ̀dá tí o sì ń bẹ ni ọ̀run, àti lórí ilẹ̀ ayé, àti nísàlẹ̀ ilẹ̀ àti irú àwọn tí ń bẹ nínú Òkun, àti gbogbo àwọn tí ń bẹ nínú wọn, ni mo gbọ́ tí ń wí pé, “Kí a fi ìbùkún àti ọlá, àti ògo, àti agbára, fún Ẹni tí ó jókòó lórí ìtẹ́ àti fún Ọ̀dọ́-àgùntàn náà láé àti láéláé.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (yor_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "yorcb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:47",
+ "files": [
+  {
+   "file": "01-yor_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "9812a7c25d3f5af20d80e621f725c5bf0dc8c89b7a4d2617f7f5169291ab481a",
+   "bytes": 1605881
+  },
+  {
+   "file": "02-yorcb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "6a87da2aee196778ddfe3365ff234dede90a85cb899f5b6d2ea8f196af93f5f3",
+   "bytes": 6880
+  }
+ ]
+}

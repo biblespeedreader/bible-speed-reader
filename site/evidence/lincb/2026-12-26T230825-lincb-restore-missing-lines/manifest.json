@@ -1,0 +1,269 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "Sik’oyo, oh Yawe Nzambe,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Sik’oyo, oh Yawe Nzambe, telema mpe yaka na esika na Yo ya bopemi, Yo elongo na Sanduku ya nguya na Yo! Oh Yawe Nzambe, tika ete Banganga-Nzambe na Yo balata lobiko lokola elamba; mpe tika ete basantu na Yo basepela na boboto na Yo!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Oh Yawe Nzambe, kobwaka te mopakolami na Yo,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Oh Yawe Nzambe, kobwaka te mopakolami na Yo, kanisa bolingo monene na Yo, oyo otalisaki epai ya Davidi, mosali na Yo!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 3:33",
+   "before": "Bikamwa na Ye ezali solo minene,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Bikamwa na Ye ezali solo minene, makambo minene na Ye elakisaka nguya na Ye! Bokonzi na Ye ezali na suka te, ewumelaka seko na seko!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:7",
+   "before": "Tala bimoniseli oyo namonaki tango nazalaki ya kolala na mbeto na ngai:",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Tala bimoniseli oyo namonaki tango nazalaki ya kolala na mbeto na ngai: « Nazalaki kotala, namonaki nzete moko ya monene etelema liboso na ngai, na kati-kati ya mabele, mpe ezalaki molayi makasi penza.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:8",
+   "before": "Nzete yango ekolaki, ekomaki monene mpe makasi;",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Nzete yango ekolaki, ekomaki monene mpe makasi; songe na yango etutaki mapata, ezalaki komonana wuta na basuka ya mabele;",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:9",
+   "before": "ezalaki na makasa kitoko mpe na bambuma ebele,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "ezalaki na makasa kitoko mpe na bambuma ebele, mpe ezalaki kopesa bilei na moto nyonso. Banyama ya zamba ezalaki koya kozwa pio na se ya elili na yango; bandeke ya likolo ezalaki kovanda na bitape na yango: ezalaki kopesa bilei na bikelamu nyonso ya bomoi.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:11",
+   "before": "Agangaki na mongongo makasi:",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Agangaki na mongongo makasi: ‹ Bokweyisa nzete wana, bokata bitape na yango, bobuka makasa na yango mpe bopanza bambuma na yango! Tika ete banyama ya zamba elongwa na se na yango mpe bandeke elongwa na bitape na yango!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:12",
+   "before": "Kasi tika ete mobimbi mpe misisa na yango etikala elala na mabele;",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Kasi tika ete mobimbi mpe misisa na yango etikala elala na mabele; kanga yango minyololo ya bibende mpe ya bronze kati na matiti ya zamba! Tika ete mamwe epolisa yango, tika ete evanda elongo na banyama ya zamba mpe elia matiti ya mabele elongo na banyama!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:13",
+   "before": "Tika ete motema na ye ya bomoto elongwa",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Tika ete motema na ye ya bomoto elongwa mpe azwa motema ya nyama kino mibu sambo ekoleka mpo na ye.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:31",
+   "before": "Na suka ya tango oyo esakolamaki, ngai Nabukodonozori, natombolaki miso na ngai na likolo, mpe mayele na ngai ezongelaki ngai. Nasanzolaki Ye-Oyo-Aleki-Likolo, napesaki lokumu mpe nkembo epai na Ye oyo azali na bomoi tango nyonso:",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Na suka ya tango oyo esakolamaki, ngai Nabukodonozori, natombolaki miso na ngai na likolo, mpe mayele na ngai ezongelaki ngai. Nasanzolaki Ye-Oyo-Aleki-Likolo, napesaki lokumu mpe nkembo epai na Ye oyo azali na bomoi tango nyonso: Bokonzi na Ye ezali na suka te, ewumelaka seko na seko.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:32",
+   "before": "Bato nyonso ya mokili bazali pamba na miso na Ye;",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Bato nyonso ya mokili bazali pamba na miso na Ye; asalaka makambo oyo alingi na mampinga nyonso ya likolo mpe na bavandi ya mabele. Moto moko te azali na makoki ya kozongisa loboko na Ye sima.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Napesi mitindo ete, na bituka nyonso ya mokili na ngai, bato nyonso batosa mpe bapesa Nzambe ya Daniele lokumu.",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Napesi mitindo ete, na bituka nyonso ya mokili na ngai, bato nyonso batosa mpe bapesa Nzambe ya Daniele lokumu. Pamba te azali Nzambe na bomoi mpe ya seko na seko; bokonzi na Ye ekotikala kobebisama te mpe ekowumela seko na seko.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:28",
+   "before": "Akangolaka mpe abikisaka,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Akangolaka mpe abikisaka, asalaka makambo minene mpe ya kokamwa, na likolo mpe na se. Ezali Ye nde akangoli Daniele na nguya ya bankosi.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 7:13",
+   "before": "Kati na bimoniseli na ngai ya butu,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Kati na bimoniseli na ngai ya butu, namonaki moto moko lokola Mwana na Moto koya elongo na mapata ya likolo; apusanaki pene ya Mpaka oyo azala liboso ya tango, mpe bamemaki ye liboso na Ye.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 7:14",
+   "before": "Bapesaki Ye bokonzi, lokumu mpe nguya;",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Bapesaki Ye bokonzi, lokumu mpe nguya; bikolo nyonso, mikili mpe nkota bakomaki kosalela Ye. Bokonzi na Ye ezali ya seko na seko, ekotikala koleka te mpe ekotikala kobebisama te.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 3:15",
+   "before": "Nzambe alobaki lisusu na Moyize:— Loba na bana ya Isalaele: « Yawe Nzambe ya bakoko na bino, Nzambe ya Abrayami, Nzambe ya Izaki, mpe Nzambe ya Jakobi, atindi ngai epai na bino. »",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Nzambe alobaki lisusu na Moyize:— Loba na bana ya Isalaele: « Yawe Nzambe ya bakoko na bino, Nzambe ya Abrayami, Nzambe ya Izaki, mpe Nzambe ya Jakobi, atindi ngai epai na bino. » Yango nde Kombo na Ngai mpo na libela, Kombo oyo bokokanisela Ngai libela na libela.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 4:21",
+   "before": "Nakopetola bino mpo na ngambo ya makila, mpo ete nanu napetola bino te. »",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Nakopetola bino mpo na ngambo ya makila, mpo ete nanu napetola bino te. » Yawe akovanda na Siona.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 12:6",
+   "before": "alobaki:— Boyoka maloba na Ngai!",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "alobaki:— Boyoka maloba na Ngai! Soki mosakoli moko ya Yawe azali kati na bino, namimonisaka Ngai moko epai na ye na nzela ya bimoniseli, nalobaka na ye na nzela ya bandoto.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 12:7",
+   "before": "Kasi ezalaka bongo te",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Kasi ezalaka bongo te mpo na Moyize, mosali na Ngai. Azali sembo kati na ndako na Ngai mobimba.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 12:8",
+   "before": "Nasololaka na ye elongi na elongi,",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Nasololaka na ye elongi na elongi, na polele penza kasi na masese te. Amonaka lolenge ya Yawe. Mpo na nini bozali na somo te ya kotonga Moyize, mosali na Ngai?",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:14",
+   "before": "Tika ete Yawe, Nzambe ya Isalaele, akumisama libela na libela!",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Tika ete Yawe, Nzambe ya Isalaele, akumisama libela na libela! Amen! Amen!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:53",
+   "before": "Tika ete Yawe apambolama libela na libela!",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Tika ete Yawe apambolama libela na libela! Amen! Amen!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "« Botala, azali koya kati na mapata! Miso nyonso ekomona Ye, ezala bato oyo batobolaki Ye mopanzi; mpe bikolo nyonso ya mokili ekomilela-lela likolo na Ye. »",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "« Botala, azali koya kati na mapata! Miso nyonso ekomona Ye, ezala bato oyo batobolaki Ye mopanzi; mpe bikolo nyonso ya mokili ekomilela-lela likolo na Ye. » Ekosalema penza bongo! Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Moko na moko kati na bikelamu nyonso minei azalaki na mapapu motoba, mpe nzoto na ye ezalaki etonda na miso, ezala na se ya mapapu. Butu mpe moyi, bazalaki kolemba te koloba:",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Moko na moko kati na bikelamu nyonso minei azalaki na mapapu motoba, mpe nzoto na ye ezalaki etonda na miso, ezala na se ya mapapu. Butu mpe moyi, bazalaki kolemba te koloba: Yawe, Nzambe-Na-Nguya-Nyonso, oyo azalaki, azali, mpe azali koya, azali Bule, Bule, Bule.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Bongo nayokaki bikelamu nyonso oyo ezalaka kati na Lola, na mabele, na se ya mabele mpe na likolo ya ebale monene; bango nyonso bazalaki koloba: « Tika ete masanzoli mpe lokumu, nkembo mpe nguya ezonga epai ya Mpate mpe epai na Ye oyo avandi na Kiti ya Bokonzi",
+   "source": "https://ebible.org/details.php?id=lin",
+   "after": "Bongo nayokaki bikelamu nyonso oyo ezalaka kati na Lola, na mabele, na se ya mabele mpe na likolo ya ebale monene; bango nyonso bazalaki koloba: « Tika ete masanzoli mpe lokumu, nkembo mpe nguya ezonga epai ya Mpate mpe epai na Ye oyo avandi na Kiti ya Bokonzi mpo na libela na libela! »",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (lin_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "lincb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:25",
+ "files": [
+  {
+   "file": "01-lin_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "8b0fc997776d2a21ac992389495968f75ce00e746afbd163867978df731f8f37",
+   "bytes": 1440700
+  },
+  {
+   "file": "02-lincb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "d45bcb1eee0d1eac3fdfa99956da69456bd8944d438c890dc140f748da027e2c",
+   "bytes": 10229
+  }
+ ]
+}

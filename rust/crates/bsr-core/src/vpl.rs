@@ -10,7 +10,9 @@ use serde_json::{json, Map, Value};
 use crate::books::{hebrew_name, is_book, usfm_for_vpl, TANAKH_ORDER};
 use crate::clean::clean_verse;
 
-static LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\S+)\s+(\d+):(\d+)([a-z]*)\s(.*)$").unwrap());
+/// Starts like a verse line: one that then can't be read stops the import (never drop text quietly).
+static LOOKS_LIKE_VERSE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^\S{3}\s+\d+:\d+").unwrap());
+static LINE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"^(\S+)\s+(\d+):(\d+)([a-z]*)[\u{200e}\u{200f}\u{61c}]*\s(.*)$").unwrap());
 
 pub const MODIFICATIONS: &str = "Verse text only. Verse numbers, notes, headings, paragraph markers and text-critical signs removed for word-by-word display; wording unchanged.";
 
@@ -34,6 +36,8 @@ pub struct Imported {
     pub verses: usize,
     pub empty_slots: usize,
     pub skipped_codes: BTreeSet<String>,
+    /// Lines that start like a verse but couldn't be read (the first 40 characters of each).
+    pub unread: Vec<String>,
 }
 
 pub fn import_vpl(text: &str, o: &ImportOptions) -> Imported {
@@ -41,8 +45,12 @@ pub fn import_vpl(text: &str, o: &ImportOptions) -> Imported {
     let mut books: Vec<(String, Vec<Vec<String>>)> = Vec::new();
     let mut skipped = BTreeSet::new();
     let mut verses = 0;
+    let mut unread = Vec::new();
     for line in text.lines() {
-        let Some(m) = LINE.captures(line) else { continue };
+        let Some(m) = LINE.captures(line) else {
+            if LOOKS_LIKE_VERSE.is_match(line) { unread.push(line.chars().take(40).collect()); }
+            continue;
+        };
         let id = usfm_for_vpl(&m[1]).to_string();
         if !is_book(&id) {
             skipped.insert(m[1].to_string());
@@ -108,7 +116,7 @@ pub fn import_vpl(text: &str, o: &ImportOptions) -> Imported {
     if let Some(a) = &o.attribution { meta.insert("attribution".into(), json!(a)); }
     meta.insert("modifications".into(), json!(MODIFICATIONS));
 
-    Imported { meta: Value::Object(meta), content, verses, empty_slots, skipped_codes: skipped }
+    Imported { meta: Value::Object(meta), content, verses, empty_slots, skipped_codes: skipped, unread }
 }
 
 #[cfg(test)]

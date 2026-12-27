@@ -5,6 +5,18 @@
 
 export const BUILD_NOTES = [
   {
+    version: '0.3.22',
+    date: '2026-12-26',
+    notes: [
+      '📖 English now starts with the World English Bible (WEB).',
+      '🌐 Language lists show each language\'s English name too, for example "Deutsch (German)".',
+      '{bookmark} The bookmarks toolbar appears as soon as you make a bookmark. Switch it off in ⚙ Settings → 🧩 Features.',
+      '▶ The walkthrough is now also in the ☰ menu.',
+      '💾 Online reader: save your settings, toolbars and bookmarks to a file, and load them on your next visit (☰ menu, or ⚙ Settings → 🔒 Privacy & Security).',
+      '➕ Online reader: Add translations is shorter, with each language folded, and Cancel and Done always in view.',
+    ],
+  },
+  {
     version: '0.3.21',
     date: '2026-12-25',
     notes: [
@@ -64,7 +76,7 @@ export const BUILD_NOTES = [
       '✎ Seven more Bibles corrected, each correction marked ✎ with its evidence: numbers from other Bibles\' numbering taken out of the verse text in the Dutch 1917 (1,372 verses) and Vietnamese 1923 (245 verses); stray "*" marks removed in the Malayalam 1910 (21 verses in Mark), the Chinese Union Version, traditional (Esther 2:20, 7:2) and the Tagalog Unlocked Literal Bible (2 Chronicles 3:16); joined verses in the Indonesian Alkitab Yang Terbuka (Isaiah 22:10, 22:11, 22:18) no longer shown as numbers; and in the Persian Old Version, an editor\'s note in Psalm 121:1 moved to a footnote, the opening words of Joshua 4:1 put back in the verse, and a heading taken out of 1 Chronicles 14:7. The words of Scripture are unchanged.',
       '🇰🇷 The Korean Revised Version checked verse by verse against the Korean Bible Society\'s text, with its psalm titles and footnotes.',
       '📱 Full International now installs next to the English app instead of replacing it, as "Bible Speed Reader International". If you have the earlier Full International app, export your notes and bookmarks, install this one, then uninstall the old one.',
-      '🔖 A new bookmark picture: a ribbon with a gold cross.',
+      '{bookmark} A new bookmark picture: a ribbon with a gold cross.',
       '🕯 Candlelight: a dim red look for reading at night, over any theme. Off unless you choose it: switch it on, or set the hours it comes on, in ⚙ Settings → Appearance.',
       '🌐 With many languages, the Bible menu is now two menus: first the language (in its own name), then its Bibles. Choosing a language opens its main Bible at the same passage.',
       '📑 Go to shows the Old and New Testaments apart: under headings, with a soft gold edge on the New Testament books, or on two tabs. Choose in ⚙ Settings → Appearance.',
@@ -189,7 +201,7 @@ export const BUILD_NOTES = [
     version: '0.3.4',
     date: '2026-11-28',
     notes: [
-      'A cleaner screen. The top bar holds the translation, ✓, 🔍 search, 🔖, ☰ and ⚙. Below it are the book and chapter (e.g. John 3 ▾) and the two modes.',
+      'A cleaner screen. The top bar holds the translation, ✓, 🔍 search, {bookmark}, ☰ and ⚙. Below it are the book and chapter (e.g. John 3 ▾) and the two modes.',
       'Book Mode is now Book & Audio Mode (📖 Book & 🔊 Audio).',
       'In Book & Audio Mode the bottom bar is just 🔊 Listen and ⬚ Select. Listen brings up the sound controls: ⏮ ⏪ ▶ ⏩ ⏭ and ✕, then voice, speed and pitch.',
       'Tap the book and chapter (John 3 ▾) for a grid of books, then chapters; you can also type a verse there, like "John 3:16".',

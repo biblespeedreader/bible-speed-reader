@@ -1,0 +1,229 @@
+{
+ "correction": [
+  {
+   "ref": "1PE 1:1",
+   "before": "İsa Mesihʼin elçisi ben Petrusʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "İsa Mesihʼin elçisi ben Petrusʼtan, Allahʼın seçtiklerine selam! Pontus, Galatya, Kapadokya, Ege ve Bitinya bölgelerine dağılmış ve oralarda yabancılar gibi yaşayan sizlere selam ederim.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "1PE 1:2",
+   "before": "Baba Allah sizi önceden bilip seçti, Kutsal Ruh aracılığıyla kendisine adanmanızı sağladı. Çünkü Allah, İsa Mesihʼe itaat etmenizi ve Oʼnun kanının üzerinize serpilmesini istedi.",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Baba Allah sizi önceden bilip seçti, Kutsal Ruh aracılığıyla kendisine adanmanızı sağladı. Çünkü Allah, İsa Mesihʼe itaat etmenizi ve Oʼnun kanının üzerinize serpilmesini istedi. Allah size lütfunu ve esenliğini bol bol bağışlasın!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "1TH 1:1",
+   "before": "Pavlus, Silvanus ve Timoteosʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Pavlus, Silvanus ve Timoteosʼtan, Baba Allah ve Rab İsa Mesihʼe ait olan Selanikʼteki imanlılar topluluğuna selam! Size lütuf ve esenlik diliyoruz.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "1TI 1:1",
+   "before": "Kurtarıcımız Allahʼın ve umudumuz Mesih İsaʼnın emriyle Mesih İsaʼnın elçisi ben Pavlusʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Kurtarıcımız Allahʼın ve umudumuz Mesih İsaʼnın emriyle Mesih İsaʼnın elçisi ben Pavlusʼtan, iman yolunda öz evladım gibi gördüğüm Timoteosʼa selam! Babamız Allahʼtan ve Rabbimiz Mesih İsaʼdan sana lütuf, merhamet ve esenlik diliyorum.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "2CO 1:1",
+   "before": "Allahʼın isteğiyle İsa Mesih İsaʼnın elçisi olan ben Pavlusʼtan ve imanlı kardeşimiz Timoteosʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Allahʼın isteğiyle İsa Mesih İsaʼnın elçisi olan ben Pavlusʼtan ve imanlı kardeşimiz Timoteosʼtan, Allahʼın Korint şehrinde olan topluluğuna ve Ahaya bölgesindeki bütün kutsal halkına selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "2JN 1:1",
+   "before": "Ben topluluk liderinden,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ben topluluk liderinden, seçilmiş bayana ve onun evlatlarına selam! Sizleri gerçekten seviyorum. Sadece ben değil, gerçeği bilen herkes de sizleri seviyor.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "2PE 1:1",
+   "before": "İsa Mesihʼin kulu ve elçisi olan ben Simun Petrusʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "İsa Mesihʼin kulu ve elçisi olan ben Simun Petrusʼtan, Allahımız ve Kurtarıcımız olan İsa Mesihʼin adaleti sayesinde bizim imanımızla aynı derece değerli bir imana kavuşan sizlere selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "2TH 1:1",
+   "before": "Pavlus, Silvanus ve Timoteosʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Pavlus, Silvanus ve Timoteosʼtan, Babamız Allahʼın ve Rab İsa Mesihʼin Selanikʼteki imanlılar topluluğuna selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "2TI 1:2",
+   "before": "öz evladım gibi gördüğüm Timoteosʼa selam!",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "öz evladım gibi gördüğüm Timoteosʼa selam! Baba Allah ve Rabbimiz Mesih İsaʼdan sana lütuf, merhamet ve esenlik diliyorum.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "3JN 1:1",
+   "before": "Ben topluluk liderinden,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ben topluluk liderinden, gerçekten sevdiğim değerli arkadaşım Gayusʼa selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "COL 1:1",
+   "before": "Allahʼın isteğiyle Mesih İsaʼnın elçisi olan ben Pavlus ve imanlı kardeşimiz Timoteosʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Allahʼın isteğiyle Mesih İsaʼnın elçisi olan ben Pavlus ve imanlı kardeşimiz Timoteosʼtan, Allahʼın Kolose şehrindeki kutsal halkına, Mesihʼe ait sadık kardeşlere selamlar. Babamız Allahʼtan size lütuf ve esenlik diliyorum.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "EPH 1:1",
+   "before": "Ben, Pavlus, Allahʼın isteğiyle Mesih İsaʼnın elçisiyim.",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ben, Pavlus, Allahʼın isteğiyle Mesih İsaʼnın elçisiyim. Allahʼın Efesʼte olan kutsal halkına, Mesih İsaʼya ait olan sadık imanlılara selam.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "GAL 1:1",
+   "before": "Ben Pavlus, ne insan tarafından, ne de insan yetkisiyle elçi seçildim. Beni elçi yapan, İsa Mesih ve Oʼnu ölümden dirilten Baba Allahʼtır. Benden ve yanımdaki bütün imanlı kardeşlerden,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ben Pavlus, ne insan tarafından, ne de insan yetkisiyle elçi seçildim. Beni elçi yapan, İsa Mesih ve Oʼnu ölümden dirilten Baba Allahʼtır. Benden ve yanımdaki bütün imanlı kardeşlerden, Galatya bölgesindeki imanlı topluluklarına selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "JAS 1:1",
+   "before": "Allahʼın ve Rab İsa Mesihʼin kulu ben Yakubʼdan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Allahʼın ve Rab İsa Mesihʼin kulu ben Yakubʼdan, İsrailʼin on iki oymağı gibi dünyanın dört bir yanına dağılmış olan imanlılara selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "JUD 1:1",
+   "before": "İsa Mesihʼin kulu ve Yakubʼun kardeşi ben Yahudaʼdan, sizlere selam!",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "İsa Mesihʼin kulu ve Yakubʼun kardeşi ben Yahudaʼdan, sizlere selam! Babamız Allah sizi kendisine çağırdı. O sizi seviyor ve İsa Mesih sizi koruyor.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "PHM 1:1",
+   "before": "Mesih İsa uğruna tutuklu olan ben Pavlus ve imanlı kardeşimiz Timoteos,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Mesih İsa uğruna tutuklu olan ben Pavlus ve imanlı kardeşimiz Timoteos, sevgili hizmet arkadaşımız Filemonʼa selam ederiz.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "PHP 1:1",
+   "before": "Mesih İsaʼnın kulları olan biz Pavlus ve Timoteosʼtan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Mesih İsaʼnın kulları olan biz Pavlus ve Timoteosʼtan, Filipi şehrinde Allahʼın Mesih İsaʼya ait olan bütün kutsal halkına, topluluğun liderlerine ve hizmetkârlarına selam!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:4",
+   "before": "Ben Yuhannaʼdan,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ben Yuhannaʼdan, İsa Mesihʼin Ege bölgesindeki yedi topluluğuna selam! Şimdi var olan, ezelden var olan ve gelecekte var olan Allahʼtan, Oʼnun tahtının önünde bulunan yedi ruhtan ve İsa Mesihʼten size lütuf ve esenlik olsun.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Bak, bulutlarla geliyor!” “Her göz Oʼnu görecek, Oʼnun bedenini delip deşenler bile. Dünyanın bütün halkları Oʼnun için ağlayıp dövünecekler.”",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "“Bak, bulutlarla geliyor!” “Her göz Oʼnu görecek, Oʼnun bedenini delip deşenler bile. Dünyanın bütün halkları Oʼnun için ağlayıp dövünecekler.” Evet! Amin!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "ROM 1:7",
+   "before": "Allah tarafından sevilen ve Oʼnun kutsal halkı olmaya çağrılan Romaʼdaki bütün imanlılara yazıyorum.",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Allah tarafından sevilen ve Oʼnun kutsal halkı olmaya çağrılan Romaʼdaki bütün imanlılara yazıyorum. Babamız Allahʼtan ve Rab İsa Mesihʼten size lütuf ve esenlik diliyorum.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  },
+  {
+   "ref": "TIT 1:4",
+   "before": "Ortak inancımız sebebiyle öz evladım gibi gördüğüm Titus,",
+   "source": "https://ebible.org/details.php?id=turobt",
+   "after": "Ortak inancımız sebebiyle öz evladım gibi gördüğüm Titus, Baba Allahʼtan ve Kurtarıcımız Mesih İsaʼdan sana lütuf ve esenlik diliyorum.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (turobt_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "turobt-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:45",
+ "files": [
+  {
+   "file": "01-turobt_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "9d2131b3d09a3e98b08ae8639a57cdba466dfdcb12610a02dba8755b2fd8ea6d",
+   "bytes": 465273
+  },
+  {
+   "file": "02-turobt-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "5deab5b990e007cee91d5a1a41d3c94e0592c979449be69a54bd3aa874dbbb86",
+   "bytes": 8496
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 // quoted on the translated site pages (tools/build-site.py reads this object as JSON, so keep its
 // keys and values in double quotes). A complete Protestant Bible where we have one.
 export const START_BIBLE = {
-  "en": "kjv", "ar": "svd", "bn": "bncv", "ceb": "cebulb", "ckb": "ckbsv", "cs": "bkr", "da": "dan1871",
+  "en": "web", "ar": "svd", "bn": "bncv", "ceb": "cebulb", "ckb": "ckbsv", "cs": "bkr", "da": "dan1871",
   "de": "luther1912", "eo": "londona", "es": "rv1909", "et": "estnt", "fa": "opv", "fi": "finpr",
   "fr": "lsg", "gu": "gujirv", "ha": "haucb", "hi": "hinirv", "hr": "kok", "ht": "hat1985",
   "hu": "karoli", "id": "ayt", "ig": "ibocb", "it": "riveduta", "ja": "shinkai1965", "kn": "kanirv",

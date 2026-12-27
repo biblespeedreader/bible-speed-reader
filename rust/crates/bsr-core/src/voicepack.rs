@@ -195,6 +195,42 @@ mod tests {
         assert_eq!(&out[l[1].1 as usize..][..l[1].2 as usize], b"{}");
     }
 
+    /// Voice packs arrive hand to hand too: thousands of randomly damaged packs must each be
+    /// refused (never a panic), and none may verify unless its files are exactly the pinned ones.
+    #[test]
+    fn randomly_damaged_packs_never_crash_or_verify() {
+        let files: [(&str, &[u8]); 2] = [("x.onnx", b"model bytes, model bytes"), ("x.onnx.json", b"{\"a\":1}")];
+        let pins = pins_for(&files);
+        let mut good = Vec::new();
+        write(&mut good, "Test voice", "ar", &files, &pins).unwrap();
+        let mut seed = 0x2545_f491_4f6c_dd1du64;
+        let mut rnd = move |n: usize| { seed ^= seed << 13; seed ^= seed >> 7; seed ^= seed << 17; (seed % n.max(1) as u64) as usize };
+        for i in 0..5000 {
+            let mut b = good.clone();
+            match rnd(5) {
+                0 => for _ in 0..1 + rnd(4) { let at = rnd(b.len()); b[at] ^= 1 << rnd(8); },
+                1 => b.truncate(rnd(b.len())),
+                2 => { b = (0..rnd(2048)).map(|_| rnd(256) as u8).collect(); }
+                3 => { let at = 4 + rnd(4); b[at] = rnd(256) as u8; } // the header's length
+                _ => b.extend((0..1 + rnd(32)).map(|_| rnd(256) as u8)),
+            }
+            let r = std::panic::catch_unwind(|| verify(&mut b.as_slice(), &pins));
+            match r {
+                Err(_) => panic!("case {i}: the reader panicked"),
+                // Accepted only with every file exactly as pinned (the title and language aren't
+                // pinned: they're only shown in the add-ons list).
+                Ok(Ok(h)) => {
+                    let (h2, start) = read_header(&mut b.as_slice()).unwrap();
+                    assert_eq!(h.files.len(), files.len(), "case {i}");
+                    for ((name, off, size), (n0, d0)) in layout(&h2, start).iter().zip(files.iter()) {
+                        assert_eq!((name.as_str(), &b[*off as usize..(*off + *size) as usize]), (*n0, *d0), "case {i}: a changed file verified");
+                    }
+                }
+                Ok(Err(_)) => {}
+            }
+        }
+    }
+
     #[test]
     fn refuses_changed_unknown_short_and_long() {
         let files: [(&str, &[u8]); 1] = [("x.onnx", b"model bytes")];

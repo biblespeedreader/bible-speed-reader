@@ -1,0 +1,479 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "Уздигни се сад, о, Господе Боже, на место свог починка;",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Уздигни се сад, о, Господе Боже, на место свог починка; ти и Ковчег Силе твоје! Свештеници нек огрну спасење, твоји верни добру нек се радују.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "О, Господе Боже, не окрећи се од лица свог помазаника",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "О, Господе Боже, не окрећи се од лица свог помазаника и сети се савеза милости према Давиду, свом слузи!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:19",
+   "before": "„Слава твоја, Израиљу, изгибе на твојим брдима!",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Слава твоја, Израиљу, изгибе на твојим брдима! Како падоше јунаци?",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:20",
+   "before": "Не причајте то у Гату,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Не причајте то у Гату, не објављујте по улицама Аскалона, да се ћерке филистејске не радују, да ћерке необрезаних не ликују.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:21",
+   "before": "О, горе гелвујске,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "О, горе гелвујске, не падала роса на вас, киша не натапала поља првина! Јер штит јунака тамо је окаљан, штит Саулов није уљем намазан,",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:22",
+   "before": "већ крвљу палих, и салом ратника.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "већ крвљу палих, и салом ратника. Лук Јонатанов није устукнуо, мач Саулов није се вратио празан.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:23",
+   "before": "Саул и Јонатан, у животу вољени и мили,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Саул и Јонатан, у животу вољени и мили, ни у смрти нису се растали. Од орлова беху хитрији, од лавова беху снажнији.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:24",
+   "before": "Ћерке израиљске, за Саулом наричите,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Ћерке израиљске, за Саулом наричите, који вас је у гримиз и лан одевао, и златним вам накитом хаљине китио.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:25",
+   "before": "Како ли јунаци падоше усред боја!",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Како ли јунаци падоше усред боја! Јонатан је посечен на твојим брдима.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:26",
+   "before": "Душа ме боли због тебе, Јонатане, мој брате;",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Душа ме боли због тебе, Јонатане, мој брате; драг си мени био веома, љубав ми твоја беше чудеснија од женске љубави.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 1:27",
+   "before": "Како падоше јунаци!",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Како падоше јунаци! Како пропаде оружје!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:1",
+   "before": "Ово су последње Давидове речи.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Ово су последње Давидове речи. „Говори Давид, син Јесејев. Говори човек постављен на високо место, помазаник Бога Јаковљевог, певач песама Израиљевих.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:2",
+   "before": "Дух Господњи говори преко мене,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Дух Господњи говори преко мене, реч је његова на моме језику.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:3",
+   "before": "Бог Израиљев проговори,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Бог Израиљев проговори, Стена Израиљева рече о мени: ’онај што праведно влада над људима, онај што влада у страху Божијем,",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:4",
+   "before": "он је као светлост јутарња,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "он је као светлост јутарња, као сунце у јутру без облака, што светлуца у трави после кише.’",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:5",
+   "before": "Није ли такав мој дом са Богом?",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Није ли такав мој дом са Богом? Јер са мном је вечни савез склопио, уређен и чуван у свему. Неће ли он дати да мој успех никне, и да свака моја жеља процвета?",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:6",
+   "before": "А ништарије су попут трња што се баца,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "А ништарије су попут трња што се баца, јер га нико руком не дохвата.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:7",
+   "before": "Дотиче се само гвожђем или дршком копља,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Дотиче се само гвожђем или дршком копља, те се на месту потпуно спаљује.“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 2:20",
+   "before": "Данило рече:",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Данило рече: „Нека је благословено име Божије од века до века; њему припада мудрост и сила.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 2:21",
+   "before": "Он мења времена и доба,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Он мења времена и доба, уклања и поставља цареве; мудрима даје мудрост, и разумнима знање.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 2:22",
+   "before": "Он открива ствари дубоке и тајне,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Он открива ствари дубоке и тајне, он зна шта је у тами, и светло с њим пребива.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 2:23",
+   "before": "Хвалим те и славим, Боже отаца мојих,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Хвалим те и славим, Боже отаца мојих, јер ми дајеш мудрост и силу: што сам тражио од тебе, ти си ми открио, обзнанио нам што је цар тражио.“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Како ли су велики његови знаци!",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Како ли су велики његови знаци! Како ли су силна његова чуда! Царство његово вечно је царство, а власт његова траје од нараштаја до нараштаја.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "Када се то време навршило, ја, Навуходоносор, подигао сам своје очи према небу и разум ми се вратио. Тада сам благословио Свевишњег, славећи и величајући онога који живи заувек.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Када се то време навршило, ја, Навуходоносор, подигао сам своје очи према небу и разум ми се вратио. Тада сам благословио Свевишњег, славећи и величајући онога који живи заувек. Јер његова је владавина вечна владавина, а његово царство траје од нараштаја до нараштаја.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Сви становници земље",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Сви становници земље ништа не представљају; он чини шта хоће с небеском војском и са становницима земље. Ништа не може да заустави његову руку, или да му каже: „Шта то радиш?“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 5:26",
+   "before": "Ово је значење поруке:",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Ово је значење поруке: Мене– Бог је измерио твоје царство и довео га до краја;",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "Издајем наредбу: нека се сви људи по свим областима мога царства боје и дрхћу пред Даниловим Богом.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Издајем наредбу: нека се сви људи по свим областима мога царства боје и дрхћу пред Даниловим Богом. Он је живи Бог, који остаје довека! Његово се царство неће распасти, и његова се власт неће окончати!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Он избавља и ослобађа,",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Он избавља и ослобађа, чини знакове и чуда на небу и на земљи; он је избавио Данила из лављих канџи.“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:15",
+   "before": "„Нека је проклет свако ко направи себи идола, клесаног или ливеног, ствар одвратну Господу, дело уметника, и стави га на скровито место!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Нека је проклет свако ко направи себи идола, клесаног или ливеног, ствар одвратну Господу, дело уметника, и стави га на скровито место!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:16",
+   "before": "„Проклет био ко не поштује мајку и оца!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко не поштује мајку и оца!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:17",
+   "before": "„Проклет био ко помера камен међаш свога ближњег!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко помера камен међаш свога ближњег!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:18",
+   "before": "„Проклет био ко заводи слепца на странпутицу!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко заводи слепца на странпутицу!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:19",
+   "before": "„Проклет био ко изврће право странца, сирочета и удовице!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко изврће право странца, сирочета и удовице!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:20",
+   "before": "„Проклет био ко легне са женом свога оца, јер је открио голотињу свога оца!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко легне са женом свога оца, јер је открио голотињу свога оца!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:21",
+   "before": "„Проклет био ко легне с било каквом животињом!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко легне с било каквом животињом!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:22",
+   "before": "„Проклет био ко легне са својом сестром, са ћерком свога оца или ћерком своје мајке!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко легне са својом сестром, са ћерком свога оца или ћерком своје мајке!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:23",
+   "before": "„Проклет био ко легне са својом таштом!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко легне са својом таштом!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:24",
+   "before": "„Проклет био ко потајно убије свога ближњег!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко потајно убије свога ближњег!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:25",
+   "before": "„Проклет био ко узима мито да убије невину душу!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко узима мито да убије невину душу!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:26",
+   "before": "„Проклет био ко не буде испуњавао речи овог Закона и вршио их!“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "„Проклет био ко не буде испуњавао речи овог Закона и вршио их!“ А сав народ нека каже: „Амин!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "HAB 3:19",
+   "before": "Господ Бог је моја снага! Даде ми ноге хитре ко у кошуте, по мом кршу даде ми да ходам.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Господ Бог је моја снага! Даде ми ноге хитре ко у кошуте, по мом кршу даде ми да ходам. Хоровођи уз моје жичане инструменте.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Крв њихову још неосвећену неосвећеном нећу оставити.“",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Крв њихову још неосвећену неосвећеном нећу оставити.“ Господ на Сиону пребива!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "И благословено довека било његово славно име, нек сву земљу слава му испуни.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "И благословено довека било његово славно име, нек сву земљу слава му испуни. Амин! Амин!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "Благословен довека да је Господ!",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Благословен довека да је Господ! Амин! Амин!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "Ево, он долази на облацима и гледаће га свако око, и они који су га проболи, па ће закукати због њега сви народи земаљски.",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Ево, он долази на облацима и гледаће га свако око, и они који су га проболи, па ће закукати због њега сви народи земаљски. Да, Амин.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Свако од четири бића имало је по шест крила, пуних очију са спољне и унутрашње стране. Они и дан и ноћ без престанка говоре:",
+   "source": "https://ebible.org/details.php?id=srponspc",
+   "after": "Свако од четири бића имало је по шест крила, пуних очију са спољне и унутрашње стране. Они и дан и ноћ без престанка говоре: „Свет, свет, свет је Господ Бог, Сведржитељ, који је био, који јесте и који ће доћи.“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (srponspc_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nspc-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:35",
+ "files": [
+  {
+   "file": "01-srponspc_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "364a88249b6ae5619773bc5e9524a17e9131e099d492a8f5f2a796399a3dcace",
+   "bytes": 1761422
+  },
+  {
+   "file": "02-nspc-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "c6bce0c2169eddb43647c1f1109cb243fc3a8e06659058993e182a81f1549a0d",
+   "bytes": 19566
+  }
+ ]
+}

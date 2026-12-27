@@ -1,0 +1,6 @@
+# Source: eBible.org, ebible.org/Scriptures/polsz_usfm.zip and polsz_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of polsz_usfm.zip (kept with this evidence): 35b09a08b3a572fc4e33ca6e9a2847500805247e6460246c298654051abd6c22
+# SHA-256 of polsz_vpl.zip (the verse-per-line file our copy was imported from): 90c93ffccf26744c1e5d3257d59a88fb2a5c64211b2754ead44955989373348c
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+REV 4:8	qc qc qc	„Święty, święty, święty jest Pan, / Wszechmocny Bóg. / On był, jest i nadchodzi!”.	Istoty te miały po sześć skrzydeł i mnóstwo oczu—na całym ciele. Bez wytchnienia, dniem i nocą, wołały one:	Istoty te miały po sześć skrzydeł i mnóstwo oczu—na całym ciele. Bez wytchnienia, dniem i nocą, wołały one: „Święty, święty, święty jest Pan, Wszechmocny Bóg. On był, jest i nadchodzi!”.

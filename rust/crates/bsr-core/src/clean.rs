@@ -6,7 +6,8 @@ use std::sync::LazyLock;
 
 use regex::Regex;
 
-static SIGLA: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[⸀⸁⸂⸃⸄⸅⟦⟧\[\]]").unwrap());
+static SIGLA: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"[⸀⸁⸂⸃⸄⸅⟦⟧\[\]{}]").unwrap());
+static OTHER_VERSE_NO: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\[\d+:\d+[a-z]?\]\s*").unwrap());
 static MARKUP: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"‘p\s*/’|‘/book’").unwrap());
 static SPACE_PUNCT: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+([,.;:·?!])").unwrap());
 static DASH: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\s+([—–])\s*").unwrap());
@@ -15,7 +16,11 @@ static KETIV_QERE: LazyLock<Regex> = LazyLock::new(|| Regex::new(r"\*(\S+)\s+\((
 
 /// Rules shared by every language.
 pub fn clean_common(t: &str) -> String {
-    let t = MARKUP.replace_all(t, " ");
+    // JavaScript's \s counts U+FEFF (a byte-order mark inside the text) as a space; Rust's doesn't.
+    let t = t.replace('\u{feff}', " ");
+    let t = MARKUP.replace_all(&t, " ");
+    // "[32:1]": the other numbering's verse number (eBible's Luther 1912), not text.
+    let t = OTHER_VERSE_NO.replace_all(&t, " ");
     let t = t.replace('¶', " ");
     let t = SIGLA.replace_all(&t, "");
     let t = SPACE_PUNCT.replace_all(&t, "$1");
@@ -25,7 +30,8 @@ pub fn clean_common(t: &str) -> String {
 
 /// Masoretic text: qere replaces ketiv, written-not-read words dropped, layout marks removed.
 pub fn clean_hebrew(t: &str) -> String {
-    let t = KETIV_QERE.replace_all(t, "$2");
+    let t = t.replace('\u{feff}', " ");
+    let t = KETIV_QERE.replace_all(&t, "$2");
     let t: String = t.chars().filter(|c| !matches!(c, '*' | '(' | ')')).collect();
     let t = t
         .split_whitespace()
@@ -56,5 +62,8 @@ mod tests {
         assert_eq!(clean_verse("הַמָּֽיִם׃ ס", "he"), "הַמָּֽיִם׃");
         assert_eq!(clean_verse("אֶל ׀ פְּנֵי פ", "he"), "אֶל פְּנֵי");
         assert_eq!(clean_verse("סְדֹ֔ם פְּנֵי", "he"), "סְדֹ֔ם פְּנֵי");
+        assert_eq!(clean_verse("[32:1] Des Morgens aber stand Laban", "de"), "Des Morgens aber stand Laban");
+        assert_eq!(clean_verse("Jesus} Cristo { seja", "pt"), "Jesus Cristo seja");
+        assert_eq!(clean_verse("in Egypte.\u{feff}", "nl"), "in Egypte.");
     }
 }

@@ -1,0 +1,29 @@
+{
+ "correction": [
+  {
+   "ref": "REV 4:8",
+   "before": "A négy élőlény, mindegyikének hat-hat szárnya volt, köröskörül és belül is tele voltak szemekkel, és szünet nélkül éjjel-nappal ezt mondták:",
+   "source": "https://ebible.org/details.php?id=hun",
+   "after": "A négy élőlény, mindegyikének hat-hat szárnya volt, köröskörül és belül is tele voltak szemekkel, és szünet nélkül éjjel-nappal ezt mondták: „Szent, szent, szent az Úr, a mi Istenünk, aki volt, és aki van, és aki eljövendő!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hun_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "hunnt-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:17",
+ "files": [
+  {
+   "file": "01-hun_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "3e76c1e57f5982f84d33f8640aa58c5e1ad0777fdf9a8b3519fa6cbde84c571a",
+   "bytes": 421256
+  },
+  {
+   "file": "02-hunnt-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "5dd5e31e78850ec355f3b09a5755bb5add85b798c5c6926d7981887d7adeb22f",
+   "bytes": 1088
+  }
+ ]
+}

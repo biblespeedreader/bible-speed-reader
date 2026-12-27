@@ -1,0 +1,89 @@
+{
+ "correction": [
+  {
+   "ref": "PSA 40:14",
+   "before": "Благословенний Господь, Бог Ізраїлю, споконвіку й навіки!",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Благословенний Господь, Бог Ізраїлю, споконвіку й навіки! Амінь і амінь!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 71:19",
+   "before": "Благословенне ім’я слави Його повік, і вся земля наповниться Його славою!",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Благословенне ім’я слави Його повік, і вся земля наповниться Його славою! Амінь і амінь!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 88:53",
+   "before": "Благословенний Господь повіки!",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Благословенний Господь повіки! Амінь і амінь!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "Ось Він іде з хмарами, і кожне око Його побачить, навіть ті, хто Його проколов, і всі народи на землі ридатимуть перед Ним.",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Ось Він іде з хмарами, і кожне око Його побачить, навіть ті, хто Його проколов, і всі народи на землі ридатимуть перед Ним. Так і буде! Амінь!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "REV 2:27",
+   "before": "«і він буде керувати ними залізним жезлом:",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "«і він буде керувати ними залізним жезлом: як посуд гончаря, розіб’є їх»,–",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Кожна з чотирьох живих істот мала по шість крил і безліч очей навколо й всередині. День і ніч вони ніколи не перестають говорити:",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Кожна з чотирьох живих істот мала по шість крил і безліч очей навколо й всередині. День і ніч вони ніколи не перестають говорити: «Святий, святий, святий Господь Бог Вседержитель, Той, Хто є, Хто був і Хто має прийти».",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Тоді я чув, як усі творіння на небі, і на землі, і під землею, і на морі, і все, що в них, говорять: «Тому, Хто сидить на престолі, і Агнцеві благословення, честь, слава і сила",
+   "source": "https://ebible.org/details.php?id=ukronpu",
+   "after": "Тоді я чув, як усі творіння на небі, і на землі, і під землею, і на морі, і все, що в них, говорять: «Тому, Хто сидить на престолі, і Агнцеві благословення, честь, слава і сила навіки-віків!»",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ukronpu_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "nup-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:39",
+ "files": [
+  {
+   "file": "01-ukronpu_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "27a4dedfa5b4bacf46ab9740fb4851b4a80d00a3c017d8df27a5804e1217e781",
+   "bytes": 610809
+  },
+  {
+   "file": "02-nup-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "034faea72d2a96369d713571d701275ada4e2b78cbab834a07504e16525f6e60",
+   "bytes": 3659
+  }
+ ]
+}

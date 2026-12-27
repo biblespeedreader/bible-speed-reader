@@ -1,0 +1,49 @@
+{
+ "correction": [
+  {
+   "ref": "REV 1:7",
+   "before": "Vaata, ta tuleb pilvedega ja iga silm saab teda näha, isegi need, kes tema on läbi torganud; ja maailma rahvad kaeblevad tema pärast.",
+   "source": "https://ebible.org/details.php?id=ekk",
+   "after": "Vaata, ta tuleb pilvedega ja iga silm saab teda näha, isegi need, kes tema on läbi torganud; ja maailma rahvad kaeblevad tema pärast. Jah, aamen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ekk_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "estnt-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Ja neil neljal olevusel oli igaühel kuus tiiba, väljast ja seestpoolt silmi täis. Nad ei lakanud ööl ega päeval hüüdmast:",
+   "source": "https://ebible.org/details.php?id=ekk",
+   "after": "Ja neil neljal olevusel oli igaühel kuus tiiba, väljast ja seestpoolt silmi täis. Nad ei lakanud ööl ega päeval hüüdmast: „Püha, püha, püha on Issand Jumal, Kõigeväeline, kes oli, kes on ja kes tuleb!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ekk_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "estnt-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Ja kõike loodut taevas, maa peal, maa all ja meres, kõiki, kes on neis paigus, kuulsin ma hüüdvat: „Sellele, kes istub troonil, ja Tallele kuuluvad kiitus ja austus, hiilgus ja võimus",
+   "source": "https://ebible.org/details.php?id=ekk",
+   "after": "Ja kõike loodut taevas, maa peal, maa all ja meres, kõiki, kes on neis paigus, kuulsin ma hüüdvat: „Sellele, kes istub troonil, ja Tallele kuuluvad kiitus ja austus, hiilgus ja võimus igavesest ajast igavesti!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ekk_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "estnt-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:03",
+ "files": [
+  {
+   "file": "01-ekk_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "65feca5b8a77317b1cd60452f6c504aaf83d1f6c618ee49f9b1d191459b35769",
+   "bytes": 399126
+  },
+  {
+   "file": "02-estnt-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "546d0714b778508f70e3b7e6901b339f47644cfa0bea11f458fb6625d493787f",
+   "bytes": 1781
+  }
+ ]
+}

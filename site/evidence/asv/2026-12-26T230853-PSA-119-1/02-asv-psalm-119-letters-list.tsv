@@ -1,0 +1,27 @@
+# Source: eBible.org, ebible.org/Scriptures/eng-asv_usfm.zip and eng-asv_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of eng-asv_usfm.zip (kept with this evidence): 61922caa2ecb1c052314dfcc2ec57e49fe95dc9e5564e92c17d4ac2ac2a10f63
+# SHA-256 of eng-asv_vpl.zip (the verse-per-line file our copy was imported from): 7102251c55f754e4799c5803bce501b0877e632508e0ac684822e5800ca1f7be
+# Each row: the verse the heading stands before, the USFM marker, and the heading.
+before verse	usfm marker	heading
+PSA 119:1	qc	א ALEPH.
+PSA 119:9	qc	ב BETH.
+PSA 119:17	qc	ג GIMEL.
+PSA 119:25	qc	ד DALETH.
+PSA 119:33	qc	ה HE.
+PSA 119:41	qc	ו VAV.
+PSA 119:49	qc	ז ZAYIN.
+PSA 119:57	qc	ח HHETH.
+PSA 119:65	qc	ט TETH.
+PSA 119:73	qc	י YODH.
+PSA 119:81	qc	כ KAPH.
+PSA 119:89	qc	ל LAMEDH.
+PSA 119:97	qc	מ MEM.
+PSA 119:105	qc	נ NUN.
+PSA 119:113	qc	ס SAMEKH.
+PSA 119:121	qc	ע AYIN.
+PSA 119:129	qc	פ PE.
+PSA 119:137	qc	צ TSADHE.
+PSA 119:145	qc	ק QOPH.
+PSA 119:153	qc	ר RESH.
+PSA 119:161	qc	ש SHIN.
+PSA 119:169	qc	ת TAV.

@@ -1,0 +1,39 @@
+{
+ "correction": [
+  {
+   "ref": "REV 1:7",
+   "before": "On přijde a ujme se vlády nad celou zemí, takže ho všichni uvidí a zděsí se, dokonce i ti, kteří ho zabili.",
+   "source": "https://ebible.org/details.php?id=ceslb",
+   "after": "On přijde a ujme se vlády nad celou zemí, takže ho všichni uvidí a zděsí se, dokonce i ti, kteří ho zabili. Tak to bude.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ceslb_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "snc-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Každá měla tři páry křídel. Bez ustání, ve dne i v noci, vzdávaly slávu, čest a díky tomu, který seděl na trůnu, živému od věků na věky:",
+   "source": "https://ebible.org/details.php?id=ceslb",
+   "after": "Každá měla tři páry křídel. Bez ustání, ve dne i v noci, vzdávaly slávu, čest a díky tomu, který seděl na trůnu, živému od věků na věky: „Svatý, svatý, svatý je všemohoucí Bůh. On byl, je a bude!“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ceslb_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "snc-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:44",
+ "files": [
+  {
+   "file": "01-ceslb_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "a1a5f6f14b3ac756cae302cd6eebb1d8547efbe47e978c49ba500f035e9ec68a",
+   "bytes": 444105
+  },
+  {
+   "file": "02-snc-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "11bf95d7987b59a1fa420a393bcdc1236c059d5e44edc6311b1b96a0bac807b9",
+   "bytes": 1319
+  }
+ ]
+}

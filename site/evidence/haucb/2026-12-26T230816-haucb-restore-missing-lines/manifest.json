@@ -1,0 +1,159 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "“Yanzu ka tashi, ya Ubangiji Allah, ka zo wurin hutunka,",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "“Yanzu ka tashi, ya Ubangiji Allah, ka zo wurin hutunka, kai da akwatin alkawarin ƙarfinka. Bari firistocinka, ya Ubangiji Allah, su sanye ceto, bari tsarkakanka su yi farin ciki cikin alherinka.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Ya Ubangiji Allah, kada ka ƙyale shafaffenka.",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Ya Ubangiji Allah, kada ka ƙyale shafaffenka. Ka tuna da ƙauna mai girma da ka alkawarta wa Dawuda bawanka.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Alamunsa da girma suke,",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Alamunsa da girma suke, ayyukansa da girma suke! Mulkinsa mulki ne na har abada; sarautarsa kuma za tă dawwama daga zamani zuwa zamani.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "A ƙarshen waɗannan kwanaki, ni, Nebukadnezzar, na ɗaga idanuna sama, sai hankalina ya komo mini. Na kuwa yabi Maɗaukaki, na girmama shi, na ɗaukaka shi wanda yake rayayye har abada.",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "A ƙarshen waɗannan kwanaki, ni, Nebukadnezzar, na ɗaga idanuna sama, sai hankalina ya komo mini. Na kuwa yabi Maɗaukaki, na girmama shi, na ɗaukaka shi wanda yake rayayye har abada. Mulkinsa dawwammamen mulki ne; sarautarsa ta dawwama daga zamani zuwa zamani.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Dukan mutanen duniya",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Dukan mutanen duniya ba a bakin kome suke ba. Yakan yi abin da ya gamshe shi da ikokin sama da kuma na mutanen duniya. Babu mai hana shi ko yă ce masa; “Me ka yi?”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "“Na fitar da doka cewa a cikin dukan iyakar ƙasar mulkina, dole mutane su ji tsoro su kuma girmama Allah na Daniyel.",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "“Na fitar da doka cewa a cikin dukan iyakar ƙasar mulkina, dole mutane su ji tsoro su kuma girmama Allah na Daniyel. “Gama shi ne Allah mai rai kuma madawwami ne har abada; ba za a taɓa lalace masarautarsa ba, mulkinsa kuma ba za tă taɓa ƙarewa ba",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Yakan kuɓutar ya kuma ceci;",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Yakan kuɓutar ya kuma ceci; yana yin alamu da al’ajabai a sama da kuma a duniya. Shi ya ceci Daniyel daga ikon zakoki.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Alhakin jininsu, wanda ban gafarta ba, zan gafarta.”",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Alhakin jininsu, wanda ban gafarta ba, zan gafarta.” Ubangiji yana zama a Sihiyona!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "Yabo ya tabbata ga Ubangiji, Allah na Isra’ila, har abada abadin.",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Yabo ya tabbata ga Ubangiji, Allah na Isra’ila, har abada abadin. Amin kuma Amin.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "Yabo ya tabbata ga sunansa mai ɗaukaka har abada; bari dukan duniya ta cika da ɗaukakarsa.",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Yabo ya tabbata ga sunansa mai ɗaukaka har abada; bari dukan duniya ta cika da ɗaukakarsa. Amin kuma Amin.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "Yabo ya tabbata ga Ubangiji har abada!",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Yabo ya tabbata ga Ubangiji har abada! Amin kuma Amin.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Duba, yana zuwa cikin gizagizai, kowane ido kuwa zai gan shi, har da waɗanda suka soke shi”; dukan mutanen duniya kuwa “za su yi makoki dominsa.”",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "“Duba, yana zuwa cikin gizagizai, kowane ido kuwa zai gan shi, har da waɗanda suka soke shi”; dukan mutanen duniya kuwa “za su yi makoki dominsa.” Bari yă zama haka nan! Amin.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Kowace a cikin halittu huɗu masu rai ɗin nan tana da fikafikai guda shida, tana kuma cike da idanu a ko’ina, har ma ƙarƙashin fikafikanta. Dare da rana ba sa fasa cewa,",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Kowace a cikin halittu huɗu masu rai ɗin nan tana da fikafikai guda shida, tana kuma cike da idanu a ko’ina, har ma ƙarƙashin fikafikanta. Dare da rana ba sa fasa cewa, “ ‘Mai Tsarki, Mai Tsarki, Mai Tsarki shi ne Ubangiji Allah Maɗaukaki,’ wanda yake a dā, wanda yake a yanzu, wanda kuma yake nan gaba.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Sa’an nan na ji kowace halitta a sama da ƙasa da ƙarƙashin ƙasa da kuma bisan teku, da kome da yake cikinsu yana rerawa, “Gare shi mai zama a kan kursiyin da kuma ga Ɗan Ragon yabo da girma da ɗaukaka da iko,",
+   "source": "https://ebible.org/details.php?id=hausa",
+   "after": "Sa’an nan na ji kowace halitta a sama da ƙasa da ƙarƙashin ƙasa da kuma bisan teku, da kome da yake cikinsu yana rerawa, “Gare shi mai zama a kan kursiyin da kuma ga Ɗan Ragon yabo da girma da ɗaukaka da iko, sun tabbata har abada abadin!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (hausa_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "haucb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:16",
+ "files": [
+  {
+   "file": "01-hausa_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b908987a587b7b5b3150cf339a974c24d51609b1efcf47592a04f07991ec0cac",
+   "bytes": 1451538
+  },
+  {
+   "file": "02-haucb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "1fc68b2ae05c4d1142e506f5ecb3ffd6d6a834eda83548f4084819c8acbda2db",
+   "bytes": 5566
+  }
+ ]
+}

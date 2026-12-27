@@ -138,7 +138,10 @@ export function readHeader(bytes) {
   }
   const len = new DataView(bytes.buffer, bytes.byteOffset).getUint32(4);
   if (8 + len > bytes.length) throw new PackageError('format', t('Package is truncated.'));
-  const header = JSON.parse(dec.decode(bytes.subarray(8, 8 + len)));
+  let header;
+  try { header = JSON.parse(dec.decode(bytes.subarray(8, 8 + len))); } catch { header = null; }
+  // A damaged header is refused like any other damage (found by test/fuzz.test.js).
+  if (!header || typeof header !== 'object' || Array.isArray(header)) throw new PackageError('format', t('Package content is corrupted.'));
   if (header.format !== 1) throw new PackageError('format', t('Unsupported package format {format}.', { format: header.format }));
   return { header, payload: bytes.subarray(8 + len) };
 }

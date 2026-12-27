@@ -10,6 +10,10 @@
 // Messages in: {id, op: 'init', base} | {id, op: 'pieces', lang, text}
 //              | {id, op: 'make', job, ahead, engine, piece}  (engine: {kind: 'kokoro', recipe, british,
 //                  speed} or {kind: 'piper', voice, lengthScale}; job: the verse it's for)
+//              | {id, op: 'kept', lang, voice}  (are the voice's files already in the browser?)
+//              | {id, op: 'warm', lang, engine}  (load the voice and make one word, unheard)
+//              | {id, op: 'export'} | {id, op: 'import', list: [{name, bytes}]}  (the onion and I2P
+//                  sites: the voice saved with, and loaded from, the settings file)
 //              | {op: 'cancel', upTo, all}  (skip the waiting pieces of verses up to `upTo`; `all`:
 //                  also the next verse's piece made ahead)
 // Pieces are made one at a time, in order; a cancelled one answers {skipped: true}.
@@ -28,6 +32,9 @@ const CACHE = 'bsr-voices-v1';
 let persist = true;
 /** fetch() that, when nothing may be kept, bypasses the browser's HTTP cache too. */
 const get = (url) => fetch(url, persist ? {} : { cache: 'no-store' });
+/** The onion and I2P sites: the voice files got this visit (to save with the settings, if the
+ *  reader asks), and those loaded from a settings file. Memory only, gone when the page closes. */
+const visitFiles = new Map();
 
 const enc = new TextEncoder();
 const dec = new TextDecoder();
@@ -51,6 +58,7 @@ async function file(name) {
   const f = files[name];
   if (!f) throw new Error(`The voice file ${name} isn't on this website.`);
   const key = new URL(`models/${f.sha256}`, base).href;
+  if (visitFiles.has(name)) return visitFiles.get(name);
   const cache = persist ? await caches.open(CACHE).catch(() => null) : null;
   const hit = await cache?.match(key);
   if (hit) return new Uint8Array(await hit.arrayBuffer());
@@ -73,6 +81,7 @@ async function file(name) {
     throw new Error('The voice download is damaged or was changed: it was not used.');
   }
   await cache?.put(key, new Response(out)).catch(() => {});
+  if (!persist) visitFiles.set(name, out);
   return out;
 }
 
@@ -173,6 +182,49 @@ async function make(engine, piece) {
   return { samples: trim(audio), sampleRate };
 }
 
+/** Voice files from a settings file: each used only if it's exactly this website's file (size and
+ *  SHA-256 in models/index.json); any other is ignored (and downloaded as usual). How many were used. */
+async function importFiles(list) {
+  let used = 0;
+  for (const x of Array.isArray(list) ? list : []) {
+    const f = files[x?.name];
+    const bytes = x?.bytes instanceof ArrayBuffer ? new Uint8Array(x.bytes) : x?.bytes;
+    if (!f || !(bytes instanceof Uint8Array) || bytes.length !== f.size) continue;
+    if (hex(await crypto.subtle.digest('SHA-256', bytes)) !== f.sha256) continue;
+    visitFiles.set(x.name, bytes);
+    used++;
+  }
+  return used;
+}
+
+/** Is this voice's every file already kept in the browser (nothing would be downloaded)? */
+async function kept(lang, voice) {
+  if (!persist) return false;
+  const p = lang === 'en' ? null : manifest.piper.find((v) => v.id === voice);
+  const names = lang === 'en' ? [manifest.english.voices, manifest.english.model] : p ? [p.config, p.model] : [];
+  if (!names.length) return false;
+  const cache = await caches.open(CACHE).catch(() => null);
+  if (!cache) return false;
+  for (const n of names) {
+    const f = files[n];
+    if (!f || !(await cache.match(new URL(`models/${f.sha256}`, base).href))) return false;
+  }
+  return true;
+}
+
+/** Warm-up (the regular website): load the voice and make one short word, unheard, so the
+ *  first verse starts without the model's first-run delay. In the queue, so it never delays a verse. */
+const WARM_WORD = { en: 'Amen.', he: 'אָמֵן', grc: 'ἀμήν' };
+function warm(lang, engine) {
+  const job = queue.then(async () => {
+    const [piece] = call({ op: 'pieces', lang, text: WARM_WORD[lang] ?? 'Amen' });
+    if (piece) await make(engine, piece); else if (lang === 'en') await kokoro(); else await piper(engine.voice);
+    return true;
+  });
+  queue = job.catch(() => {});
+  return job;
+}
+
 /** Pieces are made one after another (the model runs one at a time). */
 let queue = Promise.resolve();
 let cancelledUpTo = 0;
@@ -205,6 +257,10 @@ onmessage = async ({ data: m }) => {
     else if (m.op === 'pieces') result = call({ op: 'pieces', lang: m.lang, text: m.text });
     else if (m.op === 'times') result = call({ op: 'times', ms: m.ms, words: m.words });
     else if (m.op === 'load') result = m.lang === 'en' ? !!(await kokoro()) : !!(await piper(m.voice));
+    else if (m.op === 'kept') result = await kept(m.lang, m.voice);
+    else if (m.op === 'export') result = [...visitFiles].map(([name, bytes]) => ({ name, bytes }));
+    else if (m.op === 'import') result = await importFiles(m.list);
+    else if (m.op === 'warm') result = await warm(m.lang, m.engine);
     else throw new Error(`unknown request ${m.op}`);
     postMessage({ id: m.id, ok: true, result });
   } catch (e) {

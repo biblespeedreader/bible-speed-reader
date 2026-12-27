@@ -1,0 +1,6 @@
+# Source: eBible.org, ebible.org/Scriptures/hun_usfm.zip and hun_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of hun_usfm.zip (kept with this evidence): 3e76c1e57f5982f84d33f8640aa58c5e1ad0777fdf9a8b3519fa6cbde84c571a
+# SHA-256 of hun_vpl.zip (the verse-per-line file our copy was imported from): 7cc81ffba31f66f5089e508e637733eb521cb5073be6fda6fbae047c27dd2ba1
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+REV 4:8	qc qc qc	„Szent, szent, szent / az Úr, a mi Istenünk, / aki volt, és aki van, és aki eljövendő!“	A négy élőlény, mindegyikének hat-hat szárnya volt, köröskörül és belül is tele voltak szemekkel, és szünet nélkül éjjel-nappal ezt mondták:	A négy élőlény, mindegyikének hat-hat szárnya volt, köröskörül és belül is tele voltak szemekkel, és szünet nélkül éjjel-nappal ezt mondták: „Szent, szent, szent az Úr, a mi Istenünk, aki volt, és aki van, és aki eljövendő!“

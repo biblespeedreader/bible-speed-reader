@@ -456,6 +456,18 @@ mod tests {
         bsr_espeak::init(&dir).unwrap();
     }
 
+    /// How long eSpeak takes per verse (run by hand: cargo test -p bsr-kokoro --release espeak_time -- --ignored --nocapture).
+    #[test]
+    #[ignore]
+    fn espeak_time() {
+        start();
+        let verse = "In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God.";
+        phonemize(verse, false).unwrap();
+        let t = std::time::Instant::now();
+        for _ in 0..200 { phonemize(verse, false).unwrap(); }
+        println!("eSpeak: {:.2} ms per verse", t.elapsed().as_secs_f64() * 1000.0 / 200.0);
+    }
+
     #[test]
     fn phonemes_like_phonemizer() {
         start();

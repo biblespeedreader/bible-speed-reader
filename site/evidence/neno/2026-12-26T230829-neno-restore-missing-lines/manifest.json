@@ -1,0 +1,209 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "“Sasa inuka, Ee Bwana Mungu,",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Sasa inuka, Ee Bwana Mungu, na uje mahali pako pa kupumzikia, wewe na Sanduku la nguvu zako. Makuhani wako, Ee Bwana Mungu, na wavikwe wokovu, watakatifu wako na wafurahi katika wema wako.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Ee Bwana Mungu, usimkatae",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Ee Bwana Mungu, usimkatae mpakwa mafuta wako. Kumbuka upendo mkuu uliomwahidia Daudi mtumishi wako.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:15",
+   "before": "“Alaaniwe mtu afanyaye sanamu ya kuchonga au mwenye kusubu sanamu, kitu ambacho ni chukizo kwa Bwana, kazi ya mikono ya fundi stadi, na kuisimamisha kwa siri.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu afanyaye sanamu ya kuchonga au mwenye kusubu sanamu, kitu ambacho ni chukizo kwa Bwana, kazi ya mikono ya fundi stadi, na kuisimamisha kwa siri.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:16",
+   "before": "“Alaaniwe mtu amdharauye baba yake na mama yake.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu amdharauye baba yake na mama yake.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:17",
+   "before": "“Alaaniwe mtu asogezaye jiwe la mpaka wa jirani yake.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu asogezaye jiwe la mpaka wa jirani yake.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:18",
+   "before": "“Alaaniwe mtu ampotoshaye kipofu njiani.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu ampotoshaye kipofu njiani.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:19",
+   "before": "“Alaaniwe mtu apotoshaye haki ya mgeni, yatima au mjane.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu apotoshaye haki ya mgeni, yatima au mjane.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:20",
+   "before": "“Alaaniwe mtu akutanaye kimwili na mke wa baba yake, kwa maana anadharau malazi ya baba yake.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu akutanaye kimwili na mke wa baba yake, kwa maana anadharau malazi ya baba yake.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:21",
+   "before": "“Alaaniwe mtu akutanaye kimwili na mnyama yeyote.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu akutanaye kimwili na mnyama yeyote.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:22",
+   "before": "“Alaaniwe mtu akutanaye kimwili na dada yake, binti wa baba yake au binti wa mama yake.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu akutanaye kimwili na dada yake, binti wa baba yake au binti wa mama yake.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:23",
+   "before": "“Alaaniwe mtu akutanaye kimwili na mama mkwe wake.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu akutanaye kimwili na mama mkwe wake.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:24",
+   "before": "“Alaaniwe mtu amuuaye jirani yake kwa siri.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu amuuaye jirani yake kwa siri.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:25",
+   "before": "“Alaaniwe mtu apokeaye rushwa ili kumuua mtu asiye na hatia.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu apokeaye rushwa ili kumuua mtu asiye na hatia.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "DEU 27:26",
+   "before": "“Alaaniwe mtu yule ambaye hatashikilia maneno ya sheria hii kwa kuyatekeleza.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "“Alaaniwe mtu yule ambaye hatashikilia maneno ya sheria hii kwa kuyatekeleza.” Kisha watu wote watasema, “Amen!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Hatia yao ya damu, ambayo sijasamehe, nitasamehe.”",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Hatia yao ya damu, ambayo sijasamehe, nitasamehe.” Bwana anakaa Sayuni!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "Msifuni Bwana, Mungu wa Israeli, tangu milele na hata milele.",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Msifuni Bwana, Mungu wa Israeli, tangu milele na hata milele. Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "Jina lake tukufu lisifiwe milele, ulimwengu wote ujae utukufu wake.",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Jina lake tukufu lisifiwe milele, ulimwengu wote ujae utukufu wake. Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "Msifuni Bwana milele!",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Msifuni Bwana milele! Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Kila mmoja wa hawa viumbe wanne wenye uhai alikuwa na mabawa sita, na kujawa na macho pande zote hadi chini ya mabawa. Usiku na mchana hawaachi kusema:",
+   "source": "https://ebible.org/details.php?id=swhonen",
+   "after": "Kila mmoja wa hawa viumbe wanne wenye uhai alikuwa na mabawa sita, na kujawa na macho pande zote hadi chini ya mabawa. Usiku na mchana hawaachi kusema: “Mtakatifu, Mtakatifu, Mtakatifu, ni Bwana Mungu Mwenyezi, aliyekuwako, aliyeko na atakayekuja.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (swhonen_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "neno-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:29",
+ "files": [
+  {
+   "file": "01-swhonen_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "9fe86a31a9eaaa6b79c1669267f578507a8ec8cba6f8db7fe622f9d2c9295d4a",
+   "bytes": 1507613
+  },
+  {
+   "file": "02-neno-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "37c6b50cfcfff3f616b62d964e784ce02b1db34ea160946d893c0167575deb1d",
+   "bytes": 5201
+  }
+ ]
+}

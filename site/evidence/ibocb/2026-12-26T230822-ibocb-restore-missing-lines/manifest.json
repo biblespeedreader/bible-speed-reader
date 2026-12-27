@@ -1,0 +1,159 @@
+{
+ "correction": [
+  {
+   "ref": "2CH 6:41",
+   "before": "“Ma ugbu a, bilie, O Onyenwe anyị Chineke, bata nʼebe izuike gị,",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "“Ma ugbu a, bilie, O Onyenwe anyị Chineke, bata nʼebe izuike gị, gị na igbe ọgbụgba ndụ nke ike gị. Ka ndị nchụaja gị, O Onyenwe anyị Chineke, yiri nzọpụta dịka uwe. Ka ndị gị kwesiri ntụkwasị obi ṅụrịa ọṅụ nʼihi ịdị mma gị.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "O Onyenwe anyị Chineke, agbakụtala onye gị e tere mmanụ azụ.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "O Onyenwe anyị Chineke, agbakụtala onye gị e tere mmanụ azụ. Chetakwa oke ịhụnanya nke ị kwere Devid bụ ohu gị na nkwa.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Lee ka ihe ịrịbama ya,",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Lee ka ihe ịrịbama ya, na ihe ịtụnanya ya si dị ukwuu! Alaeze ya bụ nke na-adị site ebighị ebi ruo ebighị ebi; ọchịchị ya na-adịgidekwa site nʼọgbọ ruo nʼọgbọ.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "Mgbe oge a gafesịrị, mụ bụ Nebukadneza leliri anya m elu. Mgbe ahụ kwa ka m ghọrọ mmadụ nwere uche ọzọ. Etokwara m, ma kpọọkwa isiala nye Onye ahụ kachasị ihe niile elu, sọpụrụkwa Onye ahụ na-adị ndụ ruo mgbe niile ebighị ebi.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Mgbe oge a gafesịrị, mụ bụ Nebukadneza leliri anya m elu. Mgbe ahụ kwa ka m ghọrọ mmadụ nwere uche ọzọ. Etokwara m, ma kpọọkwa isiala nye Onye ahụ kachasị ihe niile elu, sọpụrụkwa Onye ahụ na-adị ndụ ruo mgbe niile ebighị ebi. Onye ọchịchị ya na-adịghị agwụ agwụ, onye alaeze ya na-adị site nʼọgbọ ruo nʼọgbọ.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Mmadụ niile bi nʼụwa",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Mmadụ niile bi nʼụwa bụ ihe efu nʼihu ya. Nʼihi na ọ na-eme ihe ọbụla ọ chọrọ nʼetiti usuu ndị bi nʼeluigwe, na nʼetiti ndị bi nʼụwa. O nweghị onye pụrụ igbochi ya, maọbụ onye pụrụ ịjụ ya sị ya, “Gịnị mere iji mee ihe ndị a?”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "“Ana m enye iwu na mmadụ niile nọ nʼalaeze m kwesiri ịtụ egwu na ịma jijiji nʼihu Chineke nke Daniel.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "“Ana m enye iwu na mmadụ niile nọ nʼalaeze m kwesiri ịtụ egwu na ịma jijiji nʼihu Chineke nke Daniel. “Nʼihi na ọ bụ Chineke dị ndụ, nke na-adịgide ebighị ebi. E nweghị ike ịla alaeze ya nʼiyi, ọ bụkwa onye ọchịchị ya na-enweghị ọgwụgwụ.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Ọ na-agbapụta ndị ya, na-azọpụtakwa.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Ọ na-agbapụta ndị ya, na-azọpụtakwa. Ọ na-eme ihe ịrịbama na-arụkwa ọrụ ebube nʼeluigwe na nʼụwa. Nʼihi na ọ gbapụtara Daniel site nʼike ọdụm.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Aga m ahapụ ịbọ ọbọ ọbara ha? Mba, agaghị m agụnye onye ikpe maara dịka onye ikpe na-amaghị.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Aga m ahapụ ịbọ ọbọ ọbara ha? Mba, agaghị m agụnye onye ikpe maara dịka onye ikpe na-amaghị. Nʼihi na Onyenwe anyị bi na Zayọn.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "Otuto dịrị Onyenwe anyị, Chineke nke Izrel, site nʼebighị ebi ruo ebighị ebi.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Otuto dịrị Onyenwe anyị, Chineke nke Izrel, site nʼebighị ebi ruo ebighị ebi. Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "Otuto dịrị aha ya dị ebube ruo ebighị ebi; ka ụwa niile jupụta nʼebube ya.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Otuto dịrị aha ya dị ebube ruo ebighị ebi; ka ụwa niile jupụta nʼebube ya. Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "Otuto dịrị Onyenwe anyị ruo mgbe ebighị ebi.",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Otuto dịrị Onyenwe anyị ruo mgbe ebighị ebi. Amen na Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Lee, ọ na-abịa ya na igwe ojii. Anya niile ga-ahụkwa ya, ọ bụladị ndị ahụ niile mapuru ya ahụ, ha ga-ahụ ya.” Mmadụ niile nọ nʼụwa “ga-erukwa ụjụ nʼihi ya.”",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "“Lee, ọ na-abịa ya na igwe ojii. Anya niile ga-ahụkwa ya, ọ bụladị ndị ahụ niile mapuru ya ahụ, ha ga-ahụ ya.” Mmadụ niile nọ nʼụwa “ga-erukwa ụjụ nʼihi ya.” Otu a ka ọ ga-adị! Amen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "Nke ọbụla nʼime ihe anọ ndị a dị ndụ nwere nku isii. Anya jupụtara nʼahụ ha niile na nʼime ha, ọ bụladị nʼokpuru nku ha. Ehihie na abalị niile, ọrụ ha bụ iti mkpu na-asị,",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Nke ọbụla nʼime ihe anọ ndị a dị ndụ nwere nku isii. Anya jupụtara nʼahụ ha niile na nʼime ha, ọ bụladị nʼokpuru nku ha. Ehihie na abalị niile, ọrụ ha bụ iti mkpu na-asị, “ ‘Nsọ, Nsọ, Nsọ ka Onyenwe anyị Chineke, Onye pụrụ ime ihe niile dị,’ bụ onye ahụ dịkwaarị, onye ahụ na-adị, na onye ahụ na-aga ịbịa.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "Mgbe ahụ, anụrụ m ka ihe niile nọ nʼeluigwe na ndị nọ nʼụwa na ndị nọ nʼokpuru ụwa, na ndị nọ nʼokpuru oke osimiri na-eti mkpu abụ na-asị, “Ka ngọzị, na nsọpụrụ niile, na otuto niile, na ike niile dịrị onye ahụ na-anọkwasị nʼocheeze ahụ, na Nwa Atụrụ ahụ",
+   "source": "https://ebible.org/details.php?id=ibo",
+   "after": "Mgbe ahụ, anụrụ m ka ihe niile nọ nʼeluigwe na ndị nọ nʼụwa na ndị nọ nʼokpuru ụwa, na ndị nọ nʼokpuru oke osimiri na-eti mkpu abụ na-asị, “Ka ngọzị, na nsọpụrụ niile, na otuto niile, na ike niile dịrị onye ahụ na-anọkwasị nʼocheeze ahụ, na Nwa Atụrụ ahụ ruo mgbe niile ebighị ebi!”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (ibo_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "ibocb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:22",
+ "files": [
+  {
+   "file": "01-ibo_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "c1f5a54d8c6af90d82488849104185669fefbe2d2e3f3f31a2ee63513bb756d8",
+   "bytes": 1658849
+  },
+  {
+   "file": "02-ibocb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "24c4649d87ef7bf82fdccabeece2423c3e90fd6908159ce5689c2771f5c2094d",
+   "bytes": 7136
+  }
+ ]
+}

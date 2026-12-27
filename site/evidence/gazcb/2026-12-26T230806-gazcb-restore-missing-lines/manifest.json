@@ -1,0 +1,949 @@
+{
+ "correction": [
+  {
+   "ref": "1CH 1:31",
+   "before": "Yexuur, Naafiishii fi Qeedmaa.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yexuur, Naafiishii fi Qeedmaa. Isaan kunneen ilmaan Ishmaaʼeel.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 1:33",
+   "before": "Ilmaan Midiyaan: Eefaa, Eefer, Henook, Abiidaa fi Eldaaʼaa.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Midiyaan: Eefaa, Eefer, Henook, Abiidaa fi Eldaaʼaa. Warri kunneen hundi sanyiiwwan Qexuuraa ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 1:54",
+   "before": "Magidiiʼeelii fi Iiraam.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Magidiiʼeelii fi Iiraam. Namoonni kunneen hangafoota Edoom turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:4",
+   "before": "Taamaar niitiin ilma Yihuudaa Faaresii fi Zaaraa Yihuudaaf deesse.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Taamaar niitiin ilma Yihuudaa Faaresii fi Zaaraa Yihuudaaf deesse. Yihuudaan walumaa galatti ilmaan shan qaba ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:23",
+   "before": "Geshuurii fi Arraam, magaalaa Yaaʼiir akkasumas Qeenaatii fi gandoota naannoo ishee jiraniin walitti magaalaawwan jaatama irraa fudhatan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Geshuurii fi Arraam, magaalaa Yaaʼiir akkasumas Qeenaatii fi gandoota naannoo ishee jiraniin walitti magaalaawwan jaatama irraa fudhatan. Isaan kunneen hundi sanyii abbaa Giliʼaad sanyii Maakiir turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:33",
+   "before": "Ilmaan Yoonaataan: Pheletii fi Zaazaa.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Yoonaataan: Pheletii fi Zaazaa. Isaan kunneen sanyiiwwan Yeramiʼeel turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 3:4",
+   "before": "Isaan jaʼaan kunneen warra yeroo Daawit Kebroonitti waggaa torbaa fi walakkaa mootii turetti isaaf dhalatanii dha.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Isaan jaʼaan kunneen warra yeroo Daawit Kebroonitti waggaa torbaa fi walakkaa mootii turetti isaaf dhalatanii dha. Daawit Yerusaalemitti waggaa soddomii sadii mootii taʼee bulche;",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 4:33",
+   "before": "gandoota naannoo isaaniitti argaman hunda keessa hamma Baʼaaliitti jiraatu ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "gandoota naannoo isaaniitti argaman hunda keessa hamma Baʼaaliitti jiraatu ture. Kunneen iddoo isaan jiraatanii dha. Isaanis galmee hidda dhaloota isaanii kaawwatanii jiran.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 6:19",
+   "before": "Ilmaan Meraarii: Mahilii fi Muusii.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Meraarii: Mahilii fi Muusii. Isaan kunneen Lewwota balbala balbala abbootii isaaniitiin lakkaaʼamanii dha:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 6:60",
+   "before": "Qooda gosa Beniyaam keessaa immoo Gibeʼoon, Gebaa, Alemetii fi Anaatootittu lafa dheeda isaanii wajjin ni kennameef.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Qooda gosa Beniyaam keessaa immoo Gibeʼoon, Gebaa, Alemetii fi Anaatootittu lafa dheeda isaanii wajjin ni kennameef. Magaalaawwan balbalawwan Qohaatotaatiif kennaman kunneen walumaa galatti kudha sadii turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 7:33",
+   "before": "Ilmaan Yaafleex: Phaasaak, Biimihaalii fi Ashwaati.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Yaafleex: Phaasaak, Biimihaalii fi Ashwaati. Isaan kunneen ilmaan Yaafleexii ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 9:6",
+   "before": "Zaaraahota keessaa: Yeʼuuʼeel.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Zaaraahota keessaa: Yeʼuuʼeel. Saboonni Yihuudaa nama 690 turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 24:30",
+   "before": "Ilmaan Muusii: Mahelii, Eederii fi Yeriimooti.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Muusii: Mahelii, Eederii fi Yeriimooti. Isaan kunneen akkuma mana abbootii isaaniitti ilmaan Lewwotaa ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 26:11",
+   "before": "inni lammaffaan Hilqiyaa, inni sadaffaan Xibaliyaa, inni afuraffaan Zakkaariyaas.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "inni lammaffaan Hilqiyaa, inni sadaffaan Xibaliyaa, inni afuraffaan Zakkaariyaas. Ilmaanii fi firoonni Hoosaa walumatti nama 13 turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 26:16",
+   "before": "Ixaan Karra Lixa biiftuutii fi Karra Shaleekeet kan daandii olii irratti argamu Shufiimii fi Hoosaaf baʼe.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ixaan Karra Lixa biiftuutii fi Karra Shaleekeet kan daandii olii irratti argamu Shufiimii fi Hoosaaf baʼe. Eegumsa tokko fuulleedhaan eegumsa biraatu ture:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 27:22",
+   "before": "gosa Daan irratti: Azariʼeel ilma Yirooham.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "gosa Daan irratti: Azariʼeel ilma Yirooham. Hangafoonni gosoota Israaʼel isaan kanneen turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 27:31",
+   "before": "Yaaziiz namichi gosa Aggaar itti gaafatamaa bushaayee ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yaaziiz namichi gosa Aggaar itti gaafatamaa bushaayee ture. Isaan kunneen hundi shuumota qabeenya Daawit mootichaa turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1PE 1:1",
+   "before": "Phexros ergamaa Yesuus Kiristoos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phexros ergamaa Yesuus Kiristoos irraa, Gara filatamtoota Phonxoos, Galaatiyaa, Qaphadooqiyaa, Asiyaa fi Biitaaniyaa keessa bibittinnaaʼan",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1PE 1:2",
+   "before": "kanneen akka beekumsa Waaqa Abbaatti, karaa hojii qulqulleessuu Hafuuraatiin, akka Yesuus Kiristoosiif ajajamanii fi akka dhiigni isaa isaanitti facaafamuuf filatamaniitti:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "kanneen akka beekumsa Waaqa Abbaatti, karaa hojii qulqulleessuu Hafuuraatiin, akka Yesuus Kiristoosiif ajajamanii fi akka dhiigni isaa isaanitti facaafamuuf filatamaniitti: Ayyaannii fi nagaan isiniif haa baayʼatu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1TH 1:1",
+   "before": "Phaawulos, Silwaanosii fi Xiimotewos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulos, Silwaanosii fi Xiimotewos irraa, Gara waldaa kiristaanaa warra Tasaloniiqee kan Waaqa Abbaatii fi kan Gooftaa Yesuus Kiristoos taateetti: Ayyaannii fi nagaan isiniif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "1TI 1:2",
+   "before": "Gara Xiimotewos isa amantiidhaan ilma koo dhugaa taʼeetti:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Gara Xiimotewos isa amantiidhaan ilma koo dhugaa taʼeetti: Waaqa Abbaa fi Gooftaa keenya Kiristoos Yesuus irraa ayyaanni, araarrii fi nagaan siif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:41",
+   "before": "“Kanaafuu yaa Waaqayyo, yaa Waaqi,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "“Kanaafuu yaa Waaqayyo, yaa Waaqi, kaʼiitii gara iddoo boqonnaa keetii kottu; atii fi taabonni jabina keetiis kottaa. Yaa Waaqayyo, yaa Waaqi, luboonni kee fayyina haa uffatan; qulqulloonni kees gaarummaa keetti haa gammadan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "Yaa Waaqayyo, Gooftaa, ati dibamaa kee hin gatin;",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yaa Waaqayyo, Gooftaa, ati dibamaa kee hin gatin; jaalala guddaa ati garbicha kee Daawitin abdachiifte sana illee yaadadhu.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2CO 1:1",
+   "before": "Phaawulos isa fedhii Waaqaatiin ergamaa Kiristoos Yesuus taʼee fi obboleessa keenya Xiimotewos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulos isa fedhii Waaqaatiin ergamaa Kiristoos Yesuus taʼee fi obboleessa keenya Xiimotewos irraa, Gara waldaa kiristaanaa Waaqaa ishee Qorontos jirtuutii fi qulqulloota Akaayaa guutuu keessa jiraatan hundumaatti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2JN 1:1",
+   "before": "Jaarsicha irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Jaarsicha irraa, Gara giiftii filatamtuu fi ijoollee ishee, warra ani dhugaadhaan jaalladhu, warra ana qofa utuu hin taʼin warri dhugaa beekan hundi akkasuma jaallataniitti;",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2PE 1:1",
+   "before": "Simoon Phexros garbichaa fi ergamaa Yesuus Kiristoos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Simoon Phexros garbichaa fi ergamaa Yesuus Kiristoos irraa, Gara warra karaa qajeelummaa Waaqa keenyaa fi Fayyisaa keenya Yesuus Kiristoosiin amantii akkuma amantii keenyaa gatii guddaa qabu sana argattaniitti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 3:5",
+   "before": "jaʼaffaan Yitreʼaam ilma Eglaa niitiin Daawit deessee dha.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "jaʼaffaan Yitreʼaam ilma Eglaa niitiin Daawit deessee dha. Isaan kunneen Kebroonitti Daawitiif dhalatan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:39",
+   "before": "akkasumas Uuriyaa namicha Heet.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "akkasumas Uuriyaa namicha Heet. Walumatti namoota soddomii torba turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2TH 1:1",
+   "before": "Phaawulos, Silwaanosii fi Xiimotewos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulos, Silwaanosii fi Xiimotewos irraa, Gara Waldaa Kiristaanaa warra Tasaloniiqee kan Abbaa keenya Waaqaatii fi kan Gooftaa Yesuus Kiristoos taateetti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "2TI 1:2",
+   "before": "Gara Xiimotewos, ilma koo jaallatamaatti:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Gara Xiimotewos, ilma koo jaallatamaatti: Abbaa keenya Waaqaa fi Gooftaa keenya Kiristoos Yesuus irraa ayyaanni, araarrii fi nagaan siif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "3JN 1:1",
+   "before": "Jaarsicha irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Jaarsicha irraa, Gara Gaayoos michuu koo, isa ani dhugaadhaan jaalladhuutti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "COL 1:2",
+   "before": "Gara qulqulloota, obboloota Kiristoosiin amanamoo taʼan kanneen Qolosaayis jiraataniitti:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Gara qulqulloota, obboloota Kiristoosiin amanamoo taʼan kanneen Qolosaayis jiraataniitti: Abbaa keenya Waaqa biraa ayyaannii fi nagaan isiniif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "Mallattoowwan isaa akkam gurguddaa dha;",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Mallattoowwan isaa akkam gurguddaa dha; dinqiin isaas akkam jabaa dha! Mootummaan isaa mootummaa bara baraa ti; bulchiinsi isaas dhalootaa hamma dhalootaatti jabaatee dhaabata.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "Dhuma yeroon sanaatti, ani Nebukadnezar gara samii ol nan ilaale; qalbiin koos naa deebiʼe. Anis Waaqa Waan Hundaa Olii nan galateeffadhe; isa bara baraan jiraatus nan jajadhe; ulfinas nan kenneef.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Dhuma yeroon sanaatti, ani Nebukadnezar gara samii ol nan ilaale; qalbiin koos naa deebiʼe. Anis Waaqa Waan Hundaa Olii nan galateeffadhe; isa bara baraan jiraatus nan jajadhe; ulfinas nan kenneef. Bulchiinsi isaa bulchiinsa bara baraa ti; mootummaan isaas dhalootaa hamma dhalootaatti itti fufee dhaabata.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "Uummanni lafaa hundi",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Uummanni lafaa hundi wayittuu hin hedaman. Inni humnoota samii irratti, namoota lafaa irrattis, waanuma fedhe hojjeta. Namni harka isaa dhowwuu yookaan “Ati maal hojjechaa jirta?” jedhee isa gaafachuu dandaʼu tokko iyyuu hin jiru.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "“Ani akka namni kutaa mootummaa kootii hunda keessatti Waaqa Daaniʼel sodaatuu fi akka ulfina isaaf kennu labsii kana baaseera.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "“Ani akka namni kutaa mootummaa kootii hunda keessatti Waaqa Daaniʼel sodaatuu fi akka ulfina isaaf kennu labsii kana baaseera. “Inni Waaqa jiraataa, kan bara baraan jiraatuu dha; mootummaan isaa hin badu; bulchiinsi isaas dhuma hin qabu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "Inni ni baraara; ni oolchas;",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Inni ni baraara; ni oolchas; samii keessaa fi lafa irratti mallattoowwanii fi dinqiiwwan hojjeta. Inni Daaniʼelin, afaan leencotaatii baaseera.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EPH 1:1",
+   "before": "Phaawulos isa fedhii Waaqaatiin ergamaa Kiristoos Yesuus taʼe irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulos isa fedhii Waaqaatiin ergamaa Kiristoos Yesuus taʼe irraa, Gara qulqulloota Efesoon jiraatan kanneen Kiristoos Yesuusitti amanamoo taʼanitti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:14",
+   "before": "Hangafoonni balbalawwan isaanii kanneenii dha: Ilmaan Ruubeen ilma Israaʼel hangaftichaa: Henook, Faluus, Hezroonii fi Karmii.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Hangafoonni balbalawwan isaanii kanneenii dha: Ilmaan Ruubeen ilma Israaʼel hangaftichaa: Henook, Faluus, Hezroonii fi Karmii. Warri kunneen gosoota Ruubeen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:15",
+   "before": "Ilmaan Simiʼoon: Yemuuʼeel, Yaamiin, Oohad, Yaakiin, Zoohar, Shaawul ilma dubartittii Kanaʼaan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Simiʼoon: Yemuuʼeel, Yaamiin, Oohad, Yaakiin, Zoohar, Shaawul ilma dubartittii Kanaʼaan. Isaan kunneen maatiiwwan Simiʼoon.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:16",
+   "before": "Maqaan ilmaan Lewwiis akkuma dhaloota isaaniitti kanaa dha: Geershoon, Qohaatii fi Meraarii.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Maqaan ilmaan Lewwiis akkuma dhaloota isaaniitti kanaa dha: Geershoon, Qohaatii fi Meraarii. Lewwiin waggaa 137 jiraate.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:19",
+   "before": "Ilmaan Meraarii: Mahilii fi Muusii.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Meraarii: Mahilii fi Muusii. Isaan kunneenis akkuma dhaloota isaaniitti maatiiwwan Lewwii ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:20",
+   "before": "Amraam obboleettii abbaa isaa Yookebeedin fuudhe; isheenis Aroonii fi Musee deesseef.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Amraam obboleettii abbaa isaa Yookebeedin fuudhe; isheenis Aroonii fi Musee deesseef. (Amraam waggaa 137 jiraate.)",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:24",
+   "before": "Ilmaan Qooraahi: Asiir, Elqaanaa fi Abiiʼaasaaf.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Qooraahi: Asiir, Elqaanaa fi Abiiʼaasaaf. Isaan kunneenis maatiiwwan Qooraahii ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:25",
+   "before": "Eleʼaazaar ilmi Aroon intallan Fuutʼeel keessaa tokko fuudhe; isheenis Fiinehaasin deesseef.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Eleʼaazaar ilmi Aroon intallan Fuutʼeel keessaa tokko fuudhe; isheenis Fiinehaasin deesseef. Isaan kunneenis akkuma maatiiwwan isaaniitti hangafoota balbala Lewwii ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 31:6",
+   "before": "Akkasumas ani kunoo akka inni isa gargaaruuf Oholiiyaab ilma Ahiisaamaak kan gosa Daan sana muudeera.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Akkasumas ani kunoo akka inni isa gargaaruuf Oholiiyaab ilma Ahiisaamaak kan gosa Daan sana muudeera. “Akka isaan waan ani si ajaje hunda hojjetaniif ogeeyyii hojii harkaa hundaaf ogummaa kenneera.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 31:11",
+   "before": "Iddoo Qulqulluu sanaaf immoo zayitii dibataatii fi ixaana urgaaʼu haa qopheessan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Iddoo Qulqulluu sanaaf immoo zayitii dibataatii fi ixaana urgaaʼu haa qopheessan. “Isaan akkuma ani si ajaje sanatti haa hojjetan.”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "EZR 2:2",
+   "before": "isaanis: Zarubaabel, Yeeshuuʼaa, Nahimiyaa, Seraayaa, Reʼelaayaa, Mordekaayi, Bilshaan, Misphaar, Baguwaayi, Rehuumii fi Baʼanaa wajjin dhufan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "isaanis: Zarubaabel, Yeeshuuʼaa, Nahimiyaa, Seraayaa, Reʼelaayaa, Mordekaayi, Bilshaan, Misphaar, Baguwaayi, Rehuumii fi Baʼanaa wajjin dhufan. Maqaa namoota saba Israaʼel taʼanii:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GAL 1:2",
+   "before": "obboloota na wajjin jiran hundumaa irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "obboloota na wajjin jiran hundumaa irraa, Gara Waldoota Kiristaanaa Galaatiyaatti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 22:23",
+   "before": "Betuuʼeel Ribqaa dhalche.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Betuuʼeel Ribqaa dhalche. Miilkaan isaan kana saddeettan Naahoor obboleessa Abrahaamiif deesse.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 35:22",
+   "before": "Utuu Israaʼel biyya sana jiraatuu Ruubeen ol seenee saajjatoo abbaa isaa Bilihaa wajjin ciise; Israaʼelis waan kana dhagaʼe.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Utuu Israaʼel biyya sana jiraatuu Ruubeen ol seenee saajjatoo abbaa isaa Bilihaa wajjin ciise; Israaʼelis waan kana dhagaʼe. Yaaqoob ilmaan kudha lama qaba ture; isaanis:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 35:26",
+   "before": "Ilmaan Zilfaa jechuunis xomboree Liyaa: Gaadii fi Aasheer.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Zilfaa jechuunis xomboree Liyaa: Gaadii fi Aasheer. Isaan kunneen ilmaan Yaaqoob kanneen kaaba dhiʼa Phaadaan Arraamiitti isaaf dhalatanii dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 36:30",
+   "before": "Diishoon, Eezerii fi Diishaan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Diishoon, Eezerii fi Diishaan. Isaan kunneen biyya Seeʼiiri keessatti akkuma gosa gosa isaaniitti hangafootaa Hoorotaa turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 36:43",
+   "before": "Magidiiʼeelii fi Iiraam.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Magidiiʼeelii fi Iiraam. Namoonni kunneen akkuma lafa biyya qabatanii keessa jiraataniitti hangafoota Edoom turan. Esaawuun kunis abbaa Edoomotaa ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JAS 1:1",
+   "before": "Yaaqoob garbicha Waaqaatii fi kan Yesuus Kiristoos Gooftichaa irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yaaqoob garbicha Waaqaatii fi kan Yesuus Kiristoos Gooftichaa irraa, Gara gosoota kudha lamaan bibittinnaaʼaniitti: Nagaan isiniif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JER 52:30",
+   "before": "waggaa digdamii sadaffaa isaa keessa Yihuudoonni 745, Nebuzaradaan ajajaa eegumsaa sanaan boojuudhaan fudhataman.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "waggaa digdamii sadaffaa isaa keessa Yihuudoonni 745, Nebuzaradaan ajajaa eegumsaa sanaan boojuudhaan fudhataman. Isaanis walumatti namoota 4,600 turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "Ani dhiiga isaanii kan yakka hin qabne sana utuun haaloo hin baʼin nan dhiisaa? Lakkii, hin dhiisu.”",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ani dhiiga isaanii kan yakka hin qabne sana utuun haaloo hin baʼin nan dhiisaa? Lakkii, hin dhiisu.” Waaqayyo Xiyoon keessa jiraata!",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 12:8",
+   "before": "Biyyoonni kunneenis biyya gaaraa, biyya karaa lixaa, Arabbaa, tabba tulluu, lafa alootii fi Negeebi jechuunis biyyoota Heetotaa, Amoorotaa, Kanaʼaanotaa, Feerzotaa, Hiiwotaatii fi Yebuusotaa ti.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Biyyoonni kunneenis biyya gaaraa, biyya karaa lixaa, Arabbaa, tabba tulluu, lafa alootii fi Negeebi jechuunis biyyoota Heetotaa, Amoorotaa, Kanaʼaanotaa, Feerzotaa, Hiiwotaatii fi Yebuusotaa ti. Mootonnis kanneenii dha:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 12:24",
+   "before": "mootii Tiirzaa, tokko.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "mootii Tiirzaa, tokko. Isaanis walumatti mootota soddomii tokko turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 13:31",
+   "before": "walakkaa biyya Giliʼaad, Ashtaarotii fi Edreyii, magaalaa Oogi mootichi Baashaan jiraatuutti diriira.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "walakkaa biyya Giliʼaad, Ashtaarotii fi Edreyii, magaalaa Oogi mootichi Baashaan jiraatuutti diriira. Kunis qooda sanyii Maakiiriif ilma Minaasee jechuunis walakkaa ilmaan Maakiiriif balbala balbalaan kennamee dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 15:12",
+   "before": "Daariin gara lixaa immoo qarqara Galaana Guddaa ti.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Daariin gara lixaa immoo qarqara Galaana Guddaa ti. Daariiwwan akkuma balbala gosa isaaniitti saba Yihuudaa marsanis kanneenii dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 18:20",
+   "before": "Lagni Yordaanosis karaa baʼaatiin daarii taʼa.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Lagni Yordaanosis karaa baʼaatiin daarii taʼa. Isaan kunneen daariiwwan dhaala ilmaan Beniyaamiitiif karaa hundaan dhaabamanii dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 18:28",
+   "before": "Zeelaa, Haaʼelef, magaalaa Yebuusotaa jechuunis Yerusaalem,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Zeelaa, Haaʼelef, magaalaa Yebuusotaa jechuunis Yerusaalem, Gibeʼaa fi Qiiriyaati; magaalaawwanii fi gandoonni isaanii kudha afur turan. Dhaalli gosti Beniyaam balbala balbalaan argate kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 19:8",
+   "before": "akkasumas gandoota naannoo magaalaawwan kanneenii jiran kanneen hamma",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "akkasumas gandoota naannoo magaalaawwan kanneenii jiran kanneen hamma Baaʼilaat Biʼeeritti jechuunis hamma Raamaat ishee Negeeb keessaa sanaatti balʼata. Dhaalli gosti Simiʼoon balbala balbalaan argate kanaa dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "JUD 1:1",
+   "before": "Yihuudaa obboleessa Yaaqoob garbicha Yesuus Kiristoos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yihuudaa obboleessa Yaaqoob garbicha Yesuus Kiristoos irraa, Gara warra waamamanii Waaqa Abbaadhaan jaallataman kanneen Yesuus Kiristoosiin eegamaniitti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NEH 7:7",
+   "before": "isaanis Zarubaabel, Iyyaasuu, Nahimiyaa, Azaariyaa, Raʼaamiyaa, Nahamaan, Mordekaayi, Bilshaan, Misiphereti, Baguwaayi, Nehuumii fi Baʼanaa wajjin dhufan.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "isaanis Zarubaabel, Iyyaasuu, Nahimiyaa, Azaariyaa, Raʼaamiyaa, Nahamaan, Mordekaayi, Bilshaan, Misiphereti, Baguwaayi, Nehuumii fi Baʼanaa wajjin dhufan. Maqaa namoota saba Israaʼel taʼanii:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NEH 12:7",
+   "before": "Saʼaaluu, Aamoq, Hilqiyaa fi Yedaaʼiyaa.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Saʼaaluu, Aamoq, Hilqiyaa fi Yedaaʼiyaa. Warri kun bara Iyyaasuu keessa hooggantoota lubootaatii fi obboloota isaanii turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 3:20",
+   "before": "Balbalawwan Meraarotaa: Mahilii fi Muusii.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Balbalawwan Meraarotaa: Mahilii fi Muusii. Kunneen akkuma maatii isaaniitti balbalawwan Lewwotaa ti.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:17",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko taʼe ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko taʼe ture. Kennaan Nahishoon ilmi Amiinaadaab dhiʼeesse kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:23",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Kennaan Naatnaaʼel ilma Zuuwaar kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:29",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaa korbeeyyii hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaa korbeeyyii hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Eliiyaab ilma Heeloon kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:35",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaa korbeeyyii hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaa korbeeyyii hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Eliizuur ilma Shedeeʼuur kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:41",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko ture. Egaa kennaan Shilumiiʼeel ilma Zuriishadaayi kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:47",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Eliyaasaaf ilma Deʼuuʼeel kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:53",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokko ture. Egaa kennaan Eliishaamaa ilma Amiihuud kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:59",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korommii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Gamaaliʼeel ilma Phedaasuur kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:65",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Abiidaan ilma Gaadeyoon kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:71",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi korbeeyyii hoolaa xixinnaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi korbeeyyii hoolaa xixinnaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Ahiiʼezer ilma Amiishadaay kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:77",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Fagiʼeel ilma Okraan kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:83",
+   "before": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "aarsaa nagaatiif qaluufis sangoota lama, korbeeyyii hoolaa shan, korbeeyyii reʼee shanii fi xobbaallaawwan hoolaa shan kanneen umuriin isaanii waggaa tokko tokkoo ture. Egaa kennaan Ahiiraa ilma Eenaan kana ture.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:88",
+   "before": "Baayʼinni horii aarsaa nagaatiif dhiʼeeffamanii walumaa galatti sangoota digdamii afur, korbeeyyii hoolaa jaatama, korbeeyyii reʼee jaatamaa fi xobbaallaawwan hoolaa kanneen umuriin isaanii waggaa tokko ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Baayʼinni horii aarsaa nagaatiif dhiʼeeffamanii walumaa galatti sangoota digdamii afur, korbeeyyii hoolaa jaatama, korbeeyyii reʼee jaatamaa fi xobbaallaawwan hoolaa kanneen umuriin isaanii waggaa tokko ture. Kennaawwan erga iddoon aarsaa dibamee booddee sirna eebba isaatiif dhiʼeeffaman kanneen turan.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:4",
+   "before": "“Akkuma Waaqayyo Musee ajajetti namoota umuriin isaanii waggaa digdamaatii fi hammasii olii lakkaaʼaa.”",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "“Akkuma Waaqayyo Musee ajajetti namoota umuriin isaanii waggaa digdamaatii fi hammasii olii lakkaaʼaa.” Jarri kunneen Israaʼeloota biyya Gibxiitii baʼanii dha:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:37",
+   "before": "Jarri kunneen balbalawwan Efreem; baayʼinni isaaniis 32,500 ture.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Jarri kunneen balbalawwan Efreem; baayʼinni isaaniis 32,500 ture. Isaan kunneen ilmaan Yoosef warra akkuma balbala balbala isaaniitti lakkaaʼamanii dha.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:42",
+   "before": "Ilmaan Daan akkuma balbala balbala isaaniitti kanneenii dha: karaa Shuuhaam, balbala Shuuhaamotaa ti.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Ilmaan Daan akkuma balbala balbala isaaniitti kanneenii dha: karaa Shuuhaam, balbala Shuuhaamotaa ti. Jarri kunneen balbalawwan Daan:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 34:12",
+   "before": "Daariin kunis Yordaanositti gad buʼee Galaana Soogiddaa gaʼee dhaabata.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Daariin kunis Yordaanositti gad buʼee Galaana Soogiddaa gaʼee dhaabata. “ ‘Egaa biyyi gama hundaan daarii qabu kun keessan taʼa.’ ”",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "PHM 1:1",
+   "before": "Phaawulos isa Kiristoos Yesuusiif jedhee hidhamee fi obboleessa keenya Xiimotewos irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulos isa Kiristoos Yesuusiif jedhee hidhamee fi obboleessa keenya Xiimotewos irraa, Gara Fiilmoonaa isa jaallatamaa fi hojjetaa hidhata keenya taʼe sanaatti;",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "PHP 1:1",
+   "before": "Phaawulosii fi Xiimotewos tajaajiltoota Kiristoos Yesuus irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Phaawulosii fi Xiimotewos tajaajiltoota Kiristoos Yesuus irraa, Gara warra karaa Kiristoos Yesuusiin qulqulloota taʼan kanneen Phaaphaasotaa fi daaqonoota wajjin Fiiliphisiyuus keessa jiraatan hundaatti:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "Waaqayyo Waaqni Israaʼel, bara baraa hamma bara baraatti haa eebbifamu.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Waaqayyo Waaqni Israaʼel, bara baraa hamma bara baraatti haa eebbifamu. Ameen; Ameen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "Maqaa isaa ulfaataa sanaaf bara baraan galanni haa taʼu; lafti hundinuu ulfina isaatiin haa guutamu.",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Maqaa isaa ulfaataa sanaaf bara baraan galanni haa taʼu; lafti hundinuu ulfina isaatiin haa guutamu. Ameen; Ameen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:4",
+   "before": "Yohannis irraa,",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Yohannis irraa, Gara waldoota kiristaanaa kanneen biyya Asiyaa keessa jiran torbaniitti: Isa jiru, isa ture, Isa dhufuuf jiruu fi Hafuurota torban fuula teessoo isaa dura jiran irraa,",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "“Kunoo, inni duumessa wajjin dhufa; iji hundinuu, warri isa waraanan iyyuu isa ni argu;” saboonni lafaa hundinuus “sababii isaatiif ni wawwaatu.”",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "“Kunoo, inni duumessa wajjin dhufa; iji hundinuu, warri isa waraanan iyyuu isa ni argu;” saboonni lafaa hundinuus “sababii isaatiif ni wawwaatu.” Akkasuma taʼa! Ameen.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "ROM 1:7",
+   "before": "Warra Waaqaan jaallatamtanii qulqulloota taʼuuf waamamtan kanneen Roomaa jirtan hundaaf:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Warra Waaqaan jaallatamtanii qulqulloota taʼuuf waamamtan kanneen Roomaa jirtan hundaaf: Abbaa keenya Waaqaa fi Yesuus Kiristoos Gooftaa irraa ayyaannii fi nagaan isiniif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  },
+  {
+   "ref": "TIT 1:4",
+   "before": "Gara Tiitoo isa amantii walii wajjin qabnuun ilma koo dhugaa taʼeetti:",
+   "source": "https://ebible.org/details.php?id=gaz",
+   "after": "Gara Tiitoo isa amantii walii wajjin qabnuun ilma koo dhugaa taʼeetti: Waaqa Abbaa fi Fayyisaa keenya Kiristoos Yesuus irraa ayyaannii fi nagaan siif haa taʼu.",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (gaz_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "gazcb-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:06",
+ "files": [
+  {
+   "file": "01-gaz_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "4e35ef0bcf228e7731a2ec17ff2bc8390d268df06de5e8e6a9174ee498f7c7f6",
+   "bytes": 1555184
+  },
+  {
+   "file": "02-gazcb-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "88fd1f14621957f6ba58a923d6d1646ee9dac44ff6c9f07f721b445023db976f",
+   "bytes": 31761
+  }
+ ]
+}

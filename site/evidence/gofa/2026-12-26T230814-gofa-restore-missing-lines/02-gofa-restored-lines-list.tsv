@@ -1,0 +1,20 @@
+# Source: eBible.org, ebible.org/Scriptures/gofl_usfm.zip and gofl_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of gofl_usfm.zip (kept with this evidence): f50615a39c8e35db04f2938b509e53ee785a4ea640adae1e61a0820a38396cae
+# SHA-256 of gofl_vpl.zip (the verse-per-line file our copy was imported from): 39aa2323aac67ca32c66765d13a9c40ed77befe894b009f9866eb26c419472d1
+# Each row: a verse, the USFM marker of each restored line, the restored lines, our copy before, and after.
+verse	usfm markers	restored lines	before (our copy, from the verse-per-line file)	after
+DEU 27:15	pmr	Asa ubbay, “Amin7i” yaago.	Godaa sinthan ixetidaba gidiya gisho, kushe hiillanchchoy mithi massidi, birata sheeshidi woyko shuchi qoxidi oothida eeqa geeman goyinniya oonika baadetidaysa gido” giiko,	Godaa sinthan ixetidaba gidiya gisho, kushe hiillanchchoy mithi massidi, birata sheeshidi woyko shuchi qoxidi oothida eeqa geeman goyinniya oonika baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:16	pmr	Asa ubbay, “Amin7i” yaago.	“Ba aawa woyko ba aayiw kawushiya oonika baadetidaysa gido” giiko,	“Ba aawa woyko ba aayiw kawushiya oonika baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:17	pmr	Asa ubbay, “Amin7i” yaago.	“Ba shooruwa zawa sugiya asi baadetidaysa gido” giiko,	“Ba shooruwa zawa sugiya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:18	pmr	Asa ubbay, “Amin7i” yaago.	“Qooqey baanaw bessiya ogiyape hara soo zaariya asi baadetidaysa gido” giiko,	“Qooqey baanaw bessiya ogiyape hara soo zaariya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:19	pmr	Asa ubbay, “Amin7i” yaago.	“Bete asaa, yi7o naytanne am7eta pirda geellayiya asi baadetidaysa gido” yaagiko,	“Bete asaa, yi7o naytanne am7eta pirda geellayiya asi baadetidaysa gido” yaagiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:20	pmr	Asa ubbay, “Amin7i” yaago.	“Ba aawa machiw xaallidi, ba aawa bonchuwa qaariya asi baadetidaysa gido” giiko,	“Ba aawa machiw xaallidi, ba aawa bonchuwa qaariya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:21	pmr	Asa ubbay, “Amin7i” yaago.	“Mehera tuniya asi baadetidaysa gido” giiko,	“Mehera tuniya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:22	pmr	Asa ubbay, “Amin7i” yaago.	“Ba micho gidida aawa woyko aaye na7era tuniya asi baadetidaysa gido” giiko,	“Ba micho gidida aawa woyko aaye na7era tuniya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:23	pmr	Asa ubbay, “Amin7i” yaago.	“Ba mache aayera tuniya asi baadetidaysa gido” giiko,	“Ba mache aayera tuniya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:24	pmr	Asa ubbay, “Amin7i” yaago.	“Ase geeman wodhiya asi baadetidaysa gido” giiko,	“Ase geeman wodhiya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:25	pmr	Asa ubbay, “Amin7i” yaago.	“Miishen shametidi, xillo asi wodhiya asi baadetidaysa gido” giiko,	“Miishen shametidi, xillo asi wodhiya asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+DEU 27:26	pmr	Asa ubbay, “Amin7i” yaago.	“Ha higgeta naagonna asi baadetidaysa gido” giiko,	“Ha higgeta naagonna asi baadetidaysa gido” giiko, Asa ubbay, “Amin7i” yaago.
+PSA 41:13	qc	Amin7i! Amin7i!	Goday, Isra7eele Xoossay, merinaape merinaa gakanaw galatetto.	Goday, Isra7eele Xoossay, merinaape merinaa gakanaw galatetto. Amin7i! Amin7i!
+PSA 72:19	qc	Amin7i! Amin7i!	Iya boncho sunthay merinaw galatetto; iya bonchoy sa7a ubbaa kumo.	Iya boncho sunthay merinaw galatetto; iya bonchoy sa7a ubbaa kumo. Amin7i! Amin7i!
+PSA 89:52	qc	Amin7i! Amin7i!	Goday merinaw galatetto!	Goday merinaw galatetto! Amin7i! Amin7i!

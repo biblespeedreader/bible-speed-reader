@@ -21,7 +21,7 @@ Requires Node.js 22+ (no npm dependencies).
 ```sh
 cd build-files
 npm start            # → http://127.0.0.1:8080/
-npm test             # 86 tests: parser, timing, reader, package crypto, notes lock, image metadata, daily plan, Tor client
+npm test             # parser, timing, reader, package crypto, notes lock, image metadata, daily plan, Tor client, translations
 ```
 
 Installed from the AUR, run `bible-speed-reader` (or use the menu entry). It starts the local
@@ -49,7 +49,7 @@ browser it falls back to the JavaScript implementations.
 
 ### Getting around
 
-The top bar holds the translation (with ✓ when it's verified), 🔍 search, 🔖 bookmark this verse, ☰ (My notes, Bookmarks, Memorize, About this translation, Open a file) and ⚙ Settings. Below it, **John 3 ▾** opens a grid of books, then chapters, and takes a typed reference ("John 3:16", "Ps 23"). The bars hide while you read; scroll up or tap to bring them back (Settings → Appearance).
+The top bar holds the translation (with ✓ when it's verified), 🔍 search, <img src="app/img/bookmark.svg" alt="bookmark" height="16"> bookmark this verse, ☰ (My notes, Bookmarks, Memorize, About this translation, Open a file) and ⚙ Settings. Below it, **John 3 ▾** opens a grid of books, then chapters, and takes a typed reference ("John 3:16", "Ps 23"). The bars hide while you read; scroll up or tap to bring them back (Settings → Appearance).
 
 Settings are in sections (Reading, Listening, Appearance, Features, Library, Bookmarks & Notes, Privacy & Security, About), shown in a sidebar on wide screens and as a list on phones, with a search box and a "Reset to defaults" link in some sections.
 
@@ -59,10 +59,10 @@ Settings are in sections (Reading, Listening, Appearance, Features, Library, Boo
 |---|---|
 | **⚡ Speed Read** | RSVP: one word at a time at your chosen speed. |
 | **📖 Book Mode** | The text as one continuous page: scrolling flows on into the next chapter and book (a heading marks each chapter, a large title each book; chapters are added and dropped as you scroll, `fillPage` in main.js). Tap a verse to move there. **📖 Book**, **🔊 Listen** and **⬚ Select** are at the top, and at rest there is no bottom bar. Listen (or Space) lights up next to Book and brings up the sound controls: ⏮ ⏪ ▶ ⏩ ⏭ and ✕, then voice, speed and pitch. ▶ reads the chapter aloud verse by verse, highlighted as it goes, continuing into the next chapter. |
-| **🔖 Bookmarks** | 🔖 (or B) bookmarks the verse you're reading; press it again to remove it (with Undo). They're listed in ☰ → **Bookmarks**, and can also be one-tap buttons on the bookmarks toolbar (off by default; Settings → Appearance). **☰ Edit** lets you rename them, reorder them, choose which ones are on the toolbar, delete them, or hide the toolbar. They're saved by reference (e.g. John 3:16), so they work in every translation, and kept on this device only. |
+| **<img src="app/img/bookmark.svg" alt="bookmark" height="16"> Bookmarks** | <img src="app/img/bookmark.svg" alt="bookmark" height="16"> (or B) bookmarks the verse you're reading; press it again to remove it (with Undo). They're listed in ☰ → **Bookmarks**, and can also be one-tap buttons on the bookmarks toolbar (off by default; Settings → Appearance). **☰ Edit** lets you rename them, reorder them, choose which ones are on the toolbar, delete them, or hide the toolbar. They're saved by reference (e.g. John 3:16), so they work in every translation, and kept on this device only. |
 | **📝 Notes** | In Book Mode, tap **⬚ Select**, then drag a box over the verses (with a mouse you can simply drag): every verse it touches is selected, and the page scrolls if you drag to the edge. Select switches itself off afterwards, so a finger scrolls the page normally the rest of the time. Choose **📝 Add note** and type with the on-screen or a regular keyboard (Ctrl+Enter saves). Noted verses are underlined with a 📝 to reopen them; ☰ → **📝 My notes** lists them all. Saved by reference on this device only; optionally **encrypted with a passphrase** (Settings → Privacy & Security: AES-256-GCM, key from PBKDF2-SHA256 at 600,000 rounds, held in memory only while unlocked). |
 | **† ⇄ Footnotes and cross-references** | The translation's own official notes, in Book Mode: † for footnotes ("Literally *day one*"), ⇄ for notes that cite other verses, with each cited verse a link (and *← Back*). BSB has 4,846 notes, 1,237 of them cross-references; KJV has its 6,959 1611 margin notes. LXX, WLC, BYZ and SBLGNT have none of this kind. Each kind can be switched off in Settings (both on by default). |
-| **Simplify** | Settings → **Features** switches each extra on or off: 🔊 Listen, 🔖 Bookmarks, 📝 Personal notes, ⬚ Select, 🔁 Memorize (plus the footnote and cross-reference switches). *Simplest: all off* leaves just reading. Switching a feature off hides its buttons and keys; saved bookmarks and notes are kept. |
+| **Simplify** | Settings → **Features** switches each extra on or off: 🔊 Listen, <img src="app/img/bookmark.svg" alt="bookmark" height="16"> Bookmarks, 📝 Personal notes, ⬚ Select, 🔁 Memorize (plus the footnote and cross-reference switches). *Simplest: all off* leaves just reading. Switching a feature off hides its buttons and keys; saved bookmarks and notes are kept. |
 | **Walkthrough** | On first start, an animated tour shows each feature with its on/off switch (and the built-in voices), so the app can be set up from the start. Replay it from Settings → **About**, which also has the build notes. |
 | **🔁 Memorize** | Pick a verse or range (in Book Mode: tap a verse, then Shift-click or long-press the last one), choose how many times, and repeat it either as speed reading or by listening. A bar shows *repetition 2 of 5*; it stops at the start of the passage so you can try it from memory. |
 
@@ -235,8 +235,9 @@ bsr verify app/library/wlc.bsr
 The Rust importer reproduces the JavaScript tools' output byte for byte, signatures included.
 `tools/*.js` remain only for the browser/Node development version.
 
-The bundled packages are signed with a **development key** generated on the build machine. Before
-any public release, run the key ceremony in [docs/SIGNING.md](docs/SIGNING.md) and re-sign.
+The Bibles and download lists are signed with the publisher's key (ce59-9c5a-52fd-422c), made in
+the key ceremony described in [docs/SIGNING.md](docs/SIGNING.md). Anyone can check a Bible with
+`bsr verify` and a download list with `bsr verify-sums`.
 
 ## Building packages (local only — nothing is published)
 

@@ -1,0 +1,979 @@
+{
+ "correction": [
+  {
+   "ref": "1CH 1:31",
+   "before": "یطُورؔ، نافیشؔ اَور قِدمہؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یطُورؔ، نافیشؔ اَور قِدمہؔ۔ یہ بنی اِشمعیل تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 1:33",
+   "before": "اَور بنی مِدیان یہ ہیں: عیفاہؔ، عِفرؔ، حنوخؔ، اَبیداعؔ اَور اِلدعؔح تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بنی مِدیان یہ ہیں: عیفاہؔ، عِفرؔ، حنوخؔ، اَبیداعؔ اَور اِلدعؔح تھے۔ یہ سَب قِطورہؔ کی اَولاد تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 1:54",
+   "before": "مَگدِایلؔ اَور عِرامؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "مَگدِایلؔ اَور عِرامؔ۔ یہ سَب مُلکِ اِدُوم کے سرداروں کے نام ہیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:4",
+   "before": "اَور یہُوداہؔ کی بہُو تامارؔ سے یہُوداہؔ کے بیٹے پیریزؔ اَور زیراحؔ پیدا ہُوئے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور یہُوداہؔ کی بہُو تامارؔ سے یہُوداہؔ کے بیٹے پیریزؔ اَور زیراحؔ پیدا ہُوئے۔ یہُوداہؔ کے کل پانچ بیٹے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:23",
+   "before": "(مگر گیشُور اَور ارام نے حوّوت یائیرؔ اَور قناتؔ پر اُس کے گِردونواح کے ساٹھ قصبوں پر قبضہ کر لیا)۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "(مگر گیشُور اَور ارام نے حوّوت یائیرؔ اَور قناتؔ پر اُس کے گِردونواح کے ساٹھ قصبوں پر قبضہ کر لیا)۔ یہ سَب گِلعادؔ کے باپ مکیرؔ کے بیٹے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 2:33",
+   "before": "یُوناتانؔ کے بیٹے: پِلیتھ اَور زازاؔ تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یُوناتانؔ کے بیٹے: پِلیتھ اَور زازاؔ تھے۔ یہ یرحمئیلؔ کے خاندان سے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 3:4",
+   "before": "یہ چھ داویؔد سے حِبرونؔ میں پیدا ہُوئے جہاں اُس نے سات سال اَور چھ مہینے تک سلطنت کی۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یہ چھ داویؔد سے حِبرونؔ میں پیدا ہُوئے جہاں اُس نے سات سال اَور چھ مہینے تک سلطنت کی۔ داویؔد نے یروشلیمؔ میں تینتیس سال تک بادشاہی کی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 4:33",
+   "before": "اَور اِن قصبوں کے اِردگرد کے دیہات تھے جو بَعل تک پھیلے ہُوئے تھے۔ یہ لوگ اِن ہی مقامات پر بسے ہُوئے تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور اِن قصبوں کے اِردگرد کے دیہات تھے جو بَعل تک پھیلے ہُوئے تھے۔ یہ لوگ اِن ہی مقامات پر بسے ہُوئے تھے۔ اَور وہ اَپنے نَسب نامے تحریری دستاویز کی صورت میں محفوظ رکھتے تھے جِن میں یہ نام مرقوم ہیں:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 6:19",
+   "before": "بنی مِراریؔ: محلیؔ اَور مُوشیؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بنی مِراریؔ: محلیؔ اَور مُوشیؔ۔ اَور لیویوں کے اُن کے آبائی برادریوں کے نَسب ناموں کے مُطابق گھرانے یہ ہیں:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 6:60",
+   "before": "اَورجو بِنیامین کے قبیلہ سے تھے اُنہیں گِبعونؔ، گِبعؔ، علیمتؔ اَور عناتوت سمیت اُن کی چراگاہوں کو دئیے گیٔے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَورجو بِنیامین کے قبیلہ سے تھے اُنہیں گِبعونؔ، گِبعؔ، علیمتؔ اَور عناتوت سمیت اُن کی چراگاہوں کو دئیے گیٔے۔ یہ شہر جو قوہاتی برادریوں میں تقسیم کئے گیٔے تعداد میں کُل تیرہ تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 7:33",
+   "before": "بنی یفلِیطؔ: پاساخؔ، بیمہالؔ اَور عسواتؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بنی یفلِیطؔ: پاساخؔ، بیمہالؔ اَور عسواتؔ۔ یہ بنی یفلِیطؔ ہیں",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 9:6",
+   "before": "بنی زیراحؔ میں سے: یعوایلؔ،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بنی زیراحؔ میں سے: یعوایلؔ، یہُوداہؔ کے لوگوں کا شُمار جو یروشلیمؔ میں رہتے تھے چھ سَو نوّے تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 24:30",
+   "before": "اَور مُوشیؔ کے بیٹے: محلیؔ، عیدرؔ اَور یریموتؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور مُوشیؔ کے بیٹے: محلیؔ، عیدرؔ اَور یریموتؔ۔ اَور بنی لیوی اَپنے آبائی خاندانوں کے مُطابق یہی تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 26:11",
+   "before": "خِلقیاہؔ، دُوسرا؛ طبلیاہؔ، تیسرا؛ اَور زکریاؔہ، چوتھا تھا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "خِلقیاہؔ، دُوسرا؛ طبلیاہؔ، تیسرا؛ اَور زکریاؔہ، چوتھا تھا۔ حوساہؔ کے سَب بیٹے اَور رشتہ دار شُمار میں تیرہ تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 26:16",
+   "before": "پھر قُرعہ شُپّیمؔ اَور حوساہؔ کے نام مغربی پھاٹک کے لئے ذمّہ داری نکلی کہ وہ شلِّکتؔ پھاٹک کے پاس چڑھائی کی سڑک پر،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پھر قُرعہ شُپّیمؔ اَور حوساہؔ کے نام مغربی پھاٹک کے لئے ذمّہ داری نکلی کہ وہ شلِّکتؔ پھاٹک کے پاس چڑھائی کی سڑک پر، آمنے سامنے نِگرانی کیا کریں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 27:22",
+   "before": "دانؔ پر عزرایلؔ بِن یروحامؔ؛",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "دانؔ پر عزرایلؔ بِن یروحامؔ؛ یہ بنی اِسرائیل کے قبیلوں کے سردار تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1CH 27:31",
+   "before": "اَور ہاگریؔ یازِیزؔ بھیڑ بکریوں کے ریوڑوں پر مُختار مُقرّر تھا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور ہاگریؔ یازِیزؔ بھیڑ بکریوں کے ریوڑوں پر مُختار مُقرّر تھا۔ یہ تمام وہ اہلکار تھے جو داویؔد بادشاہ کی مِلکیّت پر مُقرّر تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1PE 1:1",
+   "before": "پطرس کی جانِب سے جو یِسوعؔ المسیح کا رسول ہے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پطرس کی جانِب سے جو یِسوعؔ المسیح کا رسول ہے، اُن برگُزیدہ مہاجِروں اَور عارضی مقیمین کے نام خط، جو پُنطُسؔ، گلِتیؔہ، کپُدکیہؔ، آسیہؔ اَور صُوبہ بِتُھونیہؔ میں جابجا رہتے ہیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1PE 1:2",
+   "before": "اَور خُدا باپ کے علمِ سابق کے مُوافق اَور پاک رُوح کے مُقدّس کرنے سے یِسوعؔ المسیح کے فرمانبردار ہونے اَور اُن کے خُون کے چھڑکے جانے کے لیٔے برگُزیدہ ہویٔے ہیں:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور خُدا باپ کے علمِ سابق کے مُوافق اَور پاک رُوح کے مُقدّس کرنے سے یِسوعؔ المسیح کے فرمانبردار ہونے اَور اُن کے خُون کے چھڑکے جانے کے لیٔے برگُزیدہ ہویٔے ہیں: تُمہیں کثرت سے فضل اَور اِطمینان حاصل ہوتا رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1TH 1:1",
+   "before": "پَولُسؔ اَور سِیلاسؔ اَور تِیمُتھِیُس کی طرف سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پَولُسؔ اَور سِیلاسؔ اَور تِیمُتھِیُس کی طرف سے، تھِسلُنِیکے شہر کی جماعت کے نام لِکھّا ہُوا خط جو خُدا باپ اَور خُداوؔند یِسوعؔ المسیح میں ہے: تُمہیں فضل اَور اِطمینان حاصل ہوتا رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "1TI 1:2",
+   "before": "تِیمُتھِیُس کے نام خط جو ایمان کے لِحاظ سے میرا حقیقی بیٹا ہے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "تِیمُتھِیُس کے نام خط جو ایمان کے لِحاظ سے میرا حقیقی بیٹا ہے۔ خُدا باپ اَور ہمارے المسیح یِسوعؔ کی طرف سے تُمہیں فضل، رحم اَور سلامتی حاصل ہوتی رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:41",
+   "before": "”اِس لئے اَب اَے یَاہوِہ خُدا، تشریف لائیں، اَور اَپنی آرامگاہ میں داخل ہوں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "”اِس لئے اَب اَے یَاہوِہ خُدا، تشریف لائیں، اَور اَپنی آرامگاہ میں داخل ہوں، جہاں آپ کی قُوّت کا صندُوق رکھا ہُواہے۔ اَے یَاہوِہ خُدا، آپ کے کاہِنؔ نَجات سے مُلبّس ہوں، اَور آپ کے وفادار مُقدّسین آپ کے نیک کاموں کو دیکھ کر خُوشیاں منائیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2CH 6:42",
+   "before": "اَے یَاہوِہ خُدا، اَپنے ممسوح کو ردّ نہ کریں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَے یَاہوِہ خُدا، اَپنے ممسوح کو ردّ نہ کریں، اُس لافانی مَحَبّت کو یاد فرمائیں جِس کا آپ نے اَپنے خادِم داویؔد سے وعدہ کیا تھا۔“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2CO 1:1",
+   "before": "پَولُسؔ کی طرف سے جو خُدا کی مرضی سے المسیح یِسوعؔ کے رسول ہیں، اَور بھایٔی تِیمُتھِیُس کی طرف سے بھی،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پَولُسؔ کی طرف سے جو خُدا کی مرضی سے المسیح یِسوعؔ کے رسول ہیں، اَور بھایٔی تِیمُتھِیُس کی طرف سے بھی، خُدا کی جماعت کے نام جو کُرِنتھُسؔ شہر میں ہے اَور تمام صُوبہ اَخیہؔ کے سَب مسیحی مُقدّسین کے نام یہ خط لِکھّا:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2JN 1:1",
+   "before": "بُزرگ حضرت یُوحنّا کی جانِب سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بُزرگ حضرت یُوحنّا کی جانِب سے، اُس برگُزیدہ خاتُون اَور اُس کے فرزندوں کے نام خط جِن سے میں سچّی مَحَبّت رکھتا ہوں اَور نہ صِرف میں بَلکہ وہ سَب مُومِنین کو بھی جو حق سے واقف ہیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2PE 1:1",
+   "before": "شمعُونؔ پطرس کی جانِب سے جو یِسوعؔ المسیح کا خادِم اَور رسول ہے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "شمعُونؔ پطرس کی جانِب سے جو یِسوعؔ المسیح کا خادِم اَور رسول ہے، اُن لوگوں کے نام خط، جنہوں نے ہمارے خُدا اَور مُنجّی یِسوعؔ المسیح کی راستبازی کے وسیلہ سے ہماری طرح بیش قیمتی ایمان پایا ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 3:5",
+   "before": "اَور چھٹا اِترِعامؔ تھا جو داویؔد کی بیوی عِگلاہؔ کے بطن سے تھا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور چھٹا اِترِعامؔ تھا جو داویؔد کی بیوی عِگلاہؔ کے بطن سے تھا۔ یہ داویؔد کے یہاں حِبرونؔ میں پیدا ہُوئے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2SA 23:39",
+   "before": "اَور حِتّی اورِیّاہؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور حِتّی اورِیّاہؔ۔ یہ سَب سینتیس لوگ تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2TH 1:1",
+   "before": "پَولُسؔ، سِیلاسؔ اَور تِیمُتھِیُس کی جانِب سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پَولُسؔ، سِیلاسؔ اَور تِیمُتھِیُس کی جانِب سے، تھِسلُنِیکے شہر کی جماعت کے نام خط جو خُدا باپ اَور خُداوؔند یِسوعؔ المسیح کے نام سے کہلاتی ہے:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "2TI 1:2",
+   "before": "پیارے بیٹے تِیمُتھِیُس کے نام خط:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پیارے بیٹے تِیمُتھِیُس کے نام خط: خُدا باپ اَور ہمارے المسیح یِسوعؔ کی طرف سے تُمہیں فضل، رحم اَور سلامتی حاصل ہوتی رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "3JN 1:1",
+   "before": "مُجھ بُزرگ کی جانِب سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "مُجھ بُزرگ کی جانِب سے، میرے عزیز گیُسؔ کے نام خط جِس سے میں نہایت سچّی مَحَبّت رکھتا ہُوں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "COL 1:2",
+   "before": "کُلُسّے شہر کے اُن مُقدّس اَور المسیح میں وفادار ساتھی مُومِن بھائیوں اَور بہنوں کے نام لِکھّا ہُوا خط:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "کُلُسّے شہر کے اُن مُقدّس اَور المسیح میں وفادار ساتھی مُومِن بھائیوں اَور بہنوں کے نام لِکھّا ہُوا خط: ہمارے خُدا باپ کی طرف سے تُمہیں فضل اَور اِطمینان حاصل ہوتا رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:3",
+   "before": "اُن کی نِشانیاں کس قدر عظیم ہیں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اُن کی نِشانیاں کس قدر عظیم ہیں، اَور اُن کے معجزات کس قدر جلیلُ القدر ہیں، اُن کی بادشاہت اَبدی بادشاہت ہے؛ اَور اُن کی سلطنت پُشت در پُشت بنی رہتی ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:34",
+   "before": "اُن دِنوں کے گزر جانے کے بعد مُجھ نبوکدنضرؔ نے اَپنی آنکھیں آسمان کی طرف اُٹھائیں اَور میرے ہوش و حواس بحال ہو گئے۔ تَب مَیں نے حق تعالیٰ کی تمجید کی۔ مَیں نے اُس کی حَمد و ثنا کی جو اَبد تک زندہ ہے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اُن دِنوں کے گزر جانے کے بعد مُجھ نبوکدنضرؔ نے اَپنی آنکھیں آسمان کی طرف اُٹھائیں اَور میرے ہوش و حواس بحال ہو گئے۔ تَب مَیں نے حق تعالیٰ کی تمجید کی۔ مَیں نے اُس کی حَمد و ثنا کی جو اَبد تک زندہ ہے۔ اُس کی سلطنت اَبدی سلطنت ہے؛ اَور اُس کی بادشاہت پُشت در پُشت بنی رہتی ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 4:35",
+   "before": "زمین کے تمام باشِندے",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "زمین کے تمام باشِندے ناچیز گنے جاتے ہیں۔ اَور وہ آسمانی لشکروں اَور زمین کے لوگوں کے ساتھ اَپنی مرضی کے مُطابق کام کرتا ہے؛ اَور کویٔی نہیں ہے جو اُس کا ہاتھ روک سکے، یا اُس سے کہہ سَکتا ہے: ”آپ نے یہ کیا کیا ہے؟“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:26",
+   "before": "”میں یہ حُکم دیتا ہُوں کہ میری مملکت کے ہر حِصّہ میں، لوگ دانی ایل کے خُدا کا خوف مانیں اَور اُس کا اِحترام کریں۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "”میں یہ حُکم دیتا ہُوں کہ میری مملکت کے ہر حِصّہ میں، لوگ دانی ایل کے خُدا کا خوف مانیں اَور اُس کا اِحترام کریں۔ ”کیونکہ وُہی زندہ خُدا ہے اَور وہ اَبد تک قائِم ہے۔ اُس کی بادشاہی تباہ نہیں ہوگی، اَور اُس کی مملکت کبھی ختم نہیں ہوگی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "DAN 6:27",
+   "before": "وُہی چُھڑاتا اَور بچاتا ہے؛",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "وُہی چُھڑاتا اَور بچاتا ہے؛ اَور وُہی آسمان اَور زمین پر نِشانات اَور عجائبات کر دِکھاتا ہے۔ اُسی خُدا نے دانی ایل کو شیروں کی طاقت سے چھُڑایا ہے۔“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EPH 1:1",
+   "before": "پَولُسؔ کی طرف سے جو خُدا کی مرضی سے المسیح یِسوعؔ کے رسول ہیں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پَولُسؔ کی طرف سے جو خُدا کی مرضی سے المسیح یِسوعؔ کے رسول ہیں، اُن مُقدّسین کے نام خط لِکھّا جو اِفِسُسؔ شہر میں رہتے ہیں، اَور المسیح یِسوعؔ پر ایمان رکھتے ہیں:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:14",
+   "before": "اُن کے آبائی برادریوں کے سردار یہ تھے: رُوبِنؔ جو اِسرائیل کا پہلوٹھا بیٹا تھا، رُوبِنؔ کے بٹے حنوخؔ اَور پلوّؔ، حِضرونؔ اَور کرمی تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اُن کے آبائی برادریوں کے سردار یہ تھے: رُوبِنؔ جو اِسرائیل کا پہلوٹھا بیٹا تھا، رُوبِنؔ کے بٹے حنوخؔ اَور پلوّؔ، حِضرونؔ اَور کرمی تھے۔ یہ رُوبِنؔ کی نَسل سے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:15",
+   "before": "شمعُونؔ کے بیٹے یہ تھے: یموایلؔ، یمینؔ، اُہدؔ، یاکِن، ضُحرؔ اَور شاؤل جو ایک کنعانی عورت سے پیدا ہُوئے تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "شمعُونؔ کے بیٹے یہ تھے: یموایلؔ، یمینؔ، اُہدؔ، یاکِن، ضُحرؔ اَور شاؤل جو ایک کنعانی عورت سے پیدا ہُوئے تھے۔ یہ شمعُونؔ کی نَسل سے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:16",
+   "before": "اَور لیوی کے بیٹوں کے نام جِن سے اُن کی نَسل چلی یہ تھے: گیرشون قُہات اَور مِراریؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور لیوی کے بیٹوں کے نام جِن سے اُن کی نَسل چلی یہ تھے: گیرشون قُہات اَور مِراریؔ۔ اَور لیوی کی عمر ایک سَو سینتیس بَرس کی ہوئی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:19",
+   "before": "اَور بنی مِراریؔ یہ تھے: محلیؔ اَور مُوشیؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بنی مِراریؔ یہ تھے: محلیؔ اَور مُوشیؔ۔ اَور لیویوں کی برادری جِن سے اُن کی پُشت کی مُطابق چلی یہی تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:20",
+   "before": "اَور عمرامؔ نے اَپنے باپ کی بہن یوکبِدؔ سے شادی کی جِس سے اُس کے بیٹے اَہرونؔ اَور مَوشہ پیدا ہویٔے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور عمرامؔ نے اَپنے باپ کی بہن یوکبِدؔ سے شادی کی جِس سے اُس کے بیٹے اَہرونؔ اَور مَوشہ پیدا ہویٔے۔ اَور عمرامؔ ایک سَو سینتیس بَرس زندہ رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:24",
+   "before": "اَور بنی قورحؔ یہ تھے: اَسّیر، اِلقانہؔ اَور ابیاسافؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بنی قورحؔ یہ تھے: اَسّیر، اِلقانہؔ اَور ابیاسافؔ۔ اَور یہ بنی قورحؔ کی برادری تھی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 6:25",
+   "before": "اَور اَہرونؔ کے بیٹے الیعزرؔ نے پُطی ایل کی بیٹیوں میں سے ایک کے ساتھ شادی کی اَور اُس سے اُس کا بیٹا فِنحاسؔ پیدا ہُوا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور اَہرونؔ کے بیٹے الیعزرؔ نے پُطی ایل کی بیٹیوں میں سے ایک کے ساتھ شادی کی اَور اُس سے اُس کا بیٹا فِنحاسؔ پیدا ہُوا۔ اَور لیویوں کے آبائی گھرانوں کے سردار جِن سے اُن کی برادری چلی یہی تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 31:6",
+   "before": "علاوہ اَزیں مَیں نے دانؔ کے قبیلہ میں سے اُہلیابؔ بِن احیسمکؔ کو اُس کا مددگار مُقرّر کیا ہے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "علاوہ اَزیں مَیں نے دانؔ کے قبیلہ میں سے اُہلیابؔ بِن احیسمکؔ کو اُس کا مددگار مُقرّر کیا ہے۔ ”نیز مَیں نے تمام کاریگروں کو مہارت بخشی ہے تاکہ وہ ہر ایک چیز جِس کا مَیں نے حُکم دیا ہے بنائیں:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EXO 31:11",
+   "before": "اَور مَسح کرنے کا زَیتُون کا تیل، اَور پاک مقام کے لیٔے خُوشبودار بخُور،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور مَسح کرنے کا زَیتُون کا تیل، اَور پاک مقام کے لیٔے خُوشبودار بخُور، ”اَور جَیسا مَیں نے تُمہیں حُکم دیا وہ اُنہیں وَیسا ہی بنائیں۔“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "EZR 2:2",
+   "before": "زرُبّابِیل، یہوشُعؔ، نحمیاہ، سِرایاہؔ، رعلایاہؔ، مردکیؔ، بِلشانؔ، مِسفارؔ، بِگوئی، رِحُومؔ اَور بعناہ اُن کے ہمراہ تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "زرُبّابِیل، یہوشُعؔ، نحمیاہ، سِرایاہؔ، رعلایاہؔ، مردکیؔ، بِلشانؔ، مِسفارؔ، بِگوئی، رِحُومؔ اَور بعناہ اُن کے ہمراہ تھے۔ اِسرائیلی قوم کے جو مَرد واپس لَوٹے اُن آدمیوں کی فہرست یہ ہے:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GAL 1:2",
+   "before": "اَور اُن سَب مسیحی بھائیوں اَور بہنوں کی طرف سے جو میرے ساتھ ہیں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور اُن سَب مسیحی بھائیوں اَور بہنوں کی طرف سے جو میرے ساتھ ہیں، گلِتیؔہ صُوبہ کی جماعتوں کے نام لِکھّا گیا خط:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 22:23",
+   "before": "اَور بیتُھوایلؔ سے رِبقہؔ پیدا ہُوئی۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بیتُھوایلؔ سے رِبقہؔ پیدا ہُوئی۔ مِلکاہؔ کے یہ آٹھوں بیٹے اَبراہامؔ کے بھایٔی ناحوؔر سے پیدا ہویٔے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 35:22",
+   "before": "جَب اِسرائیل اُس علاقہ میں رہتے تھے تَب رُوبِنؔ نے جا کر اَپنے باپ کی داشتہ بِلہاہؔ کے ساتھ رات گزاری اَور اِسرائیل کو اُس کا پتہ چل گیا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "جَب اِسرائیل اُس علاقہ میں رہتے تھے تَب رُوبِنؔ نے جا کر اَپنے باپ کی داشتہ بِلہاہؔ کے ساتھ رات گزاری اَور اِسرائیل کو اُس کا پتہ چل گیا۔ یعقوب کے بَارہ بیٹے تھے:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 35:26",
+   "before": "اَور لِیاہؔ کی خادِمہ زِلفہؔ کے بیٹے یہ تھے: گادؔ اَور آشیر۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور لِیاہؔ کی خادِمہ زِلفہؔ کے بیٹے یہ تھے: گادؔ اَور آشیر۔ یہ سَب یعقوب کے بیٹے تھے جو اُس سے فدّان ارام میں پیدا ہویٔے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 36:30",
+   "before": "دیشونؔ، ایضرؔ اَور دیشانؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "دیشونؔ، ایضرؔ اَور دیشانؔ۔ سِعِیؔر کے مُلک میں حَوریوں کے سردار یہی تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "GEN 36:43",
+   "before": "مَگدِایلؔ اَور عِرامؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "مَگدِایلؔ اَور عِرامؔ۔ یہ اِدُوم کے سردار کے نام ہیں جو اُن کی بُودوباش کے مُلک میں اُن کے علاقوں کے مُطابق ہیں۔ یہ حال اِدُومیوں کے باپ عیسَوؔ کا ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JAS 1:1",
+   "before": "یعقوب کی جانِب سے جو خُدا کا اَور خُداوؔند یِسوعؔ المسیح کا خادِم ہے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یعقوب کی جانِب سے جو خُدا کا اَور خُداوؔند یِسوعؔ المسیح کا خادِم ہے، اِسرائیلؔ کے بَارہ قبیلوں کو جو تمام جگہوں میں بکھرے ہویٔے ہیں، سلام پہُنچے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JER 52:30",
+   "before": "اَور نبوکدنضرؔ کے دَورِ حُکومت کے تئیسویں بَرس میں، شاہی پہرےداروں کے سردار نبوزرادانؔ نے سات سَو پینتالیس یہُودیوں کو جَلاوطن کر دیا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور نبوکدنضرؔ کے دَورِ حُکومت کے تئیسویں بَرس میں، شاہی پہرےداروں کے سردار نبوزرادانؔ نے سات سَو پینتالیس یہُودیوں کو جَلاوطن کر دیا۔ جو کُل چار ہزار چھ سَو لوگ تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOL 3:21",
+   "before": "کیا مَیں اُن بےگُناہوں کے قتل کا اِنتقام لئے بغیر جانے دُوں، نہیں، بالکُل نہیں۔“",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "کیا مَیں اُن بےگُناہوں کے قتل کا اِنتقام لئے بغیر جانے دُوں، نہیں، بالکُل نہیں۔“ یَاہوِہ صِیّونؔ میں سکونت پذیر ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 12:8",
+   "before": "کوہستانی مُلک مغربی پہاڑوں کے دامن کا علاقہ عراباہؔ پہاڑیوں کا نشینی علاقہ بیابان اَور جُنوبی علاقہ۔ یہ حِتّیوں امُوریوں کنعانیوں پَرزّیوں حِوّیوں اَور یبُوسیوں کے علاقے تھے)۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "کوہستانی مُلک مغربی پہاڑوں کے دامن کا علاقہ عراباہؔ پہاڑیوں کا نشینی علاقہ بیابان اَور جُنوبی علاقہ۔ یہ حِتّیوں امُوریوں کنعانیوں پَرزّیوں حِوّیوں اَور یبُوسیوں کے علاقے تھے)۔ یہ بادشاہ تھے،",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 12:24",
+   "before": "اَور تِرضاؔہ کا ایک بادشاہ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور تِرضاؔہ کا ایک بادشاہ۔ یہ کُل اِکتیس بادشاہ تھے۔‏",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 13:31",
+   "before": "آدھا گِلعادؔ اَور عستاراتؔ اَور ادرعیؔ (جو باشانؔ میں عوگؔ کے شاہی شہر)۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "آدھا گِلعادؔ اَور عستاراتؔ اَور ادرعیؔ (جو باشانؔ میں عوگؔ کے شاہی شہر)۔ یہ منشّہ کے بیٹے مکیرؔ کی اَولاد کے لیٔے تھے تاکہ مکیرؔ کے آدھوں کو اُن کی برادریوں کے مُطابق ملے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 15:12",
+   "before": "اَور بہر رُوم کا ساحِل مغربی سرحد تھا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بہر رُوم کا ساحِل مغربی سرحد تھا۔ یہُوداہؔ کے چاروں طرف کی حُدوُد اُن کے برادریوں کے مُطابق یہی ہیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 18:20",
+   "before": "اَور اُس کی مشرقی سمت کی حَد یردنؔ تک تھی۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور اُس کی مشرقی سمت کی حَد یردنؔ تک تھی۔ بنی بِنیامین کے برادریوں کی مِیراث کی چاروں طرف کی حُدوُد یہی تھیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 18:28",
+   "before": "ضِلعؔ، اِلفؔ، یبُوسیوں کا شہر (یعنی یروشلیمؔ)، گِبعہؔ اَور قِریت۔ یہ چودہ شہر تھے اَور اُن کے ساتھ اُن کے دیہات بھی تھے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "ضِلعؔ، اِلفؔ، یبُوسیوں کا شہر (یعنی یروشلیمؔ)، گِبعہؔ اَور قِریت۔ یہ چودہ شہر تھے اَور اُن کے ساتھ اُن کے دیہات بھی تھے۔ بِنیامین کی برادریوں کے مُطابق یہی اُن کی مِیراث تھی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JOS 19:8",
+   "before": "اَور بعلاتؔ بیرؔ تک (یعنی رامات کے نِیگیوؔ یا جُنوب کے رامہؔ تک)",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور بعلاتؔ بیرؔ تک (یعنی رامات کے نِیگیوؔ یا جُنوب کے رامہؔ تک) اِن شہروں کے اطراف کے تمام دیہات بھی اِن ہی کے تھے۔ شمعُونؔ کے قبیلہ کی اُن کی برادریوں کے مُطابق مِیراث یہی تھی۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "JUD 1:1",
+   "before": "حضرت یہُوداہؔ کی جانِب سے جو یِسوعؔ المسیح کا خادِم اَور حضرت یعقوب کے بھایٔی ہیں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "حضرت یہُوداہؔ کی جانِب سے جو یِسوعؔ المسیح کا خادِم اَور حضرت یعقوب کے بھایٔی ہیں، خُدا باپ کی طرف سے بُلائے ہویٔے لوگوں کے نام خط جِن سے خُدا نے مَحَبّت کی اَور یِسوعؔ المسیح کے لیٔے محفوظ رکھا ہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NEH 7:7",
+   "before": "یہ لوگ زرُبّابِیل، یہوشُعؔ، نحمیاہ، عزریاہؔ، رعمیاہؔ، ناحمانیؔ، مردکیؔ، بِلشانؔ، مِسفرتؔ، بِگوئی، نحُومؔ اَور بعناہ کے ہمراہ واپس آئےتھے):",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یہ لوگ زرُبّابِیل، یہوشُعؔ، نحمیاہ، عزریاہؔ، رعمیاہؔ، ناحمانیؔ، مردکیؔ، بِلشانؔ، مِسفرتؔ، بِگوئی، نحُومؔ اَور بعناہ کے ہمراہ واپس آئےتھے): اِسرائیل کے آدمیوں کی فہرست:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NEH 12:7",
+   "before": "سلُّوؔ، عمُوقؔ، خِلقیاہؔ، یدعیاہؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "سلُّوؔ، عمُوقؔ، خِلقیاہؔ، یدعیاہؔ۔ یہوشُعؔ کے دِنوں میں یہ کاہِنوں اَور اُن کے بھائیوں کے سردار تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 3:20",
+   "before": "مِراریؔ کی برادری والے یہ ہیں: محلیؔ اَور مُوشیؔ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "مِراریؔ کی برادری والے یہ ہیں: محلیؔ اَور مُوشیؔ۔ لیویوں کی برادری والے اُن کی برادری اَور خاندانوں کے مُطابق یہی تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:17",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ نحشونؔ بِن عَمّیندابؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:23",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ نتنی ایل بِن ضُعرؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:29",
+   "before": "سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ اِلیابؔ بِن حیلونؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:35",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ اِلیضُورؔ بِن شدِیُورؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:41",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ سلُومی ایل بِن ضُوریشدّؔی کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:47",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ اِلیاسفؔ بِن دعُوایلؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:53",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ اِلیشمعؔ بِن عمّیہُوؔد کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:59",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ گَملی ایل بِن پِداہضُورؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:65",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ ابیدانؔ بِن گِدعونیؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:71",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر گذراننے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ احیعزر بِن عمّی شدّؔی کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:77",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ عُکرانؔ کے بیٹے پگعِیلؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:83",
+   "before": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے دو بَیل، پانچ نر مینڈھے، پانچ بکرے اَور پانچ یک سالہ نر برّے۔ یہ عینانؔ کے بیٹے اَخیرعؔ کا ہدیہ تھا۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 7:88",
+   "before": "سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے جانوروں کی کُل تعداد یہ تھی: چوبیس بَیل، ساٹھ مینڈھے، ساٹھ بکرے، اَور ساٹھ یک سالہ نر برّے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "سلامتی کی نذر کی قُربانی کے طور پر پیش کرنے کے لیٔے جانوروں کی کُل تعداد یہ تھی: چوبیس بَیل، ساٹھ مینڈھے، ساٹھ بکرے، اَور ساٹھ یک سالہ نر برّے۔ مذبح کے ممسوح ہونے کے بعد اُس کی تقدیس کے لیٔے یہ عطیات پیش کیٔے گیٔے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:4",
+   "before": "”بیس سال یا اُس سے زِیادہ عمر کے آدمیوں کی مردُم شُماری کرو جَیسا یَاہوِہ نے مَوشہ کو حُکم دیا ہے۔“",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "”بیس سال یا اُس سے زِیادہ عمر کے آدمیوں کی مردُم شُماری کرو جَیسا یَاہوِہ نے مَوشہ کو حُکم دیا ہے۔“ یہ وہ اِسرائیلی تھے جو مُلک مِصر سے نکل آئےتھے:",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:37",
+   "before": "یہ بنی اِفرائیمؔ کی برادری کے تھے۔ اِن میں سے جو شُمار کئے گیٔے اُن کی تعداد 32,500 تھی۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یہ بنی اِفرائیمؔ کی برادری کے تھے۔ اِن میں سے جو شُمار کئے گیٔے اُن کی تعداد 32,500 تھی۔ یُوسیفؔ کے بیٹوں کی برادری کے یہی ہیں۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 26:42",
+   "before": "دانؔ کے بیٹے کی برادری کے مُطابق یہ تھے: شُوحامؔ جِس سے شُوحامیوں کی برادری چلی؛",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "دانؔ کے بیٹے کی برادری کے مُطابق یہ تھے: شُوحامؔ جِس سے شُوحامیوں کی برادری چلی؛ یہ دانیوں کی برادری کے تھے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "NUM 34:12",
+   "before": "تَب وہ سرحد یردنؔ کے کنارے سے نکلتی ہُوئی بحرمُردار پر ختم ہوگی۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "تَب وہ سرحد یردنؔ کے کنارے سے نکلتی ہُوئی بحرمُردار پر ختم ہوگی۔ ” ’ہر طرف کی اِن حُدوُد کے اَندر کا مُلک تمہارا ہوگا۔‘ “",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "PHM 1:1",
+   "before": "خُداوؔند المسیح یِسوعؔ کی خاطِر قَیدی پَولُسؔ اَور ہمارے بھایٔی تِیمُتھِیُس کی جانِب سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "خُداوؔند المسیح یِسوعؔ کی خاطِر قَیدی پَولُسؔ اَور ہمارے بھایٔی تِیمُتھِیُس کی جانِب سے، ہمارے عزیز ہم خدمت فِلیمون،",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "PHP 1:1",
+   "before": "یہ خط پَولُسؔ اَور تِیمُتھِیُس کی طرف سے جو المسیح یِسوعؔ کے خادِم ہیں،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یہ خط پَولُسؔ اَور تِیمُتھِیُس کی طرف سے جو المسیح یِسوعؔ کے خادِم ہیں، فِلپّی شہر کے سارے مسیحی مُقدّسین، پاسبانوں اَور خادِموں کو لِکھّا جا رہاہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 41:13",
+   "before": "بنی اِسرائیل کے خُدا یَاہوِہ، اَزل سے اَبد تک سِتائش ہو،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بنی اِسرائیل کے خُدا یَاہوِہ، اَزل سے اَبد تک سِتائش ہو، آمین ثُمّ آمین۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 72:19",
+   "before": "بادشاہ کا جلالی نام اَبد تک مُبارک ہو؛ اَور ساری زمین اُن کے جلال سے معموُر ہو۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "بادشاہ کا جلالی نام اَبد تک مُبارک ہو؛ اَور ساری زمین اُن کے جلال سے معموُر ہو۔ آمین ثُمّ آمین۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "PSA 89:52",
+   "before": "یَاہوِہ کی ابدُالآباد سِتائش ہوتی رہے!",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یَاہوِہ کی ابدُالآباد سِتائش ہوتی رہے! آمین ثُمّ آمین۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:4",
+   "before": "حضرت یُوحنّا کی جانِب سے،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "حضرت یُوحنّا کی جانِب سے، اُن سات جماعتوں کے نام جو صُوبہ آسیہؔ میں مَوجُود ہیں: تُمہیں فضل اَور اِطمینان حاصل ہوتا رہے، اَور اُس کی طرف سے جو ہے، اَورجو تھا اَورجو آنے والا ہے، اَور اُن سات رُوحوں یعنی پاک رُوح کی طرف سے جو اُس کے تخت کے سامنے ہے،",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "REV 1:7",
+   "before": "”دیکھو، وہ بادلوں کے ساتھ آ رہے ہیں،“ ”اَور ہر آنکھ اُنہیں دیکھے گی، اَور جنہوں نے یِسوعؔ کو چھیدا تھا وہ بھی دیکھیں گے؛“ اَور روئے زمین کی ساری قومیں ”اُن کے سبب سے ماتم کریں گی۔“",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "”دیکھو، وہ بادلوں کے ساتھ آ رہے ہیں،“ ”اَور ہر آنکھ اُنہیں دیکھے گی، اَور جنہوں نے یِسوعؔ کو چھیدا تھا وہ بھی دیکھیں گے؛“ اَور روئے زمین کی ساری قومیں ”اُن کے سبب سے ماتم کریں گی۔“ بے شک اَیسا ہی ہوگا۔ آمین۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "REV 4:8",
+   "before": "اِن چاروں جانداروں کے چھ چھ پر تھے اَور اُن کے سارے بَدن میں اَور پر کے اَندر اَور باہر آنکھیں ہی آنکھیں تھیں۔ وہ دِن رات لگاتار بغیر آرام فرمایٔے یہ کہتے رہتے ہیں:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اِن چاروں جانداروں کے چھ چھ پر تھے اَور اُن کے سارے بَدن میں اَور پر کے اَندر اَور باہر آنکھیں ہی آنکھیں تھیں۔ وہ دِن رات لگاتار بغیر آرام فرمایٔے یہ کہتے رہتے ہیں: ” ’قُدُّوس، قُدُّوس، قُدُّوس قادرمُطلق خُداوؔند خُدا،‘ جو ہے اَورجو تھا اَورجو آنے والا ہے۔“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "REV 5:13",
+   "before": "پھر مَیں نے آسمان اَور زمین اَور زمین کے نیچے اَور سمُندر کی ساری مخلُوقات کو اَورجو کچھ اُن میں ہیں یہ نغمہ گاتے سُنا: ”جو تخت نشین ہے اُس کی اَور برّہ کی حَمد اَور عزّت اَور جلال اَور قُدرت،",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "پھر مَیں نے آسمان اَور زمین اَور زمین کے نیچے اَور سمُندر کی ساری مخلُوقات کو اَورجو کچھ اُن میں ہیں یہ نغمہ گاتے سُنا: ”جو تخت نشین ہے اُس کی اَور برّہ کی حَمد اَور عزّت اَور جلال اَور قُدرت، ابدُالآباد ہوتی رہے۔“",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "ROM 1:7",
+   "before": "اُن سَب خُدا کے پیاروں کے نام جو رُوم شہر میں ہیں اَور مُقدّس لوگ ہونے کے لیٔے بُلائے گیٔے ہیں:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اُن سَب خُدا کے پیاروں کے نام جو رُوم شہر میں ہیں اَور مُقدّس لوگ ہونے کے لیٔے بُلائے گیٔے ہیں: ہمارے خُدا باپ اَور خُداوؔند یِسوعؔ المسیح کی طرف سے تُمہیں فضل اَور اِطمینان حاصل ہوتا رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  },
+  {
+   "ref": "TIT 1:4",
+   "before": "طِطُسؔ کے نام خط جو ایمان کی شرکت کے لِحاظ سے میرا حقیقی بیٹا ہے:",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "طِطُسؔ کے نام خط جو ایمان کی شرکت کے لِحاظ سے میرا حقیقی بیٹا ہے: خُدا باپ اَور ہمارے مُنجّی خُداوؔند المسیح یِسوعؔ کی طرف سے تُمہیں فضل اَور اِطمینان حاصل ہوتا رہے۔",
+   "reason": "eBible.org publishes this Bible in two forms: a verse-per-line file, from which our copy was imported, and USFM files with the full text. The verse-per-line file leaves out some lines of verse text set in a special layout (lines of poetry, closing lines, list headings and endings, letter openings). eBible.org's USFM files from the same download (10 December 2026) contain them. These lines are restored to their verses exactly as eBible.org's text has them. No other word was changed: each verse was checked to be identical to eBible.org's verse with only whole lines missing.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list of every change.",
+   "date": "2026-12-26",
+   "proposal": "urducv-restore-missing-lines"
+  }
+ ],
+ "kept": "2026-12-26T23:08:46",
+ "files": [
+  {
+   "file": "01-urdoucv_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b0947cfd8e681bdc6dcce5ce8d94ad27628cf89483b61c24c42f41faf8901f9e",
+   "bytes": 1963111
+  },
+  {
+   "file": "02-urducv-restored-lines-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "e1b6c6a6cbf70bd311fb905e3c86f7230b5eb4a8a5625e3edd899277a2c1b9cc",
+   "bytes": 52271
+  }
+ ]
+}

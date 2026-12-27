@@ -3,7 +3,7 @@
 import { Bible } from './bible.js';
 import { Reader } from './reader.js';
 import { Narrator } from './narrator.js';
-import { nativeEngine, langName } from './speech.js';
+import { nativeEngine, langName, withEnglishName } from './speech.js';
 import { webEngine } from './webvoice.js';
 import { Bookmarks } from './bookmarks.js';
 import { setIconText } from './icons.js';
@@ -142,7 +142,7 @@ const DEFAULTS = {
   bookPicker: 'headings',
   wpm: 300, fontSize: 64, theme: 'dark', punctuationPauses: true, chapterPause: true, showContext: true, lastPackage: null,
   // mode: 'rsvp' = ⚡ Speed Read, 'page' = 📖 Book Mode (stored as 'page' for saved settings).
-  mode: 'rsvp', pageSize: 20, memoTimes: 5, bookmarkBar: false,
+  mode: 'rsvp', pageSize: 20, memoTimes: 5, bookmarkBar: true,
   // Hide the bars while reading (Settings → Appearance); the Settings section last opened.
   autoHide: true, settingsSection: 'reading',
   // How the bars hide in Book Mode: 'scroll' (down hides, up or a tap shows),
@@ -151,8 +151,8 @@ const DEFAULTS = {
   // The app's icon (Settings → Appearance): 'default' = the cross in the storm in the bar and the
   // installed Bible-and-cross for the window; or 'bible-dark', 'bible-light', 'dove' for both.
   appIcon: 'default',
-  // Layout version: 2 = the 0.3.4 layout (the bookmarks bar starts hidden).
-  ui: 2,
+  // Layout version: 3 = the bookmarks toolbar on (0.3.4 to 0.3.21 started with it hidden).
+  ui: 3,
   // The translation's official notes in Book Mode (on unless switched off in Settings).
   showFootnotes: true, showCrossRefs: true, showHeadings: true,
   // Optional features; any can be switched off in Settings → Features for a simpler screen.
@@ -186,11 +186,16 @@ const DEFAULTS = {
   dockTuning: true,
   // The app's own language (menus, buttons, messages): 'auto' follows the device, or a code ('fr').
   uiLang: 'auto',
+  // The apps and the regular website: the voice last listened with ({lang, voice}), got ready a few
+  // seconds after start (on the website only if it's already kept in the browser: webvoice.js warm).
+  // Never set on the onion and I2P sites, which keep nothing.
+  warmVoice: null,
 };
 const storedPrefs = store.get('bsr.prefs', {});
 const prefs = { ...DEFAULTS, ...storedPrefs };
-// The 0.3.4 layout: the bookmarks bar is off unless switched on again in Settings → Appearance.
-if (storedPrefs.ui !== 2) Object.assign(prefs, { ui: 2, bookmarkBar: false });
+// The bookmarks toolbar is on (shown once there is a bookmark), once for everyone: 0.3.4 to 0.3.21
+// switched it off. Settings → Features → Show the bookmarks toolbar turns it off.
+if (storedPrefs.ui !== 3) Object.assign(prefs, { ui: 3, bookmarkBar: true });
 prefs.features = { ...DEFAULTS.features, ...(storedPrefs.features ?? {}) };
 /** Is this optional feature switched on? */
 const on = (feature) => prefs.features[feature] !== false && !(personalLocked() && (feature === 'notes' || feature === 'bookmarks'));
@@ -250,6 +255,8 @@ function voicesOptIn(engine) {
     async voices(lang) { return agreed ? engine.voices(lang) : []; },
     async setup() { return agreed ? engine.setup() : { langs: [], defaults: {}, credits: [] }; },
     async preload(...a) { return (await this.agree()) ? engine.preload(...a) : false; },
+    // Warm-up only after the reader has agreed (this visit): never a download before that.
+    async warm(lang, voice) { return agreed ? engine.warm(lang, voice, { download: true }) : false; },
   };
 }
 /** The risks of listening on the onion and I2P sites (the first screen of askVoiceRisks). */
@@ -1289,9 +1296,30 @@ async function toggleListening() {
   if (ok && n === narrator && prefs.mode === 'page' && listenOpen()) {
     handScrollAt = 0; // ▶ follows the reading again
     n.play();
+    rememberWarmVoice();
     // The first time, the voice takes a few seconds to load; say so until the first word is heard.
     if (n.playing) el.listenStatus.textContent = t('Loading the voice…');
   } else el.listenStatus.textContent = '';
+}
+
+/** The apps and the regular website: remember the voice listened with, to get it ready next time. */
+function rememberWarmVoice() {
+  if (!native && site !== 'web') return;
+  const w = { lang: textLang(), voice: chosenVoice() };
+  if (prefs.warmVoice?.lang === w.lang && prefs.warmVoice?.voice === w.voice) return;
+  prefs.warmVoice = w;
+  savePrefs();
+}
+
+/** The apps and the regular website: a few seconds after start, get the last voice ready (only for
+ *  readers who have listened before; on the website only if it's already kept in the browser). */
+function warmVoiceSoon() {
+  const w = prefs.warmVoice;
+  if ((!native && site !== 'web') || !speech?.warm || !on('listen') || !w || typeof w !== 'object') return;
+  // From a settings file too: only plain short codes, else nothing is done.
+  if (typeof w.lang !== 'string' || !/^[a-z]{2,3}(-[A-Za-z0-9]{1,8})?$/.test(w.lang)) return;
+  if (typeof w.voice !== 'string' || !/^[\w.:+-]{0,80}$/.test(w.voice)) return;
+  setTimeout(() => { speech.warm(w.lang, w.voice).catch(() => {}); }, 3000);
 }
 
 // Without the voices (a browser that blocks WebAssembly, or a page outside the app and sites) there is
@@ -1586,11 +1614,24 @@ function openSiteBibles() {
   const langs = [...new Set(libraryIndex.map((p) => p.lang))]
     .sort((a, b) => rank(a) - rank(b) || langName(a).localeCompare(langName(b)));
   $('siteBibleChoices').replaceChildren(...langs.map((l) => {
+    // One folded group per language, so Cancel and Done stay close; ✓ n = how many are ticked.
+    const group = document.createElement('details');
+    group.className = 'bible-lang';
+    group.open = l === pageLang;
+    const summary = document.createElement('summary');
+    const label = document.createElement('span');
+    label.textContent = languageLabel(l);
+    const count = document.createElement('span');
+    count.className = 'hint';
+    summary.append(label, count);
     const set = document.createElement('fieldset');
     set.className = 'choices';
-    const legend = document.createElement('legend');
-    legend.textContent = languageLabel(l);
-    set.append(legend);
+    group.append(summary, set);
+    const recount = () => {
+      const n = set.querySelectorAll('input:checked').length;
+      count.textContent = n ? ` ✓ ${n}` : '';
+    };
+    set.addEventListener('change', recount);
     for (const p of libraryIndex.filter((q) => q.lang === l)) {
       const row = document.createElement('label');
       row.className = 'row check';
@@ -1602,7 +1643,8 @@ function openSiteBibles() {
       row.append(c, text);
       set.append(row);
     }
-    return set;
+    recount();
+    return group;
   }));
   $('siteBiblesDialog').showModal();
 }
@@ -2128,7 +2170,7 @@ function filterSettings(q) {
 const RESETS = {
   reading: ['wpm', 'fontSize', 'pageSize', 'punctuationPauses', 'chapterPause', 'showContext', 'showFootnotes', 'showCrossRefs', 'showHeadings'],
   listening: ['voicePreset', 'rate', 'pitch', 'pause', 'langRate', 'wordHighlight', 'listenCenter', 'listenScroll'],
-  appearance: ['theme', 'bookPicker', 'candle', 'candleFrom', 'candleTo', 'appIcon', 'autoHide', 'barsStyle', 'bookmarkBar'],
+  appearance: ['theme', 'bookPicker', 'candle', 'candleFrom', 'candleTo', 'appIcon', 'autoHide', 'barsStyle'],
 };
 function resetSection(sec) {
   for (const k of RESETS[sec] ?? []) prefs[k] = structuredClone(DEFAULTS[k]);
@@ -2367,6 +2409,7 @@ function renderPrivacy() {
   row.className = 'buttons';
   if (memoryOnly) {
     box.replaceChildren(para(t('Online reader: notes, bookmarks and settings are kept in this page\'s memory only. Nothing is written to this device, and they are erased when you close or reload the page. Use the app to keep them.'), 'hint ok'));
+    box.append(...settingsFileSection());
     return;
   }
   if (!vault.blob) {
@@ -2413,10 +2456,138 @@ function renderPrivacy() {
     label.append(`${t('Lock again')} `, sel);
     box.append(label);
   }
+  box.append(...settingsFileSection());
   const erase = document.createElement('div');
   erase.className = 'buttons';
   erase.append(button(t('Erase everything on this device…'), eraseEverything));
   box.append(para(t('Erase removes all your notes, bookmarks, reading positions and settings from this device at once. The Bibles stay.')), erase);
+}
+
+// ---------- settings & bookmarks in a file (the websites' readers) ----------
+// The onion and I2P readers forget everything when the page closes: a file keeps the settings
+// (toolbars and the translation menu included) and the bookmarks for the next visit. Notes are not in it.
+const SETTINGS_FILE = 'bible-speed-reader-settings.json';
+// contextSeen stays out: a Bible's or the Apocrypha's statement is shown again, not skipped from a file.
+const NOT_IN_FILE = new Set(['ui', 'uiLang', 'settingsSection', 'lastPackage', 'privacyScreen', 'autoLock', 'contextSeen']);
+
+const settingsFileUsable = () => !native && !(vault.blob && !vault.k);
+const settingsInput = $('settingsFileInput');
+settingsInput.addEventListener('change', async () => {
+  const f = settingsInput.files?.[0];
+  settingsInput.value = '';
+  if (f) await loadSettingsFile(f);
+});
+// The same two in the ☰ menu (shown when the menu opens: not in the apps, nor while locked).
+$('menuSaveSettings').textContent = `💾 ${t('Save settings to file')}`;
+$('menuLoadSettings').textContent = `📂 ${t('Load settings from a file')}`;
+$('menuSaveSettings').addEventListener('click', saveSettingsFile);
+$('menuLoadSettings').addEventListener('click', () => settingsInput.click());
+
+function settingsFileSection() {
+  // Not in the apps (they keep everything already, and their windows can't download a file), nor while locked.
+  if (!settingsFileUsable()) return [];
+  const p = document.createElement('p');
+  p.className = 'hint';
+  p.textContent = t('Save your settings, toolbars and bookmarks in a file, and load it on your next visit. Notes are not included.');
+  const row = document.createElement('div');
+  row.className = 'buttons';
+  const save = document.createElement('button');
+  save.type = 'button';
+  save.textContent = `💾 ${t('Save settings to file')}`;
+  save.addEventListener('click', saveSettingsFile);
+  const load = document.createElement('button');
+  load.type = 'button';
+  load.textContent = `📂 ${t('Load settings from a file')}`;
+  load.addEventListener('click', () => settingsInput.click());
+  row.append(save, load);
+  return [p, row];
+}
+
+/** A settings file with the voice in it (the onion and I2P sites): this line, the settings' length
+ *  in bytes and a newline, the settings (JSON, with voice: [{name, size}]), then the voice files. */
+const VOICE_SETTINGS_MAGIC = 'BSR-SETTINGS-WITH-VOICE 1\n';
+
+async function saveSettingsFile() {
+  const kept = Object.fromEntries(Object.entries(prefs).filter(([k]) => k in DEFAULTS && !NOT_IN_FILE.has(k)));
+  const data = { format: 'bible-speed-reader-settings', version: 1, prefs: kept, bookmarks: bookmarks.list };
+  // The onion and I2P sites keep nothing: offer to put this visit's voice in the file, so it
+  // needn't be downloaded again (the reader is told what that means first).
+  const voice = anonNet ? await speech?.savedVoice?.().catch(() => []) ?? [] : [];
+  const mb = Math.round(voice.reduce((n, f) => n + f.bytes.byteLength, 0) / 1e6);
+  let parts;
+  if (voice.length && confirm(`${t('Include the voice (about {size} MB) so it doesn\'t need to be downloaded again?', { size: mb })}\n\n${t('The file will be large, and anyone who finds it on this device can tell you used Bible Speed Reader.')}`)) {
+    data.voice = voice.map((f) => ({ name: f.name, size: f.bytes.byteLength }));
+    const json = new TextEncoder().encode(JSON.stringify(data));
+    parts = [VOICE_SETTINGS_MAGIC, `${json.length}\n`, json, ...voice.map((f) => f.bytes)];
+  } else parts = [JSON.stringify(data, null, 1)];
+  const url = URL.createObjectURL(new Blob(parts, { type: parts.length > 1 ? 'application/octet-stream' : 'application/json' }));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = SETTINGS_FILE;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+}
+
+async function loadSettingsFile(file) {
+  let data;
+  let voiceFiles = [];
+  try {
+    const head = new TextDecoder().decode(await file.slice(0, 64).arrayBuffer());
+    if (head.startsWith(VOICE_SETTINGS_MAGIC)) {
+      // Settings with the voice: the settings part is small; the voice files follow it.
+      const rest = head.slice(VOICE_SETTINGS_MAGIC.length);
+      const nl = rest.indexOf('\n');
+      const len = Number(rest.slice(0, nl));
+      if (nl < 1 || !Number.isSafeInteger(len) || len <= 0 || len > 2_000_000) throw new Error('format');
+      const at = VOICE_SETTINGS_MAGIC.length + nl + 1;
+      data = JSON.parse(new TextDecoder().decode(await file.slice(at, at + len).arrayBuffer()));
+      let off = at + len;
+      for (const v of Array.isArray(data?.voice) ? data.voice.slice(0, 20) : []) {
+        if (typeof v?.name !== 'string' || !Number.isSafeInteger(v.size) || v.size <= 0 || off + v.size > file.size) throw new Error('format');
+        voiceFiles.push({ name: v.name, bytes: await file.slice(off, off + v.size).arrayBuffer() });
+        off += v.size;
+      }
+    } else {
+      if (file.size > 2_000_000) throw new Error('too big');
+      data = JSON.parse(await file.text());
+    }
+    if (data?.format !== 'bible-speed-reader-settings' || typeof data.prefs !== 'object' || !data.prefs) throw new Error('format');
+  } catch {
+    toast(t('That isn\'t a Bible Speed Reader settings file.'), true);
+    return;
+  }
+  // Only known settings, each the same kind of value as its default.
+  for (const [k, v] of Object.entries(data.prefs)) {
+    if (!(k in DEFAULTS) || NOT_IN_FILE.has(k)) continue;
+    const d = DEFAULTS[k];
+    if (k === 'features') {
+      if (v && typeof v === 'object') for (const f of Object.keys(DEFAULTS.features)) if (typeof v[f] === 'boolean') prefs.features[f] = v[f];
+    } else if (d === null ? v === null || typeof v !== 'function' : typeof v === typeof d && Array.isArray(v) === Array.isArray(d)) {
+      prefs[k] = structuredClone(v);
+    }
+  }
+  savePrefs();
+  // The voice (the onion and I2P sites): used only once the reader agrees, and only files that are
+  // exactly this website's (webvoice-worker.js importFiles); anything else is ignored.
+  if (anonNet && voiceFiles.length) await speech?.loadVoice?.(voiceFiles).catch(() => {});
+  // Bookmarks are added to the ones already here; none is replaced.
+  let added = 0;
+  for (const x of Array.isArray(data.bookmarks) ? data.bookmarks : []) {
+    if (!x || !BOOK_BY_ID.has(x.book) || bookmarks.find(x.book, x.chapter, x.verse)) continue; // only real books
+    let b;
+    try { b = bookmarks.add(x.book, x.chapter, x.verse, x.name); } catch { continue; } // not valid, or the limit
+    b.pinned = x.pinned !== false; // on the toolbar or not, as saved
+    added++;
+  }
+  if (added) bookmarks._changed();
+  applyPrefs();
+  applyFeatures();
+  renderBookmarks();
+  if (site) await reloadMenu();
+  fillSettings();
+  toast(tn(added, 'Settings loaded, and {n} bookmark added.', 'Settings loaded, and {n} bookmarks added.'));
 }
 
 /** Remove every note, bookmark, position and setting this app has stored, then start fresh. */
@@ -2803,7 +2974,7 @@ function addCurrentBookmark() {
   const r = currentRef();
   try {
     const b = bookmarks.add(r.book, r.chapter, r.verse);
-    toast(`🔖 ${t('Bookmarked {ref}', { ref: refText(b) })}`);
+    toast(`{bookmark} ${t('Bookmarked {ref}', { ref: refText(b) })}`);
     renderBookmarks();
     return b;
   } catch (e) {
@@ -2812,7 +2983,7 @@ function addCurrentBookmark() {
   }
 }
 
-/** 🔖 / B: bookmark the current verse, or remove its bookmark (with undo). */
+/** {bookmark} / B: bookmark the current verse, or remove its bookmark (with undo). */
 function toggleBookmark() {
   if (!reader) return;
   const r = currentRef();
@@ -3029,7 +3200,8 @@ function correctionText(meta, e) {
     ...(e.kind === 'renumber' && e.was ? [t('Numbered in the source as: {was} (the printed verse number is restored)', { was: e.was })] : []),
     `${heading ? t('Original source heading:') : t('Original source text:')} ${e.before || (e.added ? t('(none: this line was added)') : t('(empty)'))}`,
     `${t('Original source:')} ${correctionSource(meta, e)}`,
-    `${heading ? t('Corrected heading:') : t('Corrected text:')} ${e.after || (heading ? t('(heading removed)') : t('(empty: its words are in another verse)'))}`,
+    // A footnote added to an unchanged verse: no "corrected text" to show.
+    ...(!heading && e.note_added && e.before === e.after ? [] : [`${heading ? t('Corrected heading:') : t('Corrected text:')} ${e.after || (heading ? t('(heading removed)') : t('(empty: its words are in another verse)'))}`]),
     ...(e.note_added ? [`${t('Footnote added:')} ${e.note_added}`] : []),
     `${t('Why:')} ${e.reason}`,
     `${t('Correction verified from:')} ${e.verified_from}`,
@@ -3395,12 +3567,16 @@ el.refBtn.addEventListener('click', openRefPicker);
 el.refBack.addEventListener('click', showRefBooks);
 el.refClose.addEventListener('click', () => el.refDialog.close());
 el.searchBtn.addEventListener('click', openSearch);
-el.menuBtn.addEventListener('click', () => el.menuDialog.showModal());
+el.menuBtn.addEventListener('click', () => {
+  $('menuSaveSettings').hidden = $('menuLoadSettings').hidden = !settingsFileUsable();
+  el.menuDialog.showModal();
+});
 // The menu closes on a choice, or a tap outside it.
 el.menuDialog.addEventListener('click', (e) => { if (e.target === el.menuDialog || e.target.closest('button')) el.menuDialog.close(); });
 el.menuBookmarks.addEventListener('click', openBookmarks);
 el.menuInfo.addEventListener('click', showInfo);
 el.menuBug.addEventListener('click', openBugReport);
+$('menuTour').addEventListener('click', openTour);
 el.setBug.addEventListener('click', () => { el.settings.close(); openBugReport(); });
 el.bugCopy.addEventListener('click', copyBugReport);
 el.bugText.addEventListener('input', updateBugCount);
@@ -3452,7 +3628,7 @@ el.setTheme.addEventListener('change', () => { prefs.theme = el.setTheme.value; 
   if (Object.keys(langs).length > 1) {
     el.setNav.querySelector('[data-sec="language"]').hidden = false;
     sel.append(new Option(t('Automatic (this device\'s language)'), 'auto'));
-    for (const [code, name] of Object.entries(langs)) sel.append(new Option(name, code));
+    for (const [code, name] of Object.entries(langs)) sel.append(new Option(withEnglishName(code, name), code));
     sel.value = site ? uiLang() : prefs.uiLang;
     $('setUiLangNote').hidden = uiLang() === 'en' || CHECKED.has(uiLang());
     sel.addEventListener('change', () => {
@@ -4392,12 +4568,15 @@ function siteStart() {
 if (el.translation.options.length === 0) {
   el.status.textContent = t('No translations installed. Use “Open file…” to load a .bsr package.');
 } else {
-  // A reader page can name the Bible a first visit opens (<meta name="bsr-start" content="bsb">: the
-  // testers' site, tools/build-testers-reader.py); otherwise the menu's first.
+  // A reader page can name the Bible a first visit opens (<meta name="bsr-start" content="web">: the
+  // testers' site, tools/build-testers-reader.py).
+  // Then the English start Bible (START_BIBLE.en, the WEB) where this copy has it; else the menu's first.
   const first = native ? null : document.querySelector('meta[name="bsr-start"]')?.content;
-  const firstValue = libraryIndex.find((p) => p.id === first) && `lib:${libraryIndex.find((p) => p.id === first).file}`;
+  const valueOf = (id) => { const p = libraryIndex.find((q) => q.id === id); return p && `lib:${p.file}`; };
+  const firstValue = valueOf(first);
+  const englishValue = valueOf(START_BIBLE.en);
   const start = siteStart() ?? (sources.has(prefs.lastPackage) ? prefs.lastPackage
-    : sources.has(firstValue) ? firstValue : el.translation.options[0].value);
+    : sources.has(firstValue) ? firstValue : sources.has(englishValue) ? englishValue : el.translation.options[0].value);
   if (languageOf(start)) showLanguage(languageOf(start));
   el.translation.value = start;
   await openPackage(start);
@@ -4406,4 +4585,5 @@ if (native && await native.invoke('selftest_mode').catch(() => false)) await sel
 else if (await storage.askAtStart()) $('langDialog').addEventListener('close', () => { if (!prefs.tourDone) openTour(); }, { once: true });
 else if (!prefs.tourDone) openTour();
 else if (personalLocked()) toast(`🔒 ${t('Your notes and bookmarks are locked.')}`, false, { label: t('Unlock'), fn: askUnlock });
+warmVoiceSoon();
 if (memoryOnly) toast(t('Nothing is saved on this device: notes, bookmarks and settings are erased when you close this page.'), false, { label: t('OK'), fn: () => {} }, 12000);

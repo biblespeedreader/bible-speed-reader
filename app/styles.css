@@ -343,7 +343,7 @@ button.danger { color: var(--bad); }
 .fn-list .ref-link { padding: 0 4px; min-height: 0; border: 0; background: transparent; color: var(--accent-2); text-decoration: underline; font: inherit; }
 .page-text .verse.bookmarked .vn::before { content: ""; display: inline-block; width: .5em; height: 1.1em; vertical-align: -.2em;
   background: url("img/bookmark.svg") center / contain no-repeat; margin-inline-end: .15em; }
-/* The bookmark picture wherever 🔖 used to be, sized to the text around it: img/bookmark.svg, a
+/* The bookmark picture wherever {bookmark} is in the text, sized to the text around it: img/bookmark.svg, a
    drawing that stays sharp small (the photo, img/bookmark.webp, is the tour's large picture). */
 .ic-bm { height: 1.3em; width: auto; vertical-align: -.3em; pointer-events: none; }
 .topbar button.icon .ic-bm { height: 24px; vertical-align: middle; }
@@ -801,6 +801,13 @@ dialog.fn-float[open] { display: flex; }
 /* Settings → Appearance: the bars, one choice per line so none is cut off. */
 fieldset.choices { border: 0; margin: 0; padding: 0; display: grid; gap: 6px; min-width: 0; }
 fieldset.choices legend { padding: 0; margin-bottom: 4px; }
+/* ➕ Add translations: folded languages, Cancel and Done always in view. */
+#siteBiblesDialog { width: min(560px, calc(100vw - 16px)); }
+#siteBibleChoices { display: grid; gap: 4px; }
+details.bible-lang summary { cursor: pointer; padding: 8px 4px; border-bottom: 1px solid var(--border); }
+details.bible-lang[open] summary { margin-bottom: 6px; }
+details.bible-lang fieldset.choices { padding: 0 4px 8px; }
+#siteBiblesDialog .actions { position: sticky; bottom: 0; background: var(--surface); margin: 0 -20px -20px; padding: 12px 20px; border-top: 1px solid var(--border); }
 fieldset.choices .row { align-items: baseline; flex-wrap: wrap; }
 fieldset.choices .hint { flex-basis: 100%; padding-left: 28px; margin-top: -2px; }
 /* Gold Dark keeps the reading colours of Dark: the red pivot letter in Speed Read, the red word

@@ -1,0 +1,19 @@
+# Source: eBible.org, ebible.org/Scriptures/eng-kjv2006_usfm.zip and eng-kjv2006_vpl.zip, downloaded 10 December 2026.
+# SHA-256 of eng-kjv2006_usfm.zip (kept with this evidence): 78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92
+# SHA-256 of eng-kjv2006_vpl.zip (the verse-per-line file our copy was imported from): 47722e465ca2aec24dd1f3dca19f83413d3703ae00e56d9655771bda6c87d6c1
+# Each row: the letter's last verse, the USFM marker, and the closing note printed after it.
+last verse	usfm marker	closing note
+ROM 16:27	s1	Written to the Romans from Corinthus, and sent by Phebe servant of the church at Cenchrea.
+1CO 16:24	s1	The first epistle to the Corinthians was written from Philippi by Stephanas, and Fortunatus, and Achaicus, and Timotheus.
+2CO 13:14	s1	The second epistle to the Corinthians was written from Philippi, a city of Macedonia, by Titus and Lucas.
+GAL 6:18	s1	Unto the Galatians written from Rome.
+EPH 6:24	s1	Written from Rome unto the Ephesians by Tychicus.
+PHP 4:23	s1	It was written to the Philippians from Rome by Epaphroditus.
+COL 4:18	s1	Written from Rome to the Colossians by Tychicus and Onesimus.
+1TH 5:28	s1	The first epistle unto the Thessalonians was written from Athens.
+2TH 3:18	s1	The second epistle to the Thessalonians was written from Athens.
+1TI 6:21	s1	The first to Timothy was written from Laodicea, which is the chiefest city of Phrygia Pacatiana.
+2TI 4:22	s1	The second epistle unto Timotheus, ordained the first bishop of the church of the Ephesians, was written from Rome, when Paul was brought before Nero the second time.
+TIT 3:15	s1	It was written to Titus, ordained the first bishop of the church of the Cretians, from Nicopolis of Macedonia.
+PHM 1:25	s1	Written from Rome to Philemon, by Onesimus, a servant.
+HEB 13:25	s1	Written to the Hebrews from Italy by Timothy.
