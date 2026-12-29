@@ -6,7 +6,7 @@ import { Narrator } from './narrator.js';
 import { nativeEngine, langName, withEnglishName } from './speech.js';
 import { webEngine } from './webvoice.js';
 import { Bookmarks } from './bookmarks.js';
-import { setIconText } from './icons.js';
+import { setIconText, FLAG, flagImg } from './icons.js';
 import { isCrossRef, noteParts } from './footnotes.js';
 import { Notes } from './notes.js';
 import { deriveVaultKey, seal, unseal, isVault, MIN_PASSPHRASE } from './vault.js';
@@ -17,14 +17,19 @@ import { unpack, PackageError } from './package.js';
 import { TRUSTED_KEYS } from './trusted-keys.js';
 import { LICENSED, CONTACT } from './site-config.js';
 import { START_BIBLE } from './start-bible.js';
-import { limitsNotice } from './limits.js';
 import { initAddons, addFile } from './addons.js';
 import { BOOKS, BOOK_BY_ID } from './books.js';
 import { utcDate } from './daily.js';
-import { Tour } from './tour.js';
 import { initStorage } from './storage.js';
-import { SpeedCheck } from './speedcheck.js';
-import { BUILD_NOTES, VERSION } from './build-notes.js';
+import { VERSION } from './version.js';
+// Loaded when first needed, not at start (efficiency audit 2026-12-28): the walkthrough (tour.js),
+// ⚡ Find your speed (speedcheck.js), the build notes (build-notes.js) and the apology for the
+// international languages (limits.js, 41 KB).
+const lazy = (load) => { let p; return () => (p ??= load().catch((e) => { p = undefined; throw e; })); };
+const limitsModule = lazy(() => import('./limits.js'));
+const buildNotesModule = lazy(() => import('./build-notes.js'));
+/** The apology for a text language ([] while it can't be loaded: the dialog still opens). */
+const limitsNotice = async (lang) => (await limitsModule().catch(() => null))?.limitsNotice(lang) ?? [];
 import { buildReport, errorLog, screenSize, systemName, FORM_LIMIT } from './bugreport.js';
 import { t, tn, loadLanguage, translatePage, uiLanguages, uiLang, CHECKED } from './i18n.js';
 
@@ -69,6 +74,7 @@ const el = {
   listenPitch: $('listenPitch'), listenPitchOut: $('listenPitchOut'), listenStatus: $('listenStatus'), listenClose: $('listenClose'), listenTune: $('listenTune'),
   bookmarkBtn: $('bookmarkBtn'), bmBar: $('bmBar'), bmChips: $('bmChips'), bmManage: $('bmManage'), bmDialog: $('bmDialog'),
   setFootnotes: $('setFootnotes'), setCrossRefs: $('setCrossRefs'), setHeadings: $('setHeadings'),
+  ccDialog: $('ccDialog'), ccHead: $('ccHead'), ccTitle: $('ccTitle'), ccText: $('ccText'), ccClose: $('ccClose'),
   fnDialog: $('fnDialog'), fnTitle: $('fnTitle'), fnList: $('fnList'), fnSource: $('fnSource'), fnHead: $('fnHead'), fnClose: $('fnClose'), fnBack: $('fnBack'),
   notesBtn: $('notesBtn'), selectBtn: $('selectBtn'), featuresOff: $('featuresOff'), featuresOn: $('featuresOn'), marquee: $('marquee'), selBar: $('selBar'), selText: $('selText'), selNote: $('selNote'),
   selMemo: $('selMemo'), selClear: $('selClear'), noteDialog: $('noteDialog'), noteTitle: $('noteTitle'),
@@ -355,15 +361,23 @@ let pendingSave = null;
 function rememberPosition(pos) {
   pendingSave = { key: `bsr.pos.${bible.meta.posKey ?? bible.meta.id}`, value: { b: pos.b, c: pos.c, v: pos.v, date: bible.meta.date } };
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(flushPosition, 400); // debounced: words change several times a second
+  saveTimer = setTimeout(() => flushPosition(true), 400); // debounced: words change several times a second
 }
-function flushPosition() {
+/** With the lock on, a position save re-encrypts all notes and bookmarks too: while reading, at most
+ *  every 10 seconds; at once when the app is hidden, closed or locked (efficiency audit 2026-12-28). */
+let vaultPosTimer = null;
+function flushPosition(reading) {
   clearTimeout(saveTimer);
+  const soon = reading === true; // (event listeners pass an event: that's a flush now)
   if (pendingSave) {
     if (!vault.blob) store.set(pendingSave.key, pendingSave.value);
-    else if (vault.k) { vaultPositions[pendingSave.key] = pendingSave.value; savePersonal(); }
+    else if (vault.k) {
+      vaultPositions[pendingSave.key] = pendingSave.value;
+      if (!soon) savePersonal();
+      else vaultPosTimer ??= setTimeout(() => { vaultPosTimer = null; savePersonal(); }, 10000);
+    }
     // locked: nothing is saved
-  }
+  } else if (!soon && vaultPosTimer) savePersonal();
   pendingSave = null;
 }
 
@@ -737,17 +751,16 @@ function fillPage() {
   const view = el.page.getBoundingClientRect();
   const here = reader?.position();
   const keep = (sec) => here && sameChapter(chapterAt(sec), here);
-  while (el.pageText.children.length > 3) {
-    const first = el.pageText.firstElementChild;
-    if (keep(first) || first.getBoundingClientRect().bottom > view.top - h * PAGE_KEEP) break;
-    const next = first.nextElementSibling;
-    keepInPlace(() => next, () => first.remove());
-  }
-  while (el.pageText.children.length > 3) {
-    const last = el.pageText.lastElementChild;
-    if (keep(last) || last.getBoundingClientRect().top < view.bottom + h * PAGE_KEEP) break;
-    last.remove();
-  }
+  // Measured once, then removed together (efficiency audit 2026-12-28: measuring between removals
+  // made the browser lay the page out again each time). Removing from the top keeps the rest in
+  // place, so the measurements stay true.
+  const secs = [...el.pageText.children];
+  const rects = secs.map((x) => x.getBoundingClientRect());
+  let from = 0, to = secs.length;
+  while (to - from > 3 && !keep(secs[from]) && rects[from].bottom <= view.top - h * PAGE_KEEP) from++;
+  while (to - from > 3 && !keep(secs[to - 1]) && rects[to - 1].top >= view.bottom + h * PAGE_KEEP) to--;
+  if (from) keepInPlace(() => secs[from], () => { for (const x of secs.slice(0, from)) x.remove(); });
+  for (const x of secs.slice(to)) x.remove();
 }
 
 /**
@@ -775,6 +788,10 @@ function onPageMoved() {
   pageFrame = requestAnimationFrame(() => { pageFrame = 0; fillPage(); followPage(); });
 }
 
+/** The page's marks as of the last full pass (renderPage); bookmark changes bump marksRev. */
+let lastMarks = [];
+let marksRev = 0;
+
 /** Mark the current verse (drawing its chapter first if it isn't on the page) and keep it in view. */
 function renderPage(pos, scroll = true) {
   showSectionContextFirst(pos.b);
@@ -796,6 +813,15 @@ function renderPage(pos, scroll = true) {
     fillPage();
   }
   const loop = reader?.loop ?? narrator?.loop;
+  // Only the current verse moved (the usual case while reading or listening): move its mark and
+  // leave the rest of the page alone (efficiency audit 2026-12-28). Anything else that changes the
+  // marks (chapters drawn, bookmarks, selection, repeat loop) changes this signature: full pass.
+  const sig = [pageKey, bookmarks.list, marksRev, JSON.stringify(selection ?? null), JSON.stringify(loop ?? null), ...el.pageText.children];
+  if (sig.length === lastMarks.length && sig.every((x, i) => x === lastMarks[i])) {
+    for (const old of el.pageText.querySelectorAll('.verses > .verse.current')) old.classList.remove('current');
+    verseEl(pos.b, pos.c, pos.v)?.classList.add('current');
+  } else {
+  lastMarks = sig;
   for (const sec of el.pageText.children) {
     const at = chapterAt(sec);
     const here = sameChapter(at, pos);
@@ -809,6 +835,7 @@ function renderPage(pos, scroll = true) {
       span.classList.toggle('selected', sel && v >= selection.from && v <= selection.to);
       span.classList.toggle('loop', looping && v >= loop.from && v <= loop.to);
     }
+  }
   }
   if (scroll) appScroll();
   const verse = scroll && verseEl(pos.b, pos.c, pos.v);
@@ -1051,29 +1078,29 @@ el.fnBack.addEventListener('click', () => {
   if (from) move(() => reader.seek(from.b, from.c, from.v));
 });
 el.fnDialog.addEventListener('close', () => { fnFrom = null; });
-// Drag by the title bar; it stays inside the screen.
-{
+/** Drag a floating window by its title bar; it stays inside the screen. */
+function draggable(head, box, onMove) {
   let drag = null;
-  el.fnHead.addEventListener('pointerdown', (e) => {
+  head.addEventListener('pointerdown', (e) => {
     if (e.target.closest('button')) return;
-    const r = el.fnDialog.getBoundingClientRect();
+    const r = box.getBoundingClientRect();
     drag = { id: e.pointerId, dx: e.clientX - r.left, dy: e.clientY - r.top };
-    try { el.fnHead.setPointerCapture(e.pointerId); } catch { /* not a live pointer */ }
+    try { head.setPointerCapture(e.pointerId); } catch { /* not a live pointer */ }
     e.preventDefault();
   });
-  el.fnHead.addEventListener('pointermove', (e) => {
+  head.addEventListener('pointermove', (e) => {
     if (!drag || e.pointerId !== drag.id) return;
-    const box = el.fnDialog;
     const x = Math.min(Math.max(0, e.clientX - drag.dx), innerWidth - box.offsetWidth);
     const y = Math.min(Math.max(0, e.clientY - drag.dy), innerHeight - 48);
     box.style.left = `${Math.round(x)}px`;
     box.style.top = `${Math.round(y)}px`;
-    fnMoved = true;
+    onMove?.();
   });
   const end = () => { drag = null; };
-  el.fnHead.addEventListener('pointerup', end);
-  el.fnHead.addEventListener('pointercancel', end);
+  head.addEventListener('pointerup', end);
+  head.addEventListener('pointercancel', end);
 }
+draggable(el.fnHead, el.fnDialog, () => { fnMoved = true; });
 addEventListener('resize', () => {
   const box = el.fnDialog;
   if (!box.open) return;
@@ -1888,6 +1915,7 @@ async function openPackage(value, { keepPlace = false } = {}) {
   }[v.status];
   renderAttribution(result.meta);
   showContextFirst(result.meta, v);
+  showComplexNotice(result.meta, v);
 
   el.word.dir = bible.dir;
   // The Bible's language on its text (fonts, hyphenation, screen readers); the page itself keeps
@@ -2113,7 +2141,7 @@ function fillSettings() {
   el.setAutoHide.checked = prefs.autoHide;
   for (const r of el.setBarsStyle.querySelectorAll('input')) r.checked = r.value === barsStyle();
   el.setBmBar.checked = prefs.bookmarkBar;
-  renderAbout();
+  renderAbout(); // a failure shows in the bug report's error list (unhandledrejection)
   renderPrivacy();
 }
 
@@ -2285,7 +2313,7 @@ async function renderVoiceSetup(box) {
       ? t('These are the app\'s own voices, running in this browser. Listening is your choice here: when you first tap ▶ on each visit, you\'re asked before the voice for that language is downloaded over {net} (English about 100 MB, Hebrew or Greek about 65 MB). Nothing is saved: the voice is gone when you close this page. What you read is never sent anywhere.', { net: anonNet })
       : t('These are the app\'s own voices, running in this browser. The first time you listen, the voice for that language is downloaded from this website (English about 100 MB, Hebrew or Greek about 65 MB) and kept by the browser. What you read is never sent anywhere.')));
   // The international languages: our apology for the voices' limitations.
-  for (const n of limitsNotice(voiceLangOf(textLang()))) {
+  for (const n of await limitsNotice(voiceLangOf(textLang()))) {
     const p = para(n.text, 'hint warn');
     p.lang = n.lang; p.dir = n.dir;
     box.append(p);
@@ -2311,6 +2339,7 @@ let vaultWrite = Promise.resolve();
 function savePersonal() {
   if (!vault.blob) return false;
   if (!vault.k) return true; // locked: nothing can change, and nothing is written
+  clearTimeout(vaultPosTimer); vaultPosTimer = null; // this write has the positions too
   const value = { notes: notes.list, bookmarks: bookmarks.list, positions: vaultPositions };
   const k = vault.k;
   vaultWrite = vaultWrite.then(async () => {
@@ -2601,8 +2630,9 @@ async function eraseEverything() {
   location.reload();
 }
 
-function renderAbout() {
+async function renderAbout() {
   el.aboutVersion.textContent = t('version {version}', { version: VERSION });
+  const { BUILD_NOTES } = await buildNotesModule();
   el.buildNotes.replaceChildren(...BUILD_NOTES.flatMap((b) => {
     const h = document.createElement('h4');
     h.textContent = `${b.version} · ${b.date}`;
@@ -2614,7 +2644,8 @@ function renderAbout() {
 }
 
 // ---------- first-run walkthrough ----------
-const tour = new Tour(el, {
+let tour = null; // made on first use (openTour)
+const tourOptions = () => ({
   isOn: on,
   setFeature: (f, value) => setFeatures({ [f]: value }),
   mode: () => prefs.mode,
@@ -2622,7 +2653,7 @@ const tour = new Tour(el, {
   footnotes: () => ({ fn: prefs.showFootnotes, xref: prefs.showCrossRefs }),
   setFootnotes: (fn, xref) => { prefs.showFootnotes = fn; prefs.showCrossRefs = xref; savePrefs(); applyPrefs(); },
   voiceSetup: (box) => renderVoiceSetup(box),
-  findSpeed: () => speedCheck.open(),
+  findSpeed: () => openSpeedCheck(),
   finish: () => { if (!prefs.tourDone) { prefs.tourDone = true; savePrefs(); } },
   // The terminal mode is in the Linux and Mac apps (cli.rs), not on Windows, Android or the website.
   cli: !!native && /Linux|Mac/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent),
@@ -2650,12 +2681,24 @@ const tour = new Tour(el, {
   },
 });
 // ---------- ⚡ Find your speed (the walkthrough, and Settings → Reading) ----------
-const speedCheck = new SpeedCheck(el.speedCheck, {
-  current: () => prefs.wpm,
-  use: (wpm) => { setWpm(wpm); fillSettings(); },
-  timing: () => ({ punctuationPauses: prefs.punctuationPauses }),
-});
-function openTour() {
+let speedCheck = null; // made on first use (openSpeedCheck)
+async function getSpeedCheck() {
+  if (!speedCheck) {
+    const { SpeedCheck } = await import('./speedcheck.js');
+    speedCheck ??= new SpeedCheck(el.speedCheck, {
+      current: () => prefs.wpm,
+      use: (wpm) => { setWpm(wpm); fillSettings(); },
+      timing: () => ({ punctuationPauses: prefs.punctuationPauses }),
+    });
+  }
+  return speedCheck;
+}
+async function openSpeedCheck() { (await getSpeedCheck()).open(); }
+async function openTour() {
+  if (!tour) {
+    const { Tour } = await import('./tour.js');
+    tour ??= new Tour(el, tourOptions());
+  }
   if (el.settings.open) el.settings.close();
   tour.open();
 }
@@ -2953,7 +2996,7 @@ function renderNotesList() {
 }
 
 // ---------- bookmarks ----------
-const bookmarks = new Bookmarks(vault.blob ? [] : store.get('bsr.bookmarks', []), (list) => { if (!savePersonal()) store.set('bsr.bookmarks', list); });
+const bookmarks = new Bookmarks(vault.blob ? [] : store.get('bsr.bookmarks', []), (list) => { marksRev++; if (!savePersonal()) store.set('bsr.bookmarks', list); });
 
 /** The printed reference of the reader's verse: {book, chapter, verse}. */
 function currentRef() {
@@ -3185,9 +3228,21 @@ function wordingHash(text) {
 function correctionsAt(b, c, v) {
   const list = bible?.meta?.edits;
   if (!Array.isArray(list) || !list.length) return [];
-  const ref = `${bible.books[b].id} ${c + 1}:${v + 1}`;
-  return list.filter((e) => e?.ref === ref);
+  // A lookup by verse, made once per Bible (efficiency audit 2026-12-28: this ran for every drawn verse
+  // and every Speed Read word, through up to 1,540 corrections each time). Same order as the list.
+  let byRef = correctionIndex.get(list);
+  if (!byRef) {
+    byRef = new Map();
+    for (const e of list) {
+      if (typeof e?.ref !== 'string') continue;
+      if (!byRef.has(e.ref)) byRef.set(e.ref, []);
+      byRef.get(e.ref).push(e);
+    }
+    correctionIndex.set(list, byRef);
+  }
+  return [...(byRef.get(`${bible.books[b].id} ${c + 1}:${v + 1}`) ?? [])];
 }
+const correctionIndex = new WeakMap();
 
 /** Where the original wording came from: the source recorded with the correction, else the Bible's. */
 const correctionSource = (meta, e) => e.source || meta.source || meta.link || t('the source of this edition');
@@ -3255,6 +3310,65 @@ function showContextFirst(meta, v) {
 }
 el.contextDialog.addEventListener('cancel', (e) => e.preventDefault());
 
+/**
+ * Complex corrections (publisher, 2026-12-27; Docs/complex-corrections.md): the verse is kept as-is and
+ * a footnote, marked with a red flag right after the word in question, says what we think it is supposed
+ * to say, why, and what we carefully reviewed. Signed meta.complex_corrections:
+ * [{ref, word, suggested, why, reviewed, date, evidence}]; no suggested (the Apocrypha): "No input available.".
+ * Publisher's packages only.
+ */
+const complexOf = (meta, v) => (v?.status === 'trusted' && Array.isArray(meta.complex_corrections) ? meta.complex_corrections : []);
+
+/** Text with {flag} shown as the red flag and {about} as a link to ⓘ About this text. */
+function flagNodes(text, about) {
+  return String(text).split(/(\{flag\}|\{about\})/).filter((p) => p !== '').map((p) => {
+    if (p === FLAG) return flagImg();
+    if (p === '{about}' && about) {
+      const a = document.createElement('a'); a.href = '#'; a.textContent = t('About this text');
+      a.addEventListener('click', (e) => { e.preventDefault(); el.ccDialog.close(); showInfo(); });
+      return a;
+    }
+    return document.createTextNode(p);
+  });
+}
+
+/** One complex correction, in the approved wording (items 1-4). */
+function complexText(e) {
+  // The Apocrypha (publisher, 2026-12-27): flagged, with no suggested word.
+  if (!e.suggested) return [`{flag} ${e.ref}: ${e.word}`, `${t('Complex correction:')} ${t('No input available.')}`].join('\n');
+  return [
+    `{flag} ${e.ref}${e.date ? ` ${t('({date})', { date: e.date })}` : ''}: ${e.word}`,
+    `${t('Complex correction: We keep this verse as-is, as in our source. This is what we think it is supposed to say: "{word}".', { word: e.suggested })}`,
+    `${t('Why:')} ${e.why}`,
+    `${t('What we carefully reviewed:')} ${e.reviewed}`,
+    ...(e.evidence?.id ? [t('Evidence: copies can be downloaded from our website (Bibles page, “Corrections and their evidence”).')] : []),
+  ].join('\n');
+}
+
+/**
+ * When a Bible with complex corrections is opened: a floating notice (the publisher's wording), shown
+ * once per Bible until the list changes, after the Bible's own statement if there is one.
+ */
+function showComplexNotice(meta, v) {
+  const list = complexOf(meta, v);
+  const key = `${meta.id}#cc:${wordingHash(list.map((e) => e.ref).join(','))}`;
+  if (!list.length || prefs.contextSeen.includes(key)) return;
+  if (el.contextDialog.open) { el.contextDialog.addEventListener('close', () => showComplexNotice(meta, v), { once: true }); return; }
+  el.ccTitle.replaceChildren(flagImg(), ` ${t('Complex corrections')}`);
+  el.ccText.replaceChildren(...flagNodes(t('Complex corrections were made in this translation. They are marked clearly with {flag}. Read {about}.'), true));
+  const box = el.ccDialog;
+  box.show();
+  box.style.left = `${Math.round(Math.max(8, (innerWidth - box.offsetWidth) / 2))}px`;
+  box.style.top = `${Math.round(Math.max(8, innerHeight * 0.22))}px`;
+  prefs.contextSeen = [...prefs.contextSeen.filter((k) => !k.startsWith(`${meta.id}#cc:`)), key];
+  savePrefs();
+}
+el.ccClose.addEventListener('click', () => el.ccDialog.close());
+draggable(el.ccHead, el.ccDialog);
+// A tap anywhere outside it, or Escape, closes it.
+document.addEventListener('pointerdown', (e) => { if (el.ccDialog.open && !el.ccDialog.contains(e.target)) el.ccDialog.close(); }, true);
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && el.ccDialog.open) el.ccDialog.close(); });
+
 /** A section's name (meta.sections[id].name), or its id. */
 const sectionName = (meta, sec) => (typeof meta.sections?.[sec]?.name === 'string' ? meta.sections[sec].name : sec);
 /** A section's context statement: signed by the publisher, like meta.context, or nothing. */
@@ -3285,13 +3399,14 @@ function showSectionContextFirst(b) {
   el.contextDialog.showModal();
 }
 
-function showInfo() {
+async function showInfo() {
   if (!currentInfo) return;
   const { meta, verification: v } = currentInfo;
   el.infoTitle.textContent = meta.name;
   const rows = [
     [t('About this text'), contextOf(meta, v)],
     [t('Corrections'), editsOf(meta, v)],
+    [t('Complex corrections'), complexOf(meta, v).map(complexText).join('\n\n'), true],
     ...Object.keys(meta.sections ?? {}).map((sec) => [t('About: {section}', { section: sectionName(meta, sec) }), sectionContextOf(meta, v, sec)]),
     [t('Language'), meta.lang],
     [t('Licence'), meta.license],
@@ -3302,10 +3417,14 @@ function showInfo() {
     [t('Signature'), v.status === 'trusted' ? t('Verified — {publisher} ({fingerprint})', v)
       : v.status === 'untrusted' ? t('Valid, unknown publisher key {fingerprint}', v) : t('Not a package (fetched from the publisher\'s service)')],
   ].filter(([, val]) => val);
-  el.infoList.replaceChildren(...rows.flatMap(([k, val]) => {
+  el.infoList.replaceChildren(...rows.flatMap(([k, val, flagged]) => {
     const dt = document.createElement('dt'); dt.textContent = k;
     const dd = document.createElement('dd');
-    dd.append(/^https?:\/\//.test(val) ? link(val, val) : val);
+    if (/^https?:\/\//.test(val)) dd.append(link(val, val));
+    // The red flag only in the complex corrections of the publisher's own (trusted) Bibles; any other
+    // text, such as a package's licence, is plain text (security audit 2026-12-28).
+    else if (flagged) dd.append(...flagNodes(val));
+    else dd.append(document.createTextNode(val));
     return [dt, dd];
   }));
   if (meta.item) {
@@ -3317,7 +3436,7 @@ function showInfo() {
     el.infoList.append(dt, dd);
   }
   // The international Bibles: our apology for their limitations, and where to send corrections.
-  const notice = limitsNotice(meta.lang);
+  const notice = await limitsNotice(meta.lang);
   if (notice.length) {
     const dt = document.createElement('dt'); dt.textContent = t('Please note');
     const dd = document.createElement('dd');
@@ -3539,7 +3658,7 @@ el.page.addEventListener('scroll', () => {
   if (handScrollAt && !backFrame) backFrame = requestAnimationFrame(() => { backFrame = 0; renderBackToReading(); });
 }, { passive: true });
 el.tourAgain.addEventListener('click', openTour);
-el.setFindSpeed.addEventListener('click', () => { reader?.pause(); speedCheck.open(); });
+el.setFindSpeed.addEventListener('click', () => { reader?.pause(); openSpeedCheck(); });
 el.settings.addEventListener('close', stopPreview);
 el.memorize.addEventListener('click', openMemorize);
 el.loopStop.addEventListener('click', stopMemorize);
@@ -3698,6 +3817,7 @@ let awayAt = 0;
 addEventListener('pagehide', flushPosition);
 
 // ---------- app self-test (debug builds of the Tauri app only) ----------
+// SELF-TEST START
 /** Self-test: verse v of the reader's chapter on the page. */
 const curVerse = (v) => { const p = reader.position(); return verseEl(p.b, p.c, v); };
 
@@ -4189,7 +4309,7 @@ async function selfTest() {
       `${el.overlay.textContent} loop=${JSON.stringify(reader.loop)} bar=${!el.loopBar.hidden} playing=${reader.playing} ${Math.round(performance.now() - t0)}ms hidden=${document.hidden}`);
     // Walkthrough: every step renders; a switch there changes the real feature setting.
     const featuresBefore = { ...prefs.features };
-    openTour();
+    await openTour();
     check('tour opens', el.tour.open && el.tourTitle.textContent === 'Welcome', el.tourTitle.textContent);
     let steps = 1;
     let tourThemed = false;
@@ -4215,6 +4335,8 @@ async function selfTest() {
     await new Promise((r) => setTimeout(r, 300));
     check('voice setup lists the languages', el.setVoiceSetup.querySelectorAll('.voice-langs li').length >= 7 && el.setVoiceSetup.querySelectorAll('.voice-langs li.ok').length === 3, el.setVoiceSetup.textContent);
     check('voice credits shown', [...el.setVoiceSetup.querySelectorAll('.credits li')].some((li) => li.textContent.includes('Kokoro')), el.setVoiceSetup.textContent.slice(0, 120));
+    const { BUILD_NOTES } = await buildNotesModule();
+    check('build notes version is the newest', BUILD_NOTES[0].version === VERSION, `${BUILD_NOTES[0].version} ${VERSION}`);
     check('build notes shown', el.aboutVersion.textContent.includes(VERSION) && el.buildNotes.querySelectorAll('li').length >= 5, el.aboutVersion.textContent);
     // 🐞 Bug report: built locally, holds the version, no personal folder names, fits the form.
     errLog.add('test failure in /home/someone/.local/share/x');
@@ -4382,6 +4504,7 @@ async function selfTest() {
     {
       // ⚡ Find your speed: a part plays, the question, then its speed is kept.
       const wpm0 = prefs.wpm;
+      await getSpeedCheck();
       speedCheck.api.fast = 40;
       speedCheck.open();
       const btn = (t) => [...el.speedCheck.querySelectorAll('button')].find((b) => b.textContent.startsWith(t));
@@ -4453,6 +4576,7 @@ async function selfTest() {
   }
   await native.invoke('selftest_report', { report: { ok: results.every((r) => r.ok), results } });
 }
+// SELF-TEST END (tools/build-site.py leaves the self-test out of the websites)
 
 // ---------- Back (Android's back button and gesture) ----------
 let leaveAsked = 0;
@@ -4464,7 +4588,7 @@ let leaveAsked = 0;
 function goBack() {
   const dialogs = [...document.querySelectorAll('dialog[open]')];
   const top = dialogs.at(-1);
-  if (top === el.tour && tour.i > 0) { tour.go(tour.i - 1); return true; }
+  if (top === el.tour && tour?.i > 0) { tour.go(tour.i - 1); return true; }
   // Settings and the picker go up a level first.
   if (top === el.settings && el.setSearch.value) { el.setSearch.value = ''; filterSettings(''); return true; }
   if (top === el.settings && narrowScreen() && !el.settings.classList.contains('at-list')) { showSettingsSection(null); return true; }

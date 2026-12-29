@@ -151,7 +151,7 @@
       "not_yet": "Torrent untuk versi ini belum siap."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone dan iPad (iOS) <span class=\"soon-tag\">Segera hadir</span></h2>\n<p class=\"req\">Versi untuk iPhone dan iPad sedang disiapkan, dan akan gratis seperti yang lain.</p>\n<p>Sementara itu, Anda bisa membaca di peramban dengan <a href=\"read/\">Baca daring</a>.<!--onion--> Di iPhone, buka situs ini di <em>Onion Browser</em>, peramban yang direkomendasikan Tor Project untuk iOS. Ia juga bisa membacakan dengan suara jika Anda memilih mengunduh suara pada kunjungan itu.<!--/onion--><!--i2p--> Tidak ada peramban I2P untuk iPhone: buka situs onion kami di <em>Onion Browser</em>.<!--/i2p--><!--web--> Ia juga membacakan dengan suara, memakai suara milik aplikasi yang berjalan di peramban Anda.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone dan iPad (iOS) <span class=\"soon-tag\">Segera hadir</span></h2>\n<p class=\"req\">Versi untuk iPhone dan iPad sedang disiapkan, dan akan gratis seperti yang lain.</p>\n<p>Sementara itu, Anda bisa membaca di peramban dengan <a href=\"read/\">Baca daring</a>.<!--onion--> Di iPhone, buka situs ini di <em>Onion Browser</em>, peramban yang direkomendasikan Tor Project untuk iOS. Ia juga bisa membacakan dengan suara jika Anda memilih mengunduh suara pada kunjungan itu.<!--/onion--><!--i2p--> Tidak ada peramban I2P untuk iPhone: buka situs onion kami di <em>Onion Browser</em>.<!--/i2p--><!--web--> Ia juga membacakan dengan suara, memakai suara milik aplikasi yang berjalan di peramban Anda. Agar tersimpan di iPhone atau iPad Anda seperti aplikasi, buka <a href=\"read/\">Baca daring</a> di Safari, ketuk <strong>Bagikan</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (di iOS 26 ada di bawah tombol <strong>⋯</strong>), lalu <strong>Tambah ke Layar Utama</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Alkitab",
     "language": "Bahasa",
@@ -163,5 +163,18 @@
     "authentic": "Cara kami menjaganya tetap setia",
     "corrections": "Koreksi",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Perpustakaan Sumber",
+    "note": "Setiap teks asli disimpan sebagaimana kami terima dari sumbernya, beserta tautannya, sebaik yang kami mampu.",
+    "from": "Dari",
+    "downloaded": "Diunduh",
+    "sha": "SHA-256",
+    "earlier": "Impor pertama kami untuk Alkitab ini (9–10 Desember 2026) memakai unduhan sebelumnya yang tidak disimpan; salinan ini mungkin sedikit berbeda darinya."
+  },
+  "archived": {
+    "title": "Edisi arsip",
+    "intro": "Edisi-edisi sebelumnya disimpan untuk menjaga catatan transparansi dan pelacakan audit pihak ketiga.",
+    "edition": "edisi {n}"
   }
 }

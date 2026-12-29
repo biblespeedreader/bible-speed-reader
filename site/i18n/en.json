@@ -111,14 +111,14 @@
       "steps": "<ol>\n  <li>Windows, Linux, Tails: unzip the pack so its <em>Language packs</em> folder sits next to the app (next to setup or <em>Bible Speed Reader.exe</em>, the AppImage, or Tails' <em>install.sh</em>), then open the app and tick your language.</li>\n  <li>Phone or Mac: unzip it, then <em>⚙ Settings → 📚 Library → Add from a file</em> and choose the .bsr and .bsv files.</li>\n  <li>Debian or Ubuntu: <code>sudo apt install ./bible-speed-reader-lang-….deb</code>, then tick the language in the app.</li>\n</ol>"
     },
     "torrents": {
-          "title": "Torrents",
-          "warning": "<p><strong>Before you use a torrent, know who can see you.</strong> A torrent downloads the file from other people who have it, and shares it back while you download. That means:</p>\n<ul>\n  <li><strong>Everyone downloading the same file can see your internet address.</strong> Some governments and companies watch torrents to see who downloads what. The tracker (the server that introduces downloaders to each other) also sees your address.</li>\n  <li><strong>A VPN only moves the trust.</strong> It hides your address from others in the torrent, but the VPN company can see what you do.</li>\n  <li><strong>Where reading the Bible is dangerous, don't use the ordinary torrent.</strong> Use our onion site through Tor Browser, or the I2P torrent inside I2P, where your real address is not shown. (Don't run torrents through Tor: it can reveal your address and it slows Tor for everyone.)</li>\n  <li><strong>Don't keep sharing (seeding) from home in a restricted country.</strong> When the download finishes, stop the torrent.</li>\n  <li><strong>Always check the checksum</strong> of what you downloaded (see <a href=\"#verify\">Check your download</a>). The torrent checks each piece as it arrives, but only the signed checksum list shows the file is ours.</li>\n</ul>\n<p>Where torrents are safe for you, they are a good way to help: every person who keeps sharing makes the app faster to get and harder to block.</p>",
-          "req_web": "Open a magnet link, or download the .torrent file, in a torrent program. These use public trackers and the torrent network itself, so they keep working even if the trackers are blocked.",
-          "req_i2p": "For I2P's own torrent program (I2PSnark, in the I2P router console): download the .torrent file and add it there. Everything stays inside I2P.",
-          "req_onion": "Torrents are not offered on the onion site: running a torrent through Tor can reveal your address. Download here directly, or use the I2P site's torrents inside I2P.",
-          "magnet": "magnet link",
-          "all": "Every download in one torrent",
-          "not_yet": "The torrents for this version are not ready yet."
+      "title": "Torrents",
+      "warning": "<p><strong>Before you use a torrent, know who can see you.</strong> A torrent downloads the file from other people who have it, and shares it back while you download. That means:</p>\n<ul>\n  <li><strong>Everyone downloading the same file can see your internet address.</strong> Some governments and companies watch torrents to see who downloads what. The tracker (the server that introduces downloaders to each other) also sees your address.</li>\n  <li><strong>A VPN only moves the trust.</strong> It hides your address from others in the torrent, but the VPN company can see what you do.</li>\n  <li><strong>Where reading the Bible is dangerous, don't use the ordinary torrent.</strong> Use our onion site through Tor Browser, or the I2P torrent inside I2P, where your real address is not shown. (Don't run torrents through Tor: it can reveal your address and it slows Tor for everyone.)</li>\n  <li><strong>Don't keep sharing (seeding) from home in a restricted country.</strong> When the download finishes, stop the torrent.</li>\n  <li><strong>Always check the checksum</strong> of what you downloaded (see <a href=\"#verify\">Check your download</a>). The torrent checks each piece as it arrives, but only the signed checksum list shows the file is ours.</li>\n</ul>\n<p>Where torrents are safe for you, they are a good way to help: every person who keeps sharing makes the app faster to get and harder to block.</p>",
+      "req_web": "Open a magnet link, or download the .torrent file, in a torrent program. These use public trackers and the torrent network itself, so they keep working even if the trackers are blocked.",
+      "req_i2p": "For I2P's own torrent program (I2PSnark, in the I2P router console): download the .torrent file and add it there. Everything stays inside I2P.",
+      "req_onion": "Torrents are not offered on the onion site: running a torrent through Tor can reveal your address. Download here directly, or use the I2P site's torrents inside I2P.",
+      "magnet": "magnet link",
+      "all": "Every download in one torrent",
+      "not_yet": "The torrents for this version are not ready yet."
     },
     "bibles": {
       "title": "Each Bible on its own: make your own",
@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Unpack it: <code>tar -xzf {source}</code></li>\n  <li>Read <code>README.md</code> inside: it lists what each build needs (Rust, Node.js, and for Android the Android SDK and NDK).</li>\n  <li>Build with <code>tools/build-release.sh</code>, for example <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>The voice models and the speech engine are not our code, so they are not inside: <code>tools/fetch-voices.sh</code> and <code>tools/fetch-onnxruntime.sh</code> download them and check every file against the checksums written in the source.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone and iPad (iOS) <span class=\"soon-tag\">Coming soon</span></h2>\n<p class=\"req\">A version for iPhone and iPad is being prepared, and it will be free like the others.</p>\n<p>Until then you can read in your browser with <a href=\"read/\">Read online</a>.<!--onion--> On an iPhone, open this site in <em>Onion Browser</em>, the browser the Tor Project recommends for iOS. It can read aloud too, if you choose to download the voice on that visit.<!--/onion--><!--i2p--> There is no I2P browser for iPhone: open our onion site in <em>Onion Browser</em> instead.<!--/i2p--><!--web--> It reads aloud too, with the app's own voices running in your browser.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone and iPad (iOS) <span class=\"soon-tag\">Coming soon</span></h2>\n<p class=\"req\">A version for iPhone and iPad is being prepared, and it will be free like the others.</p>\n<p>Until then you can read in your browser with <a href=\"read/\">Read online</a>.<!--onion--> On an iPhone, open this site in <em>Onion Browser</em>, the browser the Tor Project recommends for iOS. It can read aloud too, if you choose to download the voice on that visit.<!--/onion--><!--i2p--> There is no I2P browser for iPhone: open our onion site in <em>Onion Browser</em> instead.<!--/i2p--><!--web--> It reads aloud too, with the app's own voices running in your browser. To keep it on your iPhone or iPad like an app, open <a href=\"read/\">Read online</a> in Safari, tap <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (on iOS 26 it is under the <strong>⋯</strong> button), then <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bible",
     "language": "Language",
@@ -163,5 +163,18 @@
     "authentic": "How we keep them true",
     "corrections": "Corrections",
     "bsb": "The BSB"
+  },
+  "sources": {
+    "title": "Library of Sources",
+    "note": "Every original text preserved from the source with its link as we received it, kept to the best of our ability.",
+    "from": "From",
+    "downloaded": "Downloaded",
+    "sha": "SHA-256",
+    "earlier": "Our first import of this Bible (9–10 December 2026) used an earlier download that was not kept; this copy may differ slightly from it."
+  },
+  "archived": {
+    "title": "Archived editions",
+    "intro": "Earlier editions are kept to maintain a record of transparency and third party audit tracking.",
+    "edition": "edition {n}"
   }
 }

@@ -151,7 +151,7 @@
       "not_yet": "इस संस्करण के टॉरेंट अभी तैयार नहीं हैं।"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone और iPad (iOS) <span class=\"soon-tag\">जल्द आ रहा है</span></h2>\n<p class=\"req\">iPhone और iPad के लिए संस्करण तैयार हो रहा है, और वह भी बाकी की तरह मुफ़्त होगा।</p>\n<p>तब तक आप <a href=\"read/\">ऑनलाइन पढ़ें</a> से ब्राउज़र में पढ़ सकते हैं।<!--onion--> iPhone पर यह साइट <em>Onion Browser</em> में खोलें, जो iOS के लिए Tor Project का सुझाया हुआ ब्राउज़र है। अगर आप उस बार आवाज़ डाउनलोड करना चुनें, तो यह ज़ोर से पढ़ भी सकता है।<!--/onion--><!--i2p--> iPhone के लिए कोई I2P ब्राउज़र नहीं है: हमारी onion साइट <em>Onion Browser</em> में खोलें।<!--/i2p--><!--web--> यह ऐप की अपनी आवाज़ों से, आपके ब्राउज़र में चलकर, ज़ोर से भी पढ़ता है।<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone और iPad (iOS) <span class=\"soon-tag\">जल्द आ रहा है</span></h2>\n<p class=\"req\">iPhone और iPad के लिए संस्करण तैयार हो रहा है, और वह भी बाकी की तरह मुफ़्त होगा।</p>\n<p>तब तक आप <a href=\"read/\">ऑनलाइन पढ़ें</a> से ब्राउज़र में पढ़ सकते हैं।<!--onion--> iPhone पर यह साइट <em>Onion Browser</em> में खोलें, जो iOS के लिए Tor Project का सुझाया हुआ ब्राउज़र है। अगर आप उस बार आवाज़ डाउनलोड करना चुनें, तो यह ज़ोर से पढ़ भी सकता है।<!--/onion--><!--i2p--> iPhone के लिए कोई I2P ब्राउज़र नहीं है: हमारी onion साइट <em>Onion Browser</em> में खोलें।<!--/i2p--><!--web--> यह ऐप की अपनी आवाज़ों से, आपके ब्राउज़र में चलकर, ज़ोर से भी पढ़ता है। इसे ऐप की तरह अपने iPhone या iPad पर रखने के लिए, Safari में <a href=\"read/\">ऑनलाइन पढ़ें</a> खोलें, <strong>शेयर करें</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> दबाएँ (iOS 26 में यह <strong>⋯</strong> बटन के अंदर है), फिर <strong>होम स्क्रीन में जोड़ें</strong> दबाएँ।<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "बाइबल",
     "language": "भाषा",
@@ -163,5 +163,18 @@
     "authentic": "हम उन्हें सच्चा कैसे रखते हैं",
     "corrections": "सुधार",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "स्रोत पुस्तकालय",
+    "note": "हर मूल पाठ वैसे ही सुरक्षित है जैसा हमें स्रोत से उसके लिंक के साथ मिला, जहाँ तक हम कर सके।",
+    "from": "स्रोत",
+    "downloaded": "डाउनलोड",
+    "sha": "SHA-256",
+    "earlier": "इस बाइबल का हमारा पहला आयात (9–10 दिसंबर 2026) एक पुराने डाउनलोड से हुआ था जो सहेजा नहीं गया; यह प्रति उससे थोड़ी भिन्न हो सकती है।"
+  },
+  "archived": {
+    "title": "संग्रहीत संस्करण",
+    "intro": "पारदर्शिता का रिकॉर्ड बनाए रखने और तृतीय पक्ष ऑडिट पर नज़र रखने के लिए पहले के संस्करण रखे जाते हैं।",
+    "edition": "संस्करण {n}"
   }
 }

@@ -81,7 +81,11 @@ async function file(name) {
     throw new Error('The voice download is damaged or was changed: it was not used.');
   }
   await cache?.put(key, new Response(out)).catch(() => {});
-  if (!persist) visitFiles.set(name, out);
+  if (!persist) {
+    // Kept for "save with the settings": only the latest voice model (the small files all stay).
+    if (name.endsWith('.onnx')) for (const k of [...visitFiles.keys()]) if (k.endsWith('.onnx') && k !== name) visitFiles.delete(k);
+    visitFiles.set(name, out);
+  }
   return out;
 }
 
@@ -109,12 +113,27 @@ async function init(b, keep = true) {
   return true;
 }
 
+/** Voice models kept loaded: the one in use and the one before it (efficiency audit 2026-12-28:
+ *  every voice tried stayed in memory, 63-92 MB each). An older one is released, and loaded again
+ *  if it's chosen again. */
+const KEEP_SESSIONS = 2;
 async function session(name) {
-  if (!sessions.has(name)) {
-    sessions.set(name, (async () => ort.InferenceSession.create(await file(name), { executionProviders: ['wasm'] }))());
-    sessions.get(name).catch(() => sessions.delete(name));
+  if (sessions.has(name)) {
+    const p = sessions.get(name);
+    sessions.delete(name); // most recently used last
+    sessions.set(name, p);
+    return p;
   }
-  return sessions.get(name);
+  const p = (async () => ort.InferenceSession.create(await file(name), { executionProviders: ['wasm'] }))();
+  sessions.set(name, p);
+  p.catch(() => { if (sessions.get(name) === p) sessions.delete(name); });
+  while (sessions.size > KEEP_SESSIONS) {
+    const [old, q] = sessions.entries().next().value;
+    sessions.delete(old);
+    if (old === manifest?.english?.model) kokoroReady = null; // its session is gone: start again if needed
+    q.then((x) => x.release?.()).catch(() => {});
+  }
+  return p;
 }
 
 let kokoroReady = null;

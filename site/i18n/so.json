@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Fur: <code>tar -xzf {source}</code></li>\n  <li>Akhri <code>README.md</code> ee gudaha: wuxuu sheegayaa waxa dhis kastaa u baahan yahay (Rust, Node.js, Android-na Android SDK iyo NDK).</li>\n  <li>Ku dhis <code>tools/build-release.sh</code>, tusaale ahaan <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Moodellada codka iyo mashiinka hadalka koodhkayaga ma aha, sidaa darteed kuma jiraan: <code>tools/fetch-voices.sh</code> iyo <code>tools/fetch-onnxruntime.sh</code> ayaa soo dejiya oo fayl kasta ku hubiya checksum-yada ku qoran koodhka asalka.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone iyo iPad (iOS) <span class=\"soon-tag\">Dhowaan</span></h2>\n<p class=\"req\">Waxaannu diyaarinaynaa nooc iPhone iyo iPad ah, wuxuuna noqon doonaa bilaash sida kuwa kale.</p>\n<p>Inta ka horraysa, waxaad browser-kaaga ku akhrin kartaa <a href=\"read/\">Ku akhri online</a>.<!--onion--> iPhone-ka, boggan ku fur <em>Onion Browser</em>, browser-ka Tor Project ku taliyo iOS. Wuxuu sidoo kale cod dheer ku akhriyi karaa, haddii aad doorato inaad booqashadan cod soo dejiso.<!--/onion--><!--i2p--> Ma jiro browser I2P oo iPhone ah: beddelkeeda bogga onion-kayaga ku fur <em>Onion Browser</em>.<!--/i2p--><!--web--> Sidoo kale cod dheer ayuu ku akhriyaa, codadka app-ka laftiisa oo browser-kaaga ku shaqeeya.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone iyo iPad (iOS) <span class=\"soon-tag\">Dhowaan</span></h2>\n<p class=\"req\">Waxaannu diyaarinaynaa nooc iPhone iyo iPad ah, wuxuuna noqon doonaa bilaash sida kuwa kale.</p>\n<p>Inta ka horraysa, waxaad browser-kaaga ku akhrin kartaa <a href=\"read/\">Ku akhri online</a>.<!--onion--> iPhone-ka, boggan ku fur <em>Onion Browser</em>, browser-ka Tor Project ku taliyo iOS. Wuxuu sidoo kale cod dheer ku akhriyi karaa, haddii aad doorato inaad booqashadan cod soo dejiso.<!--/onion--><!--i2p--> Ma jiro browser I2P oo iPhone ah: beddelkeeda bogga onion-kayaga ku fur <em>Onion Browser</em>.<!--/i2p--><!--web--> Sidoo kale cod dheer ayuu ku akhriyaa, codadka app-ka laftiisa oo browser-kaaga ku shaqeeya. Si aad ugu haysato iPhone-kaaga ama iPad-kaaga sida app, ka fur <a href=\"read/\">Ku akhri online</a> Safari, taabo <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (iOS 26 waxay ku jirtaa badhanka <strong>⋯</strong> hoostiisa), kadibna <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Kitaabka",
     "language": "Luuqadda",
@@ -163,5 +163,18 @@
     "authentic": "Sida aannu daacad ugu hayno",
     "corrections": "Saxitaannada",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Maktabadda Ilaha",
+    "note": "Qoraal kasta oo asal ah waxaa loo keydiyey sidii aan ka helnay isha, oo ay la socoto xiriirkiisa, inta karaankayaga ah.",
+    "from": "Laga helay",
+    "downloaded": "La soo dejiyey",
+    "sha": "SHA-256",
+    "earlier": "Soo dejintayadii ugu horreysay ee Kitaabkan Quduuska ah (9–10 Diseembar 2026) waxay isticmaashay soo dejin hore oo aan la keydin; nuqulkan wax yar ayuu kaga duwanaan karaa."
+  },
+  "archived": {
+    "title": "Daabacaadaha kaydsan",
+    "intro": "Daabacaadihii hore waa la kaydiyaa si loo ilaaliyo diiwaan daahfurnaan ah iyo la socodka hubinta dhinac saddexaad.",
+    "edition": "daabacaadda {n}"
   }
 }

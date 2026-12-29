@@ -151,7 +151,7 @@
       "not_yet": "このバージョンのトレントはまだ準備できていません。"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone と iPad（iOS） <span class=\"soon-tag\">近日公開</span></h2>\n<p class=\"req\">iPhone と iPad 用の版を準備中です。他の版と同じく無料になります。</p>\n<p>それまでは、ブラウザの<a href=\"read/\">オンラインで読む</a>で読めます。<!--onion--> iPhone では、Tor Project が iOS に勧めるブラウザ <em>Onion Browser</em> でこのサイトを開いてください。その訪問で音声のダウンロードを選べば、読み上げもできます。<!--/onion--><!--i2p--> iPhone 用の I2P ブラウザはありません。私たちの onion サイトを <em>Onion Browser</em> で開いてください。<!--/i2p--><!--web--> アプリ自身の音声をブラウザで動かして、読み上げもします。<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone と iPad（iOS） <span class=\"soon-tag\">近日公開</span></h2>\n<p class=\"req\">iPhone と iPad 用の版を準備中です。他の版と同じく無料になります。</p>\n<p>それまでは、ブラウザの<a href=\"read/\">オンラインで読む</a>で読めます。<!--onion--> iPhone では、Tor Project が iOS に勧めるブラウザ <em>Onion Browser</em> でこのサイトを開いてください。その訪問で音声のダウンロードを選べば、読み上げもできます。<!--/onion--><!--i2p--> iPhone 用の I2P ブラウザはありません。私たちの onion サイトを <em>Onion Browser</em> で開いてください。<!--/i2p--><!--web--> アプリ自身の音声をブラウザで動かして、読み上げもします。 アプリのようにiPhoneやiPadに置くには、Safariで<a href=\"read/\">オンラインで読む</a>を開き、<strong>共有</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>をタップし（iOS 26では<strong>⋯</strong>ボタンの中にあります）、<strong>ホーム画面に追加</strong>を選びます。<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "聖書",
     "language": "言語",
@@ -163,5 +163,18 @@
     "authentic": "忠実に保つ方法",
     "corrections": "訂正",
     "bsb": "BSB について"
+  },
+  "sources": {
+    "title": "出典ライブラリ",
+    "note": "すべての原文を、出典から受け取ったままの形でリンクとともに、できる限り保存しています。",
+    "from": "出典",
+    "downloaded": "ダウンロード日",
+    "sha": "SHA-256",
+    "earlier": "この聖書の最初の取り込み（2026年12月9–10日）には、保存されていない以前のダウンロードを使いました。この写しはそれとわずかに異なる場合があります。"
+  },
+  "archived": {
+    "title": "保管された版",
+    "intro": "以前の版は、透明性の記録を保ち、第三者による監査を追跡できるように保管しています。",
+    "edition": "第{n}版"
   }
 }

@@ -151,7 +151,7 @@
       "not_yet": "Os torrents desta versão ainda não estão prontos."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone e iPad (iOS) <span class=\"soon-tag\">Em breve</span></h2>\n<p class=\"req\">Uma versão para iPhone e iPad está sendo preparada, e será gratuita como as outras.</p>\n<p>Até lá, você pode ler no navegador com <a href=\"read/\">Ler online</a>.<!--onion--> No iPhone, abra este site no <em>Onion Browser</em>, o navegador que o Projeto Tor recomenda para iOS. Ele também pode ler em voz alta, se você decidir baixar a voz nessa visita.<!--/onion--><!--i2p--> Não existe navegador I2P para iPhone: abra o nosso site onion no <em>Onion Browser</em>.<!--/i2p--><!--web--> Ele também lê em voz alta, com as vozes do próprio aplicativo rodando no seu navegador.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone e iPad (iOS) <span class=\"soon-tag\">Em breve</span></h2>\n<p class=\"req\">Uma versão para iPhone e iPad está sendo preparada, e será gratuita como as outras.</p>\n<p>Até lá, você pode ler no navegador com <a href=\"read/\">Ler online</a>.<!--onion--> No iPhone, abra este site no <em>Onion Browser</em>, o navegador que o Projeto Tor recomenda para iOS. Ele também pode ler em voz alta, se você decidir baixar a voz nessa visita.<!--/onion--><!--i2p--> Não existe navegador I2P para iPhone: abra o nosso site onion no <em>Onion Browser</em>.<!--/i2p--><!--web--> Ele também lê em voz alta, com as vozes do próprio aplicativo rodando no seu navegador. Para tê-la no seu iPhone ou iPad como um aplicativo, abra <a href=\"read/\">Ler online</a> no Safari, toque em <strong>Compartilhar</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (no iOS 26 fica no botão <strong>⋯</strong>) e depois em <strong>Adicionar à Tela de Início</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bíblia",
     "language": "Idioma",
@@ -163,5 +163,18 @@
     "authentic": "Como as mantemos fiéis",
     "corrections": "Correções",
     "bsb": "A BSB"
+  },
+  "sources": {
+    "title": "Biblioteca de fontes",
+    "note": "Cada texto original preservado tal como o recebemos da fonte, com o seu link, guardado o melhor que pudemos.",
+    "from": "De",
+    "downloaded": "Baixado",
+    "sha": "SHA-256",
+    "earlier": "Nossa primeira importação desta Bíblia (9–10 de dezembro de 2026) usou um download anterior que não foi guardado; esta cópia pode diferir ligeiramente dele."
+  },
+  "archived": {
+    "title": "Edições arquivadas",
+    "intro": "As edições anteriores são guardadas para manter um registo de transparência e o acompanhamento de auditorias por terceiros.",
+    "edition": "edição {n}"
   }
 }

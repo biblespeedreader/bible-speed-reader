@@ -21,7 +21,7 @@ The download files themselves are NOT copied: put them in files/ on the server. 
 SHA-256 come from dist/ (the file, or dist/SHA256SUMS), and files/SHA256SUMS is written.
 read/ is a copy of app/ (the web version of the reader).
 """
-import base64, functools, hashlib, html, json, os, re, shutil, sys, unicodedata
+import base64, functools, glob, hashlib, html, json, os, re, shutil, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE, DIST = os.path.join(ROOT, "site"), os.path.join(ROOT, "dist")
@@ -110,6 +110,123 @@ BIBLE_FILES = {p["id"]: f"bible-{p['lang']}-{p['id']}.bsr" for p in ALL_BIBLES}
 for _f in BIBLE_FILES.values():
     FILES[_f] = _f
 
+# Each Bible's source files, exactly as downloaded (tools/sources-index.py; the files are copied from
+# the source archive onto the sites and checked against their SHA-256).
+SOURCES = json.load(open(os.path.join(SITE, "sources.json"), encoding="utf-8"))
+SOURCE_ARCHIVE = os.environ.get("BSR_SOURCES", "/mnt/data/Bible-Speed-Reader-Archive/bible-sources")
+
+# Earlier editions (tools/new-import.py keeps them, with their SHA256SUMS), packed into one file and
+# listed in the signed download list (publisher, 2026-12-28): a direct download on the onion site only;
+# torrent only on the regular and I2P sites (nginx refuses it there: packaging/web/site.conf,
+# packaging/i2p/i2p-setup.sh), no web seed.
+# Croatian is left out (publisher, 2026-12-28: no usable Croatian translation now).
+ARCHIVED_DIR = os.environ.get("BSR_ARCHIVED", "/mnt/data/Bible-Speed-Reader-Archive/archived-translations")
+ARCHIVED_SKIP = {"hrv"}
+ARCHIVE_TAR = f"bible-speed-reader-{V}-archived-editions.tar"
+
+
+def make_archive():
+    """[(id, edition number, Bible name)], and dist/archived/ARCHIVE_TAR made from them. Every edition
+    folder must match its own SHA256SUMS exactly (no file missing, none extra), or the build stops."""
+    import tarfile
+    if not os.path.isdir(ARCHIVED_DIR):
+        sys.exit(f"{ARCHIVED_DIR}: archived editions not found (mount the archive, or set BSR_ARCHIVED)")
+    editions, files = [], []
+    for bid in sorted(os.listdir(ARCHIVED_DIR)):
+        if bid in ARCHIVED_SKIP or not re.fullmatch(r"[a-z0-9]+", bid):
+            continue
+        for ed in sorted(os.listdir(os.path.join(ARCHIVED_DIR, bid)), key=lambda x: (len(x), x)):
+            d = os.path.join(ARCHIVED_DIR, bid, ed)
+            if not (re.fullmatch(r"edition-[0-9]+", ed) and os.path.isdir(d)):
+                continue   # also leaves out the never-released ones
+            listed_here = {}
+            for line in open(os.path.join(d, "SHA256SUMS"), encoding="utf-8"):
+                if line.strip():
+                    h, n = line.split(None, 1)
+                    n = n.strip().lstrip("*")
+                    if not re.fullmatch(r"[A-Za-z0-9._+-]+", n):
+                        sys.exit(f"{d}/SHA256SUMS: unexpected file name {n!r}")
+                    listed_here[n] = h.lower()
+            present = sorted(n for n in os.listdir(d) if n != "SHA256SUMS")
+            # The one file new-import.py adds after the list is made: the next edition's import report
+            # (the earlier corrections). Kept only when it is the same as its copy one folder up.
+            report = f"new-import-report-edition-{int(ed.split('-')[1]) + 1}.json"
+            extra = [n for n in present if n not in listed_here]
+            if extra == [report] and file_sha256(os.path.join(d, report)) == file_sha256(os.path.join(ARCHIVED_DIR, bid, report)):
+                extra = []
+            if extra or sorted(listed_here) != [n for n in present if n in listed_here]:
+                sys.exit(f"{d}: files differ from its SHA256SUMS")
+            for n in listed_here:
+                if file_sha256(os.path.join(d, n)) != listed_here[n]:
+                    sys.exit(f"{d}/{n}: SHA-256 differs from its SHA256SUMS")
+            meta = json.load(open(os.path.join(d, f"data__{bid}.json"), encoding="utf-8"))["meta"]
+            editions.append((bid, int(ed.split("-")[1]), meta["name"]))
+            files += [(f"archived-editions/{bid}/{ed}/{n}", os.path.join(d, n)) for n in ["SHA256SUMS", *present]]
+    out = os.path.join(DIST, "archived", ARCHIVE_TAR)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    # The same files make the same archive (fixed dates and owners), so its SHA-256 and torrent only
+    # change when an edition is added. Remade only when its contents changed.
+    stamp = out + ".made-from.json"
+    made_from = [[a, os.path.getsize(p), os.stat(p).st_mtime_ns] for a, p in files]
+    if os.path.isfile(out) and os.path.isfile(stamp) and json.load(open(stamp)) == made_from:
+        return editions
+    tmp = out + ".part"
+    with tarfile.open(tmp, "w", format=tarfile.USTAR_FORMAT) as tar:
+        for arc, p in files:
+            ti = tarfile.TarInfo(arc)
+            ti.size, ti.mtime, ti.mode, ti.uid, ti.gid, ti.uname, ti.gname = os.path.getsize(p), 0, 0o644, 0, 0, "", ""
+            with open(p, "rb") as f:
+                tar.addfile(ti, f)
+    os.replace(tmp, out)
+    json.dump(made_from, open(stamp, "w"))
+    return editions
+
+
+def _st(t, k):
+    """A "sources" label in this language, English until it is translated."""
+    return (t.get("sources") or {}).get(k) or T["en"]["sources"][k]
+
+
+def source_files(bid, t):
+    """The list of one Bible's source files: download, SHA-256, where it came from, when."""
+    items = []
+    for x in SOURCES[bid]:
+        size = x["size"] / 2**20
+        items.append(f'<li><a href="sources/{e(bid)}/{e(x["file"])}" download>{e(x["file"])}</a> ({size:.1f} MB)<br>'
+                     f'{e(_st(t, "from"))}: {_links(x["origin"])}<br>{e(_st(t, "downloaded"))}: {e(x["downloaded"])}<br>'
+                     f'<span class="hash">{e(_st(t, "sha"))} {e(x["sha256"])}</span></li>')
+    note = f'<p class="small">{e(_st(t, "earlier"))}</p>' if SOURCES[bid][0].get("earlier_download_not_kept") else ""
+    return '<ul class="evidence">' + "".join(items) + "</ul>" + note
+
+
+@functools.cache
+def _source_names():
+    """Each Bible's name for the Library of Sources, worked out once per build."""
+    names = {}
+    for d in ("app/library", "library-reserved"):
+        for p in json.load(open(os.path.join(ROOT, d, "index.json"), encoding="utf-8"))["packages"]:
+            names.setdefault(p["id"], p["name"])
+    for f in glob.glob(os.path.join(ROOT, "data", "*.json")):   # Bibles not packaged yet (unsigned)
+        bid = os.path.basename(f)[:-5]
+        if bid in SOURCES and bid not in names:
+            names[bid] = bible_meta(os.path.basename(f))["name"]
+    return names
+
+
+def sources_block(t):
+    """Library of Sources (Download page): one submenu with every Bible's source files, exactly as
+    received, each with its link, download date and SHA-256 (publisher, 2026-12-27)."""
+    names = _source_names()
+    order = sorted(SOURCES, key=lambda b: names.get(b, b).casefold())
+    parts = "".join(f'<details class="sources"><summary>{e(names.get(b, b))}</summary>{source_files(b, t)}</details>' for b in order)
+    return f"""<section class="dl" id="sources" aria-labelledby="h-sources">
+<details class="library-of-sources"><summary><h2 id="h-sources">{e(_st(t, "title"))}</h2></summary>
+<p class="req">{e(_st(t, "note"))}</p>
+<div class="lang-grid">{parts}</div>
+</details>
+</section>"""
+
+
 def bible_table(t):
     h = t["bible_table"]
     rows = []
@@ -150,10 +267,36 @@ for line in open(os.path.join(DIST, "SHA256SUMS")):
 # signed site in dist/site*/ is never replaced by an incomplete one.
 MISSING = []
 
+# SHA-256s of large files, reused while a file's size, time and inode are unchanged (the download
+# files alone are about 18 GB: hashing them took over half of each build). dist/.sha256-cache.json.
+_SHA_CACHE_FILE = os.path.join(DIST, ".sha256-cache.json")
+try:
+    _sha_cache = json.load(open(_SHA_CACHE_FILE, encoding="utf-8"))
+except (OSError, ValueError):
+    _sha_cache = {}
+
+
+def file_sha256(p):
+    st = os.stat(p)
+    key = f"{st.st_size}:{st.st_mtime_ns}:{st.st_ino}"
+    p = os.path.abspath(p)
+    if _sha_cache.get(p, {}).get("key") == key:
+        return _sha_cache[p]["sha256"]
+    h = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    _sha_cache[p] = {"key": key, "sha256": h.hexdigest()}
+    tmp = _SHA_CACHE_FILE + ".tmp"
+    json.dump(_sha_cache, open(tmp, "w", encoding="utf-8"), indent=0)
+    os.replace(tmp, _SHA_CACHE_FILE)
+    return h.hexdigest()
+
+
 @functools.cache
 def info(name):
     p = os.path.join(DIST, name)
-    for sub in ("voices", "language-packs", "bibles", "torrents", "torrents-i2p"):
+    for sub in ("voices", "language-packs", "bibles", "torrents", "torrents-i2p", "archived"):
         if not os.path.isfile(p) and os.path.isfile(os.path.join(DIST, sub, name)):
             p = os.path.join(DIST, sub, name)
     unsigned = p[:-4] + "-unsigned.apk"
@@ -161,13 +304,10 @@ def info(name):
         MISSING.append(name + " (the signed file is older than the latest build: sign it again)")
         return "(not signed yet)", None
     if os.path.isfile(p):
-        h = hashlib.sha256()
-        with open(p, "rb") as f:
-            for b in iter(lambda: f.read(1 << 20), b""):
-                h.update(b)
-        if name in sums and sums[name] != h.hexdigest():
+        h = file_sha256(p)
+        if name in sums and sums[name] != h:
             sys.exit(f"{name}: SHA-256 differs from dist/SHA256SUMS")
-        return h.hexdigest(), os.path.getsize(p)
+        return h, os.path.getsize(p)
     if name in sums:
         return sums[name], None
     if name not in MISSING:
@@ -220,6 +360,8 @@ PLATFORMS = [("android", ["android", "android-intl"]), ("lite", [f"{ed}-{abi}" f
              ("voices", [f[:-4] for f in VOICE_PACKS]), ("source", ["source"])]
 # The source code has its own page (source.html, {{source_download}}); everything else is on download.html.
 ON_SOURCE_PAGE = {"source"}
+# Sections with many files: two to a line (publisher, 2026-12-27: the language packs too, like the voices).
+GRID_SECTIONS = {"voices", "langpacks"}
 
 listed = []
 for pid, keys in PLATFORMS:
@@ -228,14 +370,18 @@ for pid, keys in PLATFORMS:
 for _f in BIBLE_FILES.values():
     listed.append((info(_f)[0], _f))
 # Torrents (tools/make-torrents.py), once made: the web site's (public trackers) and I2P's.
-TORRENTS = {}
+# The archived editions' torrent is kept apart (archived.json): it is shown in its own section.
+TORRENTS, ARCHIVED_TORRENTS = {}, {}
 for _kind in ("torrents", "torrents-i2p"):
-    _m = os.path.join(DIST, _kind, "magnets.json")
-    if os.path.isfile(_m):
-        TORRENTS[_kind] = json.load(open(_m, encoding="utf-8"))
-        for _n in TORRENTS[_kind]:
-            _tf = f"{_n}.i2p.torrent" if _kind == "torrents-i2p" else f"{_n}.torrent"
-            listed.append((info(_tf)[0], _tf))
+    for _file, _into in (("magnets.json", TORRENTS), ("archived.json", ARCHIVED_TORRENTS)):
+        _m = os.path.join(DIST, _kind, _file)
+        if os.path.isfile(_m):
+            _into[_kind] = json.load(open(_m, encoding="utf-8"))
+            for _n in _into[_kind]:
+                _tf = f"{_n}.i2p.torrent" if _kind == "torrents-i2p" else f"{_n}.torrent"
+                listed.append((info(_tf)[0], _tf))
+ARCHIVED = make_archive()
+listed.append((info(ARCHIVE_TAR)[0], ARCHIVE_TAR))
 
 if os.environ.get("BSR_SITE_LANGS"):
     OUTS = {k: os.path.join(DIST, "draft-test", os.path.basename(v)) for k, v in OUTS.items()}
@@ -272,16 +418,18 @@ def download_blocks(t, source=False):
         blocks.append(f"""<section class="dl" id="{pid}" aria-labelledby="h-{pid}">
 <h2 id="h-{pid}">{pt["title"]}</h2>
 <p class="req">{pt["req"]}</p>
-{f'<div class="file-grid">{"".join(rows)}</div>' if pid == "voices" else "".join(rows)}
+{f'<div class="file-grid">{"".join(rows)}</div>' if pid in GRID_SECTIONS else "".join(rows)}
 <details><summary>{pt.get("summary", t["how_to_install"])}</summary>
 {fill(pt["steps"], FILL)}
 </details>
 </section>""")
         if pid == "android":  # iPhone and iPad: no download yet.
             blocks.append(t["ios"])
-        # The voice files sit two to a line (.file-grid in site/site.css; one on narrow screens).
+        # The voices and language packs sit two to a line (GRID_SECTIONS; .file-grid in site/site.css; one
+        # on narrow screens).
         if pid == "voices":
             blocks.append(each_bible_block(t))
+            blocks.append(sources_block(t))
             blocks.append(torrent_block(t))
     return "\n".join(blocks)
 
@@ -311,6 +459,35 @@ def torrent_block(t):
 <!--onion--><p class="req">{pt["req_onion"]}</p><!--/onion-->
 </section>"""
 
+def archived_block(t):
+    """Archived editions, at the end of the download page. Regular and I2P sites: torrent only (magnet
+    links on the regular one). Onion site: a direct download (no torrents over Tor)."""
+    pt = t["platforms"].get("torrents") or T["en"]["platforms"]["torrents"]
+    at = lambda k: (t.get("archived") or {}).get(k) or T["en"]["archived"][k]
+    names = "".join(f"<li>{e(name)} ({e(fill(at('edition'), {'n': str(n)}))})</li>" for _, n, name in ARCHIVED)
+    h, size = info(ARCHIVE_TAR)
+    def rows(kind):
+        mags = ARCHIVED_TORRENTS.get(kind)
+        if not mags:
+            return f'<p class="muted small">{pt["not_yet"]}</p>'
+        out = []
+        for name, magnet in mags.items():
+            tf = f"{name}.i2p.torrent" if kind == "torrents-i2p" else f"{name}.torrent"
+            link = f' · <a href="{e(magnet)}">{pt["magnet"]}</a>' if kind == "torrents" else ""
+            out.append(f'<div class="file"><div class="row"><a class="name" href="files/{e(tf)}" download>{e(tf)}</a></div>'
+                       f'<span class="muted small">{e(name)} · {e(mb(size))}{link} · <a href="#torrents">{pt["title"]}</a></span>'
+                       f'<span class="hash">SHA-256 ({e(name)}): {h}</span></div>')
+        return "".join(out)
+    return f"""<section class="dl" id="archived" aria-labelledby="h-archived">
+<h2 id="h-archived">{e(at("title"))}</h2>
+<p>{e(at("intro"))}</p>
+<ul>{names}</ul>
+<!--web-->{rows("torrents")}<!--/web-->
+<!--i2p-->{rows("torrents-i2p")}<!--/i2p-->
+<!--onion-->{file_row(ARCHIVE_TAR, ARCHIVE_TAR)}<!--/onion-->
+</section>"""
+
+
 def file_row(name, label):
     h, size = info(name)
     return f"""<div class="file">
@@ -321,7 +498,8 @@ def file_row(name, label):
 
 def each_bible_block(t):
     """Every Bible as its own file, and "make your own": one fold-out per language with its Bibles
-    and its voices. No script: the site has none (Content-Security-Policy default-src 'none')."""
+    and its voices, three languages to a line (.lang-grid in site/site.css; publisher, 2026-12-27).
+    No script: the site has none (Content-Security-Policy default-src 'none')."""
     pt = t["platforms"].get("bibles") or T["en"]["platforms"]["bibles"]
     vt = t["platforms"]["voices"]
     langs = sorted({p["lang"] for p in ALL_BIBLES}, key=lambda l: AUTONYM.get(l, l).casefold())
@@ -340,7 +518,7 @@ def each_bible_block(t):
 <h2 id="h-bibles">{pt["title"]}</h2>
 <p class="req">{pt["req"]}</p>
 {fill(pt["steps"], FILL)}
-{''.join(parts)}
+<div class="lang-grid">{''.join(parts)}</div>
 </section>"""
 
 NAV = [("index", "index.html"), ("reading", "reading.html"), ("download", "download.html"), ("access", "access.html"), ("tools", "tools.html"), ("read", "read/"),
@@ -384,11 +562,15 @@ BUSY = """<!doctype html>
 """
 
 
+def page_url(lang, fn):
+    """A page's address on the regular website: / for English, /LANG/ for the others; index.html as the folder."""
+    return ADDRESSES["web"] + ("" if lang == "en" else lang + "/") + ("" if fn == "index.html" else fn)
+
+
 def sitemap(pages):
     """robots.txt and sitemap.xml for the regular website: every page in every language, each
     linked to its other languages (hreflang) so search engines show the reader's own language."""
-    base = ADDRESSES["web"]
-    url = lambda l, fn: base + ("" if l == "en" else l + "/") + ("" if fn == "index.html" else fn)
+    base, url = ADDRESSES["web"], page_url
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for fn in pages:
@@ -399,7 +581,7 @@ def sitemap(pages):
         for l in LANGS:
             out += [f"  <url>\n    <loc>{url(l, fn)}</loc>", *alts, "  </url>"]
     out.append("</urlset>")
-    robots = ("User-agent: *\nDisallow: /files/\nDisallow: /evidence/\nDisallow: /read/library/\n"
+    robots = ("User-agent: *\nDisallow: /files/\nDisallow: /evidence/\nDisallow: /sources/\nDisallow: /read/library/\n"
               f"Disallow: /read/webvoice/\n\nSitemap: {base}sitemap.xml\n")
     return robots, "\n".join(out) + "\n"
 
@@ -409,10 +591,16 @@ EN_NAMES = dict(re.findall(r"(\w+): '([^']+)'", re.search(r"const LANG_NAMES = \
                 open(os.path.join(ROOT, "app", "js", "speech.js"), encoding="utf-8").read()).group(1)))
 
 
+@functools.cache
 def lang_label(l):
     own, en = T[l]["name"], EN_NAMES.get(l)
     plain = lambda s: "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).casefold()
     return f"{own} ({en})" if en and plain(en) != plain(own) else own  # Yorùbá = Yoruba: once
+
+
+@functools.cache
+def _langs_by_name():
+    return sorted(LANGS, key=lambda l: T[l]["name"].casefold())
 
 
 def page(body, title, desc, current, variant, lang, fn):
@@ -422,11 +610,16 @@ def page(body, title, desc, current, variant, lang, fn):
     # The languages: a list that opens without JavaScript (<details>), sorted by their own names.
     links = "".join(
         f'<a href="{up}{"" if l == "en" else l + "/"}{fn}" lang="{l}" hreflang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{lang_label(l)}</a>'
-        for l in sorted(LANGS, key=lambda l: T[l]["name"].casefold()))
+        for l in _langs_by_name())
     langs = f'<details class="langs"><summary><span aria-hidden="true">🌐</span> {t["name"]}</summary><div class="lang-list">{links}</div></details>'
     # Only the request page may submit a form (to request on the same site).
     form = "'self'" if current == "request" else "'none'"
     robots = '<meta name="robots" content="noindex">\n' if fn in NOINDEX else ""
+    # The regular website names each page's one address, so "/" and "/index.html" aren't seen as two
+    # pages (Search Console, 2026-12-28). Not on the onion/I2P sites: they don't link to the regular site.
+    if variant == "web" and fn not in NOINDEX:
+        robots += f'<link rel="canonical" href="{page_url(lang, fn)}">\n'
+
     full = "Bible Speed Reader" if title == "Bible Speed Reader" else f"{title} · Bible Speed Reader"
     foot = "\n".join(f"<p>{fill(line, {'here': t['here'][variant]})}</p>" for line in t["foot"])
     out = for_site(f"""<!doctype html>
@@ -493,12 +686,15 @@ EVIDENCE = os.path.join(SITE, "evidence")
 # sites serve them under a .txt name, so a browser shows them as plain text and nothing in them runs
 # (security audit 2026-12-15). The download link saves them under their own name, byte for byte the
 # same, so their SHA-256 still matches the signed manifest.
-ACTIVE = (".html", ".htm", ".xhtml", ".shtml", ".svg", ".xml", ".js", ".mhtml", ".mht")
+# Only these types are served as they are; every other file (web pages, PDFs, drawings, anything
+# new) is flagged as risky and served as .txt (security audit 2026-12-28: a list of known-safe types
+# instead of a list of known-risky ones). Evidence that has to be seen can be added as a screenshot.
+SAFE = (".txt", ".tsv", ".csv", ".json", ".zip", ".gz", ".jpg", ".jpeg", ".png")
 
 
 def served_name(name):
     """The name an evidence file has on the sites."""
-    return name + ".txt" if name.lower().endswith(ACTIVE) else name
+    return name if name.lower().endswith(SAFE) else name + ".txt"
 
 
 def _links(text):
@@ -506,12 +702,26 @@ def _links(text):
     return re.sub(r"(https?://[^\s<>\"]+?)(?=[.,;)]?(?:\s|$))", r'<a href="\1" rel="noopener">\1</a>', e(text))
 
 
+def _evidence_path(rel, what, name_only=False):
+    """site/evidence/<rel>, refused unless it stays inside site/evidence (security audit 2026-12-28):
+    no absolute paths, no .. or empty parts, no backslashes; a file name has no folders."""
+    parts = rel.split("/") if isinstance(rel, str) else [""]
+    if (not rel or "\\" in rel or rel.startswith("/") or any(x in ("", ".", "..") for x in parts)
+            or (name_only and len(parts) != 1)):
+        sys.exit(f"{what}: {rel!r} is not an allowed evidence name")
+    full = os.path.join(EVIDENCE, rel)
+    root = os.path.realpath(EVIDENCE)
+    if os.path.commonpath([root, os.path.realpath(full)]) != root:
+        sys.exit(f"{what}: {rel!r} leads outside site/evidence/")
+    return full
+
+
 def _evidence_rows(fn, x):
     """The evidence files of a correction, checked against the signed manifest SHA-256."""
     ev = x.get("evidence")
     if not ev:
         return []
-    folder = os.path.join(EVIDENCE, ev["id"])
+    folder = _evidence_path(ev["id"], f"data/{fn}: {x['ref']}: evidence id")
     man_path = os.path.join(folder, "manifest.json")
     if not os.path.isfile(man_path):
         sys.exit(f"data/{fn}: {x['ref']}: evidence {ev['id']} is missing from site/evidence/")
@@ -520,7 +730,8 @@ def _evidence_rows(fn, x):
         sys.exit(f"data/{fn}: {x['ref']}: site/evidence/{ev['id']}/manifest.json doesn't match the signed SHA-256")
     files = []
     for f in json.loads(man_bytes)["files"]:
-        data = open(os.path.join(folder, f["file"]), "rb").read()
+        _evidence_path(f["file"], f"site/evidence/{ev['id']}/manifest.json", name_only=True)
+        data = open(_evidence_path(ev["id"] + "/" + f["file"], f"site/evidence/{ev['id']}/manifest.json"), "rb").read()
         if hashlib.sha256(data).hexdigest() != f["sha256"]:
             sys.exit(f"site/evidence/{ev['id']}/{f['file']}: doesn't match its SHA-256 in the manifest")
         files.append(f'<li><a href="evidence/{e(ev["id"])}/{e(served_name(f["file"]))}" download="{e(f["file"])}">{e(f["file"])}</a> '
@@ -529,13 +740,39 @@ def _evidence_rows(fn, x):
     return [("Evidence (download)", '<ul class="evidence">' + "".join(files) + "</ul>")]
 
 
+_META_CACHE_FILE = os.path.join(DIST, ".bible-meta-cache.json")
+_meta_cache = None
+
+
+def bible_meta(fn):
+    """data/<fn>'s meta, without parsing the whole Bible each build (efficiency audit 2026-12-28):
+    kept in dist/.bible-meta-cache.json, refreshed when the file's size or time changes."""
+    global _meta_cache
+    if _meta_cache is None:
+        try:
+            _meta_cache = json.load(open(_META_CACHE_FILE, encoding="utf-8"))
+        except (OSError, ValueError):
+            _meta_cache = {}
+    path = os.path.join(ROOT, "data", fn)
+    st = os.stat(path)
+    key = f"{st.st_size}:{st.st_mtime_ns}"
+    hit = _meta_cache.get(fn)
+    if not hit or hit["key"] != key:
+        hit = _meta_cache[fn] = {"key": key, "meta": json.load(open(path, encoding="utf-8"))["meta"]}
+        os.makedirs(DIST, exist_ok=True)
+        tmp = _META_CACHE_FILE + ".tmp"
+        json.dump(_meta_cache, open(tmp, "w", encoding="utf-8"), ensure_ascii=False)
+        os.replace(tmp, _META_CACHE_FILE)
+    return hit["meta"]
+
+
 def corrections_list():
     """Every correction the publisher made to a Bible (signed meta.edits), with its evidence files
     (site/evidence/, copied onto the sites) for download and their SHA-256s. Corrections that share
     their evidence and reason (one fix applied to many verses) are shown together."""
     items = []
     for fn in sorted(f for f in os.listdir(os.path.join(ROOT, "data")) if f.endswith(".json")):
-        meta = json.load(open(os.path.join(ROOT, "data", fn), encoding="utf-8"))["meta"]
+        meta = bible_meta(fn)
         lang = meta.get("lang", "")
         d = ' dir="rtl"' if meta.get("dir") == "rtl" else ""
         span = lambda t: f'<span lang="{e(lang)}"{d}>{e(t)}</span>'
@@ -565,9 +802,43 @@ def corrections_list():
                 ]
                 title = f'{len(xs)} corrections' if len({y["ref"] for y in xs}) > 1 else e(x["ref"])
             rows += [("Why", e(x["reason"])), ("Correction verified from", _links(x["verified_from"])), ("Date", e(x.get("date", "")))]
+            if x.get("redo_of"):
+                rows.append(("New edition", f'The correction was made again with great care for edition {e(str(meta.get("edition", "")))}, with the same conclusion as the '
+                                            f'correction of {e(x["redo_of"].get("date", ""))} in edition {e(str(x["redo_of"].get("edition", "")))}.'))
             rows += _evidence_rows(fn, x)
             body = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
             items.append(f'<article class="correction"><h3>✎ {e(meta["name"])}: {title}</h3><dl class="info">{body}</dl></article>')
+        # A new edition: every correction of the earlier edition, reviewed again with great care (publisher, 2026-12-27).
+        rd = meta.get("corrections_redone")
+        if rd and rd.get("items"):
+            def earlier(y):
+                w = y["earlier"]
+                return (f'{span(w.get("before") or "")} → {span(w.get("after") or "")}'
+                        + (f'<br><small>footnote added: {span(w["note_added"])}</small>' if w.get("note_added") else ""))
+            def outcome(y):
+                if y["conclusion"] == "different":
+                    return f'<strong>Different conclusion.</strong> {e(y.get("explanation", ""))}'
+                return e(y["conclusion"][0].upper() + y["conclusion"][1:]) + "."
+            table = "".join(f'<tr><td>{e(y["ref"])}</td><td>{earlier(y)}</td><td>{outcome(y)}</td></tr>' for y in rd["items"])
+            body = (f'<dt>Earlier corrections</dt><dd>All {len(rd["items"])} corrections of edition {e(str(rd["from_edition"]))} were reviewed again with great care '
+                    f'for edition {e(str(meta.get("edition", "")))}. Each is either the same conclusion or has an explanation of the difference.</dd>'
+                    f'<dt>Each one</dt><dd><details><summary>Show all {len(rd["items"])}</summary><div class="table-wrap"><table><thead><tr>'
+                    f'<th>Verse</th><th>Earlier correction</th><th>Conclusion</th></tr></thead><tbody>{table}</tbody></table></div></details></dd>')
+            items.append(f'<article class="correction"><h3>✎ {e(meta["name"])}, edition {e(str(meta.get("edition", "")))}: earlier corrections reviewed again</h3><dl class="info">{body}</dl></article>')
+        # Proof that a Bible's wording is exactly its source's (e.g. a No Derivatives licence).
+        vf = meta.get("verification")
+        if vf:
+            rp = _evidence_path(vf["report"], f"data/{fn}: verification report")
+            if not os.path.isfile(rp) or hashlib.sha256(open(rp, "rb").read()).hexdigest() != vf["report_sha256"]:
+                sys.exit(f"data/{fn}: site/evidence/{vf['report']} is missing or doesn't match its signed SHA-256")
+            rows = [("Result", e(vf["result"])), ("Checked", f'{vf["characters"]:,} characters in {vf["chapters"]:,} chapters; {vf["differences"]} differences'),
+                    ("Method", e(vf["method"])), ("Source", _links(vf["source"])),
+                    ("Source file", f'{e(vf["source_file"])}<br><span class="hash">SHA-256 {e(vf["source_file_sha256"])}</span>'),
+                    ("Date", e(vf["date"])),
+                    ("Proof (download)", f'<ul class="evidence"><li><a href="evidence/{e(served_name(vf["report"]))}" download="{e(os.path.basename(vf["report"]))}">{e(os.path.basename(vf["report"]))}</a> '
+                                         f'(its SHA-256 is signed with the Bible)<br><span class="hash">SHA-256 {e(vf["report_sha256"])}</span></li></ul>')]
+            body = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in rows)
+            items.append(f'<article class="correction"><h3>✔ {e(meta["name"])}: wording verified against the source</h3><dl class="info">{body}</dl></article>')
     # The note "About the links in this list" (approved 2026-12-15) is on each language's corrections.html.
     return "\n".join(items) if items else "<p><em>No corrections have been made to any Bible.</em></p>"
 
@@ -575,13 +846,14 @@ def corrections_list():
 CORRECTIONS_LIST = corrections_list()
 
 
+@functools.cache   # the same for all three sites (their differences are marked and cut out per site)
 def subs_for(lang):
     """The {{name}} values for a language's pages."""
     t = T[lang]
     # The apology in this page's language only (English where it has none yet).
     l = lang if lang in LIMITS and lang != "_comment" else "en"
     limits = f'<p lang="{l}" dir="{"rtl" if l in RTL else "ltr"}"><strong>{e(LIMITS[l])}</strong> <strong class="contact">{e(CORRECTIONS)}</strong></p>'
-    out = {"limits": limits, "version": e(V), "downloads": download_blocks(t), "source_download": download_blocks(t, source=True),
+    out = {"archived_section": archived_block(t), "limits": limits, "version": e(V), "downloads": download_blocks(t), "source_download": download_blocks(t, source=True),
            "apk_cert": APK_CERT, "publisher_fp": PUBLISHER_FP, "bible_table": bible_table(t), "corrections": CORRECTIONS_LIST}
     # How many signed Bibles and languages the Full International app and Live USB carry.
     out.update({"bible_count": str(len(ALL_BIBLES)), "language_count": str(len({p["lang"] for p in ALL_BIBLES}))})
@@ -647,7 +919,50 @@ def add_voices(read):
                 names.append((p[key], os.path.join(ROOT, "models/piper"), p["sha256"][p[key]]))
             else:
                 names.append((p[key], VOICES, None))
+    # The voice files are read, checked and cut into parts once per run (efficiency audit 2026-12-28:
+    # this was done again for every site, about 6.8 GB per build), then linked into each site.
+    staged = _stage_voices(names)
     os.makedirs(os.path.join(dst, "models"))
+    for f in os.listdir(staged):
+        if f == _VOICE_STAMP:
+            continue
+        src, out = os.path.join(staged, f), os.path.join(dst, "models", f)
+        try:
+            os.link(src, out)
+        except OSError:  # another filesystem: copy instead
+            shutil.copy2(src, out)
+
+
+_staged_voices = None
+_VOICE_STAMP = ".made-from.json"   # which voice files (size, time, inode) the parts were made from
+
+
+def _stage_voices(names):
+    """The voice parts and their index.json, made once in dist/webvoice-parts/ for this run."""
+    global _staged_voices
+    if _staged_voices:
+        return _staged_voices
+    staged = os.path.join(DIST, "webvoice-parts")
+    stamp = []
+    for name, folder, pinned in names:
+        path = os.path.join(folder, name)
+        if not os.path.isfile(path):
+            sys.exit(f"voice file missing: {path}")
+        st = os.stat(path)
+        stamp.append([path, pinned, st.st_size, st.st_mtime_ns, st.st_ino])
+    # Unchanged voice files since the last build: its parts are reused (they're checked by the
+    # index's SHA-256s when the reader loads them; every part must still be there).
+    try:
+        same = json.load(open(os.path.join(staged, _VOICE_STAMP))) == stamp
+        idx = json.load(open(os.path.join(staged, "index.json")))
+        same = same and all(os.path.isfile(os.path.join(staged, q)) for v in idx.values() for q in v["parts"])
+    except (OSError, ValueError):
+        same = False
+    if same:
+        _staged_voices = staged
+        return staged
+    shutil.rmtree(staged, ignore_errors=True)
+    os.makedirs(staged)
     index = {}
     for name, folder, pinned in names:
         path = os.path.join(folder, name)
@@ -660,11 +975,14 @@ def add_voices(read):
         parts = []
         for i in range(0, max(len(data), 1), PART):
             part = f"{sha[:16]}.{i // PART:02d}"
-            open(os.path.join(dst, "models", part), "wb").write(data[i:i + PART])
+            open(os.path.join(staged, part), "wb").write(data[i:i + PART])
             parts.append(part)
         index[name] = {"size": len(data), "sha256": sha, "parts": parts}
-    with open(os.path.join(dst, "models", "index.json"), "w") as f:
+    with open(os.path.join(staged, "index.json"), "w") as f:
         json.dump(index, f, indent=1)
+    json.dump(stamp, open(os.path.join(staged, _VOICE_STAMP), "w"))
+    _staged_voices = staged
+    return staged
 
 
 # The Bible each translated site quotes from: every quoted verse must be in it exactly, character
@@ -686,9 +1004,15 @@ def bible_text(lang):
     return _bible_text[lang]
 
 
+_checked = set()
+
+
 def check_translation(fn, lang, english, translated):
     """A translated page must keep what the build and links rely on: the site markers, the {{values}},
     the anchors (id=…) and the page's nav key."""
+    if (fn, lang, translated) in _checked:   # checked once per build, not once per site
+        return
+    _checked.add((fn, lang, translated))
     where = f"site/pages/{lang}/{fn}"
     for what, pat in (("site markers", r"<!--/?(?:onion|i2p|web)-->"), ("{{values}}", r"\{\{[\w:-]+\}\}"), ("anchors", r'\bid="[^"]+"')):
         a, b = sorted(re.findall(pat, english)), sorted(re.findall(pat, translated))
@@ -703,6 +1027,21 @@ def check_translation(fn, lang, english, translated):
     nav = lambda t: re.search(r"\| nav: (\w+) \|", t).group(1)
     if nav(english) != nav(translated):
         sys.exit(f"{where}: nav key differs from the English page")
+
+
+@functools.cache
+def english_page(fn):
+    return open(os.path.join(SITE, "pages", fn), encoding="utf-8").read()
+
+
+def _link_or_copy(src, dst):
+    try:
+        os.link(src, dst)
+    except OSError:   # another filesystem
+        shutil.copy2(src, dst)
+
+
+_first_out = None   # the first site built this run: the others link its source files
 
 
 def build(variant, old_sig):
@@ -720,11 +1059,13 @@ def build(variant, old_sig):
         for fn in english:
             src = open(os.path.join(src_dir, fn), encoding="utf-8").read()
             if lang != "en":
-                check_translation(fn, lang, open(os.path.join(SITE, "pages", fn), encoding="utf-8").read(), src)
+                check_translation(fn, lang, english_page(fn), src)
             m = re.match(r"<!-- title: (.*?) \| nav: (\w+) \| description: (.*?) -->\n", src)
             if not m:
                 sys.exit(f"{os.path.relpath(src_dir, ROOT)}/{fn}: first line must be <!-- title: … | nav: … | description: … -->")
             body = re.sub(r"\{\{([\w:-]+)\}\}", lambda x: subs[x.group(1)], src[m.end():])
+            if fn == "download.html":   # archived editions at the end (publisher, 2026-12-28)
+                body += "\n" + subs["archived_section"]
             open(os.path.join(out_dir, fn), "w", encoding="utf-8").write(page(body, m.group(1), m.group(3), m.group(2), variant, lang, fn))
 
     shutil.copy(os.path.join(SITE, "site.css"), out)
@@ -733,9 +1074,38 @@ def build(variant, old_sig):
     shutil.copy(os.path.join(ROOT, "app/img/mark-dark.webp"), os.path.join(out, "img/mark.webp"))
     shutil.copy(os.path.join(ROOT, "app/img/favicon.png"), os.path.join(out, "favicon.png"))
     shutil.copytree(os.path.join(ROOT, "app"), os.path.join(out, "read"))
+    # The app's self-test runs only in debug builds of the apps, never on a website: left out of the
+    # websites' main.js (about 52 KB less for every visitor; efficiency audit 2026-12-28).
+    mj = os.path.join(out, "read", "js", "main.js")
+    js = open(mj, encoding="utf-8").read()
+    st = re.findall(r"\n// SELF-TEST START\n.*?\n// SELF-TEST END[^\n]*\n", js, re.S)
+    if len(st) != 1:
+        sys.exit("app/js/main.js: the SELF-TEST START / END markers must be there once")
+    os.remove(mj)   # a new file, not the app's (copytree may share it)
+    open(mj, "w", encoding="utf-8").write(js.replace(st[0], "\nasync function selfTest() {} // (not on the websites)\n"))
     site_library(os.path.join(out, "read", "library", "index.json"))
+    # The source files, exactly as downloaded, each checked against its SHA-256 in site/sources.json:
+    # copied and checked for the first site, then linked into the others (efficiency audit 2026-12-28).
+    global _first_out
+    for bid, xs in SOURCES.items():
+        os.makedirs(os.path.join(out, "sources", bid), exist_ok=True)
+        for x in xs:
+            src_f, dst = os.path.join(SOURCE_ARCHIVE, x["archive"]), os.path.join(out, "sources", bid, x["file"])
+            if _first_out:
+                _link_or_copy(os.path.join(_first_out, "sources", bid, x["file"]), dst)
+                continue
+            if not os.path.isfile(src_f):
+                sys.exit(f"site/sources.json: {bid}: {src_f} is missing")
+            shutil.copyfile(src_f, dst)
+            h = hashlib.sha256()
+            with open(dst, "rb") as fh:
+                for chunk in iter(lambda: fh.read(1 << 20), b""):
+                    h.update(chunk)
+            if h.hexdigest() != x["sha256"]:
+                sys.exit(f"sources/{bid}/{x['file']}: doesn't match its SHA-256 in site/sources.json")
     if os.path.isdir(EVIDENCE):
-        shutil.copytree(EVIDENCE, os.path.join(out, "evidence"))
+        # Linked, not copied: nothing writes to these files (only renamed below).
+        shutil.copytree(EVIDENCE, os.path.join(out, "evidence"), copy_function=_link_or_copy)
         for d, _, fs in os.walk(os.path.join(out, "evidence")):
             for f in fs:
                 if served_name(f) != f:
@@ -784,6 +1154,7 @@ def build(variant, old_sig):
         robots, smap = sitemap(english)
         open(os.path.join(out, "robots.txt"), "w").write(robots)
         open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(smap)
+    _first_out = _first_out or out
     print(f"Built {os.path.relpath(out, ROOT)}/ ({variant}) for version {V}.")
 
 

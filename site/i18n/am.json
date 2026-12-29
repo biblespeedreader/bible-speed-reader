@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>ይፍቱት፦ <code>tar -xzf {source}</code></li>\n  <li>በውስጡ ያለውን <code>README.md</code> ያንብቡ፦ እያንዳንዱ ግንባታ ምን እንደሚፈልግ ይዘረዝራል (Rust፣ Node.js፣ ለAndroid ደግሞ Android SDK እና NDK)።</li>\n  <li>በ<code>tools/build-release.sh</code> ይገንቡ፣ ለምሳሌ <code>tools/build-release.sh linux</code>።</li>\n</ol>\n<p>የድምፅ ሞዴሎቹና የንግግር ሞተሩ የእኛ ኮድ አይደሉም፤ ስለዚህ በውስጡ የሉም፦ <code>tools/fetch-voices.sh</code> እና <code>tools/fetch-onnxruntime.sh</code> ያወርዷቸዋል፣ እያንዳንዱን ፋይልም በምንጩ ውስጥ ከተጻፉት ቼክሰሞች ጋር ያረጋግጣሉ።</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone እና iPad (iOS) <span class=\"soon-tag\">በቅርቡ ይመጣል</span></h2>\n<p class=\"req\">ለiPhone እና iPad የሚሆን ሥሪት እየተዘጋጀ ነው፣ እንደ ሌሎቹም ነፃ ይሆናል።</p>\n<p>እስከዚያው በአሳሽዎ ውስጥ በ<a href=\"read/\">በመስመር ላይ ያንብቡ</a> ማንበብ ይችላሉ።<!--onion--> በiPhone ላይ፣ ይህን ጣቢያ በ<em>Onion Browser</em> ይክፈቱ፤ ይህ የTor ፕሮጀክት ለiOS የሚመክረው አሳሽ ነው። በዚያ ጉብኝት ድምፁን ለማውረድ ከመረጡ፣ ጮክ ብሎ ማንበብም ይችላል።<!--/onion--><!--i2p--> ለiPhone የI2P አሳሽ የለም፦ በምትኩ የonion ጣቢያችንን በ<em>Onion Browser</em> ይክፈቱ።<!--/i2p--><!--web--> ጮክ ብሎም ያነባል፤ የመተግበሪያው የራሱ ድምፆች በአሳሽዎ ውስጥ ይሠራሉ።<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone እና iPad (iOS) <span class=\"soon-tag\">በቅርቡ ይመጣል</span></h2>\n<p class=\"req\">ለiPhone እና iPad የሚሆን ሥሪት እየተዘጋጀ ነው፣ እንደ ሌሎቹም ነፃ ይሆናል።</p>\n<p>እስከዚያው በአሳሽዎ ውስጥ በ<a href=\"read/\">በመስመር ላይ ያንብቡ</a> ማንበብ ይችላሉ።<!--onion--> በiPhone ላይ፣ ይህን ጣቢያ በ<em>Onion Browser</em> ይክፈቱ፤ ይህ የTor ፕሮጀክት ለiOS የሚመክረው አሳሽ ነው። በዚያ ጉብኝት ድምፁን ለማውረድ ከመረጡ፣ ጮክ ብሎ ማንበብም ይችላል።<!--/onion--><!--i2p--> ለiPhone የI2P አሳሽ የለም፦ በምትኩ የonion ጣቢያችንን በ<em>Onion Browser</em> ይክፈቱ።<!--/i2p--><!--web--> ጮክ ብሎም ያነባል፤ የመተግበሪያው የራሱ ድምፆች በአሳሽዎ ውስጥ ይሠራሉ። እንደ መተግበሪያ በiPhone ወይም iPad ላይ እንዲቆይ፣ <a href=\"read/\">በመስመር ላይ ያንብቡ</a>ን በSafari ይክፈቱ፣ <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>ን ይንኩ (በiOS 26 ውስጥ በ<strong>⋯</strong> አዝራር ስር ነው)፣ ከዚያ <strong>Add to Home Screen</strong>ን ይንኩ።<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "መጽሐፍ ቅዱስ",
     "language": "ቋንቋ",
@@ -163,5 +163,18 @@
     "authentic": "እውነተኛ ሆነው እንዲቆዩ እንዴት እንደምንጠብቅ",
     "corrections": "እርማቶች",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "የምንጮች ቤተ መጻሕፍት",
+    "note": "እያንዳንዱ የመጀመሪያ ጽሑፍ ከምንጩ እንደተቀበልነው ከአገናኙ ጋር በአቅማችን ተጠብቆ ይገኛል።",
+    "from": "ከ",
+    "downloaded": "የወረደበት",
+    "sha": "SHA-256",
+    "earlier": "የዚህን መጽሐፍ ቅዱስ የመጀመሪያ ማስገባታችን (ታኅሣሥ 9–10 ቀን 2026) ያልተቀመጠ ቀደም ያለ ማውረድ ተጠቅሟል፤ ይህ ቅጂ ከዚያ በጥቂቱ ሊለይ ይችላል።"
+  },
+  "archived": {
+    "title": "የቀድሞ እትሞች ማህደር",
+    "intro": "የቀድሞ እትሞች የሚቀመጡት የግልጽነት መዝገብን ለመጠበቅና በሶስተኛ ወገን ኦዲት ለመከታተል ነው።",
+    "edition": "እትም {n}"
   }
 }

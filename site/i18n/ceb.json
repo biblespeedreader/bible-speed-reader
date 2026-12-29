@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>I-extract kini: <code>tar -xzf {source}</code></li>\n  <li>Basaha ang <code>README.md</code> sa sulod: gilista niini kon unsa ang kinahanglan sa matag build (Rust, Node.js, ug alang sa Android, ang Android SDK ug NDK).</li>\n  <li>Tukora gamit ang <code>tools/build-release.sh</code>, pananglitan <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ang mga voice model ug ang speech engine dili among code, mao nga wala kini iapil: ang <code>tools/fetch-voices.sh</code> ug <code>tools/fetch-onnxruntime.sh</code> mag-download niini ug mosusi sa matag file batok sa mga checksum nga gilista sa source.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ug iPad (iOS) <span class=\"soon-tag\">Hapit na</span></h2>\n<p class=\"req\">Umaabot ang bersyon alang sa iPhone ug iPad, ug libre kini sama sa uban.</p>\n<p>Samtang, makabasa ka sa imong browser gamit ang <a href=\"read/\">Basaha online</a>.<!--onion--> Sa iPhone, ablihi kini nga site sa <em>Onion Browser</em>, ang browser nga girekomendar sa Tor Project alang sa iOS. Makabasa usab kini og kusog, kon mopili ka nga i-download ang tingog nianang pagbisita.<!--/onion--><!--i2p--> Walay I2P browser alang sa iPhone: hinuon, ablihi ang among onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Mobasa usab kini og kusog gamit ang kaugalingong mga tingog sa app, nga nagdagan sa imong browser.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ug iPad (iOS) <span class=\"soon-tag\">Hapit na</span></h2>\n<p class=\"req\">Umaabot ang bersyon alang sa iPhone ug iPad, ug libre kini sama sa uban.</p>\n<p>Samtang, makabasa ka sa imong browser gamit ang <a href=\"read/\">Basaha online</a>.<!--onion--> Sa iPhone, ablihi kini nga site sa <em>Onion Browser</em>, ang browser nga girekomendar sa Tor Project alang sa iOS. Makabasa usab kini og kusog, kon mopili ka nga i-download ang tingog nianang pagbisita.<!--/onion--><!--i2p--> Walay I2P browser alang sa iPhone: hinuon, ablihi ang among onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Mobasa usab kini og kusog gamit ang kaugalingong mga tingog sa app, nga nagdagan sa imong browser. Aron mabutang kini sa imong iPhone o iPad sama sa usa ka app, ablihi ang <a href=\"read/\">Basaha online</a> sa Safari, i-tap ang <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (sa iOS 26 anaa kini ilalom sa <strong>⋯</strong> nga buton), unya ang <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblia",
     "language": "Pinulongan",
@@ -163,5 +163,18 @@
     "authentic": "Giunsa namo pagpabilin nga wala mausab kini",
     "corrections": "Mga pagtul-id",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Librarya sa mga Tinubdan",
+    "note": "Matag orihinal nga teksto gitipigan sumala sa among pagkadawat gikan sa tinubdan, uban sa link niini, sumala sa among labing maayong mahimo.",
+    "from": "Gikan sa",
+    "downloaded": "Na-download",
+    "sha": "SHA-256",
+    "earlier": "Ang among unang pag-import niining Bibliya (9–10 Disyembre 2026) migamit og naunang download nga wala matipigi; kining kopya mahimong lahi og gamay niini."
+  },
+  "archived": {
+    "title": "Mga na-archive nga edisyon",
+    "intro": "Gitipigan ang mga naunang edisyon aron mapadayon ang rekord sa pagkabukas ug alang sa pagsubay sa audit sa ikatulong partido.",
+    "edition": "edisyon {n}"
   }
 }

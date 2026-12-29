@@ -151,7 +151,7 @@
       "not_yet": "Les torrents de cette version ne sont pas encore prêts."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone et iPad (iOS) <span class=\"soon-tag\">Bientôt</span></h2>\n<p class=\"req\">Une version pour iPhone et iPad est en préparation, et elle sera gratuite comme les autres.</p>\n<p>En attendant, vous pouvez lire dans votre navigateur avec <a href=\"read/\">Lire en ligne</a>.<!--onion--> Sur iPhone, ouvrez ce site dans <em>Onion Browser</em>, le navigateur recommandé par le Tor Project pour iOS. Il peut aussi lire à voix haute, si vous choisissez de télécharger la voix lors de cette visite.<!--/onion--><!--i2p--> Il n’existe pas de navigateur I2P pour iPhone : ouvrez plutôt notre site onion dans <em>Onion Browser</em>.<!--/i2p--><!--web--> Il lit aussi à voix haute, avec les voix de l’application qui fonctionnent dans votre navigateur.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone et iPad (iOS) <span class=\"soon-tag\">Bientôt</span></h2>\n<p class=\"req\">Une version pour iPhone et iPad est en préparation, et elle sera gratuite comme les autres.</p>\n<p>En attendant, vous pouvez lire dans votre navigateur avec <a href=\"read/\">Lire en ligne</a>.<!--onion--> Sur iPhone, ouvrez ce site dans <em>Onion Browser</em>, le navigateur recommandé par le Tor Project pour iOS. Il peut aussi lire à voix haute, si vous choisissez de télécharger la voix lors de cette visite.<!--/onion--><!--i2p--> Il n’existe pas de navigateur I2P pour iPhone : ouvrez plutôt notre site onion dans <em>Onion Browser</em>.<!--/i2p--><!--web--> Il lit aussi à voix haute, avec les voix de l’application qui fonctionnent dans votre navigateur. Pour la garder sur votre iPhone ou iPad comme une application, ouvrez <a href=\"read/\">Lire en ligne</a> dans Safari, touchez <strong>Partager</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (sous iOS 26, il se trouve sous le bouton <strong>⋯</strong>), puis <strong>Sur l'écran d'accueil</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bible",
     "language": "Langue",
@@ -163,5 +163,18 @@
     "authentic": "Comment nous les gardons fidèles",
     "corrections": "Corrections",
     "bsb": "La BSB"
+  },
+  "sources": {
+    "title": "Bibliothèque des sources",
+    "note": "Chaque texte original conservé tel que nous l'avons reçu de la source, avec son lien, préservé au mieux de nos possibilités.",
+    "from": "Provenance",
+    "downloaded": "Téléchargé",
+    "sha": "SHA-256",
+    "earlier": "Notre première importation de cette Bible (9–10 décembre 2026) utilisait un téléchargement antérieur qui n'a pas été conservé ; cette copie peut en différer légèrement."
+  },
+  "archived": {
+    "title": "Éditions archivées",
+    "intro": "Les éditions antérieures sont conservées pour garder une trace à des fins de transparence et de suivi des audits par des tiers.",
+    "edition": "édition {n}"
   }
 }

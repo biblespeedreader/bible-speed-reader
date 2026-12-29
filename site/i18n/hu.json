@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Bontsa ki: <code>tar -xzf {source}</code></li>\n  <li>Olvassa el a benne lévő <code>README.md</code> fájlt: felsorolja, mire van szüksége az egyes buildeknek (Rust, Node.js, Androidhoz pedig Android SDK és NDK).</li>\n  <li>Készítse el a <code>tools/build-release.sh</code> paranccsal, például <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>A hangmodellek és a beszédmotor nem a mi kódunk, ezért nincsenek benne: a <code>tools/fetch-voices.sh</code> és a <code>tools/fetch-onnxruntime.sh</code> letölti őket, és minden fájlt a forráskódban felsorolt ellenőrzőösszegek alapján ellenőriz.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone és iPad (iOS) <span class=\"soon-tag\">Hamarosan</span></h2>\n<p class=\"req\">Készül egy változat iPhone-ra és iPadre, és ugyanúgy ingyenes lesz, mint a többi.</p>\n<p>Addig is olvashat a böngészőjében az <a href=\"read/\">Online olvasás</a> funkcióval.<!--onion--> iPhone-on nyissa meg ezt a webhelyet az <em>Onion Browser</em> alkalmazásban, amelyet a Tor Project iOS-re ajánl. Fel is tud olvasni, ha azon a látogatáson úgy dönt, hogy letölti a hangot.<!--/onion--><!--i2p--> iPhone-ra nincs I2P böngésző: helyette nyissa meg onion webhelyünket az <em>Onion Browser</em> alkalmazásban.<!--/i2p--><!--web--> Fel is olvas, az alkalmazás saját hangjaival, amelyek a böngészőjében futnak.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone és iPad (iOS) <span class=\"soon-tag\">Hamarosan</span></h2>\n<p class=\"req\">Készül egy változat iPhone-ra és iPadre, és ugyanúgy ingyenes lesz, mint a többi.</p>\n<p>Addig is olvashat a böngészőjében az <a href=\"read/\">Online olvasás</a> funkcióval.<!--onion--> iPhone-on nyissa meg ezt a webhelyet az <em>Onion Browser</em> alkalmazásban, amelyet a Tor Project iOS-re ajánl. Fel is tud olvasni, ha azon a látogatáson úgy dönt, hogy letölti a hangot.<!--/onion--><!--i2p--> iPhone-ra nincs I2P böngésző: helyette nyissa meg onion webhelyünket az <em>Onion Browser</em> alkalmazásban.<!--/i2p--><!--web--> Fel is olvas, az alkalmazás saját hangjaival, amelyek a böngészőjében futnak. Ha alkalmazásként szeretné az iPhone-ján vagy iPadjén tartani, nyissa meg a(z) <a href=\"read/\">Online olvasás</a> oldalt a Safariban, koppintson a <strong>Megosztás</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> gombra (iOS 26-ban a <strong>⋯</strong> gomb alatt van), majd a <strong>Főképernyőhöz adás</strong> lehetőségre.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblia",
     "language": "Nyelv",
@@ -163,5 +163,18 @@
     "authentic": "Hogyan őrizzük meg változatlanul",
     "corrections": "Javítások",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Forrástár",
+    "note": "Minden eredeti szöveg úgy megőrizve, ahogyan a forrástól kaptuk, a hivatkozásával együtt, legjobb tudásunk szerint.",
+    "from": "Forrás",
+    "downloaded": "Letöltve",
+    "sha": "SHA-256",
+    "earlier": "E Biblia első importálása (2026. december 9–10.) egy korábbi letöltést használt, amelyet nem őriztünk meg; ez a példány kissé eltérhet tőle."
+  },
+  "archived": {
+    "title": "Archivált kiadások",
+    "intro": "A korábbi kiadásokat az átláthatóság nyilvántartása és a külső auditok követése érdekében megőrizzük.",
+    "edition": "{n}. kiadás"
   }
 }

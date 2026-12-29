@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Ku buɗe ta: <code>tar -xzf {source}</code></li>\n  <li>Ku karanta <code>README.md</code> da ke ciki: yana lissafa abin da kowane gini yake buƙata (Rust, Node.js, kuma don Android, Android SDK da NDK).</li>\n  <li>Ku gina da <code>tools/build-release.sh</code>, misali <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Samfuran murya da injin magana ba lambarmu ba ne, don haka ba sa ciki: <code>tools/fetch-voices.sh</code> da <code>tools/fetch-onnxruntime.sh</code> suna sauke su kuma suna duba kowane fayil da checksum da aka rubuta a cikin lambar tushe.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone da iPad (iOS) <span class=\"soon-tag\">Nan ba da jimawa ba</span></h2>\n<p class=\"req\">Muna shirya sigar iPhone da iPad, kuma za ta zama kyauta kamar sauran.</p>\n<p>Kafin nan, kuna iya karantawa a burauzarku da <a href=\"read/\">Karanta a intanet</a>.<!--onion--> A iPhone, ku buɗe wannan shafi a <em>Onion Browser</em>, burauzar da Tor Project ke ba da shawara don iOS. Tana iya karantawa da babbar murya ma, idan kun zaɓi ku sauke murya a wannan ziyara.<!--/onion--><!--i2p--> Babu burauzar I2P don iPhone: maimakon haka ku buɗe shafin onion ɗinmu a <em>Onion Browser</em>.<!--/i2p--><!--web--> Tana karantawa da babbar murya ma, da muryoyin manhajar kanta da ke aiki a burauzarku.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone da iPad (iOS) <span class=\"soon-tag\">Nan ba da jimawa ba</span></h2>\n<p class=\"req\">Muna shirya sigar iPhone da iPad, kuma za ta zama kyauta kamar sauran.</p>\n<p>Kafin nan, kuna iya karantawa a burauzarku da <a href=\"read/\">Karanta a intanet</a>.<!--onion--> A iPhone, ku buɗe wannan shafi a <em>Onion Browser</em>, burauzar da Tor Project ke ba da shawara don iOS. Tana iya karantawa da babbar murya ma, idan kun zaɓi ku sauke murya a wannan ziyara.<!--/onion--><!--i2p--> Babu burauzar I2P don iPhone: maimakon haka ku buɗe shafin onion ɗinmu a <em>Onion Browser</em>.<!--/i2p--><!--web--> Tana karantawa da babbar murya ma, da muryoyin manhajar kanta da ke aiki a burauzarku. Don ajiye shi a iPhone ko iPad kamar manhaja, buɗe <a href=\"read/\">Karanta a intanet</a> a Safari, taɓa <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (a iOS 26 yana ƙarƙashin maɓallin <strong>⋯</strong>), sannan <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Littafi Mai Tsarki",
     "language": "Harshe",
@@ -163,5 +163,18 @@
     "authentic": "Yadda muke kiyaye amincinsu",
     "corrections": "Gyare-gyare",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Ɗakin Tushen Rubutu",
+    "note": "Kowane rubutu na asali an adana shi kamar yadda muka karɓe shi daga tushensa, tare da mahaɗinsa, iya ƙoƙarinmu.",
+    "from": "Daga",
+    "downloaded": "An sauke",
+    "sha": "SHA-256",
+    "earlier": "Shigowar farko da muka yi wa wannan Littafi Mai Tsarki (9–10 Disamba 2026) ta yi amfani da saukewar da ta gabata wadda ba a adana ba; wannan kwafin zai iya ɗan bambanta da ita."
+  },
+  "archived": {
+    "title": "Bugu da aka adana",
+    "intro": "Ana adana bugu na baya don a riƙe bayanan gaskiya da kuma bin diddigin bincike na ɓangare na uku.",
+    "edition": "bugu na {n}"
   }
 }

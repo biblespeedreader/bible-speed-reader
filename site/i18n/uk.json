@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Розпакуйте: <code>tar -xzf {source}</code></li>\n  <li>Прочитайте <code>README.md</code> усередині: там сказано, що потрібно для кожної збірки (Rust, Node.js, а для Android — Android SDK і NDK).</li>\n  <li>Збирайте командою <code>tools/build-release.sh</code>, наприклад <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Моделі голосів і мовний рушій — не наш код, тому їх усередині немає: <code>tools/fetch-voices.sh</code> і <code>tools/fetch-onnxruntime.sh</code> завантажують їх і звіряють кожен файл із контрольними сумами, записаними у вихідному коді.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone та iPad (iOS) <span class=\"soon-tag\">Незабаром</span></h2>\n<p class=\"req\">Версія для iPhone та iPad готується, і вона буде безкоштовною, як і інші.</p>\n<p>А поки що можна читати в браузері через <a href=\"read/\">Читати онлайн</a>.<!--onion--> На iPhone відкрийте цей сайт в <em>Onion Browser</em> — браузері, який Tor Project радить для iOS. Він теж уміє читати вголос, якщо ви вирішите завантажити голос під час цього візиту.<!--/onion--><!--i2p--> Браузера I2P для iPhone немає: відкрийте натомість наш onion-сайт в <em>Onion Browser</em>.<!--/i2p--><!--web--> Він теж читає вголос — власними голосами застосунку, що працюють у вашому браузері.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone та iPad (iOS) <span class=\"soon-tag\">Незабаром</span></h2>\n<p class=\"req\">Версія для iPhone та iPad готується, і вона буде безкоштовною, як і інші.</p>\n<p>А поки що можна читати в браузері через <a href=\"read/\">Читати онлайн</a>.<!--onion--> На iPhone відкрийте цей сайт в <em>Onion Browser</em> — браузері, який Tor Project радить для iOS. Він теж уміє читати вголос, якщо ви вирішите завантажити голос під час цього візиту.<!--/onion--><!--i2p--> Браузера I2P для iPhone немає: відкрийте натомість наш onion-сайт в <em>Onion Browser</em>.<!--/i2p--><!--web--> Він теж читає вголос — власними голосами застосунку, що працюють у вашому браузері. Щоб мати його на iPhone чи iPad як застосунок, відкрийте <a href=\"read/\">Читати онлайн</a> у Safari, торкніться <strong>Поширити</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (в iOS 26 — під кнопкою <strong>⋯</strong>), потім <strong>На початковий екран</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Біблія",
     "language": "Мова",
@@ -163,5 +163,18 @@
     "authentic": "Як ми зберігаємо їх незмінними",
     "corrections": "Виправлення",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Бібліотека джерел",
+    "note": "Кожен первинний текст збережено таким, яким ми отримали його з джерела, разом із посиланням, наскільки це в наших силах.",
+    "from": "Джерело",
+    "downloaded": "Завантажено",
+    "sha": "SHA-256",
+    "earlier": "Наш перший імпорт цієї Біблії (9–10 грудня 2026 р.) використовував раніше завантаження, яке не збереглося; ця копія може трохи від нього відрізнятися."
+  },
+  "archived": {
+    "title": "Архівні видання",
+    "intro": "Попередні видання зберігаються, щоб мати запис для прозорості та для відстеження незалежних перевірок.",
+    "edition": "видання {n}"
   }
 }

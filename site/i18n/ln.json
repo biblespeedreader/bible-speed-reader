@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Fungolá yango: <code>tar -xzf {source}</code></li>\n  <li>Tangá <code>README.md</code> na kati: etángi oyo botongi moko na moko esengeli na yango (Rust, Node.js, mpe mpo na Android Android SDK mpe NDK).</li>\n  <li>Tongá na <code>tools/build-release.sh</code>, ndakisa <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ba-modèle ya mongongo mpe moteur ya koloba ezali kode na biso te, yango wana ezali na kati te: <code>tools/fetch-voices.sh</code> mpe <code>tools/fetch-onnxruntime.sh</code> ekitisaka yango mpe etalaka fichier nyonso na ba-checksum oyo ekomami na kode ya ebandeli.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone mpe iPad (iOS) <span class=\"soon-tag\">Ekoya kala mingi te</span></h2>\n<p class=\"req\">Version mpo na iPhone mpe iPad ezali kobongisama, mpe ekozala ya ofele lokola mosusu.</p>\n<p>Kino tango wana okoki kotanga na navigatɛrɛ na yo na <a href=\"read/\">Tanga na internet</a>.<!--onion--> Na iPhone, fungolá site oyo na <em>Onion Browser</em>, navigatɛrɛ oyo Tor Project epesaka toli mpo na iOS. Ekoki mpe kotanga na mongongo makasi, soki oponi kokitisa mongongo na mbala wana.<!--/onion--><!--i2p--> Navigatɛrɛ ya I2P mpo na iPhone ezali te: fungolá site na biso ya onion na <em>Onion Browser</em> na esika na yango.<!--/i2p--><!--web--> Etangaka mpe na mongongo makasi, na mingongo ya appli moko oyo esalaka na navigatɛrɛ na yo.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone mpe iPad (iOS) <span class=\"soon-tag\">Ekoya kala mingi te</span></h2>\n<p class=\"req\">Version mpo na iPhone mpe iPad ezali kobongisama, mpe ekozala ya ofele lokola mosusu.</p>\n<p>Kino tango wana okoki kotanga na navigatɛrɛ na yo na <a href=\"read/\">Tanga na internet</a>.<!--onion--> Na iPhone, fungolá site oyo na <em>Onion Browser</em>, navigatɛrɛ oyo Tor Project epesaka toli mpo na iOS. Ekoki mpe kotanga na mongongo makasi, soki oponi kokitisa mongongo na mbala wana.<!--/onion--><!--i2p--> Navigatɛrɛ ya I2P mpo na iPhone ezali te: fungolá site na biso ya onion na <em>Onion Browser</em> na esika na yango.<!--/i2p--><!--web--> Etangaka mpe na mongongo makasi, na mingongo ya appli moko oyo esalaka na navigatɛrɛ na yo. Mpo na kobomba yango na iPhone to iPad na yo lokola programɛ, fungolá <a href=\"read/\">Tanga na internet</a> na Safari, finá <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (na iOS 26 ezali na nse ya butɔ <strong>⋯</strong>), sima <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblia",
     "language": "Monoko",
@@ -163,5 +163,18 @@
     "authentic": "Ndenge tobatelaka yango ya solo",
     "corrections": "Bobongisi",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Bibliotɛ́kɛ ya Masíko",
+    "note": "Mokanda mokomoko ya ebandeli ebombami ndenge tozwaki yango na esíká ewutaki, elongo na lingi na yango, ndenge tokoki.",
+    "from": "Ewutí",
+    "downloaded": "Ekitisami",
+    "sha": "SHA-256",
+    "earlier": "Mbala ya liboso tokɔtisaki Biblia oyo (9–10 Desɛ́mbɛ 2026), tosalelaki mokanda oyo ekitisamaki liboso mpe ebombamaki te; kopi oyo ekoki kokesana mwa moke na yango."
+  },
+  "archived": {
+    "title": "Mabimisi oyo ebombami",
+    "intro": "Mabimisi ya kala ebombamaka mpo na kobatela makomi ya polele mpe mpo na kolanda botaleli ya bato mosusu.",
+    "edition": "libimisi {n}"
   }
 }

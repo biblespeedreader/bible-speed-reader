@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>निकाल्नुहोस्: <code>tar -xzf {source}</code></li>\n  <li>भित्रको <code>README.md</code> पढ्नुहोस्: हरेक बिल्डलाई के चाहिन्छ भनेर यसले सूची दिन्छ (Rust, Node.js, र Android का लागि Android SDK र NDK)।</li>\n  <li><code>tools/build-release.sh</code> ले बनाउनुहोस्, जस्तै <code>tools/build-release.sh linux</code>।</li>\n</ol>\n<p>आवाज मोडेलहरू र बोली इन्जिन हाम्रो कोड होइनन्, त्यसैले समावेश छैनन्: <code>tools/fetch-voices.sh</code> र <code>tools/fetch-onnxruntime.sh</code> ले तिनलाई डाउनलोड गरी हरेक फाइल स्रोतमा सूचीबद्ध चेकसमहरूसँग जाँच्छन्।</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone र iPad (iOS) <span class=\"soon-tag\">छिट्टै</span></h2>\n<p class=\"req\">iPhone र iPad का लागि संस्करण आउँदैछ, र यो अरू जस्तै नि:शुल्क हुनेछ।</p>\n<p>त्यतिन्जेल, तपाईं <a href=\"read/\">अनलाइन पढ्नुहोस्</a> मार्फत आफ्नो ब्राउजरमा पढ्न सक्नुहुन्छ।<!--onion--> iPhone मा, यो साइट <em>Onion Browser</em> मा खोल्नुहोस्, जुन iOS का लागि Tor Project ले सिफारिस गरेको ब्राउजर हो। त्यो भ्रमणमा आवाज डाउनलोड गर्न रोज्नुभयो भने यसले ठूलो स्वरमा पनि पढ्न सक्छ।<!--/onion--><!--i2p--> iPhone का लागि I2P ब्राउजर छैन: बरु हाम्रो अनियन साइट <em>Onion Browser</em> मा खोल्नुहोस्।<!--/i2p--><!--web--> यसले तपाईंको ब्राउजरमा चल्ने एपकै आवाजहरूले ठूलो स्वरमा पनि पढ्छ।<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone र iPad (iOS) <span class=\"soon-tag\">छिट्टै</span></h2>\n<p class=\"req\">iPhone र iPad का लागि संस्करण आउँदैछ, र यो अरू जस्तै नि:शुल्क हुनेछ।</p>\n<p>त्यतिन्जेल, तपाईं <a href=\"read/\">अनलाइन पढ्नुहोस्</a> मार्फत आफ्नो ब्राउजरमा पढ्न सक्नुहुन्छ।<!--onion--> iPhone मा, यो साइट <em>Onion Browser</em> मा खोल्नुहोस्, जुन iOS का लागि Tor Project ले सिफारिस गरेको ब्राउजर हो। त्यो भ्रमणमा आवाज डाउनलोड गर्न रोज्नुभयो भने यसले ठूलो स्वरमा पनि पढ्न सक्छ।<!--/onion--><!--i2p--> iPhone का लागि I2P ब्राउजर छैन: बरु हाम्रो अनियन साइट <em>Onion Browser</em> मा खोल्नुहोस्।<!--/i2p--><!--web--> यसले तपाईंको ब्राउजरमा चल्ने एपकै आवाजहरूले ठूलो स्वरमा पनि पढ्छ। यसलाई एपजस्तै आफ्नो iPhone वा iPad मा राख्न, Safari मा <a href=\"read/\">अनलाइन पढ्नुहोस्</a> खोल्नुहोस्, <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> थिच्नुहोस् (iOS 26 मा यो <strong>⋯</strong> बटनभित्र छ), त्यसपछि <strong>Add to Home Screen</strong> थिच्नुहोस्।<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "बाइबल",
     "language": "भाषा",
@@ -163,5 +163,18 @@
     "authentic": "हामी तिनलाई कसरी अपरिवर्तित राख्छौँ",
     "corrections": "सुधारहरू",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "स्रोत पुस्तकालय",
+    "note": "हरेक मूल पाठ स्रोतबाट जस्तो पायौँ त्यस्तै, यसको लिङ्कसहित, सकेसम्म सुरक्षित राखिएको छ।",
+    "from": "स्रोत",
+    "downloaded": "डाउनलोड",
+    "sha": "SHA-256",
+    "earlier": "यस बाइबलको हाम्रो पहिलो आयात (९–१० डिसेम्बर २०२६) मा पहिलेको डाउनलोड प्रयोग भएको थियो, जुन राखिएन; यो प्रति त्यसभन्दा अलिकति फरक हुन सक्छ।"
+  },
+  "archived": {
+    "title": "संग्रहित संस्करणहरू",
+    "intro": "पारदर्शिताको अभिलेख राख्न र तेस्रो पक्षको लेखापरीक्षण पछ्याउन अघिल्ला संस्करणहरू राखिन्छन्।",
+    "edition": "संस्करण {n}"
   }
 }

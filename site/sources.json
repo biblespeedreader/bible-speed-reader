@@ -1,0 +1,1642 @@
+{
+ "angbiblia": [
+  {
+   "file": "tagangbiblia.zip",
+   "archive": "crosswire/tagangbiblia.zip",
+   "sha256": "f387b9b93938dba7aba9729d6942f893665c3bf207d77a7fd52421a6a580f874",
+   "size": 1489402,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/tagangbiblia.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "asv": [
+  {
+   "file": "eng-asv_usfm.zip",
+   "archive": "eng-asv/eng-asv_usfm.zip",
+   "sha256": "61922caa2ecb1c052314dfcc2ec57e49fe95dc9e5564e92c17d4ac2ac2a10f63",
+   "size": 2875179,
+   "origin": "https://ebible.org/Scriptures/eng-asv_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "eng-asv_vpl.zip",
+   "archive": "eng-asv/eng-asv_vpl.zip",
+   "sha256": "7102251c55f754e4799c5803bce501b0877e632508e0ac684822e5800ca1f7be",
+   "size": 4333692,
+   "origin": "https://ebible.org/Scriptures/eng-asv_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "ayt": [
+  {
+   "file": "indayt_usfm.zip",
+   "archive": "indayt/indayt_usfm.zip",
+   "sha256": "1e6f404288b142122e3053ac3d946c51474b5b8b14a5fedb53584f9fd3282d99",
+   "size": 1575055,
+   "origin": "https://ebible.org/Scriptures/indayt_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "indayt_vpl.zip",
+   "archive": "indayt/indayt_vpl.zip",
+   "sha256": "c9e59bb0e9890ade1e2d4f0e32bd008477ea2eea821935d0f70553fd7e03a277",
+   "size": 4439946,
+   "origin": "https://ebible.org/Scriptures/indayt_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "bkr": [
+  {
+   "file": "ces1613_usfm.zip",
+   "archive": "ces1613/ces1613_usfm.zip",
+   "sha256": "3767ecbd9306240c3d1b1e26ddf59f62bb3df8d339469be2b623e0e3b911b549",
+   "size": 1500919,
+   "origin": "https://ebible.org/Scriptures/ces1613_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ces1613_vpl.zip",
+   "archive": "ces1613/ces1613_vpl.zip",
+   "sha256": "4e2fa0a9035e33f535a38d93501d292e4b300c78521e1b7abff52cbaaa811b19",
+   "size": 4668068,
+   "origin": "https://ebible.org/Scriptures/ces1613_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "blivre": [
+  {
+   "file": "porbr2018_usfm.zip",
+   "archive": "porbr2018/porbr2018_usfm.zip",
+   "sha256": "806c23cea78938186e131c3b6b42e94fedc7c75c86f211dfcff4f5f58ff4f1c4",
+   "size": 1474569,
+   "origin": "https://ebible.org/Scriptures/porbr2018_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "porbr2018_vpl.zip",
+   "archive": "porbr2018/porbr2018_vpl.zip",
+   "sha256": "1402b4acf96f9977181615a84dee030af0e06beed8cfde825a7e024cc205e0fa",
+   "size": 4391181,
+   "origin": "https://ebible.org/Scriptures/porbr2018_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "bncv": [
+  {
+   "file": "benobcv_usfm.zip",
+   "archive": "benobcv/benobcv_usfm.zip",
+   "sha256": "69ae6704bffce88bdfdd3bc7c4e9b3b1653b2ac2cd1ea42de807c01335a4470e",
+   "size": 2106643,
+   "origin": "https://ebible.org/Scriptures/benobcv_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "benobcv_vpl.zip",
+   "archive": "benobcv/benobcv_vpl.zip",
+   "sha256": "634dd727c4fe778a8bef6f1639e68f4ed6a5e9f2bc9f8d458ae9571ec3dd2a5a",
+   "size": 6079940,
+   "origin": "https://ebible.org/Scriptures/benobcv_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "bsb": [
+  {
+   "file": "engbsb_usfm.zip",
+   "archive": "engbsb/engbsb_usfm.zip",
+   "sha256": "6afa872ce853160e8ef3b7c8f7a18fcaf37ee1de97ec1dd1fab272275e860564",
+   "size": 3021646,
+   "origin": "https://ebible.org/Scriptures/engbsb_usfm.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "byz": [
+  {
+   "file": "bmt.tar.gz",
+   "archive": "byztxt/bmt.tar.gz",
+   "sha256": "7b1f01a3f4e6283ab4302ca654d1a56f0078edb0ae2364fc8f505e8a647446f2",
+   "size": 28647212,
+   "origin": "https://github.com/byztxt/byzantine-majority-text (the repository, as an archive)",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "ccbs": [
+  {
+   "file": "cmncbs_usfm.zip",
+   "archive": "cmncbs/cmncbs_usfm.zip",
+   "sha256": "418bfc775ad0a65080dc27802b0ff9aeac88641be0de53696b6eb1da1283ce2a",
+   "size": 1422077,
+   "origin": "https://ebible.org/Scriptures/cmncbs_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "cmncbs_vpl.zip",
+   "archive": "cmncbs/cmncbs_vpl.zip",
+   "sha256": "660acfe723a0fa1f5aa4b062c3d13baafa1af07805edf43d6befdc1208e866fc",
+   "size": 4148159,
+   "origin": "https://ebible.org/Scriptures/cmncbs_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "ccbt": [
+  {
+   "file": "cmncbt_usfm.zip",
+   "archive": "cmncbt/cmncbt_usfm.zip",
+   "sha256": "ff572d70f636f61d3556aa089d7a19135935c0abfe4118a995018e7a8b56b719",
+   "size": 1425512,
+   "origin": "https://ebible.org/Scriptures/cmncbt_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "cmncbt_vpl.zip",
+   "archive": "cmncbt/cmncbt_vpl.zip",
+   "sha256": "69805f900ec2cf67f9edcf9eee684429c702633f05d99cc01a00d226ee336be6",
+   "size": 4157235,
+   "origin": "https://ebible.org/Scriptures/cmncbt_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "cebulb": [
+  {
+   "file": "cebulb_usfm.zip",
+   "archive": "cebulb/cebulb_usfm.zip",
+   "sha256": "a1ddea146873b6ca90915d6818faec58d6e4b50a9cecea2c9ed8fbb85f6f7bc0",
+   "size": 1523915,
+   "origin": "https://ebible.org/Scriptures/cebulb_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "cebulb_vpl.zip",
+   "archive": "cebulb/cebulb_vpl.zip",
+   "sha256": "bc6165a058fcab2bed5fd536674db9253cc6065f2e2ade7cbc62b283e05f930f",
+   "size": 4742807,
+   "origin": "https://ebible.org/Scriptures/cebulb_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "ckbsv": [
+  {
+   "file": "ckb_usfm.zip",
+   "archive": "ckb/ckb_usfm.zip",
+   "sha256": "1189279047e3356c2470bc36ceb237c13aa7bdc96a7730a2faf099c51a7e2066",
+   "size": 1748158,
+   "origin": "https://ebible.org/Scriptures/ckb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ckb_vpl.zip",
+   "archive": "ckb/ckb_vpl.zip",
+   "sha256": "1d29c8658468f8f4ba03b380d3ed1fcc4289e65613432f8eb03791d657a01167",
+   "size": 4896481,
+   "origin": "https://ebible.org/Scriptures/ckb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "cuvs": [
+  {
+   "file": "cmn-cu89s_usfm.zip",
+   "archive": "cmn-cu89s/cmn-cu89s_usfm.zip",
+   "sha256": "569bca1d5e5b33142b63d2856ba4a9f53c8087c66c1f53f9e4ed8f44630555f9",
+   "size": 1401620,
+   "origin": "https://ebible.org/Scriptures/cmn-cu89s_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "cmn-cu89s_vpl.zip",
+   "archive": "cmn-cu89s/cmn-cu89s_vpl.zip",
+   "sha256": "cc7b6514be85e485014a42b3b1756555c99066a86044a57ae66e6494b22f0d67",
+   "size": 4121119,
+   "origin": "https://ebible.org/Scriptures/cmn-cu89s_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "cuvt": [
+  {
+   "file": "cmn-cu89t_usfm.zip",
+   "archive": "cmn-cu89t/cmn-cu89t_usfm.zip",
+   "sha256": "75debd33c2d9930574e87b476d69f401081f5fc9f54b1abde24840241f3708a7",
+   "size": 1404278,
+   "origin": "https://ebible.org/Scriptures/cmn-cu89t_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "cmn-cu89t_vpl.zip",
+   "archive": "cmn-cu89t/cmn-cu89t_vpl.zip",
+   "sha256": "d20c9c66e077a5ffc6a932fe331d9efc35b28cd0a89bb833beb50b88fdc13985",
+   "size": 4128773,
+   "origin": "https://ebible.org/Scriptures/cmn-cu89t_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "dan1871": [
+  {
+   "file": "DA_OT1871.OSIS.xml",
+   "archive": "emg-da1871/DA_OT1871.OSIS.xml",
+   "sha256": "440b77b33b06a1ce237ad00b036524827722df7413f383f643c0e6b038ce4267",
+   "size": 4971044,
+   "origin": "https://github.com/emg/Danish-Bible-OT-1871",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "DA_NT1907.OSIS.xml",
+   "archive": "emg-da1871/DA_NT1907.OSIS.xml",
+   "sha256": "e86194ce6a847efcbf94a560817eea717ce001c970df3e71130ef79fe54f026f",
+   "size": 1602932,
+   "origin": "https://github.com/emg/Danish-Bible-NT-1907",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "dawro": [
+  {
+   "file": "dwrl_usfm.zip",
+   "archive": "dwrl/dwrl_usfm.zip",
+   "sha256": "e43b401451ace459cde044dad1f6b38ec7a1c12e88d286c685ddcd7b90722a44",
+   "size": 1554776,
+   "origin": "https://ebible.org/Scriptures/dwrl_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "dwrl_vpl.zip",
+   "archive": "dwrl/dwrl_vpl.zip",
+   "sha256": "649cae20f5f4245d8b107d85aaf931f9c9432c681c7edf4cb56a767c64c31356",
+   "size": 4313137,
+   "origin": "https://ebible.org/Scriptures/dwrl_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "diodati": [
+  {
+   "file": "ita1885_usfm.zip",
+   "archive": "ita1885/ita1885_usfm.zip",
+   "sha256": "c40cc75764ca14f3c4d1dfcb616de87455766b33f54042517f5522db7d3e50db",
+   "size": 1929168,
+   "origin": "https://ebible.org/Scriptures/ita1885_usfm.zip",
+   "downloaded": "2026-12-10"
+  }
+ ],
+ "dk1868": [
+  {
+   "file": "srp1868_usfm.zip",
+   "archive": "srp1868/srp1868_usfm.zip",
+   "sha256": "802c5415b37efb4ce6e776547811e75922fbb92af31e207216e1dfb8c42f8a33",
+   "size": 1595273,
+   "origin": "https://ebible.org/Scriptures/srp1868_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "srp1868_vpl.zip",
+   "archive": "srp1868/srp1868_vpl.zip",
+   "sha256": "39951281b40c48ba4c558f03bbbad98ee103803fad948e61510059f214d7b667",
+   "size": 4709494,
+   "origin": "https://ebible.org/Scriptures/srp1868_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "elb1905": [
+  {
+   "file": "deuelo_usfm.zip",
+   "archive": "deuelo/deuelo_usfm.zip",
+   "sha256": "220fb1aa8b1ce2801999d0d16853d25978be63f7d417a9872d4738239238d3a4",
+   "size": 1505233,
+   "origin": "https://ebible.org/Scriptures/deuelo_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "deuelo_vpl.zip",
+   "archive": "deuelo/deuelo_vpl.zip",
+   "sha256": "246024fc088870fad4dffb9d3fa44e11e8e027867eaf2f70b129331a6f45e898",
+   "size": 4689324,
+   "origin": "https://ebible.org/Scriptures/deuelo_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "estnt": [
+  {
+   "file": "ekk_usfm.zip",
+   "archive": "ekk/ekk_usfm.zip",
+   "sha256": "65feca5b8a77317b1cd60452f6c504aaf83d1f6c618ee49f9b1d191459b35769",
+   "size": 399126,
+   "origin": "https://ebible.org/Scriptures/ekk_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "ekk_vpl.zip",
+   "archive": "ekk/ekk_vpl.zip",
+   "sha256": "8c918f9e9200ec51b112187faf6326b2001dc6d9efec3fdad47b17a46b658f61",
+   "size": 1115387,
+   "origin": "https://ebible.org/Scriptures/ekk_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "fbv": [
+  {
+   "file": "engfbv_usfm.zip",
+   "archive": "engfbv/engfbv_usfm.zip",
+   "sha256": "2907f43aeb1c9ed804a84e482bdbcd50ddbce7dea3173c96c80835d2a4d861c4",
+   "size": 3081515,
+   "origin": "https://ebible.org/Scriptures/engfbv_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "engfbv_vpl.zip",
+   "archive": "engfbv/engfbv_vpl.zip",
+   "sha256": "4764a7de2954804eaa40a69fe2b734ed6ef15ad9d204f85d539cde594fa89689",
+   "size": 4485400,
+   "origin": "https://ebible.org/Scriptures/engfbv_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "finpr": [
+  {
+   "file": "finpr.zip",
+   "archive": "crosswire/finpr.zip",
+   "sha256": "a568258b7c809c1ad1c5dc7b3bdb7141d99c643919c77762488e0c83c0009314",
+   "size": 1908602,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/finpr.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "gamo": [
+  {
+   "file": "gmvl_usfm.zip",
+   "archive": "gmvl/gmvl_usfm.zip",
+   "sha256": "9256727e78dfdf38eaf696bfc8b631c1221ab5b8810f2dddbd900ad6ceee5368",
+   "size": 1523190,
+   "origin": "https://ebible.org/Scriptures/gmvl_usfm.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "gazcb": [
+  {
+   "file": "gaz_usfm.zip",
+   "archive": "gaz/gaz_usfm.zip",
+   "sha256": "4e35ef0bcf228e7731a2ec17ff2bc8390d268df06de5e8e6a9174ee498f7c7f6",
+   "size": 1555184,
+   "origin": "https://ebible.org/Scriptures/gaz_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "gaz_vpl.zip",
+   "archive": "gaz/gaz_vpl.zip",
+   "sha256": "cf9af91f610b0e8f6fd152b4519a98946b389357f5fcc8306301d3aacfc44406",
+   "size": 4522782,
+   "origin": "https://ebible.org/Scriptures/gaz_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "gdanska": [
+  {
+   "file": "polgdanska.zip",
+   "archive": "crosswire/polgdanska.zip",
+   "sha256": "7ff221fb7638b42cead7f24283e9bc5c58570b674c49132f1c057ff8be0a716d",
+   "size": 1527305,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/polgdanska.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "gofa": [
+  {
+   "file": "gofl_usfm.zip",
+   "archive": "gofl/gofl_usfm.zip",
+   "sha256": "f50615a39c8e35db04f2938b509e53ee785a4ea640adae1e61a0820a38396cae",
+   "size": 1349907,
+   "origin": "https://ebible.org/Scriptures/gofl_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "gofl_vpl.zip",
+   "archive": "gofl/gofl_vpl.zip",
+   "sha256": "39aa2323aac67ca32c66765d13a9c40ed77befe894b009f9866eb26c419472d1",
+   "size": 3848793,
+   "origin": "https://ebible.org/Scriptures/gofl_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "gujirv": [
+  {
+   "file": "guj2017_usfm.zip",
+   "archive": "guj2017/guj2017_usfm.zip",
+   "sha256": "5787ebfd350f5083770a6a81d7929606ca42242398ef52e7ee6f1c42f5bcbe46",
+   "size": 2060955,
+   "origin": "https://ebible.org/Scriptures/guj2017_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "guj2017_vpl.zip",
+   "archive": "guj2017/guj2017_vpl.zip",
+   "sha256": "7b6ef77e1020ef82d22960fa577c9f07572c71e9a089761bb2b34df6c2f87efa",
+   "size": 5911784,
+   "origin": "https://ebible.org/Scriptures/guj2017_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "hat1985": [
+  {
+   "file": "hat_usfm.zip",
+   "archive": "hat/hat_usfm.zip",
+   "sha256": "674541abc432f231f415fedff2ea48d55a375a8371e86d5707c379a48803e2ff",
+   "size": 1430258,
+   "origin": "https://ebible.org/Scriptures/hat_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "hat_vpl.zip",
+   "archive": "hat/hat_vpl.zip",
+   "sha256": "cde11d2633aa41db8cde053b0d47d0961803611d41d9bf434638b0fbe9c56dd2",
+   "size": 4460552,
+   "origin": "https://ebible.org/Scriptures/hat_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "haucb": [
+  {
+   "file": "hausa_usfm.zip",
+   "archive": "hausa/hausa_usfm.zip",
+   "sha256": "b908987a587b7b5b3150cf339a974c24d51609b1efcf47592a04f07991ec0cac",
+   "size": 1451538,
+   "origin": "https://ebible.org/Scriptures/hausa_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "hausa_vpl.zip",
+   "archive": "hausa/hausa_vpl.zip",
+   "sha256": "bc37d5bcb77b0ec06f3765dd63acdc36440ecf97dd56f7ab384aef51957bef57",
+   "size": 4208781,
+   "origin": "https://ebible.org/Scriptures/hausa_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "hinirv": [
+  {
+   "file": "hin2017_usfm.zip",
+   "archive": "hin2017/hin2017_usfm.zip",
+   "sha256": "94793c35e1b42e3f7a02c03ab7863234a9cf3e19b6610f61d1fa9104266a25e3",
+   "size": 2243254,
+   "origin": "https://ebible.org/Scriptures/hin2017_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "hin2017_vpl.zip",
+   "archive": "hin2017/hin2017_vpl.zip",
+   "sha256": "9c73d21209825897246cf22b71c15f0a7d73b3f194452ae907c1b21d7bb663d4",
+   "size": 5844944,
+   "origin": "https://ebible.org/Scriptures/hin2017_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "horner": [
+  {
+   "file": "copsahhorner.zip",
+   "archive": "crosswire/copsahhorner.zip",
+   "sha256": "4f074891e60cab8e59cb8ebaa64cb207ae990ae78270df5be290fb0a8e7d2132",
+   "size": 439256,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/copsahhorner.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "hunnt": [
+  {
+   "file": "hun_usfm.zip",
+   "archive": "hun/hun_usfm.zip",
+   "sha256": "3e76c1e57f5982f84d33f8640aa58c5e1ad0777fdf9a8b3519fa6cbde84c571a",
+   "size": 421256,
+   "origin": "https://ebible.org/Scriptures/hun_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "hun_vpl.zip",
+   "archive": "hun/hun_vpl.zip",
+   "sha256": "7cc81ffba31f66f5089e508e637733eb521cb5073be6fda6fbae047c27dd2ba1",
+   "size": 1170668,
+   "origin": "https://ebible.org/Scriptures/hun_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "ibocb": [
+  {
+   "file": "ibo_usfm.zip",
+   "archive": "ibo/ibo_usfm.zip",
+   "sha256": "c1f5a54d8c6af90d82488849104185669fefbe2d2e3f3f31a2ee63513bb756d8",
+   "size": 1658849,
+   "origin": "https://ebible.org/Scriptures/ibo_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ibo_vpl.zip",
+   "archive": "ibo/ibo_vpl.zip",
+   "sha256": "840982233e01d3725bfae07c5d8b97c482a1e5ec9be078d57b27466e0ecd3b5e",
+   "size": 4766481,
+   "origin": "https://ebible.org/Scriptures/ibo_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "indags": [
+  {
+   "file": "indags_usfm.zip",
+   "archive": "indags/indags_usfm.zip",
+   "sha256": "eb27a91d0022b36ab4cc64bb172b9b6f178a54b04105710886b6942bcc826a00",
+   "size": 453593,
+   "origin": "https://ebible.org/Scriptures/indags_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "indags_vpl.zip",
+   "archive": "indags/indags_vpl.zip",
+   "sha256": "0d93db60aec045e282225fdb2c1818cda63a3de435e732df1cc8376ec9573400",
+   "size": 1218203,
+   "origin": "https://ebible.org/Scriptures/indags_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "itafb": [
+  {
+   "file": "itafb_usfm.zip",
+   "archive": "2026-12-27/itafb/itafb_usfm.zip",
+   "sha256": "c3ddbe0f26bc9d784db3a6f0d37be2f328dbd227afbf8d71bbea9c9acb0f3f3f",
+   "size": 1808291,
+   "origin": "https://ebible.org/Scriptures/itafb_usfm.zip",
+   "downloaded": "2026-12-27"
+  }
+ ],
+ "jpnfb": [
+  {
+   "file": "jpnm_usfm.zip",
+   "archive": "jpnm/jpnm_usfm.zip",
+   "sha256": "319cb68df0023bcd0e8e93cb62485a64ee46e5e6af07949f87c8c59058a9236d",
+   "size": 1548835,
+   "origin": "https://ebible.org/Scriptures/jpnm_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "jpnm_vpl.zip",
+   "archive": "jpnm/jpnm_vpl.zip",
+   "sha256": "460a497adce0a03faf9e55a1c090b34bd3f0552735c7052c78ede2ede9b54ab9",
+   "size": 4553509,
+   "origin": "https://ebible.org/Scriptures/jpnm_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "judson": [
+  {
+   "file": "myajvb_usfm.zip",
+   "archive": "myajvb/myajvb_usfm.zip",
+   "sha256": "2532147b37f1d6b0673850831a4af101a5bb223ae47795ca4d0e62801d6da0ab",
+   "size": 2972022,
+   "origin": "https://ebible.org/Scriptures/myajvb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "myajvb_vpl.zip",
+   "archive": "myajvb/myajvb_vpl.zip",
+   "sha256": "b76222014f1975bf3ca2362e87358e9303ce4bc0ea6884d87327add17dfc9186",
+   "size": 6159393,
+   "origin": "https://ebible.org/Scriptures/myajvb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "kanirv": [
+  {
+   "file": "kanirv_usfm.zip",
+   "archive": "kanirv/kanirv_usfm.zip",
+   "sha256": "0b9793574f047b866745c73044e43ada2724d426bcfc53a7f9198c6a2c5be9d2",
+   "size": 2189725,
+   "origin": "https://ebible.org/Scriptures/kanirv_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "kanirv_vpl.zip",
+   "archive": "kanirv/kanirv_vpl.zip",
+   "sha256": "c5bf674eaa767b22946b5248ca13a641b88e49934bf423c24372ef55aa4f8fd6",
+   "size": 5996294,
+   "origin": "https://ebible.org/Scriptures/kanirv_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "karoli": [
+  {
+   "file": "hunkar.zip",
+   "archive": "crosswire/hunkar.zip",
+   "sha256": "db3d0f3d82168895e3c4092b7006ec4f4988474eeaa17542471c8fa41661d106",
+   "size": 2448161,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/hunkar.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "kjv": [
+  {
+   "file": "eng-kjv2006_usfm.zip",
+   "archive": "eng-kjv2006/eng-kjv2006_usfm.zip",
+   "sha256": "78f16ccdd16a03866285e103a0bb147480efaab6466d345e6de26a6cf0486d92",
+   "size": 2466536,
+   "origin": "https://ebible.org/Scriptures/eng-kjv2006_usfm.zip",
+   "downloaded": "2026-12-10"
+  }
+ ],
+ "kok": [
+  {
+   "file": "hrvbib_usfm.zip",
+   "archive": "hrvbib/hrvbib_usfm.zip",
+   "sha256": "dc1a83a951b02f767bff36b71c3c9cea93ef0aae7abb7835d153799b3bcaa322",
+   "size": 421064,
+   "origin": "https://ebible.org/Scriptures/hrvbib_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "hrvbib_vpl.zip",
+   "archive": "hrvbib/hrvbib_vpl.zip",
+   "sha256": "abfb5ba907ff473e42b0e2197ecca6c881869346e8bc6f289d04972847d4bf0b",
+   "size": 1137907,
+   "origin": "https://ebible.org/Scriptures/hrvbib_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "krv": [
+  {
+   "file": "ko_krv.json",
+   "archive": "krv-thiagobodruk/ko_krv.json",
+   "sha256": "5b76e6372773aca94806042de7874d2ae9e1f45b581bf5d0f2b3d0fb12e93d49",
+   "size": 4527062,
+   "origin": "https://github.com/thiagobodruk/bible/blob/master/json/ko_krv.json",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "kulish": [
+  {
+   "file": "ukr1871_usfm.zip",
+   "archive": "ukr1871/ukr1871_usfm.zip",
+   "sha256": "d76056f0169eeaf99dc9d897454412feb87ae549bff5b59a852574775752b797",
+   "size": 1731386,
+   "origin": "https://ebible.org/Scriptures/ukr1871_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ukr1871_vpl.zip",
+   "archive": "ukr1871/ukr1871_vpl.zip",
+   "sha256": "fa67cd81f932a4af4ceef74e87d461378ce2fc997d56828f29f676e73f9436ef",
+   "size": 5310190,
+   "origin": "https://ebible.org/Scriptures/ukr1871_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "lincb": [
+  {
+   "file": "lin_usfm.zip",
+   "archive": "lin/lin_usfm.zip",
+   "sha256": "8b0fc997776d2a21ac992389495968f75ce00e746afbd163867978df731f8f37",
+   "size": 1440700,
+   "origin": "https://ebible.org/Scriptures/lin_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "lin_vpl.zip",
+   "archive": "lin/lin_vpl.zip",
+   "sha256": "8a49edb1bdc926dd325e967aa94bdecb00237504848e79373db4f68aeb1438da",
+   "size": 4239492,
+   "origin": "https://ebible.org/Scriptures/lin_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "londona": [
+  {
+   "file": "epo_usfm.zip",
+   "archive": "epo/epo_usfm.zip",
+   "sha256": "bee41283379fb222f8c97720c674273e30533505cf50b3e1ddbb63382a957503",
+   "size": 1338441,
+   "origin": "https://ebible.org/Scriptures/epo_usfm.zip",
+   "downloaded": "2026-12-11"
+  },
+  {
+   "file": "epo_vpl.zip",
+   "archive": "epo/epo_vpl.zip",
+   "sha256": "2a528ebd138c27cd5d84d462d28cb2704a11d6834df80f986d794d558d12a6b9",
+   "size": 4160076,
+   "origin": "https://ebible.org/Scriptures/epo_vpl.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "lsg": [
+  {
+   "file": "fraLSG_usfm.zip",
+   "archive": "fraLSG/fraLSG_usfm.zip",
+   "sha256": "8099c448e9595dca7271ac6ec808bd19156b5a31e252bf753293a0e5d4ac1f3e",
+   "size": 3474531,
+   "origin": "https://ebible.org/Scriptures/fraLSG_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "fraLSG_vpl.zip",
+   "archive": "fraLSG/fraLSG_vpl.zip",
+   "sha256": "2564a9084cabc689209c531f52446419d987a7464fd50c1de79d420d1f77629f",
+   "size": 4592346,
+   "origin": "https://ebible.org/Scriptures/fraLSG_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "lsv": [
+  {
+   "file": "englsv_usfm.zip",
+   "archive": "ebible-reserved-2026-12-28/englsv/englsv_usfm.zip",
+   "sha256": "d0bfa67de6fae31941eaa147c0887632e479bbbd87e68cca35f114a5569bccfc",
+   "size": 2806532,
+   "origin": "https://ebible.org/Scriptures/englsv_usfm.zip",
+   "downloaded": "2026-12-28"
+  }
+ ],
+ "luther1912": [
+  {
+   "file": "deu1912_usfm.zip",
+   "archive": "deu1912/deu1912_usfm.zip",
+   "sha256": "997fd53b2730a873d13f441730784bbac8d70d49ef4acf75d4c1cbefa613668b",
+   "size": 2499694,
+   "origin": "https://ebible.org/Scriptures/deu1912_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "deu1912_vpl.zip",
+   "archive": "deu1912/deu1912_vpl.zip",
+   "sha256": "c31d8377cc93abb94a178d99cea7b5851f33e4616396aa9f7d07f209bfb649b3",
+   "size": 4543250,
+   "origin": "https://ebible.org/Scriptures/deu1912_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "lxx": [
+  {
+   "file": "grcbrent_usfm.zip",
+   "archive": "grcbrent/grcbrent_usfm.zip",
+   "sha256": "c0080fc8cbe842b2e7b1f90efd2a98268b6be852ff0623fcb59b842972c618c0",
+   "size": 1729120,
+   "origin": "https://ebible.org/Scriptures/grcbrent_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "grcbrent_vpl.zip",
+   "archive": "grcbrent/grcbrent_vpl.zip",
+   "sha256": "d738c860bbea083a0ac5cd6011ead0f2433ab1d13286afd593114c4783ebaa04",
+   "size": 5318904,
+   "origin": "https://ebible.org/Scriptures/grcbrent_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "mal1910": [
+  {
+   "file": "mal2015_usfm.zip",
+   "archive": "mal2015/mal2015_usfm.zip",
+   "sha256": "009c0df7714d9b3e6f3616453ff552ad6e5144013d000ad2fc42b620a25a3410",
+   "size": 1923057,
+   "origin": "https://ebible.org/Scriptures/mal2015_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "mal2015_vpl.zip",
+   "archive": "mal2015/mal2015_vpl.zip",
+   "sha256": "812fa5b711b0a474511306807d6451349492aba18e5097cccaa455c792903965",
+   "size": 5628646,
+   "origin": "https://ebible.org/Scriptures/mal2015_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "malirv": [
+  {
+   "file": "mal_usfm.zip",
+   "archive": "mal/mal_usfm.zip",
+   "sha256": "d6a3ff2f70d68fd3d6b2e6837ae224609cafbc297908998bd8301870233a6925",
+   "size": 2054009,
+   "origin": "https://ebible.org/Scriptures/mal_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "mal_vpl.zip",
+   "archive": "mal/mal_vpl.zip",
+   "sha256": "48ef7bf6b24b217b84cbb5d7a40faf996fd0588b59e8058a0677c56a90aeb160",
+   "size": 5822471,
+   "origin": "https://ebible.org/Scriptures/mal_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "marirv": [
+  {
+   "file": "mar_usfm.zip",
+   "archive": "mar/mar_usfm.zip",
+   "sha256": "fc88232183bcb8291485ac3dc56a3a3a63cd9f23ca7d0ab2c0e7d396f9916574",
+   "size": 2151482,
+   "origin": "https://ebible.org/Scriptures/mar_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "mar_vpl.zip",
+   "archive": "mar/mar_vpl.zip",
+   "sha256": "920567b18b90f001959b4201e7fdb2804a6e039a9ab08ee340549a1121e22c72",
+   "size": 6220414,
+   "origin": "https://ebible.org/Scriptures/mar_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "msb": [
+  {
+   "file": "engmsb_usfm.zip",
+   "archive": "ebible-reserved-2026-12-28/engmsb/engmsb_usfm.zip",
+   "sha256": "0a1e9563507f279654a252f04db8a12d548e76733eefda27db9b453b1a0acdf3",
+   "size": 2790397,
+   "origin": "https://ebible.org/Scriptures/engmsb_usfm.zip",
+   "downloaded": "2026-12-28"
+  }
+ ],
+ "nbv": [
+  {
+   "file": "spaonbv_usfm.zip",
+   "archive": "spaonbv/spaonbv_usfm.zip",
+   "sha256": "ac52a521654a81bc6932eb1d484cc062e55e32bab95d4b2bc15f754661210197",
+   "size": 1574861,
+   "origin": "https://ebible.org/Scriptures/spaonbv_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "spaonbv_vpl.zip",
+   "archive": "spaonbv/spaonbv_vpl.zip",
+   "sha256": "6708214287a6757a281a2c8ef23e055d859736ef5611c5212438315f2ca78ec3",
+   "size": 4721472,
+   "origin": "https://ebible.org/Scriptures/spaonbv_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "neno": [
+  {
+   "file": "swhonen_usfm.zip",
+   "archive": "swhonen/swhonen_usfm.zip",
+   "sha256": "9fe86a31a9eaaa6b79c1669267f578507a8ec8cba6f8db7fe622f9d2c9295d4a",
+   "size": 1507613,
+   "origin": "https://ebible.org/Scriptures/swhonen_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "swhonen_vpl.zip",
+   "archive": "swhonen/swhonen_vpl.zip",
+   "sha256": "b1475492611c6fb142943ed5685a7f8181226397bc4a22555bada92126a9287b",
+   "size": 4381739,
+   "origin": "https://ebible.org/Scriptures/swhonen_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nepcv": [
+  {
+   "file": "npioncb_usfm.zip",
+   "archive": "npioncb/npioncb_usfm.zip",
+   "sha256": "432cbbe6497d33966a7d017863bb38cc1f287e3a1e4ecb7b051a3eb35102a993",
+   "size": 2063638,
+   "origin": "https://ebible.org/Scriptures/npioncb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "npioncb_vpl.zip",
+   "archive": "npioncb/npioncb_vpl.zip",
+   "sha256": "f9194d9181de60ef3415c87b0bbc8d1a26e98fbcd54f9b5270e7eacd3ade2e28",
+   "size": 6030198,
+   "origin": "https://ebible.org/Scriptures/npioncb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nld1917": [
+  {
+   "file": "nld_usfm.zip",
+   "archive": "nld/nld_usfm.zip",
+   "sha256": "a3de9bfa3a8f3b04e6f098c986750032eb660007100afd612c2b2f2d0c47cf78",
+   "size": 1476064,
+   "origin": "https://ebible.org/Scriptures/nld_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "nld_vpl.zip",
+   "archive": "nld/nld_vpl.zip",
+   "sha256": "a751e320c436de5cbc7419240b1f1b6b9dd236629b94f6ca09ab47594b7798e9",
+   "size": 4599191,
+   "origin": "https://ebible.org/Scriptures/nld_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "npk": [
+  {
+   "file": "slk_usfm.zip",
+   "archive": "slk/slk_usfm.zip",
+   "sha256": "7ed51dde9c81e55524d93882db339f43fe43ba48e53e3ea9c5264f0ef83b715e",
+   "size": 446126,
+   "origin": "https://ebible.org/Scriptures/slk_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "slk_vpl.zip",
+   "archive": "slk/slk_vpl.zip",
+   "sha256": "cd062dabc5259becbbca3bb026ab39318c2a24e591a4abd9a52edce6d36939ed",
+   "size": 1262016,
+   "origin": "https://ebible.org/Scriptures/slk_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nspc": [
+  {
+   "file": "srponspc_usfm.zip",
+   "archive": "srponspc/srponspc_usfm.zip",
+   "sha256": "364a88249b6ae5619773bc5e9524a17e9131e099d492a8f5f2a796399a3dcace",
+   "size": 1761422,
+   "origin": "https://ebible.org/Scriptures/srponspc_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "srponspc_vpl.zip",
+   "archive": "srponspc/srponspc_vpl.zip",
+   "sha256": "ff8eb729897dcf7ae4447b0ae1974968e054955adf7afe6e78a862296baa4687",
+   "size": 5132881,
+   "origin": "https://ebible.org/Scriptures/srponspc_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nspl": [
+  {
+   "file": "srponstl_usfm.zip",
+   "archive": "srponstl/srponstl_usfm.zip",
+   "sha256": "93e19e77aa721dfda8cbbf70a7da9d03d8734cccb6d1e6d9b7da785cd8a7f3ea",
+   "size": 1511792,
+   "origin": "https://ebible.org/Scriptures/srponstl_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "srponstl_vpl.zip",
+   "archive": "srponstl/srponstl_vpl.zip",
+   "sha256": "a94c062b8c6db3e06959469c99f63f3fa4fbdfa71e3da3e4801fde3dabecb895",
+   "size": 4433323,
+   "origin": "https://ebible.org/Scriptures/srponstl_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nup": [
+  {
+   "file": "ukronpu_usfm.zip",
+   "archive": "ukronpu/ukronpu_usfm.zip",
+   "sha256": "27a4dedfa5b4bacf46ab9740fb4851b4a80d00a3c017d8df27a5804e1217e781",
+   "size": 610809,
+   "origin": "https://ebible.org/Scriptures/ukronpu_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ukronpu_vpl.zip",
+   "archive": "ukronpu/ukronpu_vpl.zip",
+   "sha256": "2be709900d56aac0bec52524cce1af0c2640d2b7c960612dd2da42a00740691f",
+   "size": 1625268,
+   "origin": "https://ebible.org/Scriptures/ukronpu_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "nyacb": [
+  {
+   "file": "nya_usfm.zip",
+   "archive": "nya/nya_usfm.zip",
+   "sha256": "b5cd6d5abd98e88dc99ae7d1b80f4b3e4f4afdfacde904fd87522cd3b9466770",
+   "size": 1465129,
+   "origin": "https://ebible.org/Scriptures/nya_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "nya_vpl.zip",
+   "archive": "nya/nya_vpl.zip",
+   "sha256": "20b4bc8c385306b6b3473c30a5f411f0d98463cddabe73ef01d708b39947f3db",
+   "size": 4368886,
+   "origin": "https://ebible.org/Scriptures/nya_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "oeb": [
+  {
+   "file": "engoebus_usfm.zip",
+   "archive": "ebible-reserved-2026-12-28/engoebus/engoebus_usfm.zip",
+   "sha256": "880f38bacaec1b7b72e80d84bd1d78696892f0e7648b367128b79768f365f9c7",
+   "size": 1285842,
+   "origin": "https://ebible.org/Scriptures/engoebus_usfm.zip",
+   "downloaded": "2026-12-28"
+  }
+ ],
+ "opv": [
+  {
+   "file": "pesOPV_usfm.zip",
+   "archive": "pesOPV/pesOPV_usfm.zip",
+   "sha256": "c64e2f09504e1489a5ef0364577879050d0abab6f3c1e6964b9ecc0898bbb02c",
+   "size": 1552837,
+   "origin": "https://ebible.org/Scriptures/pesOPV_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "pesOPV_vpl.zip",
+   "archive": "pesOPV/pesOPV_vpl.zip",
+   "sha256": "778ef9fa92d36f9bfca1a56630ffa0351682411d86b7a0ed8c7e9fccc5f326e2",
+   "size": 4719887,
+   "origin": "https://ebible.org/Scriptures/pesOPV_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "oryirv": [
+  {
+   "file": "ory_usfm.zip",
+   "archive": "ory/ory_usfm.zip",
+   "sha256": "e9afd4a0003a3193aed4f1ee252f184c2302edb7b05497b319662a3844b0fdfc",
+   "size": 2008684,
+   "origin": "https://ebible.org/Scriptures/ory_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ory_vpl.zip",
+   "archive": "ory/ory_vpl.zip",
+   "sha256": "1509d71936b5d9c7cb76e7c5d227a4b3be14b3ff219b4756fcb8907d5f41d06c",
+   "size": 5758638,
+   "origin": "https://ebible.org/Scriptures/ory_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "panirv": [
+  {
+   "file": "pan_usfm.zip",
+   "archive": "pan/pan_usfm.zip",
+   "sha256": "9c9da5531810278b6f7e49b25548483ffc18d0fa9c4785ccbe7ac611cf3d2795",
+   "size": 1976485,
+   "origin": "https://ebible.org/Scriptures/pan_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "pan_vpl.zip",
+   "archive": "pan/pan_vpl.zip",
+   "sha256": "e5820590322a34207dd64a85bb0ec754cabe31090846ac379ed02cbb61b10edf",
+   "size": 5699654,
+   "origin": "https://ebible.org/Scriptures/pan_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "porblt": [
+  {
+   "file": "porblt_usfm.zip",
+   "archive": "porblt/porblt_usfm.zip",
+   "sha256": "0faa679d28b4647b9f48b5cc6668ebfc22e8f783cbfa11af360e6953a7cd60b8",
+   "size": 468231,
+   "origin": "https://ebible.org/Scriptures/porblt_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "porblt_vpl.zip",
+   "archive": "porblt/porblt_vpl.zip",
+   "sha256": "563f67eeb425179c34be99ee04ee8abded889b74d77d56f6a5f6bd451b8bd003",
+   "size": 1226206,
+   "origin": "https://ebible.org/Scriptures/porblt_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "psz": [
+  {
+   "file": "polsz_usfm.zip",
+   "archive": "polsz/polsz_usfm.zip",
+   "sha256": "35b09a08b3a572fc4e33ca6e9a2847500805247e6460246c298654051abd6c22",
+   "size": 445156,
+   "origin": "https://ebible.org/Scriptures/polsz_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "polsz_vpl.zip",
+   "archive": "polsz/polsz_vpl.zip",
+   "sha256": "90c93ffccf26744c1e5d3257d59a88fb2a5c64211b2754ead44955989373348c",
+   "size": 1250287,
+   "origin": "https://ebible.org/Scriptures/polsz_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "riveduta": [
+  {
+   "file": "ita1927_usfm.zip",
+   "archive": "ita1927/ita1927_usfm.zip",
+   "sha256": "88d745322dee1a05796749f4da3821fed9ec8aa739d2b657569fd62d5e2075aa",
+   "size": 1495254,
+   "origin": "https://ebible.org/Scriptures/ita1927_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ita1927_vpl.zip",
+   "archive": "ita1927/ita1927_vpl.zip",
+   "sha256": "d181cc74750537ed8b888683cad4707e0814333c85d0d74b023efb3f306e4dd1",
+   "size": 4664536,
+   "origin": "https://ebible.org/Scriptures/ita1927_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "rusfb": [
+  {
+   "file": "rusfb_usfm.zip",
+   "archive": "2026-12-27/rusfb/rusfb_usfm.zip",
+   "sha256": "c5abf57da69f0b02ff61b9f35413a471522f2427174dcae24da8731c191f6c88",
+   "size": 2135351,
+   "origin": "https://ebible.org/Scriptures/rusfb_usfm.zip",
+   "downloaded": "2026-12-27"
+  }
+ ],
+ "rv1909": [
+  {
+   "file": "spaRV1909_usfm.zip",
+   "archive": "spaRV1909/spaRV1909_usfm.zip",
+   "sha256": "25da82e20aafba5a1c4e7bc3ab4805e098a72fcbe2ded4c05dc17539c9e7dfc1",
+   "size": 2384894,
+   "origin": "https://ebible.org/Scriptures/spaRV1909_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "spaRV1909_vpl.zip",
+   "archive": "spaRV1909/spaRV1909_vpl.zip",
+   "sha256": "25dd7c6c6758ee8fe559668789a944a5a8a7e8a63ca3e4d177185b59d752eee6",
+   "size": 4403444,
+   "origin": "https://ebible.org/Scriptures/spaRV1909_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "sblgnt": [
+  {
+   "file": "sblgnt-master.tar.gz",
+   "archive": "sblgnt/sblgnt-master.tar.gz",
+   "sha256": "4e99139257080f0035c2e5105cf734d6f182d99d170a5f1a3696450cd8f6302e",
+   "size": 1334847,
+   "origin": "https://github.com/LogosBible/SBLGNT (the repository, as an archive)",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "shinkai1965": [
+  {
+   "file": "jpn1965_usfm.zip",
+   "archive": "jpn1965/jpn1965_usfm.zip",
+   "sha256": "1ecde93228635cdc81849f724224fa71d2408ad745bf26deedf5ef2a71aa874b",
+   "size": 436767,
+   "origin": "https://ebible.org/Scriptures/jpn1965_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "jpn1965_vpl.zip",
+   "archive": "jpn1965/jpn1965_vpl.zip",
+   "sha256": "2b2162a3de5cafbe1dc104aff6c360bedac0e7d695221f01b1107ddbc7bc6c2b",
+   "size": 1253514,
+   "origin": "https://ebible.org/Scriptures/jpn1965_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "snacb": [
+  {
+   "file": "sna_usfm.zip",
+   "archive": "sna/sna_usfm.zip",
+   "sha256": "1824b0789b16e5631e239b8168400980fec654c3d5c016736c1f9367caf13783",
+   "size": 1429367,
+   "origin": "https://ebible.org/Scriptures/sna_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "sna_vpl.zip",
+   "archive": "sna/sna_vpl.zip",
+   "sha256": "50c72b657bc2939d4dcae0c28a1eee74f52f9bcf185d94f19faa79952a507655",
+   "size": 4273676,
+   "origin": "https://ebible.org/Scriptures/sna_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "snc": [
+  {
+   "file": "ceslb_usfm.zip",
+   "archive": "ceslb/ceslb_usfm.zip",
+   "sha256": "a1a5f6f14b3ac756cae302cd6eebb1d8547efbe47e978c49ba500f035e9ec68a",
+   "size": 444105,
+   "origin": "https://ebible.org/Scriptures/ceslb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ceslb_vpl.zip",
+   "archive": "ceslb/ceslb_vpl.zip",
+   "sha256": "a6571a3a28aa1bd5cd7d4f3ef60c9586ef37d162d78df6570f16fe8fde336d38",
+   "size": 1234257,
+   "origin": "https://ebible.org/Scriptures/ceslb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "somali": [
+  {
+   "file": "som_usfm.zip",
+   "archive": "som/som_usfm.zip",
+   "sha256": "ecda16aaec0259240a079f12373a4539f625965ec4b5c64cbd1a3bca40a65c60",
+   "size": 1569561,
+   "origin": "https://ebible.org/Scriptures/som_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "som_vpl.zip",
+   "archive": "som/som_vpl.zip",
+   "sha256": "45a5dcc8acd03dde3b30aba9ab6ba2d981e7b7104d83803978b32340dca794e8",
+   "size": 4731558,
+   "origin": "https://ebible.org/Scriptures/som_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "svd": [
+  {
+   "file": "arb-vd_usfm.zip",
+   "archive": "2026-12-27/arb-vd/arb-vd_usfm.zip",
+   "sha256": "28ae47444d5a4eba596c24f27b0898a768283331eb6da476f26ff4579483beff",
+   "size": 1744990,
+   "origin": "https://ebible.org/Scriptures/arb-vd_usfm.zip",
+   "downloaded": "2026-12-27"
+  }
+ ],
+ "swe1917": [
+  {
+   "file": "swe1917.zip",
+   "archive": "crosswire/swe1917.zip",
+   "sha256": "cbee2b4301a6b6b9e11629f7f2ed9e63f877140ea6f83f45a83378680deb2236",
+   "size": 2375678,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/swe1917.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "synod": [
+  {
+   "file": "russyn_usfm.zip",
+   "archive": "russyn/russyn_usfm.zip",
+   "sha256": "0631b5429c06ae3b075fc59307147ae84861ac653e5d0a7615d0d60c3b049c9a",
+   "size": 1639831,
+   "origin": "https://ebible.org/Scriptures/russyn_usfm.zip",
+   "downloaded": "2026-12-10"
+  }
+ ],
+ "tamirv": [
+  {
+   "file": "tam2017_usfm.zip",
+   "archive": "tam2017/tam2017_usfm.zip",
+   "sha256": "96172c3000e7867bab267e840933f5eccdb51f9f8b3517ba0047793c52896004",
+   "size": 2088052,
+   "origin": "https://ebible.org/Scriptures/tam2017_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "tam2017_vpl.zip",
+   "archive": "tam2017/tam2017_vpl.zip",
+   "sha256": "6675c4ad8b1c6f7a4c0c719bfefe39078f7405e9e54d0b45d0c34d2a79ec7518",
+   "size": 6054860,
+   "origin": "https://ebible.org/Scriptures/tam2017_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "telirv": [
+  {
+   "file": "tel2017_usfm.zip",
+   "archive": "tel2017/tel2017_usfm.zip",
+   "sha256": "87b9addbbc81d421ef9070200e6d96c54f13e1d3ca75bd48459e257980f7615e",
+   "size": 2074754,
+   "origin": "https://ebible.org/Scriptures/tel2017_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "tel2017_vpl.zip",
+   "archive": "tel2017/tel2017_vpl.zip",
+   "sha256": "d65e24ca9626cfc6d6c98a8d3a2ea2fb96291bb6fd188c433f9508a928c5d785",
+   "size": 5985697,
+   "origin": "https://ebible.org/Scriptures/tel2017_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "tglulb": [
+  {
+   "file": "tglulb_usfm.zip",
+   "archive": "tglulb/tglulb_usfm.zip",
+   "sha256": "ddeae647d52d8bd5f291cb81e50488291643b37c1a56f3830d1717517992c01c",
+   "size": 1542959,
+   "origin": "https://ebible.org/Scriptures/tglulb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "tglulb_vpl.zip",
+   "archive": "tglulb/tglulb_vpl.zip",
+   "sha256": "5dc4e1873180e1ccb07e7b7be44096383358580a381a1acd796827bba45e2d4f",
+   "size": 4801829,
+   "origin": "https://ebible.org/Scriptures/tglulb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "thafb": [
+  {
+   "file": "thafb_usfm.zip",
+   "archive": "thafb/thafb_usfm.zip",
+   "sha256": "144189a624b20600a9ba8734771daf4c735047ed40af7e257f7c7d582887eecf",
+   "size": 1942789,
+   "origin": "https://ebible.org/Scriptures/thafb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "thafb_vpl.zip",
+   "archive": "thafb/thafb_vpl.zip",
+   "sha256": "1415d54bbb09d0be48fda6f0c71df4bf7040d102a69d1660c63ba203db190c14",
+   "size": 5689218,
+   "origin": "https://ebible.org/Scriptures/thafb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "thakjv": [
+  {
+   "file": "thaKJV_usfm.zip",
+   "archive": "thaKJV/thaKJV_usfm.zip",
+   "sha256": "79f3c48ca4fa2c64691ff71b494bf069afdfbac08a886ea4bf74b33e7385a4fd",
+   "size": 2240923,
+   "origin": "https://ebible.org/Scriptures/thaKJV_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "thaKJV_vpl.zip",
+   "archive": "thaKJV/thaKJV_vpl.zip",
+   "sha256": "fcbde9e12eeee3987ea62f4b0554f58968759b641d976d2ff3d1c71280885919",
+   "size": 6524037,
+   "origin": "https://ebible.org/Scriptures/thaKJV_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "turobt": [
+  {
+   "file": "turobt_usfm.zip",
+   "archive": "turobt/turobt_usfm.zip",
+   "sha256": "9d2131b3d09a3e98b08ae8639a57cdba466dfdcb12610a02dba8755b2fd8ea6d",
+   "size": 465273,
+   "origin": "https://ebible.org/Scriptures/turobt_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "turobt_vpl.zip",
+   "archive": "turobt/turobt_vpl.zip",
+   "sha256": "0af8de2386b1d52e410fb46c231af75e42944a718297d02a43e40c64fcb55455",
+   "size": 1170762,
+   "origin": "https://ebible.org/Scriptures/turobt_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "turytc": [
+  {
+   "file": "turytc_usfm.zip",
+   "archive": "2026-12-27/turytc/turytc_usfm.zip",
+   "sha256": "3f0de31379d3d6eb389e209258cc58c2b9b7f726a5e800d69399b00f940614fb",
+   "size": 1451151,
+   "origin": "https://ebible.org/Scriptures/turytc_usfm.zip",
+   "downloaded": "2026-12-27"
+  }
+ ],
+ "ukrfb": [
+  {
+   "file": "ukrfb_usfm.zip",
+   "archive": "ukrfb/ukrfb_usfm.zip",
+   "sha256": "75f80d72e8841e54db33ab90061cf9f2ccf363419e409277ab42816b71330d2d",
+   "size": 1730720,
+   "origin": "https://ebible.org/Scriptures/ukrfb_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "ukrfb_vpl.zip",
+   "archive": "ukrfb/ukrfb_vpl.zip",
+   "sha256": "c67b3ee02877622cb01b9b197dca380dbade1ba7b444d1f824b99c8bcf2afe71",
+   "size": 5309085,
+   "origin": "https://ebible.org/Scriptures/ukrfb_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "urducv": [
+  {
+   "file": "urdoucv_usfm.zip",
+   "archive": "urdoucv/urdoucv_usfm.zip",
+   "sha256": "b0947cfd8e681bdc6dcce5ce8d94ad27628cf89483b61c24c42f41faf8901f9e",
+   "size": 1963111,
+   "origin": "https://ebible.org/Scriptures/urdoucv_usfm.zip",
+   "downloaded": "2026-12-10"
+  }
+ ],
+ "vbl": [
+  {
+   "file": "spavbl_usfm.zip",
+   "archive": "spavbl/spavbl_usfm.zip",
+   "sha256": "b1b187e79687c934d6ee6d99e03dc6aaf26268ae217a5553685985329b98211c",
+   "size": 2700104,
+   "origin": "https://ebible.org/Scriptures/spavbl_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "spavbl_vpl.zip",
+   "archive": "spavbl/spavbl_vpl.zip",
+   "sha256": "85e32d5e5f4b624e7f00723a14785ad84671d18bed8e0b1e2420ac7037261d53",
+   "size": 4728031,
+   "origin": "https://ebible.org/Scriptures/spavbl_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "vie1923": [
+  {
+   "file": "vie1934_usfm.zip",
+   "archive": "vie1934/vie1934_usfm.zip",
+   "sha256": "54cb1cb46ec9bce7b86506ac151014da488303e1d5ee0bf84b4482a2b58e7fc2",
+   "size": 1518379,
+   "origin": "https://ebible.org/Scriptures/vie1934_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "vie1934_vpl.zip",
+   "archive": "vie1934/vie1934_vpl.zip",
+   "sha256": "306daabbb3edc50e28619539404f493aca1e891393c277a9759eeb625776a28a",
+   "size": 4692638,
+   "origin": "https://ebible.org/Scriptures/vie1934_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ],
+ "vulgate": [
+  {
+   "file": "vulgclementine.zip",
+   "archive": "crosswire/vulgclementine.zip",
+   "sha256": "4871dd2b2ffbe1b8999c8f1f96e4f36d9efadc4a6174db0ee3b98b7c687b2904",
+   "size": 2075201,
+   "origin": "https://crosswire.org/ftpmirror/pub/sword/packages/rawzip/vulgclementine.zip",
+   "downloaded": "2026-12-11"
+  }
+ ],
+ "web": [
+  {
+   "file": "engwebp_usfm.zip",
+   "archive": "engwebp/engwebp_usfm.zip",
+   "sha256": "b9d3c346ca744451a0061599d800125107ac5ffbfda0a45cbb3a068e3c00c003",
+   "size": 2908397,
+   "origin": "https://ebible.org/Scriptures/engwebp_usfm.zip",
+   "downloaded": "2026-12-25"
+  },
+  {
+   "file": "engwebp_vpl.zip",
+   "archive": "engwebp/engwebp_vpl.zip",
+   "sha256": "5f81ef341eb4e8306a33b4a56a56b6439000d7174aceedac5729a9f433ebb868",
+   "size": 4283514,
+   "origin": "https://ebible.org/Scriptures/engwebp_vpl.zip",
+   "downloaded": "2026-12-25"
+  }
+ ],
+ "wlc": [
+  {
+   "file": "hebwlc_usfm.zip",
+   "archive": "2026-12-27/hebwlc/hebwlc_usfm.zip",
+   "sha256": "e31faf29b8035160861b7e89f839b9377e019fb3d7633c71eebd73a1b42720ae",
+   "size": 1467603,
+   "origin": "https://ebible.org/Scriptures/hebwlc_usfm.zip",
+   "downloaded": "2026-12-27"
+  },
+  {
+   "file": "hbo_usfm.zip",
+   "archive": "hbo/hbo_usfm.zip",
+   "sha256": "3f5b76097c34c1784be95ad76e4d0a4b25bba21f7a489eaa0567e56849c19d6b",
+   "size": 1482837,
+   "origin": "https://ebible.org/Scriptures/hbo_usfm.zip",
+   "downloaded": "2026-12-10"
+  }
+ ],
+ "wmb": [
+  {
+   "file": "engwmb_usfm.zip",
+   "archive": "ebible-reserved-2026-12-28/engwmb/engwmb_usfm.zip",
+   "sha256": "859c6023ede38b229d1b8ff2112257b55f4f5fa6327378890b587e32c2eb2e48",
+   "size": 2890739,
+   "origin": "https://ebible.org/Scriptures/engwmb_usfm.zip",
+   "downloaded": "2026-12-28"
+  }
+ ],
+ "yorcb": [
+  {
+   "file": "yor_usfm.zip",
+   "archive": "yor/yor_usfm.zip",
+   "sha256": "9812a7c25d3f5af20d80e621f725c5bf0dc8c89b7a4d2617f7f5169291ab481a",
+   "size": 1605881,
+   "origin": "https://ebible.org/Scriptures/yor_usfm.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  },
+  {
+   "file": "yor_vpl.zip",
+   "archive": "yor/yor_vpl.zip",
+   "sha256": "e950dfd174c6e349c64e45ad418814948b30045170d49a26787fd2c866487d24",
+   "size": 4754087,
+   "origin": "https://ebible.org/Scriptures/yor_vpl.zip",
+   "downloaded": "2026-12-10",
+   "earlier_download_not_kept": true
+  }
+ ]
+}

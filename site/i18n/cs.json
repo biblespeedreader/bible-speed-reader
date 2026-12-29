@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Rozbalte ho: <code>tar -xzf {source}</code></li>\n  <li>Přečtěte si uvnitř <code>README.md</code>: uvádí, co které sestavení potřebuje (Rust, Node.js a pro Android Android SDK a NDK).</li>\n  <li>Sestavte pomocí <code>tools/build-release.sh</code>, například <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Hlasové modely a řečový engine nejsou náš kód, proto nejsou zahrnuty: <code>tools/fetch-voices.sh</code> a <code>tools/fetch-onnxruntime.sh</code> je stáhnou a každý soubor zkontrolují proti kontrolním součtům uvedeným ve zdrojovém kódu.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone a iPad (iOS) <span class=\"soon-tag\">Již brzy</span></h2>\n<p class=\"req\">Verze pro iPhone a iPad se připravuje a bude zdarma jako ostatní.</p>\n<p>Mezitím můžete číst v prohlížeči pomocí <a href=\"read/\">Číst online</a>.<!--onion--> Na iPhonu otevřete tento web v <em>Onion Browser</em>, prohlížeči, který Tor Project doporučuje pro iOS. Umí i předčítat, pokud se při té návštěvě rozhodnete stáhnout hlas.<!--/onion--><!--i2p--> Pro iPhone neexistuje prohlížeč I2P: otevřete místo toho náš onion web v <em>Onion Browser</em>.<!--/i2p--><!--web--> Také předčítá vlastními hlasy aplikace, které běží ve vašem prohlížeči.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone a iPad (iOS) <span class=\"soon-tag\">Již brzy</span></h2>\n<p class=\"req\">Verze pro iPhone a iPad se připravuje a bude zdarma jako ostatní.</p>\n<p>Mezitím můžete číst v prohlížeči pomocí <a href=\"read/\">Číst online</a>.<!--onion--> Na iPhonu otevřete tento web v <em>Onion Browser</em>, prohlížeči, který Tor Project doporučuje pro iOS. Umí i předčítat, pokud se při té návštěvě rozhodnete stáhnout hlas.<!--/onion--><!--i2p--> Pro iPhone neexistuje prohlížeč I2P: otevřete místo toho náš onion web v <em>Onion Browser</em>.<!--/i2p--><!--web--> Také předčítá vlastními hlasy aplikace, které běží ve vašem prohlížeči. Chcete-li ji mít v iPhonu nebo iPadu jako aplikaci, otevřete <a href=\"read/\">Číst online</a> v Safari, klepněte na <strong>Sdílet</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (v iOS 26 je pod tlačítkem <strong>⋯</strong>) a pak na <strong>Přidat na plochu</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bible",
     "language": "Jazyk",
@@ -163,5 +163,18 @@
     "authentic": "Jak je udržujeme beze změn",
     "corrections": "Opravy",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Knihovna zdrojů",
+    "note": "Každý původní text uchovaný tak, jak jsme jej obdrželi ze zdroje, i s odkazem, podle našich nejlepších možností.",
+    "from": "Zdroj",
+    "downloaded": "Staženo",
+    "sha": "SHA-256",
+    "earlier": "Náš první import této Bible (9.–10. prosince 2026) použil dřívější stažení, které nebylo uchováno; tato kopie se od něj může mírně lišit."
+  },
+  "archived": {
+    "title": "Archivovaná vydání",
+    "intro": "Starší vydání uchováváme jako záznam pro transparentnost a pro sledování auditů třetích stran.",
+    "edition": "vydání {n}"
   }
 }

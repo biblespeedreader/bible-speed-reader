@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Ekstrè l: <code>tar -xzf {source}</code></li>\n  <li>Li <code>README.md</code> ki andedan an: li bay lis sa chak bati bezwen (Rust, Node.js, epi pou Android, Android SDK ak NDK).</li>\n  <li>Bati ak <code>tools/build-release.sh</code>, pa egzanp <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Modèl vwa yo ak motè pawòl la se pa kòd pa nou, kidonk yo pa ladan l: <code>tools/fetch-voices.sh</code> ak <code>tools/fetch-onnxruntime.sh</code> telechaje yo epi verifye chak fichye dapre checksum ki nan lis kòd sous la.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ak iPad (iOS) <span class=\"soon-tag\">Talè</span></h2>\n<p class=\"req\">Yon vèsyon pou iPhone ak iPad ap vini, epi l ap gratis tankou lòt yo.</p>\n<p>Pandan tan sa a, ou ka li nan navigatè w ak <a href=\"read/\">Li sou entènèt</a>.<!--onion--> Sou iPhone, louvri sit sa a nan <em>Onion Browser</em>, navigatè Tor Project rekòmande pou iOS. Li ka li awotvwa tou, si ou chwazi telechaje vwa a pandan vizit sa a.<!--/onion--><!--i2p--> Pa gen navigatè I2P pou iPhone: pito sa, louvri sit onion nou an nan <em>Onion Browser</em>.<!--/i2p--><!--web--> Li li awotvwa tou ak pwòp vwa aplikasyon an, ki mache nan navigatè w.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ak iPad (iOS) <span class=\"soon-tag\">Talè</span></h2>\n<p class=\"req\">Yon vèsyon pou iPhone ak iPad ap vini, epi l ap gratis tankou lòt yo.</p>\n<p>Pandan tan sa a, ou ka li nan navigatè w ak <a href=\"read/\">Li sou entènèt</a>.<!--onion--> Sou iPhone, louvri sit sa a nan <em>Onion Browser</em>, navigatè Tor Project rekòmande pou iOS. Li ka li awotvwa tou, si ou chwazi telechaje vwa a pandan vizit sa a.<!--/onion--><!--i2p--> Pa gen navigatè I2P pou iPhone: pito sa, louvri sit onion nou an nan <em>Onion Browser</em>.<!--/i2p--><!--web--> Li li awotvwa tou ak pwòp vwa aplikasyon an, ki mache nan navigatè w. Pou kenbe l sou iPhone oswa iPad ou tankou yon aplikasyon, louvri <a href=\"read/\">Li sou entènèt</a> nan Safari, peze <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (nan iOS 26 li anba bouton <strong>⋯</strong> an), apre sa <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bib",
     "language": "Lang",
@@ -163,5 +163,18 @@
     "authentic": "Kijan nou kenbe yo san chanjman",
     "corrections": "Koreksyon",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Bibliyotèk sous yo",
+    "note": "Chak tèks orijinal konsève jan nou te resevwa l nan sous la, ak lyen li, pi byen nou kapab.",
+    "from": "Soti nan",
+    "downloaded": "Telechaje",
+    "sha": "SHA-256",
+    "earlier": "Premye fwa nou te enpòte Bib sa a (9–10 desanm 2026), nou te sèvi ak yon ansyen telechajman ki pa t konsève; kopi sa a ka yon ti jan diferan."
+  },
+  "archived": {
+    "title": "Edisyon nan achiv",
+    "intro": "Nou kenbe ansyen edisyon yo pou nou gen yon dosye transparans ak pou swiv odit pa lòt moun.",
+    "edition": "edisyon {n}"
   }
 }

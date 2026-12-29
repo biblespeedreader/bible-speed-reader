@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>ဖြည်ပါ- <code>tar -xzf {source}</code></li>\n  <li>အတွင်းရှိ <code>README.md</code> ကို ဖတ်ပါ- တည်ဆောက်မှုတိုင်း လိုအပ်သည်များကို စာရင်းပြုထားသည် (Rust, Node.js နှင့် Android အတွက် Android SDK နှင့် NDK)။</li>\n  <li><code>tools/build-release.sh</code> ဖြင့် တည်ဆောက်ပါ၊ ဥပမာ <code>tools/build-release.sh linux</code>။</li>\n</ol>\n<p>အသံ model များနှင့် စကားပြော engine သည် ကျွန်ုပ်တို့၏ ကုဒ် မဟုတ်သဖြင့် မပါဝင်ပါ- <code>tools/fetch-voices.sh</code> နှင့် <code>tools/fetch-onnxruntime.sh</code> က ၎င်းတို့ကို ဒေါင်းလုဒ်လုပ်ပြီး ရင်းမြစ်ကုဒ်တွင် မှတ်တမ်းတင်ထားသော checksum များနှင့် ဖိုင်တိုင်းကို စစ်ဆေးသည်။</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone နှင့် iPad (iOS) <span class=\"soon-tag\">မကြာမီ</span></h2>\n<p class=\"req\">iPhone နှင့် iPad အတွက် ဗားရှင်းကို ပြင်ဆင်နေပြီး အခြားများကဲ့သို့ အခမဲ့ ဖြစ်မည်။</p>\n<p>ထိုအချိန်အထိ <a href=\"read/\">အွန်လိုင်းတွင် ဖတ်ရန်</a> ဖြင့် browser ထဲတွင် ဖတ်နိုင်သည်။<!--onion--> iPhone တွင် ဤဆိုက်ကို iOS အတွက် Tor Project အကြံပြုသော browser ဖြစ်သည့် <em>Onion Browser</em> တွင် ဖွင့်ပါ။ ထိုလည်ပတ်မှုတွင် အသံဒေါင်းလုဒ်လုပ်ရန် ရွေးလျှင် အသံထွက် ဖတ်ပေးနိုင်သည်။<!--/onion--><!--i2p--> iPhone အတွက် I2P browser မရှိပါ- ၎င်းအစား ကျွန်ုပ်တို့၏ onion ဆိုက်ကို <em>Onion Browser</em> တွင် ဖွင့်ပါ။<!--/i2p--><!--web--> သင်၏ browser ထဲတွင် လည်ပတ်သော အက်ပ်ကိုယ်ပိုင် အသံများဖြင့် အသံထွက် ဖတ်ပေးလည်း ပါသည်။<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone နှင့် iPad (iOS) <span class=\"soon-tag\">မကြာမီ</span></h2>\n<p class=\"req\">iPhone နှင့် iPad အတွက် ဗားရှင်းကို ပြင်ဆင်နေပြီး အခြားများကဲ့သို့ အခမဲ့ ဖြစ်မည်။</p>\n<p>ထိုအချိန်အထိ <a href=\"read/\">အွန်လိုင်းတွင် ဖတ်ရန်</a> ဖြင့် browser ထဲတွင် ဖတ်နိုင်သည်။<!--onion--> iPhone တွင် ဤဆိုက်ကို iOS အတွက် Tor Project အကြံပြုသော browser ဖြစ်သည့် <em>Onion Browser</em> တွင် ဖွင့်ပါ။ ထိုလည်ပတ်မှုတွင် အသံဒေါင်းလုဒ်လုပ်ရန် ရွေးလျှင် အသံထွက် ဖတ်ပေးနိုင်သည်။<!--/onion--><!--i2p--> iPhone အတွက် I2P browser မရှိပါ- ၎င်းအစား ကျွန်ုပ်တို့၏ onion ဆိုက်ကို <em>Onion Browser</em> တွင် ဖွင့်ပါ။<!--/i2p--><!--web--> သင်၏ browser ထဲတွင် လည်ပတ်သော အက်ပ်ကိုယ်ပိုင် အသံများဖြင့် အသံထွက် ဖတ်ပေးလည်း ပါသည်။ အက်ပ်ကဲ့သို့ iPhone သို့မဟုတ် iPad တွင် ထားရန် Safari တွင် <a href=\"read/\">အွန်လိုင်းတွင် ဖတ်ရန်</a> ကိုဖွင့်ပါ၊ <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> ကိုနှိပ်ပါ (iOS 26 တွင် <strong>⋯</strong> ခလုတ်အောက်၌ ရှိသည်)၊ ထို့နောက် <strong>Add to Home Screen</strong> ကိုနှိပ်ပါ။<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "သမ္မာကျမ်းစာ",
     "language": "ဘာသာစကား",
@@ -163,5 +163,18 @@
     "authentic": "စစ်မှန်အောင် ထိန်းထားပုံ",
     "corrections": "ပြင်ဆင်ချက်များ",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "မူရင်းစာကြည့်တိုက်",
+    "note": "မူရင်းစာသားတိုင်းကို ရင်းမြစ်မှ လက်ခံရရှိသည့်အတိုင်း လင့်ခ်နှင့်တကွ ကျွန်ုပ်တို့ စွမ်းနိုင်သမျှ ထိန်းသိမ်းထားပါသည်။",
+    "from": "ရင်းမြစ်",
+    "downloaded": "ဒေါင်းလုဒ်",
+    "sha": "SHA-256",
+    "earlier": "ဤသမ္မာကျမ်းစာကို ပထမဆုံးထည့်သွင်းစဉ် (၂၀၂၆ ဒီဇင်ဘာ ၉–၁၀) မသိမ်းထားသော ယခင်ဒေါင်းလုဒ်ကို အသုံးပြုခဲ့သည်။ ဤမိတ္တူသည် ၎င်းနှင့် အနည်းငယ် ကွာခြားနိုင်ပါသည်။"
+  },
+  "archived": {
+    "title": "သိမ်းဆည်းထားသော ထုတ်ဝေမှုများ",
+    "intro": "ပွင့်လင်းမြင်သာမှု မှတ်တမ်းကို ထိန်းသိမ်းရန်နှင့် ပြင်ပအဖွဲ့၏ စစ်ဆေးမှုကို ခြေရာခံနိုင်ရန် ယခင်ထုတ်ဝေမှုများကို သိမ်းဆည်းထားပါသည်။",
+    "edition": "ထုတ်ဝေမှု {n}"
   }
 }

@@ -267,6 +267,15 @@ pub enum Verification {
     Untrusted { fingerprint: String },
 }
 
+/// A verified package whose content is still its JSON text, exactly as signed (for the app, which
+/// parses it once in the WebView; efficiency audit 2026-12-28).
+#[derive(Debug)]
+pub struct UnpackedRaw {
+    pub meta: Value,
+    pub content_json: Vec<u8>,
+    pub verification: Verification,
+}
+
 #[derive(Debug)]
 pub struct Unpacked {
     pub meta: Value,
@@ -283,9 +292,17 @@ fn b64_field(v: &Value, name: &str) -> Result<Vec<u8>, Error> {
 
 /// Open, decrypt if needed, and verify a package. Fails unless the signature is valid.
 pub fn unpack(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) -> Result<Unpacked, Error> {
+    let u = unpack_raw(bytes, passphrase, trusted)?;
+    let content: Value = serde_json::from_slice(&u.content_json).map_err(|_| Error::Tampered("Package content is not valid.".into()))?;
+    Ok(Unpacked { meta: u.meta, content, verification: u.verification })
+}
+
+/// As `unpack`, with the content left as its verified JSON text. The text is still checked to be
+/// valid JSON (without building it in memory).
+pub fn unpack_raw(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) -> Result<UnpackedRaw, Error> {
     let (header, payload) = read_header(bytes)?;
     let mut sealed = header.clone();
-    let compressed: Vec<u8>;
+    let compressed: std::borrow::Cow<'_, [u8]>;
 
     if let Some(enc) = header["encryption"].as_object() {
         let pass = passphrase.ok_or_else(|| Error::Passphrase("This package is encrypted. A passphrase is required.".into()))?;
@@ -296,13 +313,13 @@ pub fn unpack(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) ->
         let wrong = || Error::Passphrase("Wrong passphrase, or the file is damaged.".into());
         let inner = cipher.decrypt(&nonce(&b64_field(&enc, "metaIv")?)?, b64_field(&header, "sealedMeta")?.as_slice()).map_err(|_| wrong())?;
         sealed = serde_json::from_slice(&inner).map_err(|_| wrong())?;
-        compressed = cipher.decrypt(&nonce(&b64_field(&enc, "iv")?)?, payload).map_err(|_| wrong())?;
+        compressed = cipher.decrypt(&nonce(&b64_field(&enc, "iv")?)?, payload).map_err(|_| wrong())?.into();
     } else {
-        compressed = payload.to_vec();
+        compressed = std::borrow::Cow::Borrowed(payload); // not encrypted: no copy needed
     }
 
     let mut json = Vec::new();
-    flate2::read::GzDecoder::new(compressed.as_slice())
+    flate2::read::GzDecoder::new(&compressed[..])
         .take(MAX_CONTENT_BYTES + 1)
         .read_to_end(&mut json)
         .map_err(|_| Error::Tampered("Package content is corrupted.".into()))?;
@@ -327,13 +344,13 @@ pub fn unpack(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) ->
         .ok_or_else(bad_sig)?;
     vk.verify(&signed_message(&meta, &content_sha256), &sig).map_err(|_| bad_sig())?;
 
-    let content: Value = serde_json::from_slice(&json).map_err(|_| Error::Tampered("Package content is not valid.".into()))?;
+    serde_json::from_slice::<serde::de::IgnoredAny>(&json).map_err(|_| Error::Tampered("Package content is not valid.".into()))?;
     let fingerprint = key_fingerprint(&public_key);
     let verification = match trusted.iter().find(|k| k.public_key == public_key) {
         Some(k) => Verification::Trusted { publisher: k.name.clone(), fingerprint },
         None => Verification::Untrusted { fingerprint },
     };
-    Ok(Unpacked { meta, content, verification })
+    Ok(UnpackedRaw { meta, content_json: json, verification })
 }
 
 #[cfg(test)]
@@ -440,6 +457,9 @@ mod tests {
         assert_eq!(unpack(&bytes, None, &[]).unwrap_err().code(), "passphrase");
         assert_eq!(unpack(&bytes, Some("wrong"), &[]).unwrap_err().code(), "passphrase");
         assert_eq!(unpack(&bytes, Some("correct horse battery"), &[]).unwrap().content, content);
+        // The app's path: the same verified content, as its signed JSON text.
+        let raw = unpack_raw(&bytes, Some("correct horse battery"), &[]).unwrap();
+        assert_eq!(serde_json::from_slice::<Value>(&raw.content_json).unwrap(), content);
     }
 
     #[test]

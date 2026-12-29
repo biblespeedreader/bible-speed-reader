@@ -8,7 +8,9 @@ Rules (publisher, 2026-12-17; Docs/apocrypha-separation.md):
   2. The apocryphal books form ONE block (no Old Testament book between them).
   3. No apocryphal chapters or verses inside canonical books: Esther at most 10 chapters (10:1-3),
      Daniel at most 12 chapters with no Prayer of Azariah in chapter 3, Psalms at most 150.
-  4. No mixed Greek books (ESG, DAG): their canonical and apocryphal parts must be split.
+  4. No mixed Greek books (ESG, DAG): their canonical and apocryphal parts must be split. Exception
+     (publisher, 2026-12-27): a whole Greek book may stay whole in the Apocrypha section when the canon
+     has its own complete book as well (ESG beside EST, DAG beside DAN), as in itafb and rusfb.
 Read-only: it changes nothing. Exit 1 if any Bible breaks a rule.
 """
 import glob, json, os, sys
@@ -34,8 +36,10 @@ def check(path):
     if apoc_at and apoc_at != list(range(apoc_at[0], apoc_at[-1] + 1)):
         between = sorted({books[i]["id"] for i in range(apoc_at[0], apoc_at[-1]) if i not in apoc_at})
         problems.append(f"apocryphal books are mixed in with other books ({', '.join(between)})")
+    canon_ids = {b["id"] for b in books if b.get("section") != "apocrypha"}
     for b in books:
-        if b["id"] in MIXED:
+        whole_beside_canon = b.get("section") == "apocrypha" and {"ESG": "EST", "DAG": "DAN"}.get(b["id"]) in canon_ids
+        if b["id"] in MIXED and not whole_beside_canon:
             problems.append(f"{b['id']}: {MIXED[b['id']]} must be split")
         if b["id"] in LIMITS:
             most, verses = LIMITS[b["id"]]

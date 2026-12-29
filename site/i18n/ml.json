@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>അൺപാക്ക് ചെയ്യുക: <code>tar -xzf {source}</code></li>\n  <li>ഉള്ളിലെ <code>README.md</code> വായിക്കുക. ഓരോ ബിൽഡിനും വേണ്ടത് അതിലുണ്ട് (Rust, Node.js, Android-ന് Android SDK, NDK).</li>\n  <li><code>tools/build-release.sh</code> ഉപയോഗിച്ച് നിർമ്മിക്കുക, ഉദാഹരണത്തിന് <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>ശബ്ദ മോഡലുകളും സംഭാഷണ എഞ്ചിനും ഞങ്ങളുടെ കോഡല്ല, അതിനാൽ ഉൾപ്പെടുത്തിയിട്ടില്ല. <code>tools/fetch-voices.sh</code>, <code>tools/fetch-onnxruntime.sh</code> എന്നിവ അവ ഡൗൺലോഡ് ചെയ്ത്, സോഴ്സ് കോഡിൽ രേഖപ്പെടുത്തിയ checksum-കളുമായി ഓരോ ഫയലും പരിശോധിക്കുന്നു.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone, iPad (iOS) <span class=\"soon-tag\">ഉടൻ</span></h2>\n<p class=\"req\">iPhone, iPad എന്നിവയ്ക്കുള്ള പതിപ്പ് തയ്യാറാക്കുന്നു. മറ്റുള്ളവ പോലെ ഇതും സൗജന്യമായിരിക്കും.</p>\n<p>അതുവരെ, <a href=\"read/\">ഓൺലൈനിൽ വായിക്കുക</a> വഴി ബ്രൗസറിൽ വായിക്കാം.<!--onion--> iPhone-ൽ, ഈ സൈറ്റ് <em>Onion Browser</em>-ൽ തുറക്കുക; iOS-ന് Tor Project ശുപാർശ ചെയ്യുന്ന ബ്രൗസർ ഇതാണ്. ആ സന്ദർശനത്തിൽ ശബ്ദം ഡൗൺലോഡ് ചെയ്യാൻ തിരഞ്ഞെടുത്താൽ ഉറക്കെ വായിക്കുകയും ചെയ്യും.<!--/onion--><!--i2p--> iPhone-ന് I2P ബ്രൗസറില്ല; പകരം ഞങ്ങളുടെ onion സൈറ്റ് <em>Onion Browser</em>-ൽ തുറക്കുക.<!--/i2p--><!--web--> നിങ്ങളുടെ ബ്രൗസറിൽ പ്രവർത്തിക്കുന്ന ആപ്പിന്റെ സ്വന്തം ശബ്ദങ്ങളിൽ ഉറക്കെ വായിക്കുകയും ചെയ്യും.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone, iPad (iOS) <span class=\"soon-tag\">ഉടൻ</span></h2>\n<p class=\"req\">iPhone, iPad എന്നിവയ്ക്കുള്ള പതിപ്പ് തയ്യാറാക്കുന്നു. മറ്റുള്ളവ പോലെ ഇതും സൗജന്യമായിരിക്കും.</p>\n<p>അതുവരെ, <a href=\"read/\">ഓൺലൈനിൽ വായിക്കുക</a> വഴി ബ്രൗസറിൽ വായിക്കാം.<!--onion--> iPhone-ൽ, ഈ സൈറ്റ് <em>Onion Browser</em>-ൽ തുറക്കുക; iOS-ന് Tor Project ശുപാർശ ചെയ്യുന്ന ബ്രൗസർ ഇതാണ്. ആ സന്ദർശനത്തിൽ ശബ്ദം ഡൗൺലോഡ് ചെയ്യാൻ തിരഞ്ഞെടുത്താൽ ഉറക്കെ വായിക്കുകയും ചെയ്യും.<!--/onion--><!--i2p--> iPhone-ന് I2P ബ്രൗസറില്ല; പകരം ഞങ്ങളുടെ onion സൈറ്റ് <em>Onion Browser</em>-ൽ തുറക്കുക.<!--/i2p--><!--web--> നിങ്ങളുടെ ബ്രൗസറിൽ പ്രവർത്തിക്കുന്ന ആപ്പിന്റെ സ്വന്തം ശബ്ദങ്ങളിൽ ഉറക്കെ വായിക്കുകയും ചെയ്യും. ഇത് ഒരു ആപ്പ് പോലെ നിങ്ങളുടെ iPhone-ലോ iPad-ലോ വയ്ക്കാൻ, Safari-യിൽ <a href=\"read/\">ഓൺലൈനിൽ വായിക്കുക</a> തുറന്ന്, <strong>പങ്കിടുക</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> അമർത്തുക (iOS 26-ൽ ഇത് <strong>⋯</strong> ബട്ടണിനുള്ളിലാണ്), തുടർന്ന് <strong>ഹോം സ്ക്രീനിലേക്ക് ചേർക്കുക</strong> അമർത്തുക.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "ബൈബിൾ",
     "language": "ഭാഷ",
@@ -163,5 +163,18 @@
     "authentic": "അവയെ എങ്ങനെ കൃത്യമായി സൂക്ഷിക്കുന്നു",
     "corrections": "തിരുത്തലുകൾ",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "ഉറവിട ഗ്രന്ഥശാല",
+    "note": "ഓരോ മൂലപാഠവും ഉറവിടത്തിൽ നിന്ന് ലഭിച്ചതുപോലെ, അതിന്റെ ലിങ്കോടെ, ഞങ്ങൾക്ക് കഴിയുന്നത്ര സംരക്ഷിച്ചിരിക്കുന്നു.",
+    "from": "ഉറവിടം",
+    "downloaded": "ഡൗൺലോഡ്",
+    "sha": "SHA-256",
+    "earlier": "ഈ ബൈബിളിന്റെ ഞങ്ങളുടെ ആദ്യ ഇറക്കുമതി (2026 ഡിസംബർ 9–10) സൂക്ഷിക്കാത്ത ഒരു മുൻ ഡൗൺലോഡ് ഉപയോഗിച്ചു; ഈ പകർപ്പ് അതിൽ നിന്ന് അൽപ്പം വ്യത്യസ്തമായിരിക്കാം."
+  },
+  "archived": {
+    "title": "സൂക്ഷിച്ചിരിക്കുന്ന പതിപ്പുകൾ",
+    "intro": "സുതാര്യതയുടെ രേഖ നിലനിർത്താനും മൂന്നാം കക്ഷി ഓഡിറ്റ് പിന്തുടരാനുമായി മുൻ പതിപ്പുകൾ സൂക്ഷിക്കുന്നു.",
+    "edition": "പതിപ്പ് {n}"
   }
 }

@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Dooyite: <code>tar -xzf {source}</code></li>\n  <li>Giddon diza <code>README.md</code> nababite: issi issi keexeththas koshshizaaz (Rust, Node.js, Android-s qasse Android SDK-nne NDK) maaran yootees.</li>\n  <li><code>tools/build-release.sh</code>-n keexxite, leemisos <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Cenggurss moodeletinne haasaya mooter nu kood gidettenna, hessa gishshas giddon deettenna: <code>tools/fetch-voices.sh</code>-nne <code>tools/fetch-onnxruntime.sh</code> istta ekkidi ubba fayle pultto koodan xaafettida checksumtara paacci xeelleettes.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone-nne iPad (iOS) <span class=\"soon-tag\">Matara yaana</span></h2>\n<p class=\"req\">iPhone-sinne iPad-s gidiza kifiley giigishe dees, harataththoka coo mela gidana.</p>\n<p>Hessi gakkanaas intte birawzeren <a href=\"read/\">Intarneeten nababite</a> go7ettidi nababanaas dandayeeta.<!--onion--> iPhone bolla, ha sayteza <em>Onion Browser</em>-n dooyite; izikka Tor Project iOS-s zoriza birawzere. He gallas cenggurss ekkanaas koykko, izikka qaalara nababanaas dandayees.<!--/onion--><!--i2p--> iPhone-s I2P birawzerey baa: hessa gishshas nu onion sayte <em>Onion Browser</em>-n dooyite.<!--/i2p--><!--web--> Izikka qaalara nababanaas dandayees, appa ba cenggurssati intte birawzeren ooththeettes.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone-nne iPad (iOS) <span class=\"soon-tag\">Matara yaana</span></h2>\n<p class=\"req\">iPhone-sinne iPad-s gidiza kifiley giigishe dees, harataththoka coo mela gidana.</p>\n<p>Hessi gakkanaas intte birawzeren <a href=\"read/\">Intarneeten nababite</a> go7ettidi nababanaas dandayeeta.<!--onion--> iPhone bolla, ha sayteza <em>Onion Browser</em>-n dooyite; izikka Tor Project iOS-s zoriza birawzere. He gallas cenggurss ekkanaas koykko, izikka qaalara nababanaas dandayees.<!--/onion--><!--i2p--> iPhone-s I2P birawzerey baa: hessa gishshas nu onion sayte <em>Onion Browser</em>-n dooyite.<!--/i2p--><!--web--> Izikka qaalara nababanaas dandayees, appa ba cenggurssati intte birawzeren ooththeettes. Ne iPhone woykko iPad bolla app mala oykkanawu, Safari giddon <a href=\"read/\">Intarneeten nababite</a> dooya, <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> bochcha (iOS 26 bolla hegee <strong>⋯</strong> giddon de'ees), hegaappe <strong>Add to Home Screen</strong> doora.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Geeshsha Maxaafa",
     "language": "Qaala",
@@ -163,5 +163,18 @@
     "authentic": "Wostti tumateththan naagizaakko",
     "corrections": "Suuriseththati",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Pulttota Golle",
+    "note": "Pulttoppe nu ekkinogaadan, ba gathooykka (link) issippe de’ishin, nu danddayida ubban lo’ethi naagettida koyro xuufeta ubbata.",
+    "from": "Pultto",
+    "downloaded": "Wodhdhida wode",
+    "sha": "SHA-256",
+    "earlier": "Ha Geeshsha Mexaafa koyro gelissido wode (9–10 Taahisaase 2026) kase wodhdhida, shin naagettibeenna xuufiya go’ettida; ha xuufee appe guutha dummatana danddayees."
+  },
+  "archived": {
+    "title": "Minjjettida attamata",
+    "intro": "Geeshshatettaanne heezzantto bagga xomoosaa naaganawu kase attamati naagettidosona.",
+    "edition": "attamaa {n}"
   }
 }

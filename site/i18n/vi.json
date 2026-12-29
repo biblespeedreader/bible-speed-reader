@@ -151,7 +151,7 @@
       "not_yet": "Các torrent cho phiên bản này chưa sẵn sàng."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone và iPad (iOS) <span class=\"soon-tag\">Sắp có</span></h2>\n<p class=\"req\">Phiên bản cho iPhone và iPad đang được chuẩn bị, và cũng sẽ miễn phí như các bản khác.</p>\n<p>Trong lúc chờ, bạn có thể đọc trong trình duyệt với <a href=\"read/\">Đọc trực tuyến</a>.<!--onion--> Trên iPhone, mở trang này trong <em>Onion Browser</em>, trình duyệt mà Tor Project khuyên dùng cho iOS. Nó cũng có thể đọc to nếu bạn chọn tải giọng đọc trong lần truy cập đó.<!--/onion--><!--i2p--> Không có trình duyệt I2P cho iPhone: hãy mở trang onion của chúng tôi trong <em>Onion Browser</em>.<!--/i2p--><!--web--> Nó cũng đọc to, bằng chính giọng đọc của ứng dụng chạy trong trình duyệt của bạn.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone và iPad (iOS) <span class=\"soon-tag\">Sắp có</span></h2>\n<p class=\"req\">Phiên bản cho iPhone và iPad đang được chuẩn bị, và cũng sẽ miễn phí như các bản khác.</p>\n<p>Trong lúc chờ, bạn có thể đọc trong trình duyệt với <a href=\"read/\">Đọc trực tuyến</a>.<!--onion--> Trên iPhone, mở trang này trong <em>Onion Browser</em>, trình duyệt mà Tor Project khuyên dùng cho iOS. Nó cũng có thể đọc to nếu bạn chọn tải giọng đọc trong lần truy cập đó.<!--/onion--><!--i2p--> Không có trình duyệt I2P cho iPhone: hãy mở trang onion của chúng tôi trong <em>Onion Browser</em>.<!--/i2p--><!--web--> Nó cũng đọc to, bằng chính giọng đọc của ứng dụng chạy trong trình duyệt của bạn. Để giữ nó trên iPhone hoặc iPad như một ứng dụng, hãy mở <a href=\"read/\">Đọc trực tuyến</a> trong Safari, chạm vào <strong>Chia sẻ</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (trên iOS 26 nút này nằm trong nút <strong>⋯</strong>), rồi chọn <strong>Thêm vào MH chính</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Kinh Thánh",
     "language": "Ngôn ngữ",
@@ -163,5 +163,18 @@
     "authentic": "Cách chúng tôi giữ trung thực",
     "corrections": "Các chỉnh sửa",
     "bsb": "Bản BSB"
+  },
+  "sources": {
+    "title": "Thư viện nguồn",
+    "note": "Mỗi văn bản gốc được lưu giữ đúng như chúng tôi nhận từ nguồn, kèm liên kết, trong khả năng tốt nhất của chúng tôi.",
+    "from": "Từ",
+    "downloaded": "Đã tải",
+    "sha": "SHA-256",
+    "earlier": "Lần nhập đầu tiên của chúng tôi cho bản Kinh Thánh này (9–10 tháng 12 năm 2026) dùng một bản tải trước đó không được lưu lại; bản sao này có thể hơi khác với bản đó."
+  },
+  "archived": {
+    "title": "Các ấn bản lưu trữ",
+    "intro": "Các ấn bản trước được lưu giữ để duy trì hồ sơ minh bạch và để theo dõi việc kiểm tra của bên thứ ba.",
+    "edition": "ấn bản {n}"
   }
 }

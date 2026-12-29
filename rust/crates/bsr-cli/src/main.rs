@@ -7,6 +7,9 @@
 //!   bsr key check-paper FILE.bsrkey   (confirm a written paper key)
 //!   bsr trust list|add|remove  [--file app/js/trusted-keys.js] [--key FILE.bsrkey --name NAME | FINGERPRINT]
 //!   bsr import-vpl FILE --id ID --name NAME --license LICENSE --out FILE.json [...]
+//!   bsr import-usfm DIR --lang LANG --out FILE.json [--skip "NEH 7,PSA 3"] [--drop-tag bdit]
+//!                                                         verse text from unzipped USFM (keeps chapter openings);
+//!                                                         writes {"content", "report"}: meta comes from tools/reimport.py
 //!   bsr add-footnotes CONTENT.json --usfm DIR [--out FILE]   official footnotes from unzipped USFM
 //!   bsr pack CONTENT.json --out FILE.bsr [--key KEY] [--encrypt] [--library]
 //!   bsr resign IN.bsr|DIR --key KEY [--out OUT.bsr]       re-sign verified packages with a new key
@@ -273,8 +276,34 @@ fn import(a: &Args) -> Result<()> {
         dir: a.get("dir").unwrap_or("ltr").into(), source: a.get("source").map(Into::into),
         attribution: a.get("attribution").map(Into::into),
         tanakh_order: a.get("order") == Some("tanakh"), hebrew_names: a.get("names") == Some("he"),
+        verbatim: a.flag("verbatim"), brace_notes: a.flag("brace-notes"), testament: a.get("testament").map(Into::into),
+        ..Default::default()
     };
+    let mut o = o;
+    if let Some(t) = &o.testament {
+        if t != "nt" && t != "ot" { return Err(format!("--testament {t}: use nt or ot")); }
+    }
+    // --usfm-names DIR: the Bible's own book names from its USFM files; --drop-usfm-tag TAG needs them.
+    let usfm: Vec<String> = match a.get("usfm-names") {
+        Some(dir) => {
+            let mut paths: Vec<_> = fs::read_dir(dir).map_err(|e| format!("{dir}: {e}"))?
+                .filter_map(|e| e.ok().map(|e| e.path()))
+                .filter(|p| p.extension().is_some_and(|x| x.eq_ignore_ascii_case("usfm")))
+                .collect();
+            paths.sort();
+            paths.iter().map(|p| fs::read_to_string(p).map_err(|e| format!("{}: {e}", p.display()))).collect::<Result<_>>()?
+        }
+        None => Vec::new(),
+    };
+    if a.get("usfm-names").is_some() { o.book_names = bsr_core::vpl::usfm_book_names(&usfm, a.get("name-tag")); }
+    if let Some(tag) = a.get("drop-usfm-tag") {
+        if a.get("usfm-names").is_none() { return Err("--drop-usfm-tag needs --usfm-names DIR".into()); }
+        o.drop_pieces = bsr_core::vpl::usfm_tag_pieces(&usfm, tag);
+    }
     let r = import_vpl(&text, &o);
+    if !r.not_dropped.is_empty() {
+        return Err(format!("{} marked piece(s) not found in their verse, nothing written:\n  {}", r.not_dropped.len(), r.not_dropped.iter().take(10).cloned().collect::<Vec<_>>().join("\n  ")));
+    }
     if !r.unread.is_empty() {
         return Err(format!("{} verse line(s) couldn't be read, nothing written:\n  {}", r.unread.len(), r.unread.iter().take(10).cloned().collect::<Vec<_>>().join("\n  ")));
     }
@@ -286,6 +315,53 @@ fn import(a: &Args) -> Result<()> {
     let books = r.content["books"].as_array().map_or(0, Vec::len);
     println!("{out}: {books} books, {} verses{}", r.verses,
         if r.empty_slots > 0 { format!(", {} empty verse slots", r.empty_slots) } else { String::new() });
+    Ok(())
+}
+
+/// Verse text from a Bible's USFM files, with a report of everything that isn't a plain verse line.
+fn import_usfm(a: &Args) -> Result<()> {
+    let dir = a.file()?;
+    let lang = a.need("lang")?;
+    let skip: Vec<(String, usize)> = a.get("skip").unwrap_or("").split(',').filter(|x| !x.trim().is_empty())
+        .map(|x| {
+            let mut p = x.split_whitespace();
+            let b = p.next().unwrap_or("").to_uppercase();
+            let c = p.next().and_then(|c| c.parse().ok()).ok_or_else(|| format!("--skip: \"{x}\" is not BOOK CHAPTER"))?;
+            Ok((b, c))
+        }).collect::<Result<_>>()?;
+    let mut paths: Vec<_> = fs::read_dir(dir).map_err(|e| format!("{dir}: {e}"))?
+        .filter_map(|e| e.ok().map(|e| e.path()))
+        .filter(|p| p.extension().is_some_and(|x| x.eq_ignore_ascii_case("usfm") || x.eq_ignore_ascii_case("sfm")))
+        .collect();
+    paths.sort();
+    let mut o = bsr_core::usfmtext::UsfmText::default();
+    for p in &paths {
+        let t = fs::read_to_string(p).map_err(|e| format!("{}: {e}", p.display()))?;
+        bsr_core::usfmtext::read_book(&t, lang, &skip, a.get("drop-tag"), &mut o);
+    }
+    if o.books.is_empty() { return Err(format!("{dir}: no Bible books found")); }
+    if !o.refused.is_empty() {
+        return Err(format!("chapter or verse numbers above {} (no Bible has them): {:?}; nothing written",
+            bsr_core::usfmtext::MAX_NUMBER, &o.refused[..o.refused.len().min(20)]));
+    }
+    let used: Vec<_> = o.skipped.iter().map(|(b, c, _)| (b.clone(), *c)).collect();
+    let unused: Vec<_> = skip.iter().filter(|s| !used.contains(s)).collect();
+    if !unused.is_empty() { return Err(format!("--skip: no opening text in {unused:?}; nothing written")); }
+    let verses: usize = o.books.iter().flat_map(|(_, c)| c.iter().flatten()).filter(|v| !v.is_empty()).count();
+    let content = json!({"books": o.books.iter().map(|(id, ch)| json!({"id": id, "chapters": ch})).collect::<Vec<_>>()});
+    let report = json!({
+        "opening": o.opening, "skipped": o.skipped, "dropped": o.dropped,
+        "unknown_markers": o.unknown_markers,
+        "unknown_books": o.unknown_books,
+    });
+    let out = a.need("out")?;
+    fs::write(out, json!({"content": content, "report": report}).to_string()).map_err(|e| format!("{out}: {e}"))?;
+    println!("{out}: {} books, {verses} verses; {} chapter opening(s) put in verse 1, {} skipped{}", o.books.len(),
+        o.opening.len(), o.skipped.len(),
+        if o.unknown_markers.is_empty() { String::new() } else { format!("; unknown markers kept as text: {:?}", o.unknown_markers) });
+    if !o.unknown_books.is_empty() {
+        println!("NOT imported (book ids the app doesn't know): {:?}", o.unknown_books);
+    }
     Ok(())
 }
 
@@ -468,7 +544,8 @@ fn main() -> ExitCode {
     let cmd = raw.next().unwrap_or_default();
     let result = match cmd.as_str() {
         "keygen" => Args::parse(raw, &["force"]).and_then(|a| keygen(&a)),
-        "import-vpl" => Args::parse(raw, &[]).and_then(|a| import(&a)),
+        "import-vpl" => Args::parse(raw, &["verbatim", "brace-notes"]).and_then(|a| import(&a)),
+        "import-usfm" => Args::parse(raw, &[]).and_then(|a| import_usfm(&a)),
         "add-footnotes" => Args::parse(raw, &[]).and_then(|a| add_footnotes(&a)),
         "pack" => Args::parse(raw, &["encrypt", "library"]).and_then(|a| pack_cmd(&a)),
         "verify" => Args::parse(raw, &[]).and_then(|a| verify(&a)),
@@ -492,7 +569,7 @@ fn main() -> ExitCode {
         "resign" => Args::parse(raw, &[]).and_then(|a| resign(&a)),
         "key" => { let sub = raw.next().unwrap_or_default(); Args::parse(raw, &["force"]).and_then(|a| key_cmd(&sub, &a)) }
         "trust" => { let sub = raw.next().unwrap_or_default(); Args::parse(raw, &[]).and_then(|a| trust_cmd(&sub, &a)) }
-        _ => Err("usage: bsr <key|trust|import-vpl|add-footnotes|pack|voicepack|kvx|resign|verify|sign-sums|verify-sums> ... (see docs/SIGNING.md and the source header)".into()),
+        _ => Err("usage: bsr <key|trust|import-vpl|import-usfm|add-footnotes|pack|voicepack|kvx|resign|verify|sign-sums|verify-sums> ... (see docs/SIGNING.md and the source header)".into()),
     };
     match result {
         Ok(()) => ExitCode::SUCCESS,

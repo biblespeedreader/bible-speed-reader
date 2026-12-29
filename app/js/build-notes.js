@@ -5,6 +5,16 @@
 
 export const BUILD_NOTES = [
   {
+    version: '0.3.23',
+    date: '2026-12-28',
+    notes: [
+      '📖 New English Bibles: the Literal Standard Version (LSV), the Majority Standard Bible (MSB), the Open English Bible (OEB) and the World Messianic Bible (WMB). They\'re in the English edition and Lite Europe and Americas.',
+      '📖 New editions of 9 Bibles, made with our improved import tools: KJV, WLC, Diodati, Bibbia della libertà, Russian Synodal, Russian Freedom Bible, Arabic Van Dyck, Urdu and Gamo. Earlier editions are kept to maintain a record of transparency and third party audit tracking. They\'re on the Download page.',
+      '⚡ The app starts faster.',
+      '🔒 Security fixes.',
+    ],
+  },
+  {
     version: '0.3.22',
     date: '2026-12-26',
     notes: [

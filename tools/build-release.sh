@@ -21,7 +21,7 @@ ROOT=$PWD
 V=$(sed -nE 's/^  "version": "([0-9.]+)",$/\1/p' rust/crates/bsr-app/tauri.conf.json)
 NDK=$HOME/Android/Sdk/ndk/30.0.16248370
 mkdir -p dist
-# The computer editions are the English edition (the six base Bibles, the ASV, the FBV and the WEB; English, Hebrew and Greek voices).
+# The computer editions are the English edition (the six base Bibles, the ASV, FBV, WEB, LSV, MSB, OEB and WMB; English, Hebrew and Greek voices).
 # Other languages come as language packs (tools/make-langpacks.py) chosen in the app.
 ED='{"build":{"frontendDist":"edition-app"}}'
 english() { python3 -I tools/stage-edition.py english >/dev/null; }

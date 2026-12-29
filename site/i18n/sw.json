@@ -151,7 +151,7 @@
       "not_yet": "Torrent za toleo hili bado hazijawa tayari."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">Hivi karibuni</span></h2>\n<p class=\"req\">Toleo la iPhone na iPad linaandaliwa, na litakuwa bure kama mengine.</p>\n<p>Kwa sasa unaweza kusoma kwenye kivinjari kwa <a href=\"read/\">Soma mtandaoni</a>.<!--onion--> Kwenye iPhone, fungua tovuti hii kwenye <em>Onion Browser</em>, kivinjari ambacho Tor Project inapendekeza kwa iOS. Kinaweza pia kusoma kwa sauti ukichagua kupakua sauti katika ziara hiyo.<!--/onion--><!--i2p--> Hakuna kivinjari cha I2P kwa iPhone: fungua tovuti yetu ya onion kwenye <em>Onion Browser</em>.<!--/i2p--><!--web--> Pia husoma kwa sauti, kwa sauti za programu zinazoendeshwa ndani ya kivinjari chako.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">Hivi karibuni</span></h2>\n<p class=\"req\">Toleo la iPhone na iPad linaandaliwa, na litakuwa bure kama mengine.</p>\n<p>Kwa sasa unaweza kusoma kwenye kivinjari kwa <a href=\"read/\">Soma mtandaoni</a>.<!--onion--> Kwenye iPhone, fungua tovuti hii kwenye <em>Onion Browser</em>, kivinjari ambacho Tor Project inapendekeza kwa iOS. Kinaweza pia kusoma kwa sauti ukichagua kupakua sauti katika ziara hiyo.<!--/onion--><!--i2p--> Hakuna kivinjari cha I2P kwa iPhone: fungua tovuti yetu ya onion kwenye <em>Onion Browser</em>.<!--/i2p--><!--web--> Pia husoma kwa sauti, kwa sauti za programu zinazoendeshwa ndani ya kivinjari chako. Ili kuiweka kwenye iPhone au iPad yako kama programu, fungua <a href=\"read/\">Soma mtandaoni</a> katika Safari, gusa <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (katika iOS 26 iko chini ya kitufe cha <strong>⋯</strong>), kisha <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblia",
     "language": "Lugha",
@@ -163,5 +163,18 @@
     "authentic": "Jinsi tunavyozilinda",
     "corrections": "Masahihisho",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Maktaba ya Vyanzo",
+    "note": "Kila maandishi ya asili yamehifadhiwa kama tulivyoyapokea kutoka kwenye chanzo, pamoja na kiungo chake, kwa kadiri ya uwezo wetu.",
+    "from": "Kutoka",
+    "downloaded": "Ilipakuliwa",
+    "sha": "SHA-256",
+    "earlier": "Uingizaji wetu wa kwanza wa Biblia hii (9–10 Desemba 2026) ulitumia upakuaji wa awali ambao haukuhifadhiwa; nakala hii inaweza kutofautiana kidogo nao."
+  },
+  "archived": {
+    "title": "Matoleo yaliyohifadhiwa",
+    "intro": "Matoleo ya awali yanahifadhiwa ili kudumisha kumbukumbu ya uwazi na ufuatiliaji wa ukaguzi wa watu wengine.",
+    "edition": "toleo {n}"
   }
 }

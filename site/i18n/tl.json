@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>I-extract ito: <code>tar -xzf {source}</code></li>\n  <li>Basahin ang <code>README.md</code> sa loob: nakalista roon kung ano ang kailangan ng bawat build (Rust, Node.js, at para sa Android, ang Android SDK at NDK).</li>\n  <li>Buuin gamit ang <code>tools/build-release.sh</code>, halimbawa <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ang mga voice model at speech engine ay hindi namin code, kaya hindi kasama ang mga ito: dina-download ng <code>tools/fetch-voices.sh</code> at <code>tools/fetch-onnxruntime.sh</code> ang mga ito at sinusuri ang bawat file ayon sa mga checksum na nakalista sa source.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone at iPad (iOS) <span class=\"soon-tag\">Malapit na</span></h2>\n<p class=\"req\">Paparating ang bersyon para sa iPhone at iPad, at magiging libre ito tulad ng iba.</p>\n<p>Pansamantala, maaari kang magbasa sa iyong browser gamit ang <a href=\"read/\">Magbasa online</a>.<!--onion--> Sa iPhone, buksan ang site na ito sa <em>Onion Browser</em>, ang browser na inirerekomenda ng Tor Project para sa iOS. Kaya rin nitong magbasa nang malakas, kung pipiliin mong i-download ang boses sa pagbisitang iyon.<!--/onion--><!--i2p--> Walang I2P browser para sa iPhone: sa halip, buksan ang aming onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Nagbabasa rin ito nang malakas gamit ang sariling mga boses ng app, na tumatakbo sa iyong browser.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone at iPad (iOS) <span class=\"soon-tag\">Malapit na</span></h2>\n<p class=\"req\">Paparating ang bersyon para sa iPhone at iPad, at magiging libre ito tulad ng iba.</p>\n<p>Pansamantala, maaari kang magbasa sa iyong browser gamit ang <a href=\"read/\">Magbasa online</a>.<!--onion--> Sa iPhone, buksan ang site na ito sa <em>Onion Browser</em>, ang browser na inirerekomenda ng Tor Project para sa iOS. Kaya rin nitong magbasa nang malakas, kung pipiliin mong i-download ang boses sa pagbisitang iyon.<!--/onion--><!--i2p--> Walang I2P browser para sa iPhone: sa halip, buksan ang aming onion site sa <em>Onion Browser</em>.<!--/i2p--><!--web--> Nagbabasa rin ito nang malakas gamit ang sariling mga boses ng app, na tumatakbo sa iyong browser. Para mailagay ito sa iyong iPhone o iPad na parang app, buksan ang <a href=\"read/\">Magbasa online</a> sa Safari, i-tap ang <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (sa iOS 26 nasa ilalim ito ng button na <strong>⋯</strong>), at saka ang <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bibliya",
     "language": "Wika",
@@ -163,5 +163,18 @@
     "authentic": "Paano namin pinananatiling hindi nababago ang mga ito",
     "corrections": "Mga pagwawasto",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Aklatan ng mga Pinagmulan",
+    "note": "Bawat orihinal na teksto ay iningatan ayon sa pagkakatanggap namin mula sa pinagmulan, kasama ang link nito, sa abot ng aming makakaya.",
+    "from": "Mula sa",
+    "downloaded": "Na-download",
+    "sha": "SHA-256",
+    "earlier": "Ang una naming pag-import ng Bibliyang ito (9–10 Disyembre 2026) ay gumamit ng naunang download na hindi naitabi; maaaring bahagyang maiba ang kopyang ito roon."
+  },
+  "archived": {
+    "title": "Mga naka-archive na edisyon",
+    "intro": "Iniingatan ang mga naunang edisyon upang mapanatili ang talaan ng pagiging bukas at para sa pagsubaybay ng pagsusuri ng ikatlong partido.",
+    "edition": "edisyon {n}"
   }
 }

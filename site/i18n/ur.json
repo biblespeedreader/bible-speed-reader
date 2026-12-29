@@ -151,7 +151,7 @@
       "not_yet": "اس ورژن کے ٹورنٹ ابھی تیار نہیں۔"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone اور iPad (iOS) <span class=\"soon-tag\">جلد آ رہا ہے</span></h2>\n<p class=\"req\">iPhone اور iPad کے لیے ورژن تیار ہو رہا ہے، اور یہ بھی باقیوں کی طرح مفت ہو گا۔</p>\n<p>تب تک آپ <a href=\"read/\">آن لائن پڑھیں</a> سے براؤزر میں پڑھ سکتے ہیں۔<!--onion--> iPhone پر یہ سائٹ <em>Onion Browser</em> میں کھولیں، جو iOS کے لیے Tor Project کا تجویز کردہ براؤزر ہے۔ اگر آپ اس بار آواز ڈاؤن لوڈ کرنا چنیں تو یہ بلند آواز سے بھی پڑھ سکتا ہے۔<!--/onion--><!--i2p--> iPhone کے لیے کوئی I2P براؤزر نہیں: ہماری onion سائٹ <em>Onion Browser</em> میں کھولیں۔<!--/i2p--><!--web--> یہ ایپ کی اپنی آوازوں سے، آپ کے براؤزر میں چل کر، بلند آواز سے بھی پڑھتا ہے۔<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone اور iPad (iOS) <span class=\"soon-tag\">جلد آ رہا ہے</span></h2>\n<p class=\"req\">iPhone اور iPad کے لیے ورژن تیار ہو رہا ہے، اور یہ بھی باقیوں کی طرح مفت ہو گا۔</p>\n<p>تب تک آپ <a href=\"read/\">آن لائن پڑھیں</a> سے براؤزر میں پڑھ سکتے ہیں۔<!--onion--> iPhone پر یہ سائٹ <em>Onion Browser</em> میں کھولیں، جو iOS کے لیے Tor Project کا تجویز کردہ براؤزر ہے۔ اگر آپ اس بار آواز ڈاؤن لوڈ کرنا چنیں تو یہ بلند آواز سے بھی پڑھ سکتا ہے۔<!--/onion--><!--i2p--> iPhone کے لیے کوئی I2P براؤزر نہیں: ہماری onion سائٹ <em>Onion Browser</em> میں کھولیں۔<!--/i2p--><!--web--> یہ ایپ کی اپنی آوازوں سے، آپ کے براؤزر میں چل کر، بلند آواز سے بھی پڑھتا ہے۔ اسے ایپ کی طرح اپنے iPhone یا iPad پر رکھنے کے لیے، Safari میں <a href=\"read/\">آن لائن پڑھیں</a> کھولیں، <strong>شیئر کریں</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> دبائیں (iOS 26 میں یہ <strong>⋯</strong> بٹن کے اندر ہے)، پھر <strong>ہوم اسکرین میں شامل کریں</strong> دبائیں۔<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "بائبل",
     "language": "زبان",
@@ -163,5 +163,18 @@
     "authentic": "ہم انہیں سچا کیسے رکھتے ہیں",
     "corrections": "درستیاں",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "ماخذوں کی لائبریری",
+    "note": "ہر اصل متن ویسا ہی محفوظ ہے جیسا ہمیں ماخذ سے اس کے لنک کے ساتھ ملا، جہاں تک ہم سے ہو سکا۔",
+    "from": "ماخذ",
+    "downloaded": "ڈاؤن لوڈ",
+    "sha": "SHA-256",
+    "earlier": "اس بائبل کی ہماری پہلی درآمد (9–10 دسمبر 2026) میں ایک پرانا ڈاؤن لوڈ استعمال ہوا جو محفوظ نہیں رکھا گیا؛ یہ نسخہ اس سے تھوڑا مختلف ہو سکتا ہے۔"
+  },
+  "archived": {
+    "title": "محفوظ شدہ ایڈیشن",
+    "intro": "شفافیت کا ریکارڈ برقرار رکھنے اور تیسرے فریق کے آڈٹ کی پیروی کے لیے پچھلے ایڈیشن رکھے جاتے ہیں۔",
+    "edition": "ایڈیشن {n}"
   }
 }

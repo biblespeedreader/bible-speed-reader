@@ -151,7 +151,7 @@
       "not_yet": "Bu sürümün torrentleri henüz hazır değil."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ve iPad (iOS) <span class=\"soon-tag\">Yakında</span></h2>\n<p class=\"req\">iPhone ve iPad için bir sürüm hazırlanıyor ve diğerleri gibi o da ücretsiz olacak.</p>\n<p>Bu arada tarayıcıda <a href=\"read/\">Çevrimiçi oku</a> ile okuyabilirsiniz.<!--onion--> iPhone'da bu siteyi, Tor Project'in iOS için önerdiği tarayıcı olan <em>Onion Browser</em>'da açın. O ziyarette sesi indirmeyi seçerseniz sesli de okuyabilir.<!--/onion--><!--i2p--> iPhone için I2P tarayıcısı yok: onion sitemizi <em>Onion Browser</em>'da açın.<!--/i2p--><!--web--> Uygulamanın kendi sesleriyle, tarayıcınızda çalışarak sesli de okur.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ve iPad (iOS) <span class=\"soon-tag\">Yakında</span></h2>\n<p class=\"req\">iPhone ve iPad için bir sürüm hazırlanıyor ve diğerleri gibi o da ücretsiz olacak.</p>\n<p>Bu arada tarayıcıda <a href=\"read/\">Çevrimiçi oku</a> ile okuyabilirsiniz.<!--onion--> iPhone'da bu siteyi, Tor Project'in iOS için önerdiği tarayıcı olan <em>Onion Browser</em>'da açın. O ziyarette sesi indirmeyi seçerseniz sesli de okuyabilir.<!--/onion--><!--i2p--> iPhone için I2P tarayıcısı yok: onion sitemizi <em>Onion Browser</em>'da açın.<!--/i2p--><!--web--> Uygulamanın kendi sesleriyle, tarayıcınızda çalışarak sesli de okur. Uygulama gibi iPhone veya iPad'inizde tutmak için Safari'de <a href=\"read/\">Çevrimiçi oku</a> sayfasını açın, <strong>Paylaş</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> düğmesine dokunun (iOS 26'da <strong>⋯</strong> düğmesinin altındadır), ardından <strong>Ana Ekrana Ekle</strong> seçeneğine dokunun.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Kutsal Kitap",
     "language": "Dil",
@@ -163,5 +163,18 @@
     "authentic": "Onları nasıl sadık tutuyoruz",
     "corrections": "Düzeltmeler",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Kaynak Kütüphanesi",
+    "note": "Her özgün metin, kaynaktan aldığımız haliyle ve bağlantısıyla birlikte, elimizden gelenin en iyisiyle korunmuştur.",
+    "from": "Kaynak",
+    "downloaded": "İndirildi",
+    "sha": "SHA-256",
+    "earlier": "Bu Kutsal Kitap'ın ilk aktarımımız (9–10 Aralık 2026), saklanmayan daha eski bir indirmeyi kullandı; bu kopya ondan biraz farklı olabilir."
+  },
+  "archived": {
+    "title": "Arşivlenmiş baskılar",
+    "intro": "Önceki baskılar, şeffaflık kaydını korumak ve üçüncü taraf denetimlerini izlemek için saklanır.",
+    "edition": "{n}. baskı"
   }
 }

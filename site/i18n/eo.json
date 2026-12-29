@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Malpaku ĝin: <code>tar -xzf {source}</code></li>\n  <li>Legu la dosieron <code>README.md</code> interne: ĝi listigas, kion ĉiu konstruo bezonas (Rust, Node.js kaj, por Android, la Android SDK kaj NDK).</li>\n  <li>Konstruu per <code>tools/build-release.sh</code>, ekzemple <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>La voĉmodeloj kaj la parolmotoro ne estas nia kodo, do ili ne estas inkluzivitaj: <code>tools/fetch-voices.sh</code> kaj <code>tools/fetch-onnxruntime.sh</code> elŝutas ilin kaj kontrolas ĉiun dosieron laŭ kontrolsumoj listigitaj en la fontkodo.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone kaj iPad (iOS) <span class=\"soon-tag\">Baldaŭ</span></h2>\n<p class=\"req\">Versio por iPhone kaj iPad estas venonta, kaj ĝi estos senpaga kiel la aliaj.</p>\n<p>Intertempe, vi povas legi en via retumilo per <a href=\"read/\">Legi rete</a>.<!--onion--> Sur iPhone, malfermu ĉi tiun retejon en <em>Onion Browser</em>, la retumilo, kiun Tor Project rekomendas por iOS. Ĝi ankaŭ povas laŭtlegi, se vi decidas elŝuti la voĉon dum tiu vizito.<!--/onion--><!--i2p--> Ne ekzistas I2P-retumilo por iPhone: anstataŭe malfermu nian onion-retejon en <em>Onion Browser</em>.<!--/i2p--><!--web--> Ĝi ankaŭ laŭtlegas per la propraj voĉoj de la aplikaĵo, kiuj funkcias en via retumilo.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone kaj iPad (iOS) <span class=\"soon-tag\">Baldaŭ</span></h2>\n<p class=\"req\">Versio por iPhone kaj iPad estas venonta, kaj ĝi estos senpaga kiel la aliaj.</p>\n<p>Intertempe, vi povas legi en via retumilo per <a href=\"read/\">Legi rete</a>.<!--onion--> Sur iPhone, malfermu ĉi tiun retejon en <em>Onion Browser</em>, la retumilo, kiun Tor Project rekomendas por iOS. Ĝi ankaŭ povas laŭtlegi, se vi decidas elŝuti la voĉon dum tiu vizito.<!--/onion--><!--i2p--> Ne ekzistas I2P-retumilo por iPhone: anstataŭe malfermu nian onion-retejon en <em>Onion Browser</em>.<!--/i2p--><!--web--> Ĝi ankaŭ laŭtlegas per la propraj voĉoj de la aplikaĵo, kiuj funkcias en via retumilo. Por havi ĝin en via iPhone aŭ iPad kiel apon, malfermu <a href=\"read/\">Legi rete</a> en Safari, tuŝetu <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (en iOS 26 ĝi estas sub la butono <strong>⋯</strong>), poste <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblio",
     "language": "Lingvo",
@@ -163,5 +163,18 @@
     "authentic": "Kiel ni tenas ilin neŝanĝitaj",
     "corrections": "Korektoj",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Biblioteko de fontoj",
+    "note": "Ĉiu originala teksto konservita tia, kia ni ricevis ĝin de la fonto, kun ĝia ligilo, laŭ nia plej bona kapablo.",
+    "from": "De",
+    "downloaded": "Elŝutita",
+    "sha": "SHA-256",
+    "earlier": "Nia unua importo de ĉi tiu Biblio (9–10 decembro 2026) uzis pli fruan elŝuton, kiu ne estis konservita; ĉi tiu kopio povas iomete diferenci de ĝi."
+  },
+  "archived": {
+    "title": "Arkivitaj eldonoj",
+    "intro": "Pli fruaj eldonoj estas konservataj por teni registron de travideblo kaj por spurado de triapartia kontrolo.",
+    "edition": "eldono {n}"
   }
 }

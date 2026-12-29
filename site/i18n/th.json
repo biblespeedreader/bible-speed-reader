@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>แตกไฟล์: <code>tar -xzf {source}</code></li>\n  <li>อ่าน <code>README.md</code> ข้างใน ซึ่งระบุสิ่งที่แต่ละการสร้างต้องใช้ (Rust, Node.js และสำหรับ Android คือ Android SDK และ NDK)</li>\n  <li>สร้างด้วย <code>tools/build-release.sh</code> เช่น <code>tools/build-release.sh linux</code></li>\n</ol>\n<p>โมเดลเสียงและเอนจินเสียงพูดไม่ใช่โค้ดของเรา จึงไม่ได้รวมไว้ <code>tools/fetch-voices.sh</code> และ <code>tools/fetch-onnxruntime.sh</code> จะดาวน์โหลดและตรวจทุกไฟล์กับ checksum ที่บันทึกไว้ในซอร์สโค้ด</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone และ iPad (iOS) <span class=\"soon-tag\">เร็วๆ นี้</span></h2>\n<p class=\"req\">เรากำลังเตรียมฉบับสำหรับ iPhone และ iPad ซึ่งจะฟรีเหมือนฉบับอื่น</p>\n<p>ระหว่างนี้ คุณอ่านในเบราว์เซอร์ได้ด้วย<a href=\"read/\">อ่านออนไลน์</a><!--onion--> บน iPhone ให้เปิดเว็บไซต์นี้ใน <em>Onion Browser</em> ซึ่งเป็นเบราว์เซอร์ที่ Tor Project แนะนำสำหรับ iOS ยังอ่านออกเสียงได้หากคุณเลือกดาวน์โหลดเสียงในการเข้าชมครั้งนั้น<!--/onion--><!--i2p--> ไม่มีเบราว์เซอร์ I2P สำหรับ iPhone ให้เปิดเว็บไซต์ onion ของเราใน <em>Onion Browser</em> แทน<!--/i2p--><!--web--> ยังอ่านออกเสียงได้ด้วยเสียงของแอปเองที่ทำงานในเบราว์เซอร์ของคุณ<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone และ iPad (iOS) <span class=\"soon-tag\">เร็วๆ นี้</span></h2>\n<p class=\"req\">เรากำลังเตรียมฉบับสำหรับ iPhone และ iPad ซึ่งจะฟรีเหมือนฉบับอื่น</p>\n<p>ระหว่างนี้ คุณอ่านในเบราว์เซอร์ได้ด้วย<a href=\"read/\">อ่านออนไลน์</a><!--onion--> บน iPhone ให้เปิดเว็บไซต์นี้ใน <em>Onion Browser</em> ซึ่งเป็นเบราว์เซอร์ที่ Tor Project แนะนำสำหรับ iOS ยังอ่านออกเสียงได้หากคุณเลือกดาวน์โหลดเสียงในการเข้าชมครั้งนั้น<!--/onion--><!--i2p--> ไม่มีเบราว์เซอร์ I2P สำหรับ iPhone ให้เปิดเว็บไซต์ onion ของเราใน <em>Onion Browser</em> แทน<!--/i2p--><!--web--> ยังอ่านออกเสียงได้ด้วยเสียงของแอปเองที่ทำงานในเบราว์เซอร์ของคุณ หากต้องการเก็บไว้ใน iPhone หรือ iPad เหมือนแอป ให้เปิด <a href=\"read/\">อ่านออนไลน์</a> ใน Safari แตะ <strong>แชร์</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (ใน iOS 26 อยู่ใต้ปุ่ม <strong>⋯</strong>) แล้วแตะ <strong>เพิ่มไปยังหน้าจอโฮม</strong><!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "พระคัมภีร์",
     "language": "ภาษา",
@@ -163,5 +163,18 @@
     "authentic": "วิธีรักษาความถูกต้อง",
     "corrections": "การแก้ไข",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "คลังต้นฉบับ",
+    "note": "ข้อความต้นฉบับทุกฉบับเก็บรักษาไว้ตามที่ได้รับจากแหล่งที่มา พร้อมลิงก์ อย่างดีที่สุดเท่าที่เราทำได้",
+    "from": "จาก",
+    "downloaded": "ดาวน์โหลดเมื่อ",
+    "sha": "SHA-256",
+    "earlier": "การนำเข้าพระคัมภีร์ฉบับนี้ครั้งแรกของเรา (9–10 ธันวาคม 2026) ใช้ไฟล์ที่ดาวน์โหลดก่อนหน้านี้ซึ่งไม่ได้เก็บไว้ สำเนานี้อาจต่างจากฉบับนั้นเล็กน้อย"
+  },
+  "archived": {
+    "title": "ฉบับที่เก็บถาวร",
+    "intro": "เราเก็บฉบับก่อนหน้าไว้เพื่อรักษาบันทึกความโปร่งใสและการติดตามการตรวจสอบโดยบุคคลที่สาม",
+    "edition": "ฉบับที่ {n}"
   }
 }

@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Pura se: <code>tar -xzf {source}</code></li>\n  <li>Lue sisällä oleva <code>README.md</code>: se kertoo, mitä kukin rakennus tarvitsee (Rust, Node.js ja Androidille Android SDK ja NDK).</li>\n  <li>Rakenna komennolla <code>tools/build-release.sh</code>, esimerkiksi <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Äänimallit ja puhemoottori eivät ole meidän koodiamme, joten ne eivät ole mukana: <code>tools/fetch-voices.sh</code> ja <code>tools/fetch-onnxruntime.sh</code> hakevat ne ja tarkistavat jokaisen tiedoston lähdekoodissa lueteltuja tarkistussummia vasten.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ja iPad (iOS) <span class=\"soon-tag\">Tulossa</span></h2>\n<p class=\"req\">Versio iPhonelle ja iPadille on valmisteilla, ja se on ilmainen kuten muutkin.</p>\n<p>Sillä välin voit lukea selaimessasi kohdassa <a href=\"read/\">Lue verkossa</a>.<!--onion--> Avaa tämä sivusto iPhonella sovelluksessa <em>Onion Browser</em>, jota Tor Project suosittelee iOS:lle. Se voi myös lukea ääneen, jos valitset ladata äänen sillä käynnillä.<!--/onion--><!--i2p--> iPhonelle ei ole I2P-selainta: avaa sen sijaan onion-sivustomme sovelluksessa <em>Onion Browser</em>.<!--/i2p--><!--web--> Se lukee myös ääneen sovelluksen omilla äänillä, jotka toimivat selaimessasi.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ja iPad (iOS) <span class=\"soon-tag\">Tulossa</span></h2>\n<p class=\"req\">Versio iPhonelle ja iPadille on valmisteilla, ja se on ilmainen kuten muutkin.</p>\n<p>Sillä välin voit lukea selaimessasi kohdassa <a href=\"read/\">Lue verkossa</a>.<!--onion--> Avaa tämä sivusto iPhonella sovelluksessa <em>Onion Browser</em>, jota Tor Project suosittelee iOS:lle. Se voi myös lukea ääneen, jos valitset ladata äänen sillä käynnillä.<!--/onion--><!--i2p--> iPhonelle ei ole I2P-selainta: avaa sen sijaan onion-sivustomme sovelluksessa <em>Onion Browser</em>.<!--/i2p--><!--web--> Se lukee myös ääneen sovelluksen omilla äänillä, jotka toimivat selaimessasi. Jos haluat sen iPhoneen tai iPadiin kuin sovelluksen, avaa <a href=\"read/\">Lue verkossa</a> Safarissa, napauta <strong>Jaa</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (iOS 26:ssa se on <strong>⋯</strong>-painikkeen takana) ja sitten <strong>Lisää Koti-valikkoon</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Raamattu",
     "language": "Kieli",
@@ -163,5 +163,18 @@
     "authentic": "Miten pidämme ne muuttumattomina",
     "corrections": "Korjaukset",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Lähdekirjasto",
+    "note": "Jokainen alkuperäinen teksti säilytettynä sellaisena kuin saimme sen lähteestä, linkkeineen, parhaan kykymme mukaan.",
+    "from": "Lähde",
+    "downloaded": "Ladattu",
+    "sha": "SHA-256",
+    "earlier": "Ensimmäinen tuontimme tästä Raamatusta (9.–10. joulukuuta 2026) käytti aiempaa latausta, jota ei säilytetty; tämä kopio voi poiketa siitä hieman."
+  },
+  "archived": {
+    "title": "Arkistoidut laitokset",
+    "intro": "Aiemmat laitokset säilytetään avoimuuden kirjaksi ja kolmansien osapuolten tarkastusten seurantaa varten.",
+    "edition": "laitos {n}"
   }
 }

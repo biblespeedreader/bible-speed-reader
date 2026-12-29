@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>بیکەرەوە: <code>tar -xzf {source}</code></li>\n  <li><code>README.md</code>ی ناوی بخوێنەرەوە: دەڵێت هەر دروستکردنێک چی پێویستە (Rust، Node.js، و بۆ Android، Android SDK و NDK).</li>\n  <li>بە <code>tools/build-release.sh</code> دروستی بکە، بۆ نموونە <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>مۆدێلەکانی دەنگ و بزوێنەری قسەکردن کۆدی ئێمە نین، بۆیە لەناویدا نین: <code>tools/fetch-voices.sh</code> و <code>tools/fetch-onnxruntime.sh</code> دایان دەگرن و هەر فایلێک بەو چێکسەمانە دەپشکنن کە لە کۆدی سەرچاوەدا نووسراون.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone و iPad (iOS) <span class=\"soon-tag\">بەم زووانە</span></h2>\n<p class=\"req\">وەشانێک بۆ iPhone و iPad ئامادە دەکەین، و وەک ئەوانی تر بەخۆڕایی دەبێت.</p>\n<p>تا ئەو کاتە، دەتوانیت لە وێبگەڕەکەتدا بە <a href=\"read/\">خوێندنەوەی ئۆنلاین</a> بخوێنیتەوە.<!--onion--> لەسەر iPhone ئەم ماڵپەڕە لە <em>Onion Browser</em> بکەرەوە، ئەو وێبگەڕەی Tor Project بۆ iOS پێشنیاری دەکات. دەتوانێت بە دەنگیش بخوێنێتەوە، ئەگەر هەڵبژێریت لەم سەردانەدا دەنگێک دابگریت.<!--/onion--><!--i2p--> وێبگەڕی I2P بۆ iPhone نییە: لە جیاتیی ئەوە ماڵپەڕی onionمان لە <em>Onion Browser</em> بکەرەوە.<!--/i2p--><!--web--> بە دەنگیش دەخوێنێتەوە، بە دەنگەکانی خودی ئەپەکە کە لە وێبگەڕەکەتدا کار دەکەن.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone و iPad (iOS) <span class=\"soon-tag\">بەم زووانە</span></h2>\n<p class=\"req\">وەشانێک بۆ iPhone و iPad ئامادە دەکەین، و وەک ئەوانی تر بەخۆڕایی دەبێت.</p>\n<p>تا ئەو کاتە، دەتوانیت لە وێبگەڕەکەتدا بە <a href=\"read/\">خوێندنەوەی ئۆنلاین</a> بخوێنیتەوە.<!--onion--> لەسەر iPhone ئەم ماڵپەڕە لە <em>Onion Browser</em> بکەرەوە، ئەو وێبگەڕەی Tor Project بۆ iOS پێشنیاری دەکات. دەتوانێت بە دەنگیش بخوێنێتەوە، ئەگەر هەڵبژێریت لەم سەردانەدا دەنگێک دابگریت.<!--/onion--><!--i2p--> وێبگەڕی I2P بۆ iPhone نییە: لە جیاتیی ئەوە ماڵپەڕی onionمان لە <em>Onion Browser</em> بکەرەوە.<!--/i2p--><!--web--> بە دەنگیش دەخوێنێتەوە، بە دەنگەکانی خودی ئەپەکە کە لە وێبگەڕەکەتدا کار دەکەن. بۆ ئەوەی وەک ئەپ لەسەر iPhone یان iPad بمێنێتەوە، <a href=\"read/\">خوێندنەوەی ئۆنلاین</a> لە Safari بکەرەوە، <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> دابگرە (لە iOS 26 لە ژێر دوگمەی <strong>⋯</strong>ـە)، پاشان <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "کتێبی پیرۆز",
     "language": "زمان",
@@ -163,5 +163,18 @@
     "authentic": "چۆن دڵسۆزیان دەپارێزین",
     "corrections": "ڕاستکردنەوەکان",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "کتێبخانەی سەرچاوەکان",
+    "note": "هەر دەقێکی ڕەسەن وەک چۆن لە سەرچاوەکەوە وەرمانگرت، لەگەڵ بەستەرەکەی، تا ئەو جێیەی توانیمان پارێزراوە.",
+    "from": "لە",
+    "downloaded": "داگیراوە",
+    "sha": "SHA-256",
+    "earlier": "یەکەم هێنانەناوەوەی ئەم کتێبی پیرۆزە (٩–١٠ی دیسەمبەری ٢٠٢٦) داگرتنێکی پێشووتری بەکارهێنا کە نەپارێزرا؛ ئەم کۆپییە لەوانەیە کەمێک لێی جیاواز بێت."
+  },
+  "archived": {
+    "title": "چاپە ئەرشیفکراوەکان",
+    "intro": "چاپەکانی پێشوو هەڵدەگیرێن بۆ پاراستنی تۆمارێکی ڕوونی و بەدواداچوونی پشکنینی لایەنی سێیەم.",
+    "edition": "چاپی {n}"
   }
 }

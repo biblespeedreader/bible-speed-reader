@@ -52,6 +52,17 @@ export function webEngine(base, hooks = {}) {
     });
   }
 
+  /** voices.json alone (a small file): enough for the voice lists, defaults and credits. The engine
+   *  (worker, 2.6 MB wasm) starts only when a voice is needed (efficiency audit 2026-12-28). */
+  let manifestReady = null;
+  let engineUp = false; // the worker has finished init
+  function loadManifest() {
+    manifestReady ??= fetch(new URL('voices.json', base), persist ? {} : { cache: 'no-store' })
+      .then((r) => r.json()).then((m) => (manifest = m));
+    manifestReady.catch(() => { manifestReady = null; });
+    return manifestReady;
+  }
+
   function start() {
     ready ??= (async () => {
       worker = new Worker(new URL('webvoice-worker.js', import.meta.url), { type: 'module' });
@@ -63,15 +74,12 @@ export function webEngine(base, hooks = {}) {
         if (m.ok) w.resolve(m.result); else w.reject(new Error(m.error));
       };
       worker.onerror = (e) => { for (const w of waiting.values()) w.reject(new Error(e.message || t('The voice engine stopped.'))); waiting.clear(); };
-      const [man] = await Promise.all([
-        fetch(new URL('voices.json', base), persist ? {} : { cache: 'no-store' }).then((r) => r.json()),
-        ask({ op: 'init', base, persist }),
-      ]);
-      manifest = man;
+      await Promise.all([loadManifest(), ask({ op: 'init', base, persist })]);
+      engineUp = true;
       if (pendingFiles) { const list = pendingFiles; pendingFiles = null; await ask({ op: 'import', list }); }
       return manifest;
     })();
-    ready.catch(() => { ready = null; worker?.terminate(); worker = null; });
+    ready.catch(() => { ready = null; engineUp = false; worker?.terminate(); worker = null; });
     return ready;
   }
 
@@ -112,11 +120,11 @@ export function webEngine(base, hooks = {}) {
         : { ok: false, reason: t('There\'s no voice for this language yet.') };
     },
     async voices(lang) {
-      try { await start(); } catch { return []; }
+      try { await loadManifest(); } catch { return []; }
       return list(lang);
     },
     async setup() {
-      await start();
+      await loadManifest();
       return {
         langs: LANGS.map(([lang, name]) => ({ lang, name, ok: list(lang).length > 0 })),
         defaults: manifest.defaults,
@@ -274,7 +282,7 @@ export function webEngine(base, hooks = {}) {
      *  starts (after the reader agrees), then each is checked against this website's own list. */
     async loadVoice(list) {
       if (persist || !Array.isArray(list) || !list.length) return;
-      if (worker && manifest) await ask({ op: 'import', list });
+      if (worker && engineUp) await ask({ op: 'import', list });
       else pendingFiles = [...(pendingFiles ?? []), ...list];
     },
     /** Download and load a language's voice in advance (Settings: "Get the voices"). */

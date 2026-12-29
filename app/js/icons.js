@@ -30,3 +30,16 @@ export function appendIconText(node, text) {
   const parts = String(text ?? '').split(BOOKMARK);
   node.append(...parts.flatMap((p, i) => (i ? [bookmarkImg(), p] : [p])).filter((x) => x !== ''));
 }
+
+// The complex correction mark (publisher, 2026-12-27): a red flag, a little bigger than the text, drawn
+// here (img/flag.svg) so it is the same red on every device. Text says {flag} where it goes.
+export const FLAG = '{flag}';
+
+/** The red flag, sized by styles.css .ic-flag. Screen readers hear "Complex correction". */
+export function flagImg() {
+  const img = document.createElement('img');
+  img.className = 'ic-flag';
+  img.src = 'img/flag.svg';
+  img.alt = t('Complex correction');
+  return img;
+}

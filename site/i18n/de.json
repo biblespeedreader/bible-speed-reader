@@ -151,7 +151,7 @@
       "not_yet": "Die Torrents für diese Version sind noch nicht fertig."
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone und iPad (iOS) <span class=\"soon-tag\">Bald</span></h2>\n<p class=\"req\">Eine Version für iPhone und iPad wird vorbereitet, und sie wird kostenlos sein wie die anderen.</p>\n<p>Bis dahin können Sie im Browser mit <a href=\"read/\">Online lesen</a> lesen.<!--onion--> Öffnen Sie diese Seite auf dem iPhone im <em>Onion Browser</em>, dem Browser, den das Tor-Projekt für iOS empfiehlt. Er kann auch vorlesen, wenn Sie bei diesem Besuch die Stimme herunterladen.<!--/onion--><!--i2p--> Für das iPhone gibt es keinen I2P-Browser: Öffnen Sie unsere Onion-Seite im <em>Onion Browser</em>.<!--/i2p--><!--web--> Es liest auch vor, mit den eigenen Stimmen der App, die in Ihrem Browser laufen.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone und iPad (iOS) <span class=\"soon-tag\">Bald</span></h2>\n<p class=\"req\">Eine Version für iPhone und iPad wird vorbereitet, und sie wird kostenlos sein wie die anderen.</p>\n<p>Bis dahin können Sie im Browser mit <a href=\"read/\">Online lesen</a> lesen.<!--onion--> Öffnen Sie diese Seite auf dem iPhone im <em>Onion Browser</em>, dem Browser, den das Tor-Projekt für iOS empfiehlt. Er kann auch vorlesen, wenn Sie bei diesem Besuch die Stimme herunterladen.<!--/onion--><!--i2p--> Für das iPhone gibt es keinen I2P-Browser: Öffnen Sie unsere Onion-Seite im <em>Onion Browser</em>.<!--/i2p--><!--web--> Es liest auch vor, mit den eigenen Stimmen der App, die in Ihrem Browser laufen. Um sie wie eine App auf deinem iPhone oder iPad zu haben, öffne <a href=\"read/\">Online lesen</a> in Safari, tippe auf <strong>Teilen</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (in iOS 26 unter der Taste <strong>⋯</strong>) und dann auf <strong>Zum Home-Bildschirm</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bibel",
     "language": "Sprache",
@@ -163,5 +163,18 @@
     "authentic": "Wie wir sie treu bewahren",
     "corrections": "Korrekturen",
     "bsb": "Die BSB"
+  },
+  "sources": {
+    "title": "Quellenbibliothek",
+    "note": "Jeder Originaltext so bewahrt, wie wir ihn von der Quelle erhalten haben, mit seinem Link, so gut wir es vermögen.",
+    "from": "Von",
+    "downloaded": "Heruntergeladen",
+    "sha": "SHA-256",
+    "earlier": "Unser erster Import dieser Bibel (9.–10. Dezember 2026) nutzte einen früheren Download, der nicht aufbewahrt wurde; diese Kopie kann leicht davon abweichen."
+  },
+  "archived": {
+    "title": "Archivierte Ausgaben",
+    "intro": "Frühere Ausgaben werden aufbewahrt, um Transparenz zu dokumentieren und Prüfungen durch Dritte nachvollziehbar zu machen.",
+    "edition": "Ausgabe {n}"
   }
 }

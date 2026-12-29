@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>अनपॅक करा: <code>tar -xzf {source}</code></li>\n  <li>आतील <code>README.md</code> वाचा. प्रत्येक बिल्डसाठी काय लागते ते त्यात आहे (Rust, Node.js, आणि Android साठी Android SDK व NDK).</li>\n  <li><code>tools/build-release.sh</code> ने बनवा, उदाहरणार्थ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>आवाज मॉडेल आणि भाषण इंजिन आमचा कोड नाहीत, म्हणून समाविष्ट नाहीत. <code>tools/fetch-voices.sh</code> आणि <code>tools/fetch-onnxruntime.sh</code> ते डाउनलोड करतात आणि प्रत्येक फाइल सोर्स कोडमध्ये नोंदवलेल्या checksum शी तपासतात.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone आणि iPad (iOS) <span class=\"soon-tag\">लवकरच</span></h2>\n<p class=\"req\">iPhone आणि iPad साठी आवृत्ती तयार होत आहे. इतरांप्रमाणे तीही मोफत असेल.</p>\n<p>तोपर्यंत, <a href=\"read/\">ऑनलाइन वाचा</a> द्वारे ब्राउझरमध्ये वाचू शकता.<!--onion--> iPhone वर, ही साइट <em>Onion Browser</em> मध्ये उघडा; iOS साठी Tor Project ने शिफारस केलेला ब्राउझर हाच आहे. त्या भेटीत आवाज डाउनलोड करणे निवडल्यास ते मोठ्याने वाचूनही दाखवते.<!--/onion--><!--i2p--> iPhone साठी I2P ब्राउझर नाही; त्याऐवजी आमची onion साइट <em>Onion Browser</em> मध्ये उघडा.<!--/i2p--><!--web--> तुमच्या ब्राउझरमध्ये चालणाऱ्या ॲपच्या स्वतःच्या आवाजांत ते मोठ्याने वाचूनही दाखवते.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone आणि iPad (iOS) <span class=\"soon-tag\">लवकरच</span></h2>\n<p class=\"req\">iPhone आणि iPad साठी आवृत्ती तयार होत आहे. इतरांप्रमाणे तीही मोफत असेल.</p>\n<p>तोपर्यंत, <a href=\"read/\">ऑनलाइन वाचा</a> द्वारे ब्राउझरमध्ये वाचू शकता.<!--onion--> iPhone वर, ही साइट <em>Onion Browser</em> मध्ये उघडा; iOS साठी Tor Project ने शिफारस केलेला ब्राउझर हाच आहे. त्या भेटीत आवाज डाउनलोड करणे निवडल्यास ते मोठ्याने वाचूनही दाखवते.<!--/onion--><!--i2p--> iPhone साठी I2P ब्राउझर नाही; त्याऐवजी आमची onion साइट <em>Onion Browser</em> मध्ये उघडा.<!--/i2p--><!--web--> तुमच्या ब्राउझरमध्ये चालणाऱ्या ॲपच्या स्वतःच्या आवाजांत ते मोठ्याने वाचूनही दाखवते. हे ॲपसारखे तुमच्या iPhone किंवा iPad वर ठेवण्यासाठी, Safari मध्ये <a href=\"read/\">ऑनलाइन वाचा</a> उघडा, <strong>शेअर करा</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> दाबा (iOS 26 मध्ये ते <strong>⋯</strong> बटणाखाली आहे), नंतर <strong>होम स्क्रीनवर जोडा</strong> दाबा.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "बायबल",
     "language": "भाषा",
@@ -163,5 +163,18 @@
     "authentic": "ती अचूक कशी ठेवतो",
     "corrections": "दुरुस्त्या",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "स्रोत ग्रंथालय",
+    "note": "प्रत्येक मूळ मजकूर स्रोताकडून जसा मिळाला तसाच, त्याच्या दुव्यासह, आमच्या क्षमतेनुसार जतन केला आहे.",
+    "from": "स्रोत",
+    "downloaded": "डाउनलोड",
+    "sha": "SHA-256",
+    "earlier": "या बायबलच्या आमच्या पहिल्या आयातीत (9–10 डिसेंबर 2026) आधीचे डाउनलोड वापरले होते, जे ठेवले गेले नाही; ही प्रत त्यापेक्षा थोडी वेगळी असू शकते."
+  },
+  "archived": {
+    "title": "संग्रहित आवृत्त्या",
+    "intro": "पारदर्शकतेची नोंद ठेवण्यासाठी आणि तृतीय पक्ष लेखापरीक्षणाचा मागोवा घेण्यासाठी आधीच्या आवृत्त्या ठेवल्या जातात.",
+    "edition": "आवृत्ती {n}"
   }
 }

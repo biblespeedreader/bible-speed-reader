@@ -7,6 +7,7 @@ Writes, from the files in dist/ that the download page lists:
   dist/torrents/<file>.torrent        one per large download (the apps, Live USB, Tails)
   dist/torrents/magnets.json          name → magnet link, for the download page
   dist/torrents-i2p/<file>.i2p.torrent  the same for I2P (I2P trackers only, no web seed), for I2PSnark
+Plus one for the archived editions (no web seed: torrent only, publisher 2026-12-28), in archived.json.
 Publisher, 2026-12-18: only the large downloads (Bibles, voices, Lite apps and language packs stay
 plain downloads), no all-in-one torrent. 2026-12-20: the regular website's torrents are public
 (magnet links, DHT and peer exchange); the I2P site's stay "private" (I2P's own network). None on the
@@ -44,6 +45,8 @@ LARGE = re.compile(r"bible-speed-reader(?:-[0-9.]+-(?:arm64|arm64-international|
                    r"|-[0-9.]+-tails\.tar\.gz|-[0-9.]+-windows-x64(?:-setup\.exe|\.zip)|_[0-9.]+_amd64\.deb"
                    r"|-[0-9.]+-1\.x86_64\.rpm|-[0-9.]+-1-x86_64\.pkg\.tar\.zst|-[0-9.]+-x86_64\.AppImage"
                    r"|-[0-9.]+-macos-x86_64\.(?:dmg|app\.zip))")
+# The archived editions' file: shared by torrent only (publisher, 2026-12-28).
+ARCHIVED = re.compile(r"bible-speed-reader-[0-9.]+-archived-editions\.tar")
 # I2P's own open trackers (reachable only inside I2P).
 I2P_TRACKERS = [
     "http://tracker2.postman.i2p/announce.php",
@@ -132,7 +135,7 @@ def main():
     listed = [l.split(None, 1)[1].strip().lstrip("*") for l in open(sums) if l.strip()]
     want = {l.split(None, 1)[1].strip().lstrip("*"): l.split(None, 1)[0].lower() for l in open(sums) if l.strip()}
     def where(n):
-        for sub in ("", "voices", "language-packs", "bibles"):
+        for sub in ("", "voices", "language-packs", "bibles", "archived"):
             p = os.path.join(DIST, sub, n)
             if os.path.isfile(p):
                 return p
@@ -141,7 +144,9 @@ def main():
     main_files = [(n, p) for n, p in present if LARGE.fullmatch(n)]
     if not main_files:
         sys.exit("No large downloads in the download list.")
-    for n, p in main_files:
+    # The archived editions (tools/build-site.py ARCHIVE_TAR): torrent only, so never a web seed.
+    archived = [(n, p) for n, p in present if ARCHIVED.fullmatch(n)]
+    for n, p in main_files + archived:
         h = hashlib.sha256()
         with open(p, "rb") as f:
             for b in iter(lambda: f.read(1 << 20), b""):
@@ -165,6 +170,14 @@ def main():
             total += size
         json.dump(magnets, open(os.path.join(out, "magnets.json"), "w"), indent=1)
         print(f"{kind}: {len(main_files)} torrents ({total / 1e9:.1f} GB)")
+        amag = {}
+        for n, p in archived:
+            data, magnet, _ = make(n, [(n, p)], trackers, None, f"Bible Speed Reader: archived editions. Check the file against the signed SHA256SUMS.",
+                                   "bsr-i2p" if kind == "torrents-i2p" else "bsr-web", kind == "torrents-i2p")
+            open(os.path.join(out, n + ext), "wb").write(data)
+            amag[n] = magnet
+        json.dump(amag, open(os.path.join(out, "archived.json"), "w"), indent=1)
+        print(f"{kind}: {len(amag)} archived-editions torrent")
 
 
 if __name__ == "__main__":

@@ -908,3 +908,8 @@ body.no-audio #setVoiceSetup { display: none; }
 
 /* The speed readout stays on one line in every language. */
 #wpmOut { white-space: nowrap; }
+
+/* ---------- complex corrections: the red flag, and its floating notice ---------- */
+.ic-flag { height: 1.45em; width: auto; vertical-align: -.35em; pointer-events: none; }
+dialog.cc-float { width: min(420px, calc(100vw - 16px)); }
+.cc-text { margin: 0; font-size: 16px; line-height: 1.5; }

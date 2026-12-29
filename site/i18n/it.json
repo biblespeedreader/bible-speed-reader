@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Estrailo: <code>tar -xzf {source}</code></li>\n  <li>Leggi <code>README.md</code> all’interno: elenca ciò che serve a ogni compilazione (Rust, Node.js, e per Android l’Android SDK e l’NDK).</li>\n  <li>Compila con <code>tools/build-release.sh</code>, per esempio <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>I modelli delle voci e il motore vocale non sono codice nostro, quindi non sono inclusi: <code>tools/fetch-voices.sh</code> e <code>tools/fetch-onnxruntime.sh</code> li scaricano e controllano ogni file con i checksum scritti nel sorgente.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone e iPad (iOS) <span class=\"soon-tag\">Presto disponibile</span></h2>\n<p class=\"req\">È in preparazione una versione per iPhone e iPad, e sarà gratuita come le altre.</p>\n<p>Nel frattempo puoi leggere nel browser con <a href=\"read/\">Leggi online</a>.<!--onion--> Su un iPhone, apri questo sito in <em>Onion Browser</em>, il browser che il Tor Project consiglia per iOS. Può anche leggere ad alta voce, se scegli di scaricare la voce durante quella visita.<!--/onion--><!--i2p--> Non esiste un browser I2P per iPhone: apri invece il nostro sito onion in <em>Onion Browser</em>.<!--/i2p--><!--web--> Legge anche ad alta voce, con le voci dell’app stessa che funzionano nel tuo browser.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone e iPad (iOS) <span class=\"soon-tag\">Presto disponibile</span></h2>\n<p class=\"req\">È in preparazione una versione per iPhone e iPad, e sarà gratuita come le altre.</p>\n<p>Nel frattempo puoi leggere nel browser con <a href=\"read/\">Leggi online</a>.<!--onion--> Su un iPhone, apri questo sito in <em>Onion Browser</em>, il browser che il Tor Project consiglia per iOS. Può anche leggere ad alta voce, se scegli di scaricare la voce durante quella visita.<!--/onion--><!--i2p--> Non esiste un browser I2P per iPhone: apri invece il nostro sito onion in <em>Onion Browser</em>.<!--/i2p--><!--web--> Legge anche ad alta voce, con le voci dell’app stessa che funzionano nel tuo browser. Per averla sul tuo iPhone o iPad come un'app, apri <a href=\"read/\">Leggi online</a> in Safari, tocca <strong>Condividi</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (in iOS 26 si trova sotto il pulsante <strong>⋯</strong>), poi <strong>Aggiungi alla schermata Home</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bibbia",
     "language": "Lingua",
@@ -163,5 +163,18 @@
     "authentic": "Come le manteniamo fedeli",
     "corrections": "Correzioni",
     "bsb": "La BSB"
+  },
+  "sources": {
+    "title": "Biblioteca delle fonti",
+    "note": "Ogni testo originale conservato così come lo abbiamo ricevuto dalla fonte, con il suo link, custodito al meglio delle nostre possibilità.",
+    "from": "Da",
+    "downloaded": "Scaricato",
+    "sha": "SHA-256",
+    "earlier": "La nostra prima importazione di questa Bibbia (9–10 dicembre 2026) usava un download precedente che non è stato conservato; questa copia può differirne leggermente."
+  },
+  "archived": {
+    "title": "Edizioni archiviate",
+    "intro": "Le edizioni precedenti sono conservate per mantenere una documentazione a fini di trasparenza e di verifica da parte di terzi.",
+    "edition": "edizione {n}"
   }
 }

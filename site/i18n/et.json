@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Pakkige see lahti: <code>tar -xzf {source}</code></li>\n  <li>Lugege selle sees olevat faili <code>README.md</code>: see loetleb, mida iga ehitus vajab (Rust, Node.js ja Androidi jaoks Android SDK ja NDK).</li>\n  <li>Ehitage käsuga <code>tools/build-release.sh</code>, näiteks <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Häälemudelid ja kõnemootor pole meie kood, seega pole need kaasas: <code>tools/fetch-voices.sh</code> ja <code>tools/fetch-onnxruntime.sh</code> laadivad need alla ja kontrollivad iga faili lähtekoodis loetletud kontrollsummade järgi.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ja iPad (iOS) <span class=\"soon-tag\">Varsti</span></h2>\n<p class=\"req\">Versioon iPhone'ile ja iPadile on tulemas ning on tasuta nagu teisedki.</p>\n<p>Seni saate lugeda oma brauseris funktsiooniga <a href=\"read/\">Loe veebis</a>.<!--onion--> iPhone'is avage see sait rakenduses <em>Onion Browser</em>, mida Tor Project soovitab iOS-i jaoks. See oskab ka ette lugeda, kui otsustate sel külastusel hääle alla laadida.<!--/onion--><!--i2p--> iPhone'ile pole I2P-brauserit: avage selle asemel meie onion-sait rakenduses <em>Onion Browser</em>.<!--/i2p--><!--web--> See loeb ka ette rakenduse enda häältega, mis töötavad teie brauseris.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ja iPad (iOS) <span class=\"soon-tag\">Varsti</span></h2>\n<p class=\"req\">Versioon iPhone'ile ja iPadile on tulemas ning on tasuta nagu teisedki.</p>\n<p>Seni saate lugeda oma brauseris funktsiooniga <a href=\"read/\">Loe veebis</a>.<!--onion--> iPhone'is avage see sait rakenduses <em>Onion Browser</em>, mida Tor Project soovitab iOS-i jaoks. See oskab ka ette lugeda, kui otsustate sel külastusel hääle alla laadida.<!--/onion--><!--i2p--> iPhone'ile pole I2P-brauserit: avage selle asemel meie onion-sait rakenduses <em>Onion Browser</em>.<!--/i2p--><!--web--> See loeb ka ette rakenduse enda häältega, mis töötavad teie brauseris. Et hoida seda iPhone'is või iPadis nagu rakendust, ava Safaris <a href=\"read/\">Loe veebis</a>, toksa <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (iOS 26-s on see nupu <strong>⋯</strong> all) ja seejärel <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Piibel",
     "language": "Keel",
@@ -163,5 +163,18 @@
     "authentic": "Kuidas me neid muutumatuna hoiame",
     "corrections": "Parandused",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Allikate raamatukogu",
+    "note": "Iga algtekst on säilitatud nii, nagu me selle allikast saime, koos lingiga, parima võimaluse piires.",
+    "from": "Allikas",
+    "downloaded": "Laaditud",
+    "sha": "SHA-256",
+    "earlier": "Selle Piibli esimene import (9.–10. detsember 2026) kasutas varasemat allalaadimist, mida ei säilitatud; see koopia võib sellest veidi erineda."
+  },
+  "archived": {
+    "title": "Arhiveeritud väljaanded",
+    "intro": "Varasemaid väljaandeid hoitakse alles läbipaistvuse kirjena ja kolmandate osapoolte auditite jälgimiseks.",
+    "edition": "väljaanne {n}"
   }
 }

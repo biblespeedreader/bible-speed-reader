@@ -28,6 +28,7 @@ sed -i -E "0,/^version = \"[0-9.]+\"$/s//version = \"$new\"/" rust/Cargo.toml
 sed -i -E "s/^(bsr-core = \{ version = \")[0-9.]+(\")/\1$new\2/" rust/crates/bsr-net/Cargo.toml
 sed -i -E "s/^pkgver=.*/pkgver=$new/; s/^pkgrel=.*/pkgrel=1/" packaging/aur/PKGBUILD
 sed -i -E "0,/\"version\": \"[0-9.]+\"/s//\"version\": \"$new\"/" package.json
+sed -i -E "s/^export const VERSION = '[0-9.]+';$/export const VERSION = '$new';/" app/js/version.js
 
 # Build notes: a new, empty entry at the top of app/js/build-notes.js. The tests fail until it says
 # what's new (it's shown in Settings → About).
@@ -39,5 +40,5 @@ fi
 
 IFS=. read -r ma mi pa <<<"$new"
 echo "Version $cur → $new (Android versionCode $((ma * 1000000 + mi * 1000 + pa)))"
-grep -HnE "\"version\": \"$new\"|^version = \"$new\"|^pkgver=$new|version = \"$new\", path" \
-  "$CONF" rust/Cargo.toml rust/crates/bsr-net/Cargo.toml packaging/aur/PKGBUILD package.json
+grep -HnE "VERSION = '$new'|\"version\": \"$new\"|^version = \"$new\"|^pkgver=$new|version = \"$new\", path" \
+  "$CONF" rust/Cargo.toml rust/crates/bsr-net/Cargo.toml packaging/aur/PKGBUILD package.json app/js/version.js

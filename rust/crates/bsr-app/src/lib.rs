@@ -17,7 +17,7 @@ use std::sync::Arc;
 use std::time::SystemTime;
 
 use base64::prelude::*;
-use bsr_core::{trusted_keys_from_js, unpack, TrustedKey};
+use bsr_core::{trusted_keys_from_js, unpack_raw, TrustedKey};
 use bsr_net::relay::{fetch_daily, utc_date, DailyError};
 use bsr_net::{Tor, TorDirs};
 use serde_json::{json, Value};
@@ -58,14 +58,27 @@ fn valid_library_file(name: &str) -> bool {
         && !name.contains("..")
 }
 
-fn open(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) -> CmdResult<Value> {
-    let u = unpack(bytes, passphrase, trusted).map_err(|e| err(e.code(), e))?;
-    Ok(json!({ "meta": u.meta, "content": u.content, "verification": u.verification }))
+/// The verified content goes to the WebView as the signed JSON text itself (RawValue): Rust doesn't
+/// build it in memory only to write it out again (efficiency audit 2026-12-28).
+#[derive(serde::Serialize)]
+struct Opened {
+    meta: Value,
+    content: Box<serde_json::value::RawValue>,
+    verification: bsr_core::Verification,
+}
+
+fn open(bytes: &[u8], passphrase: Option<&str>, trusted: &[TrustedKey]) -> CmdResult<Opened> {
+    let u = unpack_raw(bytes, passphrase, trusted).map_err(|e| err(e.code(), e))?;
+    let content = String::from_utf8(u.content_json)
+        .ok()
+        .and_then(|s| serde_json::value::RawValue::from_string(s).ok())
+        .ok_or_else(|| err("tampered", "Package content is not valid."))?;
+    Ok(Opened { meta: u.meta, content, verification: u.verification })
 }
 
 /// Open a package bundled with the app (`app/library/<file>`).
 #[tauri::command]
-fn open_library_package(app: AppHandle, state: State<'_, AppState>, file: String, passphrase: Option<String>) -> CmdResult<Value> {
+fn open_library_package(app: AppHandle, state: State<'_, AppState>, file: String, passphrase: Option<String>) -> CmdResult<Opened> {
     if !valid_library_file(&file) {
         return Err(err("format", "Not a library package name."));
     }
@@ -91,7 +104,7 @@ fn body_bytes(body: &InvokeBody) -> Option<std::borrow::Cow<'_, [u8]>> {
 /// Open a package the reader chose from disk. The raw bytes are the request body; an optional
 /// passphrase arrives base64-encoded in the `x-bsr-passphrase` header (headers must be ASCII).
 #[tauri::command]
-fn open_package_bytes(request: Request<'_>, state: State<'_, AppState>) -> CmdResult<Value> {
+fn open_package_bytes(request: Request<'_>, state: State<'_, AppState>) -> CmdResult<Opened> {
     let Some(bytes) = body_bytes(request.body()) else {
         return Err(err("format", "Expected the file's bytes."));
     };
@@ -219,7 +232,7 @@ fn addon_remove(addons: State<'_, Arc<addons::Addons>>, voices: State<'_, Arc<vo
 
 /// Open an added Bible (`addons/bibles/<file>`); it is verified again, like any package.
 #[tauri::command]
-fn open_addon_package(addons: State<'_, Arc<addons::Addons>>, state: State<'_, AppState>, file: String) -> CmdResult<Value> {
+fn open_addon_package(addons: State<'_, Arc<addons::Addons>>, state: State<'_, AppState>, file: String) -> CmdResult<Opened> {
     let path = addons.path("bible", &file).ok_or_else(|| err("format", format!("{file} is not installed.")))?;
     let bytes = std::fs::read(path).map_err(|e| err("format", e))?;
     open(&bytes, None, &state.trusted)

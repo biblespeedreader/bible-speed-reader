@@ -12,10 +12,11 @@ pub mod keyfile;
 pub mod package;
 pub mod sums;
 pub mod usfm;
+pub mod usfmtext;
 pub mod voicepack;
 pub mod vpl;
 
 pub use package::{
-    generate_signing_key, key_fingerprint, pack, read_header, trusted_keys_from_js, unpack, Error,
-    PackOptions, Signer, TrustedKey, Unpacked, Verification,
+    generate_signing_key, key_fingerprint, pack, read_header, trusted_keys_from_js, unpack, unpack_raw, Error,
+    PackOptions, Signer, TrustedKey, Unpacked, UnpackedRaw, Verification,
 };

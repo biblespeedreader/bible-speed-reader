@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { BUILD_NOTES } from '../app/js/build-notes.js';
+import { VERSION } from '../app/js/version.js';
 
 // One version everywhere: tauri.conf.json is the source (tools/bump-version.sh sets all of these).
 const read = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
@@ -16,6 +17,7 @@ test('every file records the same version as tauri.conf.json', () => {
     'rust/crates/bsr-net/Cargo.toml (bsr-core)': one(read('rust/crates/bsr-net/Cargo.toml'), /^bsr-core = \{ version = "([\d.]+)"/m, 'bsr-net'),
     'packaging/aur/PKGBUILD': one(read('packaging/aur/PKGBUILD'), /^pkgver=([\d.]+)$/m, 'PKGBUILD'),
     'app/js/build-notes.js (newest notes)': BUILD_NOTES[0].version,
+    'app/js/version.js': VERSION,
   };
   for (const [where, got] of Object.entries(found)) assert.equal(got, v, `${where} says ${got}, tauri.conf.json says ${v}: run tools/bump-version.sh ${v}`);
 });

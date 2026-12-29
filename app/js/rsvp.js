@@ -11,6 +11,8 @@ export function graphemes(s) {
 }
 
 const LETTER = /[\p{L}\p{N}]/u;
+/** A word that is only a poetry-line mark (the LSV's "||"). */
+const POETRY_LINE = /^\|+$/u;
 
 /** Languages written without spaces between words: split with the dictionary in Intl.Segmenter. */
 const NO_SPACES = /^(zh|ja|th)\b/i;  // written without spaces between words
@@ -24,7 +26,9 @@ const wordSegmenters = new Map();
  */
 export function splitWords(text, lang = '') {
   if (!NO_SPACES.test(lang) || typeof Intl === 'undefined' || !Intl.Segmenter) {
-    return text.split(/[\s\u200B]+/u).filter(Boolean);  // U+200B: zero-width word break
+    // The LSV marks its poetry lines with a "||" between words: kept in the text (Book Mode shows
+    // it), but never flashed on its own in Speed Read (publisher, 2026-12-28).
+    return text.split(/[\s\u200B]+/u).filter((w) => w && !POETRY_LINE.test(w));  // U+200B: zero-width word break
   }
   let seg = wordSegmenters.get(lang);
   if (!seg) wordSegmenters.set(lang, (seg = new Intl.Segmenter(lang, { granularity: 'word' })));

@@ -1,12 +1,17 @@
 <!-- title: Készülőben | nav: editions | description: Tervezett kiadások: egy egyszerű kiadás idős és gyengénlátó olvasóknak, és egy Braille-kiadás vak olvasóknak. -->
 <h1>Készülőben</h1>
-<p class="lead">Az alkalmazás két további kiadása tervezési szakaszban van: egy idős olvasóknak és gyengénlátóknak, és egy Braille-írást használó vak olvasóknak. Mindkettő ingyenes lesz, internet nélkül fog működni, és semmit sem fog gyűjteni, akárcsak az alkalmazás, amelyet ma letölthet.</p>
+<p class="lead">Az alkalmazás két további kiadása tervezési szakaszban van: egy idős olvasóknak és gyengénlátóknak, és egy Braille-írást használó vak olvasóknak. Mindkettő ingyenes lesz, internet nélkül fog működni, és semmit sem fog gyűjteni, akárcsak az alkalmazás, amelyet ma letölthet. Készítjük az alkalmazást iPhone-ra és iPadre, valamint Apple Siliconos Macekre is.</p>
 
 <div class="note warn">
   <p><strong>Egyik kiadás sem létezik még.</strong> Semmit sem lehet letölteni hozzájuk, és bármely példány, amelyet ezen kiadások egyikeként kínálnak, nem a miénk. Az alkalmazást csak <a href="download.html">letöltési oldalunkról</a> szerezze be.</p>
 </div>
 
-<div class="grid">
+<div class="grid cards3">
+  <a class="card" href="#apps">
+    <h3>Fejlesztés alatt álló alkalmazások</h3>
+    <p>Az alkalmazás iPhone-ra és iPadre, Apple Siliconos Macekre és a hivatalos alkalmazásboltokba.</p>
+    <span class="more">Előkészítés alatt →</span>
+  </a>
   <a class="card" href="#simple">
     <h3>Egyszerű kiadás</h3>
     <p>Idős olvasóknak és gyengénlátóknak: nagyon nagy szöveg, erős kontraszt, meleg fény, néhány nagy gomb, és egy gomb, amely felolvas.</p>
@@ -18,6 +23,13 @@
     <span class="more">Tervezési szakasz →</span>
   </a>
 </div>
+
+<h2 id="apps">Fejlesztés alatt álló alkalmazások</h2>
+<ul>
+  <li><strong>iPhone és iPad:</strong> készül egy alkalmazás iPhone-ra és iPadre. A többihez hasonlóan ingyenes lesz, internet nélkül működik, és semmit nem gyűjt. Addig a böngészőben olvashat: <a href="read/">Online olvasás</a>.<!--onion--> iPhone-on és iPaden nyissa meg ezt az oldalt az Onion Browserben.<!--/onion--><!--i2p--> iPhone-ra nincs I2P-böngésző, ezért nyissa meg onion oldalunkat az Onion Browserben.<!--/i2p--><!--web--> Ha alkalmazásként szeretné az iPhone-ján vagy iPadjén tartani, nyissa meg a(z) <a href="read/">Online olvasás</a> oldalt a Safariban, koppintson a <strong>Megosztás</strong> <svg class="ios-share" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> gombra (iOS 26-ban a <strong>⋯</strong> gomb alatt van), majd a <strong>Főképernyőhöz adás</strong> lehetőségre.<!--/web--></li>
+  <li><strong>Apple Siliconos Macek (M1 és újabbak):</strong> készül egy ezekre a Macekre épített változat. A mostani Mac-letöltés Intel processzoros Macekhez való.</li>
+  <li><strong>Hivatalos alkalmazásboltok:</strong> dolgozunk azon, hogy az alkalmazás a hivatalos alkalmazásboltokban, a Google Playen és az Apple App Store-jában is megjelenjen, az oldal ingyenes letöltései mellett.</li>
+</ul>
 
 <h2 id="simple">Egyszerű kiadás</h2>
 <p><strong>Állapot:</strong> tervezési szakasz.</p>
@@ -68,7 +80,17 @@
   <li><strong>Linux,</strong> Orcával és BRLTTY-vel.</li>
   <li><strong>Android és iPhone</strong> később, ha a vak olvasók kérik.</li>
 </ul>
-<p class="muted small">A Linux és Mac felhasználói már most olvashatnak terminálban Braille-kijelzővel: lásd <a href="reading.html#braille">Braille-írás és képernyőolvasók</a>.</p>
+<h3>Már ma elérhető, Linuxon és Macen</h3>
+<p>Az alkalmazás már most működik terminálban, ablak nélkül, Braille-kijelzőkhöz és képernyőolvasókhoz, például az Orcához, a BRLTTY-hez és a VoiceOverhez:</p>
+<ul>
+  <li><strong>Egyszerű szöveg,</strong> soronként egy vers, színek, szimbólumok és emojik nélkül, jelek helyett szavakkal.</li>
+  <li><strong>Olvasson</strong> bármely szakaszt, ha kívánja, a fordítás lábjegyzeteivel.</li>
+  <li><strong>Keressen</strong> szavakra a nagybetűktől, a görög ékezetektől és a héber magánhangzópontoktól függetlenül, az egész Bibliában, egy szövetségben vagy egy könyvben.</li>
+  <li><strong>Gyorsolvasás,</strong> egyszerre egy szó, a saját percenkénti szószámával.</li>
+  <li><strong>Hallgassa:</strong> a szakaszt az alkalmazás beépített hangjai olvassák fel, és minden vers kiíródik, miközben elhangzik.</li>
+  <li><strong>Ugyanazok az ellenőrzött Bibliák,</strong> mint az alkalmazásban. Internet nélkül működik, semmihez nem kapcsolódik, és semmit nem ír a lemezre. A <code>shell</code> parancs távol tartja a kikeresett szakaszokat a terminál előzményeitől.</li>
+</ul>
+<p>A parancsokat lásd: <a href="reading.html#braille">Braille-írás és képernyőolvasók</a>.</p>
 
 <h2 id="help">Hogyan segíthet</h2>
 <ul>

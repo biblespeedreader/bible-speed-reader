@@ -41,7 +41,7 @@ BSR_SELFTEST=1 XDG_DATA_HOME=$(mktemp -d) cargo run -p bible-speed-reader   # de
 |---|---|
 | `bsr-core` | `.bsr` format (Ed25519, AES-256-GCM, PBKDF2, gzip), importers, text cleanup. Byte-identical to the JS implementation: re-signing any bundled package in Rust gives the same signature. |
 | `bsr-net` | Networking through an **embedded Tor client (Arti)**. Users don't install Tor. Each request gets its own circuit, `.onion` works, and nothing falls back to a direct connection. A test forbids direct-socket APIs in the crate. |
-| `bsr` | CLI replacing `tools/*.js` for packaging. |
+| `bsr` | CLI for importing, packaging and signing the Bibles. |
 | `bible-speed-reader` | Tauri app. The web view only renders: its CSP allows no network, and package verification, Tor, links and offline speech are handled by Rust commands. |
 
 The reading screen (`app/`) is shared: inside the app it calls Rust over IPC, and in a plain
@@ -232,8 +232,8 @@ bsr resign app/library --key publisher.bsrkey                    # re-sign every
 bsr verify app/library/wlc.bsr
 ```
 
-The Rust importer reproduces the JavaScript tools' output byte for byte, signatures included.
-`tools/*.js` remain only for the browser/Node development version.
+The JavaScript importing and packaging tools were retired in 0.3.23: `bsr` does all of it.
+The remaining `tools/*.js` are for the browser/Node development version.
 
 The Bibles and download lists are signed with the publisher's key (ce59-9c5a-52fd-422c), made in
 the key ceremony described in [docs/SIGNING.md](docs/SIGNING.md). Anyone can check a Bible with
@@ -296,7 +296,7 @@ build-files/
 ├── tools/
 │   ├── serve.js              local service (static files + Tor-routed relay endpoint)
 │   ├── tor-fetch.js          SOCKS5 client: no DNS leaks, circuit isolation, fail-closed
-│   ├── import-vpl.js, clean-text.js, pack.js, keygen.js, gen-versification.js
+│   ├── gen-versification.js  the app's English versification table (app/js/versification-en.js)
 │   ├── kokoro-mix.py         audition Kokoro voice blends (development only)
 │   ├── fetch-voices.sh       assemble the built-in voices (pinned hashes)
 │   └── fetch-onnxruntime.sh  ONNX Runtime for the APK and Linux (pinned hashes)

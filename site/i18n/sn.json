@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Iburitsei: <code>tar -xzf {source}</code></li>\n  <li>Verengai <code>README.md</code> iri mukati: inorondedzera zvinodiwa nekuvaka kwega kwega (Rust, Node.js, uye yeAndroid, Android SDK neNDK).</li>\n  <li>Vakai ne <code>tools/build-release.sh</code>, semuenzaniso <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Mhando dzemazwi neinjini yekutaura hadzisi kodhi yedu, saka hadzisi mukati: <code>tools/fetch-voices.sh</code> ne <code>tools/fetch-onnxruntime.sh</code> zvinodhawunirodha uye zvinotarisa faira yose zvichienzanisa nemachecksum akanyorwa mukodhi yepakutanga.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ne iPad (iOS) <span class=\"soon-tag\">Zviri kuuya</span></h2>\n<p class=\"req\">Shanduro ye iPhone ne iPad iri kugadzirwa, uye ichava yemahara sedzimwe.</p>\n<p>Kusvikira ipapo munogona kuverenga mubrowser yenyu ne <a href=\"read/\">Verengai paIndaneti</a>.<!--onion--> Pa iPhone, vhurai saiti ino mu <em>Onion Browser</em>, browser inokurudzirwa neTor Project ye iOS. Inogonawo kuverenga zvinonzwika, kana mukasarudza kudhawunirodha izwi pashanya iyoyo.<!--/onion--><!--i2p--> Hapana browser yeI2P ye iPhone: panzvimbo pezvo vhurai saiti yedu yeonion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Inoverengawo zvinonzwika, nemazwi eapp pachayo anomhanya mubrowser yenyu.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ne iPad (iOS) <span class=\"soon-tag\">Zviri kuuya</span></h2>\n<p class=\"req\">Shanduro ye iPhone ne iPad iri kugadzirwa, uye ichava yemahara sedzimwe.</p>\n<p>Kusvikira ipapo munogona kuverenga mubrowser yenyu ne <a href=\"read/\">Verengai paIndaneti</a>.<!--onion--> Pa iPhone, vhurai saiti ino mu <em>Onion Browser</em>, browser inokurudzirwa neTor Project ye iOS. Inogonawo kuverenga zvinonzwika, kana mukasarudza kudhawunirodha izwi pashanya iyoyo.<!--/onion--><!--i2p--> Hapana browser yeI2P ye iPhone: panzvimbo pezvo vhurai saiti yedu yeonion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Inoverengawo zvinonzwika, nemazwi eapp pachayo anomhanya mubrowser yenyu. Kuti muive nayo paiPhone kana iPad senge app, vhurai <a href=\"read/\">Verengai paIndaneti</a> muSafari, baya <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (muiOS 26 iri pasi pebhatani re<strong>⋯</strong>), wobva <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bhaibheri",
     "language": "Mutauro",
@@ -163,5 +163,18 @@
     "authentic": "Machengetero atinoita kuti arambe ari echokwadi",
     "corrections": "Kugadziriswa",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Raibhurari yeZvinobva",
+    "note": "Chinyorwa chimwe nechimwe chepakutanga chakachengetedzwa sezvatakachigamuchira kubva kwachakabva, pamwe chete nechinongedzo chacho, sezvatinogona.",
+    "from": "Kubva",
+    "downloaded": "Rakadhawunirodwa",
+    "sha": "SHA-256",
+    "earlier": "Kuunza kwedu kwekutanga Bhaibheri iri (9–10 Zvita 2026) kwakashandisa kudhawunirodha kwekare kusina kuchengetwa; kopi iyi inogona kusiyana zvishoma nako."
+  },
+  "archived": {
+    "title": "Mabhuku akachengetwa",
+    "intro": "Mabhuku ekare anochengetwa kuti pave nerekodhi yepachena uye kutevera kuongororwa kunoitwa nevamwe.",
+    "edition": "chinyorwa {n}"
   }
 }

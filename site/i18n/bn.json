@@ -151,7 +151,7 @@
       "not_yet": "এই সংস্করণের টরেন্ট এখনও প্রস্তুত নয়।"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ও iPad (iOS) <span class=\"soon-tag\">শীঘ্রই</span></h2>\n<p class=\"req\">iPhone ও iPad-এর জন্য একটি সংস্করণ প্রস্তুত হচ্ছে, এবং এটিও অন্যগুলোর মতো বিনামূল্যে হবে।</p>\n<p>ততদিন ব্রাউজারে <a href=\"read/\">অনলাইনে পড়ুন</a> দিয়ে পড়তে পারেন।<!--onion--> iPhone-এ এই সাইটটি <em>Onion Browser</em>-এ খুলুন, যে ব্রাউজারটি Tor Project iOS-এর জন্য সুপারিশ করে। সেই ভিজিটে কণ্ঠ ডাউনলোড করতে বেছে নিলে এটি জোরে পড়েও শোনাতে পারে।<!--/onion--><!--i2p--> iPhone-এর জন্য কোনো I2P ব্রাউজার নেই: আমাদের অনিয়ন সাইট <em>Onion Browser</em>-এ খুলুন।<!--/i2p--><!--web--> এটি অ্যাপের নিজের কণ্ঠ দিয়ে, আপনার ব্রাউজারে চালিয়ে, জোরে পড়েও শোনায়।<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ও iPad (iOS) <span class=\"soon-tag\">শীঘ্রই</span></h2>\n<p class=\"req\">iPhone ও iPad-এর জন্য একটি সংস্করণ প্রস্তুত হচ্ছে, এবং এটিও অন্যগুলোর মতো বিনামূল্যে হবে।</p>\n<p>ততদিন ব্রাউজারে <a href=\"read/\">অনলাইনে পড়ুন</a> দিয়ে পড়তে পারেন।<!--onion--> iPhone-এ এই সাইটটি <em>Onion Browser</em>-এ খুলুন, যে ব্রাউজারটি Tor Project iOS-এর জন্য সুপারিশ করে। সেই ভিজিটে কণ্ঠ ডাউনলোড করতে বেছে নিলে এটি জোরে পড়েও শোনাতে পারে।<!--/onion--><!--i2p--> iPhone-এর জন্য কোনো I2P ব্রাউজার নেই: আমাদের অনিয়ন সাইট <em>Onion Browser</em>-এ খুলুন।<!--/i2p--><!--web--> এটি অ্যাপের নিজের কণ্ঠ দিয়ে, আপনার ব্রাউজারে চালিয়ে, জোরে পড়েও শোনায়। এটিকে অ্যাপের মতো আপনার iPhone বা iPad-এ রাখতে, Safari-তে <a href=\"read/\">অনলাইনে পড়ুন</a> খুলুন, <strong>শেয়ার করুন</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> চাপুন (iOS 26-এ এটি <strong>⋯</strong> বোতামের ভেতরে থাকে), তারপর <strong>হোম স্ক্রিনে যোগ করুন</strong> চাপুন।<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "বাইবেল",
     "language": "ভাষা",
@@ -163,5 +163,18 @@
     "authentic": "কীভাবে বিশ্বস্ত রাখি",
     "corrections": "সংশোধন",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "উৎস গ্রন্থাগার",
+    "note": "প্রতিটি মূল পাঠ উৎস থেকে যেমন পেয়েছি, তার লিংকসহ, আমাদের সাধ্যমতো সংরক্ষিত।",
+    "from": "উৎস",
+    "downloaded": "ডাউনলোড",
+    "sha": "SHA-256",
+    "earlier": "এই বাইবেলের আমাদের প্রথম আমদানি (৯–১০ ডিসেম্বর ২০২৬) একটি আগের ডাউনলোড ব্যবহার করেছিল যা রাখা হয়নি; এই কপি তা থেকে সামান্য ভিন্ন হতে পারে।"
+  },
+  "archived": {
+    "title": "সংরক্ষিত সংস্করণ",
+    "intro": "স্বচ্ছতার রেকর্ড বজায় রাখতে এবং তৃতীয় পক্ষের নিরীক্ষা অনুসরণের জন্য আগের সংস্করণগুলো রাখা হয়।",
+    "edition": "সংস্করণ {n}"
   }
 }

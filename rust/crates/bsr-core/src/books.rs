@@ -9,7 +9,7 @@ pub const BOOK_IDS: &[&str] = &[
     "JHN", "ACT", "ROM", "1CO", "2CO", "GAL", "EPH", "PHP", "COL", "1TH", "2TH", "1TI", "2TI", "TIT",
     "PHM", "HEB", "JAS", "1PE", "2PE", "1JN", "2JN", "3JN", "JUD", "REV",
     "TOB", "JDT", "ESG", "ADE", "WIS", "SIR", "BAR", "LJE", "S3Y", "SUS", "BEL", "1MA", "2MA", "3MA",
-    "4MA", "1ES", "MAN", "PS2", "DAG",
+    "4MA", "1ES", "MAN", "PS2", "DAG", "2ES",
 ];
 
 /// Traditional Jewish order of the Tanakh: Torah, Nevi'im, Ketuvim.

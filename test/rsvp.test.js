@@ -32,6 +32,11 @@ test('timing: punctuation and long words take longer', () => {
   assert.equal(wordDuration('and', o, true), 240); // verse end breath
 });
 
+test('splitWords leaves out the LSV poetry-line mark "||" (Book Mode keeps it in the text)', () => {
+  assert.deepEqual(splitWords('for my wound, || Even a young man'), ['for', 'my', 'wound,', 'Even', 'a', 'young', 'man']);
+  assert.deepEqual(splitWords('a|b x'), ['a|b', 'x']);
+});
+
 test('splitWords drops empty tokens', () => {
   assert.deepEqual(splitWords('  In the  beginning '), ['In', 'the', 'beginning']);
 });

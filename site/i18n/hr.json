@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Raspakirajte ga: <code>tar -xzf {source}</code></li>\n  <li>Pročitajte <code>README.md</code> unutra: navodi što svaka izgradnja treba (Rust, Node.js, a za Android Android SDK i NDK).</li>\n  <li>Izgradite pomoću <code>tools/build-release.sh</code>, na primjer <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Glasovni modeli i govorni pogon nisu naš kod, pa nisu uključeni: <code>tools/fetch-voices.sh</code> i <code>tools/fetch-onnxruntime.sh</code> dohvaćaju ih i provjeravaju svaku datoteku prema kontrolnim zbrojevima navedenim u izvornom kodu.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone i iPad (iOS) <span class=\"soon-tag\">Uskoro</span></h2>\n<p class=\"req\">Verzija za iPhone i iPad je u pripremi i bit će besplatna kao i ostale.</p>\n<p>U međuvremenu možete čitati u pregledniku pomoću <a href=\"read/\">Čitaj online</a>.<!--onion--> Na iPhoneu otvorite ovu stranicu u <em>Onion Browseru</em>, pregledniku koji Tor Project preporučuje za iOS. Može i čitati naglas, ako pri tom posjetu odlučite preuzeti glas.<!--/onion--><!--i2p--> Za iPhone ne postoji I2P preglednik: umjesto toga otvorite našu onion stranicu u <em>Onion Browseru</em>.<!--/i2p--><!--web--> Također čita naglas vlastitim glasovima aplikacije, koji rade u vašem pregledniku.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone i iPad (iOS) <span class=\"soon-tag\">Uskoro</span></h2>\n<p class=\"req\">Verzija za iPhone i iPad je u pripremi i bit će besplatna kao i ostale.</p>\n<p>U međuvremenu možete čitati u pregledniku pomoću <a href=\"read/\">Čitaj online</a>.<!--onion--> Na iPhoneu otvorite ovu stranicu u <em>Onion Browseru</em>, pregledniku koji Tor Project preporučuje za iOS. Može i čitati naglas, ako pri tom posjetu odlučite preuzeti glas.<!--/onion--><!--i2p--> Za iPhone ne postoji I2P preglednik: umjesto toga otvorite našu onion stranicu u <em>Onion Browseru</em>.<!--/i2p--><!--web--> Također čita naglas vlastitim glasovima aplikacije, koji rade u vašem pregledniku. Da je imate na iPhoneu ili iPadu kao aplikaciju, otvorite <a href=\"read/\">Čitaj online</a> u Safariju, dodirnite <strong>Dijeli</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (u iOS-u 26 nalazi se pod tipkom <strong>⋯</strong>), zatim <strong>Dodaj na početni zaslon</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Biblija",
     "language": "Jezik",
@@ -163,5 +163,18 @@
     "authentic": "Kako ih čuvamo nepromijenjenima",
     "corrections": "Ispravci",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Knjižnica izvora",
+    "note": "Svaki izvorni tekst sačuvan onako kako smo ga primili iz izvora, s poveznicom, najbolje što možemo.",
+    "from": "Izvor",
+    "downloaded": "Preuzeto",
+    "sha": "SHA-256",
+    "earlier": "Naš prvi uvoz ove Biblije (9.–10. prosinca 2026.) koristio je raniji preuzeti primjerak koji nije sačuvan; ova se kopija od njega može malo razlikovati."
+  },
+  "archived": {
+    "title": "Arhivirana izdanja",
+    "intro": "Ranija izdanja čuvaju se kao zapis radi transparentnosti i praćenja revizija trećih strana.",
+    "edition": "izdanje {n}"
   }
 }

@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Packa upp den: <code>tar -xzf {source}</code></li>\n  <li>Läs <code>README.md</code> inuti: den listar vad varje bygge behöver (Rust, Node.js, och för Android Android SDK och NDK).</li>\n  <li>Bygg med <code>tools/build-release.sh</code>, till exempel <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Röstmodellerna och talmotorn är inte vår kod, så de finns inte med: <code>tools/fetch-voices.sh</code> och <code>tools/fetch-onnxruntime.sh</code> laddar ner dem och kontrollerar varje fil mot kontrollsummorna som står i källkoden.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone och iPad (iOS) <span class=\"soon-tag\">Kommer snart</span></h2>\n<p class=\"req\">En version för iPhone och iPad förbereds, och den blir gratis som de andra.</p>\n<p>Tills dess kan du läsa i webbläsaren med <a href=\"read/\">Läs online</a>.<!--onion--> På en iPhone, öppna den här webbplatsen i <em>Onion Browser</em>, webbläsaren som Tor Project rekommenderar för iOS. Den kan också läsa högt, om du väljer att ladda ner rösten vid det besöket.<!--/onion--><!--i2p--> Det finns ingen I2P-webbläsare för iPhone: öppna vår onion-webbplats i <em>Onion Browser</em> i stället.<!--/i2p--><!--web--> Den läser också högt, med appens egna röster som körs i din webbläsare.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone och iPad (iOS) <span class=\"soon-tag\">Kommer snart</span></h2>\n<p class=\"req\">En version för iPhone och iPad förbereds, och den blir gratis som de andra.</p>\n<p>Tills dess kan du läsa i webbläsaren med <a href=\"read/\">Läs online</a>.<!--onion--> På en iPhone, öppna den här webbplatsen i <em>Onion Browser</em>, webbläsaren som Tor Project rekommenderar för iOS. Den kan också läsa högt, om du väljer att ladda ner rösten vid det besöket.<!--/onion--><!--i2p--> Det finns ingen I2P-webbläsare för iPhone: öppna vår onion-webbplats i <em>Onion Browser</em> i stället.<!--/i2p--><!--web--> Den läser också högt, med appens egna röster som körs i din webbläsare. För att ha den på din iPhone eller iPad som en app öppnar du <a href=\"read/\">Läs online</a> i Safari, trycker på <strong>Dela</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (i iOS 26 ligger den under knappen <strong>⋯</strong>) och sedan på <strong>Lägg till på hemskärmen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bibel",
     "language": "Språk",
@@ -163,5 +163,18 @@
     "authentic": "Så håller vi dem oförändrade",
     "corrections": "Rättelser",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Källbibliotek",
+    "note": "Varje originaltext bevarad så som vi fick den från källan, med sin länk, så gott vi har kunnat.",
+    "from": "Från",
+    "downloaded": "Hämtad",
+    "sha": "SHA-256",
+    "earlier": "Vår första import av denna bibel (9–10 december 2026) använde en tidigare nedladdning som inte sparades; denna kopia kan skilja sig något från den."
+  },
+  "archived": {
+    "title": "Arkiverade utgåvor",
+    "intro": "Tidigare utgåvor sparas för att bevara ett underlag för öppenhet och för granskning av tredje part.",
+    "edition": "utgåva {n}"
   }
 }

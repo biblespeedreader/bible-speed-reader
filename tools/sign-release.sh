@@ -64,22 +64,35 @@ sums_good() { [[ -f $1.sig ]] && "$BSR" verify-sums "$1" >/dev/null 2>&1; }
 ask_keystore() {
   need "$APKSIGNER" "apksigner not found: set APKSIGNER=/path/to/build-tools/VERSION/apksigner"
   need "$KEYSTORE" "Android keystore not found: $KEYSTORE"
-  [[ -n $KS_PASS ]] || { read -rsp "Android keystore password: " KS_PASS; echo; }
-  if command -v keytool >/dev/null; then
-    BSR_KS_PASS=$KS_PASS keytool -list -keystore "$KEYSTORE" -alias "$KS_ALIAS" -storepass:env BSR_KS_PASS >/dev/null 2>&1 \
-      || die "That keystore password didn't open $KEYSTORE (alias $KS_ALIAS). Nothing was signed."
-  fi
+  # Two tries: a typo gets a second chance (publisher, 2026-12-28).
+  local try asked=0
+  for try in 1 2; do
+    [[ -n $KS_PASS ]] || { read -rsp "Android keystore password: " KS_PASS; echo; asked=1; }
+    command -v keytool >/dev/null || return 0
+    BSR_KS_PASS=$KS_PASS keytool -list -keystore "$KEYSTORE" -alias "$KS_ALIAS" -storepass:env BSR_KS_PASS >/dev/null 2>&1 && return 0
+    KS_PASS=
+    (( asked && try == 1 )) && { echo "  That keystore password didn't open it. Try again (last try):"; continue; }
+    break
+  done
+  die "That keystore password didn't open $KEYSTORE (alias $KS_ALIAS). Nothing was signed."
 }
 ask_publisher() {
   need "$PUBKEY" "Publisher key not found: $PUBKEY"
   local fp; fp=$("$BSR" key info "$PUBKEY" | awk '/^Fingerprint:/{print $2}')
   [[ $fp == "$PUBLISHER_FP" ]] || die "$PUBKEY is key $fp, not the publisher key $PUBLISHER_FP. Nothing was signed."
-  [[ -n $KEY_PASS ]] || { read -rsp "Publisher key passphrase ($PUBLISHER_FP): " KEY_PASS; echo; }
-  # Test it by signing a throw-away list in a temp folder.
-  printf '%064d  test\n' 0 > "$TMP/SHA256SUMS"
-  BSR_KEY_PASSPHRASE=$KEY_PASS "$BSR" sign-sums "$TMP/SHA256SUMS" --key "$PUBKEY" >/dev/null 2>&1 \
-    || die "That passphrase didn't open $PUBKEY. Nothing was signed."
-  rm -f "$TMP"/SHA256SUMS*
+  # Test it by signing a throw-away list in a temp folder. Two tries (publisher, 2026-12-28).
+  local try asked=0
+  for try in 1 2; do
+    [[ -n $KEY_PASS ]] || { read -rsp "Publisher key passphrase ($PUBLISHER_FP): " KEY_PASS; echo; asked=1; }
+    printf '%064d  test\n' 0 > "$TMP/SHA256SUMS"
+    if BSR_KEY_PASSPHRASE=$KEY_PASS "$BSR" sign-sums "$TMP/SHA256SUMS" --key "$PUBKEY" >/dev/null 2>&1; then
+      rm -f "$TMP"/SHA256SUMS*; return 0
+    fi
+    rm -f "$TMP"/SHA256SUMS*; KEY_PASS=
+    (( asked && try == 1 )) && { echo "  That passphrase didn't open the key. Try again (last try):"; continue; }
+    break
+  done
+  die "That passphrase didn't open $PUBKEY. Nothing was signed."
 }
 
 # ---- Steps ----

@@ -113,6 +113,8 @@ main { padding: 36px 0 56px; }
 
 /* Cards */
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin: 18px 0; }
+/* In development: its three cards side by side (publisher, 2026-12-27); one per line on phones. */
+.grid.cards3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
 .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
 .card h3 { margin-top: 0; }
 .card p:last-child, .card ul:last-child { margin-bottom: 0; }
@@ -211,3 +213,15 @@ th { font-weight: 600; color: var(--muted); font-size: 14px; }
 details.lang-files { border: 1px solid var(--line); border-radius: 10px; padding: 6px 12px; margin: 6px 0; }
 details.lang-files > summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
 details.lang-files[open] > summary { margin-bottom: 6px; }
+.lang-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 12px; align-items: start; }
+@media (max-width: 560px) { .lang-grid { grid-template-columns: 1fr; } }
+/* iPhone "Share" icon in the home-screen steps (publisher, 2026-12-27). */
+.ios-share { width: 1.1em; height: 1.1em; vertical-align: -0.15em; }
+/* Source downloads: a small submenu per Bible (Bibles page). */
+details.sources summary { cursor: pointer; font-size: .9em; }
+details.sources ul.evidence { margin: .4em 0 0; padding-left: 1.1em; font-size: .85em; }
+details.sources p.small { font-size: .8em; margin: .3em 0 0; }
+details.sources h4 { margin: .8em 0 .2em; font-size: .95em; }
+/* Library of Sources (Download page): one submenu; each Bible folds out with its files. */
+details.library-of-sources > summary { cursor: pointer; }
+details.library-of-sources > summary h2 { display: inline; }

@@ -1,0 +1,49 @@
+{
+ "correction": [
+  {
+   "ref": "PSA 44:1",
+   "before": "موسیقی ہدایت کار کے لیٔے۔ بنی قورحؔ کی تصنیفمشکیل۔‏ اَے خُدا، ہم نے اَپنے کانوں سے سُنا، اَور ہمارے آباؤاَجداد نے ہم سے کہا، کہ آپ نے اُن کے دِنوں میں، قدیم زمانہ میں آپ نے کیا کیا کام کیٔے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "موسیقی ہدایت کار کے لیٔے۔ بنی قورحؔ کی تصنیف مشکیل۔‏ اَے خُدا، ہم نے اَپنے کانوں سے سُنا، اَور ہمارے آباؤاَجداد نے ہم سے کہا، کہ آپ نے اُن کے دِنوں میں، قدیم زمانہ میں آپ نے کیا کیا کام کیٔے۔",
+   "reason": "In these 3 verses two words run together, because eBible.org's text has no space between them: the first word ends where a formatting mark begins (Psalm 44:1, Revelation 6:16), or the two words are separated only by an invisible direction mark (Daniel 5:27). eBible.org's own reading of these verses shows the two words apart. A space is added between them; no letter is changed.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a list of the 3 places.",
+   "date": "2026-12-27",
+   "proposal": "urducv-joined-words"
+  },
+  {
+   "ref": "DAN 5:27",
+   "before": "”تقیل‏یعنی آپ ترازو میں تَولے گئے اَور وزن میں کم نکلے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "”تقیل‏ یعنی آپ ترازو میں تَولے گئے اَور وزن میں کم نکلے۔",
+   "reason": "In these 3 verses two words run together, because eBible.org's text has no space between them: the first word ends where a formatting mark begins (Psalm 44:1, Revelation 6:16), or the two words are separated only by an invisible direction mark (Daniel 5:27). eBible.org's own reading of these verses shows the two words apart. A space is added between them; no letter is changed.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a list of the 3 places.",
+   "date": "2026-12-27",
+   "proposal": "urducv-joined-words"
+  },
+  {
+   "ref": "REV 6:16",
+   "before": "اَور پہاڑوں اَور چٹّانوں سے چِلّاکر کہنے لگے، ”ہم پر گِر پڑواَور ہمیں اُس کی نظر سے جو تخت نشین ہے اَور برّہ کے غضب سے چھُپا لو!",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَور پہاڑوں اَور چٹّانوں سے چِلّاکر کہنے لگے، ”ہم پر گِر پڑو اَور ہمیں اُس کی نظر سے جو تخت نشین ہے اَور برّہ کے غضب سے چھُپا لو!",
+   "reason": "In these 3 verses two words run together, because eBible.org's text has no space between them: the first word ends where a formatting mark begins (Psalm 44:1, Revelation 6:16), or the two words are separated only by an invisible direction mark (Daniel 5:27). eBible.org's own reading of these verses shows the two words apart. A space is added between them; no letter is changed.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a list of the 3 places.",
+   "date": "2026-12-27",
+   "proposal": "urducv-joined-words"
+  }
+ ],
+ "kept": "2026-12-27T19:37:17",
+ "files": [
+  {
+   "file": "01-urdoucv_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b0947cfd8e681bdc6dcce5ce8d94ad27628cf89483b61c24c42f41faf8901f9e",
+   "bytes": 1963111
+  },
+  {
+   "file": "02-urducv-joined-words-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "1b4f5e72b701af6678d67ac1bfc1e84ffc803b71f0a5939f6a8197ea58707234",
+   "bytes": 165
+  }
+ ]
+}

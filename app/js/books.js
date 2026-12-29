@@ -88,6 +88,7 @@ export const BOOKS = [
   ['MAN', 'Prayer of Manasseh', 'man prman manasseh'],
   ['PS2', 'Psalm 151', 'ps2 ps151 psalm151'],
   ['DAG', 'Daniel (Greek)', 'dag gkdan greekdaniel'],
+  ['2ES', '2 Esdras', '2esd 2es 4ezra'],
 ].map(([id, name, aliases]) => ({ id, name, aliases: aliases.split(' ') }));
 
 export const BOOK_BY_ID = new Map(BOOKS.map((b) => [b.id, b]));

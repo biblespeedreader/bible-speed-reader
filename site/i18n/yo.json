@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Ẹ ṣí i: <code>tar -xzf {source}</code></li>\n  <li>Ẹ ka <code>README.md</code> inú rẹ̀: ó ń ṣe àkójọ ohun tí ìkọ́ kọ̀ọ̀kan nílò (Rust, Node.js, àti fún Android, Android SDK àti NDK).</li>\n  <li>Ẹ kọ́ ọ pẹ̀lú <code>tools/build-release.sh</code>, fún àpẹẹrẹ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Àwọn àwòṣe ohùn àti ẹ̀rọ ọ̀rọ̀ sísọ kì í ṣe kóòdù wa, nítorí náà wọn kò sí nínú rẹ̀: <code>tools/fetch-voices.sh</code> àti <code>tools/fetch-onnxruntime.sh</code> ń gbà wọ́n sílẹ̀, wọ́n sì ń ṣàyẹ̀wò fáìlì kọ̀ọ̀kan pẹ̀lú àwọn checksum tí a kọ sínú kóòdù orísun.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone àti iPad (iOS) <span class=\"soon-tag\">Láìpẹ́</span></h2>\n<p class=\"req\">A ń pèsè ẹ̀dà kan fún iPhone àti iPad, yóò sì jẹ́ ọ̀fẹ́ bí àwọn yòókù.</p>\n<p>Títí di ìgbà náà, ẹ lè kà nínú aṣàwákiri yín pẹ̀lú <a href=\"read/\">Kà lórí ayélujára</a>.<!--onion--> Lórí iPhone, ẹ ṣí ojú-òpó yìí nínú <em>Onion Browser</em>, aṣàwákiri tí Tor Project dámọ̀ràn fún iOS. Ó tún lè kà sókè, bí ẹ bá yàn láti gba ohùn kan sílẹ̀ ní ìbẹ̀wò yìí.<!--/onion--><!--i2p--> Kò sí aṣàwákiri I2P fún iPhone: dípò bẹ́ẹ̀ ẹ ṣí ojú-òpó onion wa nínú <em>Onion Browser</em>.<!--/i2p--><!--web--> Ó tún ń kà sókè, pẹ̀lú àwọn ohùn ti áàpù fúnra rẹ̀ tí ó ń ṣiṣẹ́ nínú aṣàwákiri yín.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone àti iPad (iOS) <span class=\"soon-tag\">Láìpẹ́</span></h2>\n<p class=\"req\">A ń pèsè ẹ̀dà kan fún iPhone àti iPad, yóò sì jẹ́ ọ̀fẹ́ bí àwọn yòókù.</p>\n<p>Títí di ìgbà náà, ẹ lè kà nínú aṣàwákiri yín pẹ̀lú <a href=\"read/\">Kà lórí ayélujára</a>.<!--onion--> Lórí iPhone, ẹ ṣí ojú-òpó yìí nínú <em>Onion Browser</em>, aṣàwákiri tí Tor Project dámọ̀ràn fún iOS. Ó tún lè kà sókè, bí ẹ bá yàn láti gba ohùn kan sílẹ̀ ní ìbẹ̀wò yìí.<!--/onion--><!--i2p--> Kò sí aṣàwákiri I2P fún iPhone: dípò bẹ́ẹ̀ ẹ ṣí ojú-òpó onion wa nínú <em>Onion Browser</em>.<!--/i2p--><!--web--> Ó tún ń kà sókè, pẹ̀lú àwọn ohùn ti áàpù fúnra rẹ̀ tí ó ń ṣiṣẹ́ nínú aṣàwákiri yín. Láti fi sí iPhone tàbí iPad rẹ bí áàpù, ṣí <a href=\"read/\">Kà lórí ayélujára</a> nínú Safari, tẹ <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (nínú iOS 26 ó wà lábẹ́ bọ́tìnnì <strong>⋯</strong>), lẹ́yìn náà <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bíbélì",
     "language": "Èdè",
@@ -163,5 +163,18 @@
     "authentic": "Bí a ṣe ń pa wọ́n mọ́ ní òtítọ́",
     "corrections": "Àwọn àtúnṣe",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Ilé-ìkàwé Orísun",
+    "note": "Gbogbo ọ̀rọ̀ àkọ́kọ́ ni a pa mọ́ bí a ṣe gbà á láti orísun rẹ̀, pẹ̀lú ìjápọ̀ rẹ̀, bí agbára wa ti tó.",
+    "from": "Láti",
+    "downloaded": "Ọjọ́ ìgbàsílẹ̀",
+    "sha": "SHA-256",
+    "earlier": "Ìgbà àkọ́kọ́ tí a mú Bíbélì yìí wọlé (9–10 Oṣù Kejìlá 2026) lo ìgbàsílẹ̀ tẹ́lẹ̀ tí a kò pa mọ́; ẹ̀dà yìí lè yàtọ̀ díẹ̀ sí i."
+  },
+  "archived": {
+    "title": "Àwọn ẹ̀dà tí a tọ́jú pamọ́",
+    "intro": "A ń tọ́jú àwọn ẹ̀dà ti tẹ́lẹ̀ láti pa àkọsílẹ̀ ìṣípayá mọ́ àti láti tọpinpin àyẹ̀wò láti ọwọ́ ẹnìkẹta.",
+    "edition": "ẹ̀dà {n}"
   }
 }

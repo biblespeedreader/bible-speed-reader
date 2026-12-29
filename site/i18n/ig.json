@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Wepụta ya: <code>tar -xzf {source}</code></li>\n  <li>Gụọ <code>README.md</code> dị n'ime: ọ na-edepụta ihe owuwu ọ bụla chọrọ (Rust, Node.js, na maka Android, Android SDK na NDK).</li>\n  <li>Wuo ya site na <code>tools/build-release.sh</code>, dịka ọmụmaatụ <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ụdị olu na engine okwu abụghị koodu anyị, ya mere ha anọghị n'ime ya: <code>tools/fetch-voices.sh</code> na <code>tools/fetch-onnxruntime.sh</code> na-ebudata ha ma lelee faịlụ ọ bụla megide checksum edepụtara na koodu isi mmalite.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">N'oge na-adịghị anya</span></h2>\n<p class=\"req\">Anyị na-akwado mbipụta maka iPhone na iPad, ọ ga-abụkwa n'efu dị ka ndị ọzọ.</p>\n<p>Ruo mgbe ahụ, unu nwere ike ịgụ na ihe nchọgharị unu site na <a href=\"read/\">Gụọ n'ịntanetị</a>.<!--onion--> Na iPhone, meghee saịtị a na <em>Onion Browser</em>, ihe nchọgharị Tor Project tụrụ aro maka iOS. O nwekwara ike ịgụ n'olu dara ụda, ma unu họrọ ibudata olu na nleta ahụ.<!--/onion--><!--i2p--> Enweghị ihe nchọgharị I2P maka iPhone: kama nke ahụ meghee saịtị onion anyị na <em>Onion Browser</em>.<!--/i2p--><!--web--> Ọ na-agụkwa n'olu dara ụda, site n'olu nke ngwa ahụ n'onwe ya na-arụ ọrụ na ihe nchọgharị unu.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone na iPad (iOS) <span class=\"soon-tag\">N'oge na-adịghị anya</span></h2>\n<p class=\"req\">Anyị na-akwado mbipụta maka iPhone na iPad, ọ ga-abụkwa n'efu dị ka ndị ọzọ.</p>\n<p>Ruo mgbe ahụ, unu nwere ike ịgụ na ihe nchọgharị unu site na <a href=\"read/\">Gụọ n'ịntanetị</a>.<!--onion--> Na iPhone, meghee saịtị a na <em>Onion Browser</em>, ihe nchọgharị Tor Project tụrụ aro maka iOS. O nwekwara ike ịgụ n'olu dara ụda, ma unu họrọ ibudata olu na nleta ahụ.<!--/onion--><!--i2p--> Enweghị ihe nchọgharị I2P maka iPhone: kama nke ahụ meghee saịtị onion anyị na <em>Onion Browser</em>.<!--/i2p--><!--web--> Ọ na-agụkwa n'olu dara ụda, site n'olu nke ngwa ahụ n'onwe ya na-arụ ọrụ na ihe nchọgharị unu. Iji debe ya na iPhone ma ọ bụ iPad gị dịka ngwa, mepee <a href=\"read/\">Gụọ n'ịntanetị</a> na Safari, pịa <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (na iOS 26 ọ dị n'okpuru bọtịnụ <strong>⋯</strong>), wee pịa <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Baịbụl",
     "language": "Asụsụ",
@@ -163,5 +163,18 @@
     "authentic": "Otu anyị si edobe ha n'eziokwu",
     "corrections": "Mmezi",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Ọbá Akwụkwọ Isi Mmalite",
+    "note": "E chekwara ederede mbụ ọ bụla dịka anyị si nata ya site n'isi mmalite ya, ya na njikọ ya, ka anyị nwere ike.",
+    "from": "Site na",
+    "downloaded": "Ebudatara",
+    "sha": "SHA-256",
+    "earlier": "Mbubata mbụ anyị nke Bible a (9–10 Disemba 2026) jiri nbudata mbụ nke a na-echekwaghị; mbipụta a nwere ike ịdị iche ntakịrị na ya."
+  },
+  "archived": {
+    "title": "Mbipụta ndị e chekwara",
+    "intro": "A na-echekwa mbipụta ndị gara aga iji debe ndekọ maka ịdị nghọta na nsochi nyocha nke ndị ọzọ.",
+    "edition": "mbipụta {n}"
   }
 }

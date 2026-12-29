@@ -639,6 +639,38 @@
       "id": "web",
       "lang": "en",
       "name": "World English Bible"
+    },
+    {
+      "abbr": "LSV",
+      "encrypted": false,
+      "file": "lsv.bsr",
+      "id": "lsv",
+      "lang": "en",
+      "name": "Literal Standard Version"
+    },
+    {
+      "abbr": "MSB",
+      "encrypted": false,
+      "file": "msb.bsr",
+      "id": "msb",
+      "lang": "en",
+      "name": "Majority Standard Bible"
+    },
+    {
+      "abbr": "OEB",
+      "encrypted": false,
+      "file": "oeb.bsr",
+      "id": "oeb",
+      "lang": "en",
+      "name": "Open English Bible"
+    },
+    {
+      "abbr": "WMB",
+      "encrypted": false,
+      "file": "wmb.bsr",
+      "id": "wmb",
+      "lang": "en",
+      "name": "World Messianic Bible"
     }
   ]
 }

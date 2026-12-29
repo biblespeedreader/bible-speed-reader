@@ -1,0 +1,11 @@
+{
+ "bible": "turytc",
+ "date": "2026-12-27",
+ "source_zip": "turytc_usfm.zip",
+ "source_zip_sha256": "3f0de31379d3d6eb389e209258cc58c2b9b7f726a5e800d69399b00f940614fb",
+ "method": "every character of the verse text (letters, marks and punctuation; spacing ignored), chapter by chapter, against the source USFM with notes, headings, verse numbers and markup removed",
+ "chapters": 1189,
+ "characters": 3045093,
+ "chapters_differing": 0,
+ "differences": []
+}

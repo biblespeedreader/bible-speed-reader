@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Baasaa: <code>tar -xzf {source}</code></li>\n  <li><code>README.md</code> keessa jiru dubbisaa: ijaarsi tokkoo tokkoon maal akka barbaadu tarreessa (Rust, Node.js, Android'f immoo Android SDK fi NDK).</li>\n  <li><code>tools/build-release.sh</code> tiin ijaaraa, fakkeenyaaf <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Moodeelonni sagalee fi injiniin haasaa koodii keenya miti, kanaaf keessa hin jiran: <code>tools/fetch-voices.sh</code> fi <code>tools/fetch-onnxruntime.sh</code> isaan buusanii faayilii hundumaa koodii mirkaneessaa koodii maddaa keessatti barreeffame waliin mirkaneessu.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone fi iPad (iOS) <span class=\"soon-tag\">Dhihootti</span></h2>\n<p class=\"req\">Maxxansi iPhone fi iPad qophaa'aa jira, akkuma kanneen kaanii bilisa ta'a.</p>\n<p>Hamma sanaatti biraawzarii keessan keessatti <a href=\"read/\">Toora interneetii irratti dubbisi</a> fayyadamuun dubbisuu dandeessu.<!--onion--> iPhone irratti, marsariitii kana <em>Onion Browser</em>, biraawzarii Pirojektiin Tor iOS'f gorsu, keessatti banaa. Innis sagaleedhaan dubbisuu danda'a, yoo isin daawwannaa sana irratti sagalee buufachuu filattan.<!--/onion--><!--i2p--> iPhone'f biraawzariin I2P hin jiru: kanaa mannaa marsariitii onion keenya <em>Onion Browser</em> keessatti banaa.<!--/i2p--><!--web--> Innis sagaleedhaan dubbisa, sagaleewwan appii mataa isaa biraawzarii keessan keessatti hojjechuun.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone fi iPad (iOS) <span class=\"soon-tag\">Dhihootti</span></h2>\n<p class=\"req\">Maxxansi iPhone fi iPad qophaa'aa jira, akkuma kanneen kaanii bilisa ta'a.</p>\n<p>Hamma sanaatti biraawzarii keessan keessatti <a href=\"read/\">Toora interneetii irratti dubbisi</a> fayyadamuun dubbisuu dandeessu.<!--onion--> iPhone irratti, marsariitii kana <em>Onion Browser</em>, biraawzarii Pirojektiin Tor iOS'f gorsu, keessatti banaa. Innis sagaleedhaan dubbisuu danda'a, yoo isin daawwannaa sana irratti sagalee buufachuu filattan.<!--/onion--><!--i2p--> iPhone'f biraawzariin I2P hin jiru: kanaa mannaa marsariitii onion keenya <em>Onion Browser</em> keessatti banaa.<!--/i2p--><!--web--> Innis sagaleedhaan dubbisa, sagaleewwan appii mataa isaa biraawzarii keessan keessatti hojjechuun. Akka appiitti iPhone ykn iPad keessan irra akka turuuf, <a href=\"read/\">Toora interneetii irratti dubbisi</a> Safari keessatti banaa, <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> tuqaa (iOS 26 keessatti qabduu <strong>⋯</strong> jala jira), achiis <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Macaafa Qulqulluu",
     "language": "Afaan",
@@ -163,5 +163,18 @@
     "authentic": "Akkaataa dhugaa isaanii itti eegnu",
     "corrections": "Sirreeffamoota",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Mana Kitaabaa Maddeewwanii",
+    "note": "Barreeffamni jalqabaa hundi akkuma madda irraa argannetti, geessituu isaa wajjin, hanga dandeenyetti eegameera.",
+    "from": "Irraa",
+    "downloaded": "Kan buufame",
+    "sha": "SHA-256",
+    "earlier": "Galchiinsi keenya jalqabaa Macaafa Qulqulluu kanaa (Mudde 9–10, 2026) buufannaa duraa hin olkaa'amne fayyadame; garagalchi kun xiqqoo isa irraa adda ta'uu danda'a."
+  },
+  "archived": {
+    "title": "Maxxansaalee kuufaman",
+    "intro": "Maxxansaaleen duraanii galmee iftoominaa eeguu fi hordoffii odiitii qaama sadaffaatiif ni kuufamu.",
+    "edition": "maxxansa {n}"
   }
 }

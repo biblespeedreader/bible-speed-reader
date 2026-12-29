@@ -151,7 +151,7 @@
       "not_yet": "这个版本的种子还没有准备好。"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone 和 iPad（iOS） <span class=\"soon-tag\">即将推出</span></h2>\n<p class=\"req\">适用于 iPhone 和 iPad 的版本正在准备中，它也会像其他版本一样免费。</p>\n<p>在此之前，您可以用<a href=\"read/\">在线阅读</a>在浏览器中阅读。<!--onion-->在 iPhone 上，请用 <em>Onion Browser</em> 打开本网站，这是 Tor 项目为 iOS 推荐的浏览器。如果您选择在那次访问中下载语音，它也可以朗读。<!--/onion--><!--i2p-->iPhone 没有 I2P 浏览器：请改用 <em>Onion Browser</em> 打开我们的洋葱网站。<!--/i2p--><!--web-->它也能朗读，使用在您浏览器中运行的应用自带语音。<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone 和 iPad（iOS） <span class=\"soon-tag\">即将推出</span></h2>\n<p class=\"req\">适用于 iPhone 和 iPad 的版本正在准备中，它也会像其他版本一样免费。</p>\n<p>在此之前，您可以用<a href=\"read/\">在线阅读</a>在浏览器中阅读。<!--onion-->在 iPhone 上，请用 <em>Onion Browser</em> 打开本网站，这是 Tor 项目为 iOS 推荐的浏览器。如果您选择在那次访问中下载语音，它也可以朗读。<!--/onion--><!--i2p-->iPhone 没有 I2P 浏览器：请改用 <em>Onion Browser</em> 打开我们的洋葱网站。<!--/i2p--><!--web-->它也能朗读，使用在您浏览器中运行的应用自带语音。 要像应用一样放在 iPhone 或 iPad 上，请在 Safari 中打开<a href=\"read/\">在线阅读</a>，轻点<strong>分享</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>（在 iOS 26 中位于<strong>⋯</strong>按钮里），然后选择<strong>添加到主屏幕</strong>。<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "圣经",
     "language": "语言",
@@ -163,5 +163,18 @@
     "authentic": "我们如何保持译本原样",
     "corrections": "更正",
     "bsb": "BSB 译本"
+  },
+  "sources": {
+    "title": "来源文库",
+    "note": "每一份原始文本都按我们从来源收到时的样子连同链接一并保存，尽我们所能。",
+    "from": "来源",
+    "downloaded": "下载日期",
+    "sha": "SHA-256",
+    "earlier": "我们首次导入这本圣经（2026年12月9–10日）时使用的是较早的下载，未予保留；此副本可能与其略有不同。"
+  },
+  "archived": {
+    "title": "存档版本",
+    "intro": "保留早期版本，是为了留存透明度记录并便于第三方审计追踪。",
+    "edition": "第{n}版"
   }
 }

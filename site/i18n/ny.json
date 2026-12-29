@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Itulutseni: <code>tar -xzf {source}</code></li>\n  <li>Werengani <code>README.md</code> ili m'kati: imalemba zomwe kupanga kulikonse kumafuna (Rust, Node.js, ndipo kwa Android, Android SDK ndi NDK).</li>\n  <li>Pangani ndi <code>tools/build-release.sh</code>, mwachitsanzo <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>Ma model a mawu ndi injini yolankhula si khodi yathu, kotero sali m'kati: <code>tools/fetch-voices.sh</code> ndi <code>tools/fetch-onnxruntime.sh</code> zimawatsitsa ndikufananitsa fayilo iliyonse ndi ma checksum olembedwa mu khodi.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ndi iPad (iOS) <span class=\"soon-tag\">Ikubwera posachedwa</span></h2>\n<p class=\"req\">Mtundu wa iPhone ndi iPad ukukonzekeredwa, ndipo udzakhala waulere monga zina.</p>\n<p>Mpaka pamenepo mutha kuwerenga mu bulawuza yanu ndi <a href=\"read/\">Werengani pa intaneti</a>.<!--onion--> Pa iPhone, tsegulani tsamba ili mu <em>Onion Browser</em>, bulawuza yomwe Tor Project imalimbikitsa pa iOS. Imathanso kuwerenga mokweza, ngati mwasankha kutsitsa mawu pa ulendo umenewo.<!--/onion--><!--i2p--> Palibe bulawuza ya I2P ya iPhone: m'malo mwake tsegulani tsamba lathu la onion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Imawerengananso mokweza, ndi mawu a pulogalamuyo omwe amagwira ntchito mu bulawuza yanu.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ndi iPad (iOS) <span class=\"soon-tag\">Ikubwera posachedwa</span></h2>\n<p class=\"req\">Mtundu wa iPhone ndi iPad ukukonzekeredwa, ndipo udzakhala waulere monga zina.</p>\n<p>Mpaka pamenepo mutha kuwerenga mu bulawuza yanu ndi <a href=\"read/\">Werengani pa intaneti</a>.<!--onion--> Pa iPhone, tsegulani tsamba ili mu <em>Onion Browser</em>, bulawuza yomwe Tor Project imalimbikitsa pa iOS. Imathanso kuwerenga mokweza, ngati mwasankha kutsitsa mawu pa ulendo umenewo.<!--/onion--><!--i2p--> Palibe bulawuza ya I2P ya iPhone: m'malo mwake tsegulani tsamba lathu la onion mu <em>Onion Browser</em>.<!--/i2p--><!--web--> Imawerengananso mokweza, ndi mawu a pulogalamuyo omwe amagwira ntchito mu bulawuza yanu. Kuti mukhale nayo pa iPhone kapena iPad ngati pulogalamu, tsegulani <a href=\"read/\">Werengani pa intaneti</a> mu Safari, dinani <strong>Share</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (mu iOS 26 ili pansi pa batani la <strong>⋯</strong>), kenako <strong>Add to Home Screen</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Baibulo",
     "language": "Chilankhulo",
@@ -163,5 +163,18 @@
     "authentic": "Momwe timawasungira owona",
     "corrections": "Zowongolera",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Laibulale ya Magwero",
+    "note": "Lemba lililonse loyambirira lasungidwa monga momwe tinalilandirira kuchokera ku gwero lake, pamodzi ndi ulalo wake, monga momwe tingathere.",
+    "from": "Kuchokera",
+    "downloaded": "Lotsitsidwa",
+    "sha": "SHA-256",
+    "earlier": "Kulowetsa kwathu koyamba kwa Baibulo ili (9–10 Disembala 2026) kunagwiritsa ntchito kutsitsa koyambirira komwe sikunasungidwe; kope ili likhoza kusiyana pang'ono ndi kumeneko."
+  },
+  "archived": {
+    "title": "Makope akale osungidwa",
+    "intro": "Makope akale amasungidwa kuti tisunge mbiri yowonekera poyera komanso kutsata kuwunika kochitidwa ndi ena.",
+    "edition": "kope {n}"
   }
 }

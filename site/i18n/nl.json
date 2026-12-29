@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>Pak het uit: <code>tar -xzf {source}</code></li>\n  <li>Lees <code>README.md</code> erin: daarin staat wat elke build nodig heeft (Rust, Node.js, en voor Android de Android SDK en NDK).</li>\n  <li>Bouw met <code>tools/build-release.sh</code>, bijvoorbeeld <code>tools/build-release.sh linux</code>.</li>\n</ol>\n<p>De stemmodellen en de spraakengine zijn niet onze code, dus ze zitten er niet in: <code>tools/fetch-voices.sh</code> en <code>tools/fetch-onnxruntime.sh</code> downloaden ze en controleren elk bestand met de controlesommen die in de broncode staan.</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone en iPad (iOS) <span class=\"soon-tag\">Binnenkort</span></h2>\n<p class=\"req\">We maken een versie voor iPhone en iPad, en die wordt gratis net als de rest.</p>\n<p>Tot die tijd kun je in je browser lezen met <a href=\"read/\">Online lezen</a>.<!--onion--> Open deze site op een iPhone in <em>Onion Browser</em>, de browser die het Tor Project aanraadt voor iOS. Hij kan ook voorlezen, als je ervoor kiest tijdens dit bezoek een stem te downloaden.<!--/onion--><!--i2p--> Er is geen I2P-browser voor de iPhone: open in plaats daarvan onze onion-site in <em>Onion Browser</em>.<!--/i2p--><!--web--> Hij leest ook voor, met de eigen stemmen van de app die in je browser draaien.<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone en iPad (iOS) <span class=\"soon-tag\">Binnenkort</span></h2>\n<p class=\"req\">We maken een versie voor iPhone en iPad, en die wordt gratis net als de rest.</p>\n<p>Tot die tijd kun je in je browser lezen met <a href=\"read/\">Online lezen</a>.<!--onion--> Open deze site op een iPhone in <em>Onion Browser</em>, de browser die het Tor Project aanraadt voor iOS. Hij kan ook voorlezen, als je ervoor kiest tijdens dit bezoek een stem te downloaden.<!--/onion--><!--i2p--> Er is geen I2P-browser voor de iPhone: open in plaats daarvan onze onion-site in <em>Onion Browser</em>.<!--/i2p--><!--web--> Hij leest ook voor, met de eigen stemmen van de app die in je browser draaien. Om hem als een app op je iPhone of iPad te zetten, open je <a href=\"read/\">Online lezen</a> in Safari, tik je op <strong>Deel</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> (in iOS 26 zit die onder de knop <strong>⋯</strong>) en daarna op <strong>Zet op beginscherm</strong>.<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "Bijbel",
     "language": "Taal",
@@ -163,5 +163,18 @@
     "authentic": "Hoe we ze trouw houden",
     "corrections": "Correcties",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "Bronnenbibliotheek",
+    "note": "Elke oorspronkelijke tekst bewaard zoals we die van de bron ontvingen, met de link, zo goed als we kunnen.",
+    "from": "Van",
+    "downloaded": "Gedownload",
+    "sha": "SHA-256",
+    "earlier": "Onze eerste import van deze Bijbel (9–10 december 2026) gebruikte een eerdere download die niet bewaard is; deze kopie kan daar iets van afwijken."
+  },
+  "archived": {
+    "title": "Gearchiveerde uitgaven",
+    "intro": "Eerdere uitgaven worden bewaard als vastlegging voor transparantie en voor het volgen van controles door derden.",
+    "edition": "uitgave {n}"
   }
 }

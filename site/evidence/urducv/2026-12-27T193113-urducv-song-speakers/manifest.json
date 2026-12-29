@@ -1,0 +1,74 @@
+{
+ "correction": [
+  {
+   "ref": "SNG 1:4",
+   "before": "مُجھے اَپنے ساتھ لے چلو۔ آؤ ہم کہیں دُور چلیں! کاش! بادشاہ مُجھے اَپنی خواب گاہ میں لے جائے۔ ہم تُم میں شادمان اَور مسرُور ہوں گے؛ ہم مَے سے زِیادہ تمہاری مَحَبّت کی تعریف کریں گے۔ تمہاری تعریف وہ بالکُل مُناسب ہی کرتی ہیں!",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "مُجھے اَپنے ساتھ لے چلو۔ آؤ ہم کہیں دُور چلیں! کاش! بادشاہ مُجھے اَپنی خواب گاہ میں لے جائے۔ ہم تُم میں شادمان اَور مسرُور ہوں گے؛ ہم مَے سے زِیادہ تمہاری مَحَبّت کی تعریف کریں گے۔ تمہاری تعریف وہ بالکُل مُناسب ہی کرتی ہیں!",
+   "reason": "In the Song of Songs, eBible.org's text of this Bible names the speaker where a new speaker begins partway through a verse (for example \"سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …\"). The speakers' names are not part of the verse text, so they are not in the verse; names at the start of a verse are kept as headings. These 5 verses have a speaker who begins partway through. Each name is added as a footnote on its verse, exactly as eBible.org's text has it, with the first words that speaker says; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list.",
+   "date": "2026-12-27",
+   "proposal": "urducv-song-speakers",
+   "note_added": "سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …"
+  },
+  {
+   "ref": "SNG 5:1",
+   "before": "اَے میری بہن، اَے میری دُلہن، اَب مَیں اَپنے باغ میں داخل ہو گیا ہُوں؛ مَیں نے اَپنا مُر اَپنے بلسان سمیت جمع کر لیا ہے۔ مَیں نے اَپنا شہد سمیت چھتّہ بھی کھا لیا ہے؛ مَیں نے اَپنی مَے اَور اَپنا دُودھ پی لیا ہے۔ اَے دوستوں! کھاؤ اَور پیو؛ اَے عزیزوں! مَحَبّت کے نشے میں چور ہو جاؤ۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَے میری بہن، اَے میری دُلہن، اَب مَیں اَپنے باغ میں داخل ہو گیا ہُوں؛ مَیں نے اَپنا مُر اَپنے بلسان سمیت جمع کر لیا ہے۔ مَیں نے اَپنا شہد سمیت چھتّہ بھی کھا لیا ہے؛ مَیں نے اَپنی مَے اَور اَپنا دُودھ پی لیا ہے۔ اَے دوستوں! کھاؤ اَور پیو؛ اَے عزیزوں! مَحَبّت کے نشے میں چور ہو جاؤ۔",
+   "reason": "In the Song of Songs, eBible.org's text of this Bible names the speaker where a new speaker begins partway through a verse (for example \"سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …\"). The speakers' names are not part of the verse text, so they are not in the verse; names at the start of a verse are kept as headings. These 5 verses have a speaker who begins partway through. Each name is added as a footnote on its verse, exactly as eBible.org's text has it, with the first words that speaker says; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list.",
+   "date": "2026-12-27",
+   "proposal": "urducv-song-speakers",
+   "note_added": "رفیق: اَے دوستوں! کھاؤ اَور …"
+  },
+  {
+   "ref": "SNG 6:13",
+   "before": "اَے شُولمِیتؔ، لَوٹ آؤ، لَوٹ آؤ؛ لَوٹ آؤ، لَوٹ آؤ، تاکہ ہم تُم پر نظر کر سکیں! تُم شُولمِیتؔ کو کیوں دیکھنا چاہتی ہو کیا وہ محنایمؔ جَیسا دو لشکروں کا رقص ہے؟",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "اَے شُولمِیتؔ، لَوٹ آؤ، لَوٹ آؤ؛ لَوٹ آؤ، لَوٹ آؤ، تاکہ ہم تُم پر نظر کر سکیں! تُم شُولمِیتؔ کو کیوں دیکھنا چاہتی ہو کیا وہ محنایمؔ جَیسا دو لشکروں کا رقص ہے؟",
+   "reason": "In the Song of Songs, eBible.org's text of this Bible names the speaker where a new speaker begins partway through a verse (for example \"سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …\"). The speakers' names are not part of the verse text, so they are not in the verse; names at the start of a verse are kept as headings. These 5 verses have a speaker who begins partway through. Each name is added as a footnote on its verse, exactly as eBible.org's text has it, with the first words that speaker says; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list.",
+   "date": "2026-12-27",
+   "proposal": "urducv-song-speakers",
+   "note_added": "محبُوب: تُم شُولمِیتؔ کو کیوں …"
+  },
+  {
+   "ref": "SNG 7:9",
+   "before": "تمہارا مُنہ بہترین مَے کی مانند ہے۔ کاش وہ مَے سیدھے میرے محبُوب کے مُنہ میں پہُنچ کر، ہونٹوں اَور دانتوں کے اُوپر آہستہ آہستہ گزر جائے۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "تمہارا مُنہ بہترین مَے کی مانند ہے۔ کاش وہ مَے سیدھے میرے محبُوب کے مُنہ میں پہُنچ کر، ہونٹوں اَور دانتوں کے اُوپر آہستہ آہستہ گزر جائے۔",
+   "reason": "In the Song of Songs, eBible.org's text of this Bible names the speaker where a new speaker begins partway through a verse (for example \"سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …\"). The speakers' names are not part of the verse text, so they are not in the verse; names at the start of a verse are kept as headings. These 5 verses have a speaker who begins partway through. Each name is added as a footnote on its verse, exactly as eBible.org's text has it, with the first words that speaker says; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list.",
+   "date": "2026-12-27",
+   "proposal": "urducv-song-speakers",
+   "note_added": "محبُوبہ: کاش وہ مَے سیدھے …"
+  },
+  {
+   "ref": "SNG 8:5",
+   "before": "یہ کون ہے جو بیابان سے، اَپنے محبُوب کا سہارا لیٔے ہویٔے چلی آ رہی ہے؟ سیب کے درخت تلے مَیں نے تُمہیں جگا دیا؛ وہاں جہاں تمہاری ماں حاملہ ہویٔی تھی، اَور جہاں اُس نے دردِزہ میں مُبتلا ہوکر تُمہیں پیدا کیا تھا۔",
+   "source": "https://ebible.org/details.php?id=urdoucv",
+   "after": "یہ کون ہے جو بیابان سے، اَپنے محبُوب کا سہارا لیٔے ہویٔے چلی آ رہی ہے؟ سیب کے درخت تلے مَیں نے تُمہیں جگا دیا؛ وہاں جہاں تمہاری ماں حاملہ ہویٔی تھی، اَور جہاں اُس نے دردِزہ میں مُبتلا ہوکر تُمہیں پیدا کیا تھا۔",
+   "reason": "In the Song of Songs, eBible.org's text of this Bible names the speaker where a new speaker begins partway through a verse (for example \"سہیلیاں: ہم تُم میں شادمان … · محبُوبہ: تمہاری تعریف وہ بالکُل …\"). The speakers' names are not part of the verse text, so they are not in the verse; names at the start of a verse are kept as headings. These 5 verses have a speaker who begins partway through. Each name is added as a footnote on its verse, exactly as eBible.org's text has it, with the first words that speaker says; the verse text is unchanged.",
+   "verified_from": "eBible.org's USFM files of this same edition (urdoucv_usfm.zip from ebible.org/Scriptures/, downloaded 10 December 2026), kept with this correction's evidence, with a verse-by-verse list.",
+   "date": "2026-12-27",
+   "proposal": "urducv-song-speakers",
+   "note_added": "محبُوبہ: سیب کے درخت تلے …"
+  }
+ ],
+ "kept": "2026-12-27T19:31:14",
+ "files": [
+  {
+   "file": "01-urdoucv_usfm.zip",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "b0947cfd8e681bdc6dcce5ce8d94ad27628cf89483b61c24c42f41faf8901f9e",
+   "bytes": 1963111
+  },
+  {
+   "file": "02-urducv-song-speakers-list.tsv",
+   "from": "prepared for this correction (see the correction's explanation)",
+   "sha256": "4f7a762df65c89dd80b38137a0d9d334df027503dc69cbb7eed004b728a3c85b",
+   "bytes": 420
+  }
+ ]
+}

@@ -151,7 +151,7 @@
       "steps": "<ol>\n  <li>ବାହାର କରନ୍ତୁ: <code>tar -xzf {source}</code></li>\n  <li>ଭିତରେ <code>README.md</code> ପଢ଼ନ୍ତୁ: ପ୍ରତ୍ୟେକ ବିଲ୍ଡ ପାଇଁ କ'ଣ ଦରକାର ଏହା ତାଲିକା ଦିଏ (Rust, Node.js, ଓ Android ପାଇଁ Android SDK ଓ NDK)।</li>\n  <li><code>tools/build-release.sh</code> ସହ ତିଆରି କରନ୍ତୁ, ଯେପରି <code>tools/build-release.sh linux</code>।</li>\n</ol>\n<p>ସ୍ୱର ମଡେଲ୍ ଓ କଥନ ଇଞ୍ଜିନ୍ ଆମ କୋଡ୍ ନୁହେଁ, ତେଣୁ ଅନ୍ତର୍ଭୁକ୍ତ ନୁହେଁ: <code>tools/fetch-voices.sh</code> ଓ <code>tools/fetch-onnxruntime.sh</code> ସେଗୁଡ଼ିକୁ ଡାଉନଲୋଡ୍ କରି ପ୍ରତ୍ୟେକ ଫାଇଲକୁ ଉତ୍ସରେ ତାଲିକାଭୁକ୍ତ ଚେକସମ୍ ସହ ଯାଞ୍ଚ କରନ୍ତି।</p>"
     }
   },
-  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ଓ iPad (iOS) <span class=\"soon-tag\">ଶୀଘ୍ର</span></h2>\n<p class=\"req\">iPhone ଓ iPad ପାଇଁ ସଂସ୍କରଣ ଆସୁଛି, ଓ ଏହା ଅନ୍ୟଗୁଡ଼ିକ ପରି ମାଗଣା ହେବ।</p>\n<p>ସେପର୍ଯ୍ୟନ୍ତ, ଆପଣ <a href=\"read/\">ଅନଲାଇନ୍ ପଢ଼ନ୍ତୁ</a> ସହ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ପଢ଼ିପାରିବେ।<!--onion--> iPhone ରେ, ଏହି ସାଇଟ୍ <em>Onion Browser</em> ରେ ଖୋଲନ୍ତୁ, ଯାହା iOS ପାଇଁ Tor Project ସୁପାରିଶ କରୁଥିବା ବ୍ରାଉଜର। ସେହି ଭ୍ରମଣରେ ସ୍ୱର ଡାଉନଲୋଡ୍ କରିବାକୁ ବାଛିଲେ ଏହା ଜୋରରେ ମଧ୍ୟ ପଢ଼ିପାରେ।<!--/onion--><!--i2p--> iPhone ପାଇଁ I2P ବ୍ରାଉଜର ନାହିଁ: ବରଂ ଆମ ଅନିଅନ୍ ସାଇଟ୍ <em>Onion Browser</em> ରେ ଖୋଲନ୍ତୁ।<!--/i2p--><!--web--> ଏହା ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ଚାଲୁଥିବା ଆପର ନିଜ ସ୍ୱରରେ ଜୋରରେ ମଧ୍ୟ ପଢ଼େ।<!--/web--></p>\n</section>",
+  "ios": "<section class=\"dl soon\" id=\"ios\" aria-labelledby=\"h-ios\">\n<h2 id=\"h-ios\">iPhone ଓ iPad (iOS) <span class=\"soon-tag\">ଶୀଘ୍ର</span></h2>\n<p class=\"req\">iPhone ଓ iPad ପାଇଁ ସଂସ୍କରଣ ଆସୁଛି, ଓ ଏହା ଅନ୍ୟଗୁଡ଼ିକ ପରି ମାଗଣା ହେବ।</p>\n<p>ସେପର୍ଯ୍ୟନ୍ତ, ଆପଣ <a href=\"read/\">ଅନଲାଇନ୍ ପଢ଼ନ୍ତୁ</a> ସହ ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ପଢ଼ିପାରିବେ।<!--onion--> iPhone ରେ, ଏହି ସାଇଟ୍ <em>Onion Browser</em> ରେ ଖୋଲନ୍ତୁ, ଯାହା iOS ପାଇଁ Tor Project ସୁପାରିଶ କରୁଥିବା ବ୍ରାଉଜର। ସେହି ଭ୍ରମଣରେ ସ୍ୱର ଡାଉନଲୋଡ୍ କରିବାକୁ ବାଛିଲେ ଏହା ଜୋରରେ ମଧ୍ୟ ପଢ଼ିପାରେ।<!--/onion--><!--i2p--> iPhone ପାଇଁ I2P ବ୍ରାଉଜର ନାହିଁ: ବରଂ ଆମ ଅନିଅନ୍ ସାଇଟ୍ <em>Onion Browser</em> ରେ ଖୋଲନ୍ତୁ।<!--/i2p--><!--web--> ଏହା ଆପଣଙ୍କ ବ୍ରାଉଜରରେ ଚାଲୁଥିବା ଆପର ନିଜ ସ୍ୱରରେ ଜୋରରେ ମଧ୍ୟ ପଢ଼େ। ଏହାକୁ ଆପ୍ ପରି ଆପଣଙ୍କ iPhone ବା iPad ରେ ରଖିବା ପାଇଁ, Safari ରେ <a href=\"read/\">ଅନଲାଇନ୍ ପଢ଼ନ୍ତୁ</a> ଖୋଲନ୍ତୁ, <strong>ସେୟାର କରନ୍ତୁ</strong> <svg class=\"ios-share\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12M8 7l4-4 4 4M8 10H6v11h12V10h-2\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg> ଦବାନ୍ତୁ (iOS 26 ରେ ଏହା <strong>⋯</strong> ବଟନ୍ ଭିତରେ ଅଛି), ତା'ପରେ <strong>ହୋମ୍ ସ୍କ୍ରିନ୍‌ରେ ଯୋଗ କରନ୍ତୁ</strong> ଦବାନ୍ତୁ।<!--/web--></p>\n</section>",
   "bible_table": {
     "bible": "ବାଇବଲ୍",
     "language": "ଭାଷା",
@@ -163,5 +163,18 @@
     "authentic": "ଆମେ ସେଗୁଡ଼ିକୁ କିପରି ଅପରିବର୍ତ୍ତିତ ରଖୁ",
     "corrections": "ସଂଶୋଧନ",
     "bsb": "BSB"
+  },
+  "sources": {
+    "title": "ଉତ୍ସ ପାଠାଗାର",
+    "note": "ପ୍ରତ୍ୟେକ ମୂଳ ପାଠ ଉତ୍ସରୁ ଯେପରି ପାଇଥିଲୁ, ତାହାର ଲିଙ୍କ ସହିତ, ଆମ ସାମର୍ଥ୍ୟ ଅନୁସାରେ ସଂରକ୍ଷିତ।",
+    "from": "ଉତ୍ସ",
+    "downloaded": "ଡାଉନଲୋଡ୍",
+    "sha": "SHA-256",
+    "earlier": "ଏହି ବାଇବଲର ଆମର ପ୍ରଥମ ଆମଦାନୀ (୯–୧୦ ଡିସେମ୍ବର ୨୦୨୬) ଏକ ପୂର୍ବ ଡାଉନଲୋଡ୍ ବ୍ୟବହାର କରିଥିଲା ଯାହା ରଖାଯାଇନଥିଲା; ଏହି ନକଲ ତାହାଠାରୁ ସାମାନ୍ୟ ଭିନ୍ନ ହୋଇପାରେ।"
+  },
+  "archived": {
+    "title": "ସଂରକ୍ଷିତ ସଂସ୍କରଣ",
+    "intro": "ସ୍ୱଚ୍ଛତାର ରେକର୍ଡ ରଖିବା ଏବଂ ତୃତୀୟ ପକ୍ଷ ଅଡିଟ୍ ଅନୁସରଣ ପାଇଁ ପୂର୍ବ ସଂସ୍କରଣଗୁଡ଼ିକ ରଖାଯାଏ।",
+    "edition": "ସଂସ୍କରଣ {n}"
   }
 }
